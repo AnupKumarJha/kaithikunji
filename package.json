@@ -1,0 +1,63 @@
+{
+  "name": "kaithikunji",
+  "version": "0.1.0",
+  "description": "Read old Kaithi handwriting yourself, letter by letter, with every doubt shown and nothing uploaded.",
+  "license": "Apache-2.0",
+  "author": "Anup Kumar Jha",
+  "homepage": "https://github.com/AnupKumarJha/kaithikunji#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnupKumarJha/kaithikunji.git"
+  },
+  "bugs": "https://github.com/AnupKumarJha/kaithikunji/issues",
+  "keywords": [],
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "kaithikunji": "./bin/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "files": [
+    "bin",
+    "lib",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "types": "tsc --noEmit",
+    "test": "vitest run",
+    "proof": "node scripts/proof.mjs",
+    "build": "npm run build:lib && npm run build:site",
+    "build:lib": "node scripts/build-lib.mjs",
+    "build:site": "vite build && node scripts/service-worker.mjs",
+    "verify": "npm run lint && npm run types && npm run test && npm run build && npm run proof",
+    "prepare": "node scripts/build-lib.mjs --quiet"
+  },
+  "dependencies": {
+    "@fontsource/mukta": "^5.3.1",
+    "@fontsource/noto-sans-kaithi": "^5.3.1",
+    "@fontsource/tiro-devanagari-hindi": "^5.3.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "fast-check": "^5.0.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

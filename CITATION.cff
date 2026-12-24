@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it.
+title: Kaithi Kunji
+abstract: Read old Kaithi handwriting yourself, letter by letter, with every doubt shown and nothing uploaded.
+type: software
+authors:
+  - given-names: Anup Kumar
+    family-names: Jha
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-12-24
+repository-code: https://github.com/AnupKumarJha/kaithikunji
