@@ -188,3 +188,17 @@ it('accounts for every source hand, shared scribe, annotation and scoring flag',
   expect(flagged.filter((l) => l.settled_normal !== l.normal)).toHaveLength(33);
   expect(rows.filter((l) => flag.test(l.normal))).toHaveLength(52);
 });
+
+it('retains the six-pie caveat on the bench even after accepting the label', () => {
+  const six: WordChoice = {
+    mode: 'number',
+    quantity: 'money',
+    written: ')||',
+    marks: ')||',
+    chosen: '6 pie',
+    unsure: false,
+  };
+  const t = { ...paper, lines: [{ top: 10, bottom: 40, done: true, words: [six] }] };
+  expect(countDoubts(t)).toBe(1);
+  expect(transcriptToText(t, 'en')).toContain('1 anna 6 pie');
+});

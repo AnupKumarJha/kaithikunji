@@ -63,8 +63,20 @@ export function numberChoices(w: WordChoice, lang: 'hi' | 'en') {
   );
 }
 
+export function numberNotes(w: WordChoice, lang: 'hi' | 'en') {
+  if (w.mode !== 'number' || !w.quantity || !w.marks) return '';
+  return { land: readLand, money: readMoney, weight: readWeight }
+    [w.quantity](w.marks)
+    .readings.flatMap((r) => (r.note ? [r.note[lang]] : []))
+    .join(' ');
+}
+
 export function uncertain(w: WordChoice) {
-  return w.unsure || !w.chosen || (w.mode === 'number' && numberChoices(w, 'en').length !== 1);
+  return (
+    w.unsure ||
+    !w.chosen ||
+    (w.mode === 'number' && (numberChoices(w, 'en').length !== 1 || !!numberNotes(w, 'en')))
+  );
 }
 
 export function editWritten(w: WordChoice, written: string): WordChoice {
@@ -86,7 +98,7 @@ export function doubtText(w: WordChoice, lang: 'hi' | 'en') {
     : w.chosen
       ? w.chosen + ' / ' + w.written
       : w.written + (hi ? ' (चुना नहीं गया)' : ' (unchosen)');
-  return label + (w.note ? ' — ' + w.note : '');
+  return [label, numberNotes(w, lang), w.note].filter(Boolean).join(' — ');
 }
 
 /** Counts words marked unsure OR left untouched (`chosen === null`). An unmarked word is always a doubt. */

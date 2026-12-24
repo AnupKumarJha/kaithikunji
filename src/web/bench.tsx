@@ -21,6 +21,7 @@ import {
   matchLetter,
   nameCue,
   numberChoices,
+  numberNotes,
   type Point,
   parseTranscript,
   type Quantity,
@@ -40,7 +41,7 @@ import { loadLexicon } from '../data/lexicon.ts';
 import { Draft } from './Evidence.tsx';
 import { autoTilt, bandsFor, checkedPhoto, straighten, whole } from './photo.ts';
 import './bahi.css';
-import { type Lang, T, useLang } from './i18n.ts';
+import { T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 import { LedgerRules } from './LedgerRules.tsx';
 
@@ -1950,6 +1951,9 @@ function BenchApp() {
                                 {txt}
                               </button>
                             ))}
+                            {numberNotes(activeWord, lang) && (
+                              <p class="doubt-label">{numberNotes(activeWord, lang)}</p>
+                            )}
                             {numberChoices(activeWord, lang).length > 1 && (
                               <p class="doubt-label">
                                 {lang === 'hi'

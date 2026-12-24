@@ -16,7 +16,7 @@ import {
 import { loadLexicon } from '../data/lexicon.ts';
 import { Doubts, Draft } from './Evidence.tsx';
 import './bahi.css';
-import { type Lang, T, useLang } from './i18n.ts';
+import { T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 import { LedgerRules } from './LedgerRules.tsx';
 import { WrongModal } from './WrongModal.tsx';

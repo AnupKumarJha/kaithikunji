@@ -181,6 +181,7 @@ function main(argv: string[]): number {
       }
       if (r.note) console.log(`  note: ${r.note.en}`);
     }
+    console.log(WARNING_EN);
     if (kind === 'money')
       console.log('Plate IV warns: "The modes of writing pies differ in different districts."');
     return 0;
@@ -222,7 +223,8 @@ function main(argv: string[]): number {
       return 0;
     }
     const sqFtFmt = Math.round(out.area.sqFt).toLocaleString('en-US');
-    console.log(`${out.area.acre.toFixed(2)} acres (${sqFtFmt} sq ft), ${out.area.assumption.en}`);
+    console.log(`${out.area.assumption.en} (${sqFtFmt} sq ft)`);
+    console.log(WARNING_EN);
     return 0;
   }
 
@@ -300,7 +302,7 @@ function main(argv: string[]): number {
       console.error('Usage: kaithikunji convert --to <devanagari|kaithi> [file]');
       return 1;
     }
-    const file = args.find((a, i) => i > 0 && i !== toIdx && i !== toIdx + 1);
+    const file = args.find((_, i) => i > 0 && i !== toIdx && i !== toIdx + 1);
     let input: string;
     try {
       input = file ? readFileSync(file, 'utf8') : readFileSync(0, 'utf8');

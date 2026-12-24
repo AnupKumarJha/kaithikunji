@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
 
 const FROZEN_TERMS_SHA256 = 'fba849f68245f6c84f771bd3223e66f5a9c4e3cff7c17f15c51bef67149c8e8b';
 
@@ -69,8 +69,10 @@ describe('data integrity (spec section 12)', () => {
 });
 
 describe('command-line interface', () => {
+  beforeAll(() => {
+    execFileSync(process.execPath, ['scripts/build-lib.mjs', '--quiet']);
+  }, 30000);
   const runCli = (args: string[], input?: string) => {
-    if (!existsSync('bin/cli.js')) execFileSync(process.execPath, ['scripts/build-lib.mjs', '--quiet']);
     return execFileSync(process.execPath, ['bin/cli.js', ...args], { encoding: 'utf8', input });
   };
 
@@ -92,6 +94,8 @@ describe('command-line interface', () => {
 
     const areaOut = runCli(['area', '10-16-6', '--laggi', '8.25ft']);
     expect(areaOut).toContain('6.76 acres');
+    expect(runCli(['area', '०-०-१', '--laggi', '6hath'])).toContain('<0.01 acres');
+    expect(numOut).toContain('A reading aid, not a certified translation.');
 
     const wdOut = runCli(['weekday', '1880-06-22']);
     expect(wdOut).toContain('Tuesday');
