@@ -55,7 +55,7 @@ These word results start from AI-read letters. They measure agreement on eligibl
 | Hand group                                          | Words | 1-to-1 conversion | First word (or as-written) | In short list | No dict word |
 | --------------------------------------------------- | ----: | ----------------: | -------------------------: | ------------: | -----------: |
 | Design hands (7 `dev` hands)                        |   529 |             59.7% |                      72.6% |         81.3% |        14.9% |
-| Four test labels (`VIII`, `IX`, `XI`, `XII`) |   644 |             52.0% |                      66.6% |         78.1% |        21.9% |
+| Four test labels (`VIII`, `IX`, `XI`, `XII`)        |   644 |             52.0% |                      66.6% |         78.1% |        21.9% |
 | All 18 held-out `test` hands                        | 1,632 |             61.0% |                      72.7% |         82.7% |        20.8% |
 | Against Grierson's own 1881 spelling (all 25 hands) | 2,205 |             68.6% |                      73.0% |             — |            — |
 

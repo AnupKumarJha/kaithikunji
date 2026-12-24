@@ -43,7 +43,7 @@ These figures have no outside published ground truth and are kept separate from 
 | Hand group                                              |     Words | 1-to-1 conversion | First dictionary word (or as-written) | Right word in short list | No dictionary word | Median / p90 list length |
 | ------------------------------------------------------- | --------: | ----------------: | ------------------------------------: | -----------------------: | -----------------: | -----------------------: |
 | Design hands (7 `dev` hands)                            |       529 |             59.7% |                                 72.6% |                    81.3% |              14.9% |                    2 / 3 |
-| Four test labels (`VIII`, `IX`, `XI`, `XII`)     |       644 |             52.0% |                                 66.6% |                    78.1% |              21.9% |                    2 / 3 |
+| Four test labels (`VIII`, `IX`, `XI`, `XII`)            |       644 |             52.0% |                                 66.6% |                    78.1% |              21.9% |                    2 / 3 |
 | All 18 held-out `test` hands                            |     1,632 |             61.0% |                                 72.7% |                    82.7% |              20.8% |                    2 / 3 |
 | **Against Grierson's own 1881 spelling (all 25 hands)** | **2,205** |         **68.6%** |                             **73.0%** |                        — |                  — |                        — |
 
@@ -118,6 +118,6 @@ Chrome recorded no HTTP request during photo input and line detection. Tests inc
 | Script mapping (`script.ts`)                        | UnicodeData.txt (63 pairs + 5 explicit signs), N3389                                             | —                                                           |
 | Numbers & units (`numbers.ts`, `units.ts`)          | Grierson 1881 Plate IV & X, Pandey N3367, _Bihar Peasant Life_ 1885, Bihar Revenue Glossary 2025 | District frequency of Plate IV vs N3367 conventions unknown |
 | Published spelling rules (R1–R12, R14, R17)         | Grierson 1881 pp. 2–4, Pandey N3389 §5                                                           | R9 sources disagree (both cited)                            |
-| Observed spelling rules (R13, R15, R16, R18, R19)   | Our comparison of 21 plates with modern Hindi                                         | Not from a printed Kaithi grammar                           |
+| Observed spelling rules (R13, R15, R16, R18, R19)   | Our comparison of 21 plates with modern Hindi                                                    | Not from a printed Kaithi grammar                           |
 | Plate XIII & 25-hand `written` / `modern` / `words` | AI vision-language readers settled against Grierson's 1881 print                                 | **No human Kaithi reader has checked them yet**             |
 | Tracing & word spotting (`match.ts`, `spot.ts`)     | Thinned Plate I–II sprites, Plate XIII cut-outs, 6-hand word boxes                               | No live human finger-tracing study yet                      |
