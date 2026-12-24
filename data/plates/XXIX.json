@@ -85,7 +85,8 @@
       "agreement": {
         "roman": 0.1053,
         "written": 1
-      }
+      },
+      "settled_normal": "श्री चम्पाबती निकत दुरमिल झा लिखित पतर."
     },
     {
       "id": "XXIX-02",
@@ -139,7 +140,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "सोसति श्री चम्पाबती के आशिख. आगा लछम"
     },
     {
       "id": "XXIX-03",
@@ -174,7 +176,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "नक जबानी वो चिठी सोञ अहाञ सभक कुशल छेम"
     },
     {
       "id": "XXIX-04",
@@ -209,7 +212,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "बुझल, मन आनन्द भेल."
     },
     {
       "id": "XXIX-05",
@@ -254,7 +258,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "श्री लछुमी के नेना छोट छैन; जेहि सोञ वोकर"
     },
     {
       "id": "XXIX-06",
@@ -289,7 +294,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "प्रवोरश होइक, से अबश करतब थिक; हुनिका"
     },
     {
       "id": "XXIX-07",
@@ -324,7 +330,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "माता नहि, अहैञ लोकनिक भरोस टेल कुञ्रक नि-"
     },
     {
       "id": "XXIX-08",
@@ -359,7 +366,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "गाह रहैन्ह. एक बकस पठावोल अछ, से अञ"
     },
     {
       "id": "XXIX-09",
@@ -403,7 +411,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "हाञ्क हेत, आञ्हाञ राखब. बकस मेञ छौ (र्स. 6) टा"
     },
     {
       "id": "XXIX-10",
@@ -438,7 +447,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "रुपैआ छैक वो मशाला सभ चैक; से बकस खो-"
     },
     {
       "id": "XXIX-11",
@@ -473,7 +483,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "लि, दुइ टा रुपैआ वो आधा आधा सभ मशाला"
     },
     {
       "id": "XXIX-12",
@@ -508,7 +519,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "लछमी देइ केञ अपने चुपे देबैन, दुइ टा रुपैआ म-"
     },
     {
       "id": "XXIX-13",
@@ -543,7 +555,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "शाला बकस अपने राखब, अहाञ ला पठावोल"
     },
     {
       "id": "XXIX-14",
@@ -578,7 +591,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "अछ."
     }
   ],
   "split": "test"

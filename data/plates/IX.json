@@ -66,7 +66,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "नाम मुद-इ."
     },
     {
       "id": "IX-02",
@@ -110,7 +111,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.8571
-      }
+      },
+      "settled_normal": "बकैद सका-"
     },
     {
       "id": "IX-03",
@@ -145,7 +147,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "नत."
     },
     {
       "id": "IX-04",
@@ -180,7 +183,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "नम मुद-आ"
     },
     {
       "id": "IX-05",
@@ -215,7 +219,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "ल्हे, बकैद स-"
     },
     {
       "id": "IX-06",
@@ -250,7 +255,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "कूनत."
     },
     {
       "id": "IX-07",
@@ -295,7 +301,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "इल्लत वो"
     },
     {
       "id": "IX-08",
@@ -330,7 +337,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "तारीख"
     },
     {
       "id": "IX-09",
@@ -374,7 +382,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.6667
-      }
+      },
+      "settled_normal": "वकु."
     },
     {
       "id": "IX-10",
@@ -409,7 +418,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "नाम गवा"
     },
     {
       "id": "IX-11",
@@ -444,7 +454,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "हान बकैद"
     },
     {
       "id": "IX-12",
@@ -479,7 +490,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "सकूनत."
     },
     {
       "id": "IX-13",
@@ -514,7 +526,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "खुला-सा नालिश."
     },
     {
       "id": "IX-14",
@@ -549,7 +562,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9444
-      }
+      },
+      "settled_normal": "राम परशाद राम, सा. महमदपूर, प्र. बाल, थाने छपरा."
     },
     {
       "id": "IX-15",
@@ -628,7 +642,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9623
-      }
+      },
+      "settled_normal": "राम सेवक राए, राम उगर्ह राए, गोविन्द राए. साकिनान जानी (?) छपरा, प्र. बाल."
     },
     {
       "id": "IX-16",
@@ -663,7 +678,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9762
-      }
+      },
+      "settled_normal": "तसरुफ बेजा वो मार पीठ हसब दफे 352 + 403. ता. 16 म-इ सन 1880."
     },
     {
       "id": "IX-17",
@@ -698,7 +714,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "राम जीवन सिगह,"
     },
     {
       "id": "IX-18",
@@ -733,7 +750,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9091
-      }
+      },
+      "settled_normal": "सा. भगवानपूर,"
     },
     {
       "id": "IX-19",
@@ -768,7 +786,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.8571
-      }
+      },
+      "settled_normal": "प्र. बाल."
     },
     {
       "id": "IX-20",
@@ -803,7 +822,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "राम भरोस सिघ,"
     },
     {
       "id": "IX-21",
@@ -838,7 +858,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.8667
-      }
+      },
+      "settled_normal": "स. बाशी प्र. माझी"
     },
     {
       "id": "IX-22",
@@ -882,7 +903,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "ब रोज मुन्दरजे खानेलम्बर 3 फल"
     },
     {
       "id": "IX-23",
@@ -917,7 +939,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "आम बाग मुद-इ का आ(न)धी से गिरा"
     },
     {
       "id": "IX-24",
@@ -952,7 +975,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "था. मुद-इ वासते लाने उस के गआ,"
     },
     {
       "id": "IX-25",
@@ -987,7 +1011,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "देखा के मुदा-आल्हे फल आम उठा-"
     },
     {
       "id": "IX-26",
@@ -1022,7 +1047,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "ते थे. मुद-इ ने रोका, और कहा के “हमा-"
     },
     {
       "id": "IX-27",
@@ -1057,7 +1083,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "रा आम केव लेते हौ? नही जाने देगै.”"
     },
     {
       "id": "IX-28",
@@ -1092,7 +1119,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "इस पर मुद-आल्हे नाराज होकर,"
     },
     {
       "id": "IX-29",
@@ -1127,7 +1155,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "मुद-इ को घूसे वो तमाचे से मार"
     },
     {
       "id": "IX-30",
@@ -1162,7 +1191,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "पीठ कीआ, अवर फल आम का ले"
     },
     {
       "id": "IX-31",
@@ -1197,7 +1227,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "लीआ. इस वासते नालिश कर-"
     },
     {
       "id": "IX-32",
@@ -1232,7 +1263,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "ते है ——."
     },
     {
       "id": "IX-33",
@@ -1267,7 +1299,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "फिदुई राम परशाद राम मु-"
     },
     {
       "id": "IX-34",
@@ -1302,7 +1335,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9333
-      }
+      },
+      "settled_normal": "द-इ. त. 18 म-इ, सन 1880"
     },
     {
       "id": "IX-35",
@@ -1346,7 +1380,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.75
-      }
+      },
+      "settled_normal": "ईसवी."
     }
   ],
   "split": "test"

@@ -41,7 +41,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "गरीब परवर सलामत,"
+      "normal": "गरीब परवर सलामत,",
+      "settled_normal": "गरीब परवर सलामत,"
     },
     {
       "id": "XXII-02",
@@ -76,7 +77,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "फिदवी ने ब मोकदमे कलु मुदइ"
+      "normal": "फिदवी ने ब मोकदमे कलु मुदइ",
+      "settled_normal": "फिदवी ने ब मोकदमे कलु मुद-इ"
     },
     {
       "id": "XXII-03",
@@ -111,7 +113,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "बनाम गोपी नुद मुदालह जुरम मरपीट के मोकदमे मे"
+      "normal": "बनाम गोपी नुद मुदालह जुरम मरपीट के मोकदमे मे",
+      "settled_normal": "बनाम गोपी नुद मुदालह जुरम मरपीट के मोकदमे मे"
     },
     {
       "id": "XXII-04",
@@ -146,7 +149,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "पाच छव किता नकल बाजबते वासते सबूत के दाखिल"
+      "normal": "पाच छव किता नकल बाजबते वासते सबूत के दाखिल",
+      "settled_normal": "पाच छव किता नकल बाजबते वासते सबूत के दाखिल"
     },
     {
       "id": "XXII-05",
@@ -190,7 +194,8 @@
         "roman": 1,
         "written": 0.9688
       },
-      "normal": "की था. उस को वापस लेना जरूर है ; इस लीए दरखास"
+      "normal": "की था. उस को वापस लेना जरूर है ; इस लीए दरखास",
+      "settled_normal": "की था. उस को वापस लेना जरूर है ; इस लीए दरखास"
     },
     {
       "id": "XXII-06",
@@ -225,7 +230,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "त हाजा गुजरान कर के, उमीदवार है के कागजात मजकूरे"
+      "normal": "त हाजा गुजरान कर के, उमीदवार है के कागजात मजकूरे",
+      "settled_normal": "त हाजा गुजरान कर के, उमीदवार है के कागजात मजकूरे"
     },
     {
       "id": "XXII-07",
@@ -260,7 +266,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "बाला सरकार से वापस मिले, के दूसरे मोकदमा मे दा-"
+      "normal": "बाला सरकार से वापस मिले, के दूसरे मोकदमा मे दा-",
+      "settled_normal": "बाला सरकार से वापस मिले, के दूसरे मोकदमा मे दा-"
     },
     {
       "id": "XXII-08",
@@ -295,7 +302,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "खिल करे."
+      "normal": "खिल करे.",
+      "settled_normal": "खिल करे."
     }
   ],
   "translation_en": "May it please your Worship,—In the assault case Kalu v. Gopí Nud I filed in proof five or six certified copies. I now find it necessary to take them back again, and therefore file this petition in the hope that the papers aforesaid may be returned to me from the care of the Court, in order that I may file them in another case.",
@@ -303,5 +311,19 @@
   "reader_notes": "A bold, steep, quick Patna hand without a headline; letters stand apart, with no regular gaps between words and no hyphens at line ends. b and v: ब, प and व share one open sign; व always carries a dot or dash below at the left (परवर, फीदवी, छव, वाशते, वापश twice, उमीदवार), without exception. Rule used: dot = व, no dot = ब. The ink does not surely tell ब from प (बनाम begins with the open form, पाच with the curled one); they are written by the word, and this is said once here. च (only in पाच) is close to the same sign. Only श is used for every s: a 2-like sign with a loop or knot, then a hook. ए is a slanting stroke above and to the right of its letter, often over the next one; ऐ is two short strokes; ओ is the same stroke with an upright. Short and long i have one sign, written ी; the full letter i is a 2-like sign with a long tail, written इ, and the ए of लीए has the same shape. u is always a hook to the left; रु is one sign like the figure 3. ल is a slanting stroke followed by a hook. त is an arch or two separate strokes. Short dashes between words (lines 2, 6, 7) have no value. Not explained by rules R1 to R12: नद (print Nud) and मारपीट (print mar'píṭ). The space before a semicolon is kept as printed. The opening words of the English are in small capitals. Conversion to Devanagari (field normal) goes wrong in these places: none of the letters; only the hyphens and stops are carried through (मुद-इ, दा-), and the broken word दरखास | त is left in two parts, as printed.",
   "translation_hi": "ग़रीब-परवर, सलामत।\n\nकलु मुद्दई बनाम गोपी नुद मुद्दालेह के मारपीट वाले मुक़दमे में मैंने सबूत के तौर पर पाँच-छह बाज़ाब्ता (प्रमाणित) नक़लें दाख़िल की थीं। अब उन्हें वापस लेना ज़रूरी है। इसलिए यह दरख़्वास्त देकर उम्मीद करता हूँ कि ऊपर बताए गए काग़ज़ सरकार से मुझे वापस मिल जाएँ, ताकि मैं उन्हें दूसरे मुक़दमे में दाख़िल कर सकूँ।",
   "translation_hi_status": "machine draft, not checked by a person",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 257,
+      "identical_lines": 8
+    },
+    "written": {
+      "agreement": 0.9954,
+      "distance": 1,
+      "length": 216,
+      "identical_lines": 7
+    }
+  },
   "split": "test"
 }

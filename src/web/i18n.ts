@@ -35,14 +35,14 @@ export const T = {
   brand: { hi: 'कैथी कुंजी', en: 'Kaithi Kunji' },
   nav: {
     bench: { hi: 'मेरा काग़ज़', en: 'My paper' },
-    hands: { hi: 'पाँच हाथ', en: 'Five hands' },
-    numbers: { hi: 'अंक और नाप', en: 'Numbers and land' },
+    hands: { hi: 'पाँच लिखावटें', en: 'Five hands' },
+    numbers: { hi: 'अंक और नाप', en: 'Numbers' },
     practice: { hi: 'अभ्यास', en: 'Practice' },
     proof: { hi: 'जाँच', en: 'Proof' },
   },
   lead: {
-    hi: 'पटना, 1 नवंबर 1880। यह अर्ज़ी कैथी में है। शीशा लिखावट पर घुमाइए, हिंदी दिखेगी।',
-    en: 'Patna, 1 November 1880. This petition is in Kaithi. Move the glass over the writing and it turns into Hindi.',
+    hi: 'पटना की अर्ज़ी, 1 नवंबर 1880। कैथी पर शीशा खिसकाइए और हिंदी में पढ़िए।',
+    en: 'Patna petition, 1 November 1880. Slide the glass to read the Kaithi in Hindi.',
   },
   openPaper: { hi: 'अपना काग़ज़ खोलिए', en: 'Open your own paper' },
   privacy: { hi: 'तस्वीर इसी फ़ोन में रहती है।', en: 'The picture stays on this phone.' },

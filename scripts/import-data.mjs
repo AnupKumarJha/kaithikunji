@@ -90,12 +90,21 @@ const allHandsSummary = [];
 
 for (const file of handFiles) {
   const plate = JSON.parse(readFileSync(join(finalDir, file), 'utf8'));
+  const report = JSON.parse(readFileSync(join(srcDir, 'agreement', file), 'utf8'));
+  const summary = ({ agreement, distance, length, identical_lines }) => ({
+    agreement,
+    distance,
+    length,
+    identical_lines,
+  });
+  plate.agreement ??= { roman: summary(report.roman), written: summary(report.written) };
   const split = DEV_HANDS.has(plate.hand) ? 'dev' : 'test';
   for (const line of plate.lines) {
     const regenerated = romanToDevanagari(line.roman);
     if (regenerated !== line.normal) {
       normalDiffs.push({ id: line.id, roman: line.roman, prev: line.normal, next: regenerated });
     }
+    line.settled_normal = line.normal;
     line.normal = regenerated;
     testsetLines.push({
       id: line.id,
@@ -104,6 +113,10 @@ for (const file of handFiles) {
       split,
       image: `lines/${line.id}.webp`,
       roman: line.roman,
+      roman_source: line.roman_source,
+      settled_normal: line.settled_normal,
+      notes: line.notes,
+      agreement: line.agreement,
       normal: line.normal,
       written: line.written,
       written_status: 'machine-drafted twice, unchecked',
@@ -131,13 +144,13 @@ const sx13 = 2336 / (cx1 - cx0);
 const sy13 = 1703 / (cy1 - cy0);
 
 const MODERN_XIII = [
-  'बहुज़ूर जनाब बंदगान आली मुतआली ख़ुदावंद नेमत-',
-  '-दाम इक़बालहू के, अर्ज़ परदाज़ होता है के मौज़े मोहन-',
+  'बहुज़ूर जनाब बंदगान आली मुतआली ख़ुदावंद नेम-',
+  '-त दाम इक़बालहू के, अर्ज़ परदाज़ होता है के मौज़े मोहन-',
   '-पुर परगना मनेर ज़िला पटना में रंजीत सिंह एक बदमाश र-',
   '-हता है वो बहुत रोज़ से बदमाशी में नाम उसका थाने मनेर के र-',
   '-जिस्टर में लिखा हुआ है। वह आज के रोज़ वक़्त बाक़ी रहने चा-',
   '-र घड़ी दिन के ताबेदार से गाली गुफ़्ता बे क़सूर खेत में घास ग-',
-  '-ढ़ने के वास्ते किया है। इस वास्ते उम्मेदवार है के सज़ाए मु-',
+  '-ढ़ने के वास्ते किया है। इस वास्ते उम्मीदवार है के सज़ाए मु-',
   '-द्दालेह का बज़रिये तहक़ीक़ात के फ़रमाया जाए। ता॰ 1 नवम्बर',
   'सन् 1880।',
 ];
@@ -146,12 +159,12 @@ const ENGLISH_CHUNKS = [
   { lines: [1, 2], text: 'My complaint to the Honourable Court is this,—' },
   {
     lines: [2, 3, 4],
-    text: 'That a professional thief named Ranjit Siñh lives in village Mohanpur, Parganah Maner, District Patna,',
+    text: 'That a professional thief named Raṇjit Siñh lives in village Mohanpur, Parganah Maner, District Patna,',
   },
   { lines: [4, 5], text: 'whose name has long been entered in the badmáshí register of Tháná Maner.' },
   {
     lines: [5, 6, 7],
-    text: 'To-day, about four gharís before evening he used abusive language to me for no fault of mine, on account of his cutting (or “chilling”) grass in the field.',
+    text: 'To-day, about four ghaṛís before evening he used abusive language to me for no fault of mine, on account of his cutting (or “chilling”) grass in the field.',
   },
   {
     lines: [7, 8],
@@ -160,8 +173,7 @@ const ENGLISH_CHUNKS = [
   { lines: [8, 9], text: 'Dated, 1st November 1880.' },
 ];
 
-const PLAIN_HINDI_XIII =
-  'अदालत से मेरी फ़रियाद यह है। रंजीत सिंह नाम का एक पेशेवर चोर मौज़ा मोहनपुर, परगना मनेर, ज़िला पटना में रहता है। उसका नाम बहुत दिनों से थाना मनेर के बदमाशी रजिस्टर में दर्ज है। आज दिन डूबने से लगभग चार घड़ी पहले, खेत में घास गढ़ने की बात पर, उसने बिना मेरे क़सूर के मुझे गालियाँ दीं। उम्मीद है कि जाँच के बाद अदालत उसे सज़ा देगी। 1 नवंबर 1880।';
+const PLAIN_HINDI_XIII = xiiiFinal.translation_hi;
 
 const polyBounds = (poly, ox, oy, sx, sy) => {
   const xs = poly.map((p) => (p[0] - ox) * sx);
@@ -184,11 +196,13 @@ const lensLines = xiiiFinal.lines.map((ln, idx) => {
   const box = polyBounds(ln.polygon, cx0, cy0, sx13, sy13);
   const modernTokens = MODERN_XIII[idx].split(/\s+/);
   const rawWords = wordsByLine.get(ln.id) ?? [];
+  if (modernTokens.length !== rawWords.length) throw new Error('Misaligned Hindi words: ' + ln.id);
   const words = rawWords.map((rw, wi) => {
     const wb = polyBounds(rw.polygon, cx0, cy0, sx13, sy13);
     const mod = (modernTokens[wi] ?? rw.normal).replace(/^-|-$/g, '');
     return {
       w: rw.w,
+      doubts: ln.doubts.filter((d) => d.word === rw.w),
       written: rw.written,
       normal: rw.normal,
       roman: rw.roman,
@@ -258,6 +272,8 @@ for (const hand of ['V', 'VIa', 'VIb', 'VIIa', 'VIIb']) {
       written: ln.written,
       normal: ln.normal,
       roman: ln.roman,
+      doubts: ln.doubts,
+      roman_source: ln.roman_source,
       box: transformHandPoly(hand, ln.polygon),
     })),
   };
@@ -272,6 +288,10 @@ const fiveHandWords = fhRaw.words.map((entry) => ({
   occurrences: entry.occurrences.map((occ) => ({
     hand: occ.hand,
     line: occ.line,
+    w: occ.w,
+    doubts: fiveHandLines[occ.hand].lines
+      .find((l) => l.id === occ.line)
+      .doubts.filter((d) => d.word === occ.w),
     written: occ.written,
     box: transformHandPoly(occ.hand, occ.polygon),
   })),
@@ -303,6 +323,7 @@ const lettersSlim = lettersRaw
     kaithi: x.kaithi,
     roman: x.roman,
     source: x.source,
+    note: x.note,
     sprite: meta.sprites[x.file],
   }));
 writeFileSync(join(dataDir, 'letters', 'index.json'), `${JSON.stringify(lettersSlim)}\n`);
@@ -421,6 +442,7 @@ for (const hand of ['XIII', 'V', 'VIII', 'X']) {
       written: ln.written,
       normal: ln.normal,
       roman: ln.roman,
+      doubts: ln.doubts,
       width: dims.width,
       height: dims.height,
     });

@@ -8,6 +8,7 @@
       "written": "बहजुर जनाब बंदेगान आली मोतआली खोदावंद नेआम",
       "normal": "बहजूर जनाब बन्देगान आली मोतआली खोदावन्द नेआम-",
       "roman": "Bahajúr janáb bandegán álí motaálí khodáwand neáma-",
+      "doubts": [],
       "width": 1252,
       "height": 110
     },
@@ -19,6 +20,16 @@
       "written": "त दाम एकबालहु के अरज बरदाज होता है के मोजे मोहन",
       "normal": "त दाम एकबालहू के अरज परदाज होता है, के मोजे मोहन-",
       "roman": "t dám ek'bál'hú ke araj par'dáj hotá hai, ke moje Mohan-",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "बरदाज",
+          "could_be": [
+            "परदाज"
+          ],
+          "why": "The left arm of the first letter turns in at the top as in this hand's b, but less than in बे (line 6). The p of पुर and परगना (line 3) has a straight arm. The word itself has p."
+        }
+      ],
       "width": 1184,
       "height": 110
     },
@@ -30,6 +41,7 @@
       "written": "पुर परगना मनेर जीला पटना मे रंजीत शीघ एक बदमाश र",
       "normal": "पुर परगना मनेर जिला पटना मे रनजित सिघ एक बदमाश र-",
       "roman": "pur Par'ganá Maner Jilá Paṭ'ná me Ran'jit Sigh ek bad'máś ra-",
+      "doubts": [],
       "width": 1267,
       "height": 110
     },
@@ -41,6 +53,7 @@
       "written": "हता है वो बहुत रोज शे बदमाशी मे नाम उशका थाने मनेर के र",
       "normal": "हता है, वो बहुत रोज से बदमाशी मे नाम उसका थाने मनेर के र-",
       "roman": "h'tá hai, wo bahut roj se bad'máśí me nám us'ká Tháne Maner ke ra-",
+      "doubts": [],
       "width": 1034,
       "height": 110
     },
@@ -52,6 +65,7 @@
       "written": "जीशतर मे लीखा हुआ है वह आज के रोज वखत बाकी रहने चा",
       "normal": "जिसतर मे लिखा हुआ है. वह आज के रोज वखत बाकी रहने चा-",
       "roman": "jis'tar me likhá huá hai. Wah áj ke roj wakhat bákí rah'ne chá-",
+      "doubts": [],
       "width": 1082,
       "height": 110
     },
@@ -63,6 +77,7 @@
       "written": "र घडी दीन के ताबेदार शे गाली गुफता बे कशुर खेत मे घाश ग",
       "normal": "र घड़ी दिन के ताबेदार से गाली गुफता बे कसूर खेत मे घास ग-",
       "roman": "'r ghaṛí din ke tábe'dár se gálí guph'tá be kasúr khet me ghás ga-",
+      "doubts": [],
       "width": 1268,
       "height": 110
     },
@@ -74,6 +89,16 @@
       "written": "ढने के वाशते कीआ है इश वाशते उमैदवार है के शजाए मु",
       "normal": "ढ़ने के वासते किआ है. इस वासते उमैदवार है के सजाए मु-",
       "roman": "ṛh'ne ke wás'te kiá hai. Is wás'te umaid'wár hai ke sajáe mu-",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "उमैदवार",
+          "could_be": [
+            "उमदैवार"
+          ],
+          "why": "The two strokes of ai begin in the gap between म and द and end over द. In है and के the stroke begins over its own letter or just after it, never before it, so they are given to म."
+        }
+      ],
       "width": 996,
       "height": 110
     },
@@ -85,6 +110,7 @@
       "written": "दालेह का बजरीए तहकीकात के फरमाआ जाए ता: १ नवम्र",
       "normal": "दालेह का बजरिए तहकीकात के फरमाआ जाए. ता. 1 नवम्र,",
       "roman": "dáleh ká bajarie tah'kíkát ke phar'máá jáe. Tá. 1 Navamr,",
+      "doubts": [],
       "width": 1187,
       "height": 110
     },
@@ -96,6 +122,16 @@
       "written": "श १८८०",
       "normal": "सन 1880.",
       "roman": "san 1880.",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "श",
+          "could_be": [
+            "शन"
+          ],
+          "why": "After श comes a tick with a long arm rising over the figure 1. It is like no n of this hand; taken as the sign for the year (san), not as a letter."
+        }
+      ],
       "width": 278,
       "height": 110
     },
@@ -107,6 +143,7 @@
       "written": "शंगम शीघ बराहील मोलाजीम मुनशी",
       "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि",
       "roman": "San'gam Sigh baráhil molájim Mun'śi",
+      "doubts": [],
       "width": 787,
       "height": 110
     },
@@ -118,6 +155,7 @@
       "written": "बीशेशर लाल मुदइ",
       "normal": "बिशेशर लाल मुदइ.",
       "roman": "Biśeśar Lál Muda-i.",
+      "doubts": [],
       "width": 1137,
       "height": 110
     },
@@ -129,6 +167,7 @@
       "written": "बनाम",
       "normal": "बनाम",
       "roman": "banám",
+      "doubts": [],
       "width": 298,
       "height": 110
     },
@@ -140,6 +179,7 @@
       "written": "बुलाकी वो बीहारी वो झोटी महतो वो दाहु",
       "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु",
       "roman": "Bulákí wo Bihárí wo Jhoṭí Mah'to wo Dáhu",
+      "doubts": [],
       "width": 820,
       "height": 110
     },
@@ -151,6 +191,7 @@
       "written": "धानुख शाकीनान मौजे करतापुर इलाके",
       "normal": "धानुख, साकिनान मोजे करतापुर, इलाके",
       "roman": "Dhánukh, sákinán moje Kar'tápur, iláke",
+      "doubts": [],
       "width": 1104,
       "height": 110
     },
@@ -162,6 +203,17 @@
       "written": "थाना आलमगंज मुदालेह",
       "normal": "थाना आलमगन्ज मुदाल इ.",
       "roman": "Tháná Álam'ganj Mudála i.",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "मुदालेह",
+          "could_be": [
+            "मुदालेइ",
+            "मुदालइ"
+          ],
+          "why": "The bar over ल runs straight into the top of the last letter. From the bar's end the letter goes down exactly like the ह of शुबह (line 12) and of हेदाएत (line 14). If the bar is instead the head of the letter, it is इ, as printed."
+        }
+      ],
       "width": 1015,
       "height": 110
     },
@@ -173,6 +225,16 @@
       "written": "जुरुम पकर ले जाने अशनाए राह शे वो",
       "normal": "जुरुम पकर ले जाने अश्नाए राह से, वो",
       "roman": "Jurum pakar le jáne aśnáe ráh se, wo",
+      "doubts": [
+        {
+          "word": 5,
+          "written": "अशनाए",
+          "could_be": [
+            "अशनाऐ"
+          ],
+          "why": "A separate slanting bar stands above the letter e. Plate II gives e with one stroke on top and ai with two, so it is read ए; but the other four ए of this hand have no bar."
+        }
+      ],
       "width": 888,
       "height": 110
     },
@@ -184,6 +246,7 @@
       "written": "करने मार पीट लात मुका शे वो कमर मे",
       "normal": "करने मार पीट लात मुका से, वो कमर मे",
       "roman": "kar'ne már píṭ lát muká se, wo kamar me",
+      "doubts": [],
       "width": 1042,
       "height": 110
     },
@@ -195,6 +258,16 @@
       "written": "अंगवछा शे बांध कर ले जाना थाना प्र",
       "normal": "अन्गवछा से बांध कर ले जाना थाना प्र ;",
       "roman": "angav'chhá se báñdh kar le jáná tháná pr ;",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "प्र",
+          "could_be": [
+            "प"
+          ],
+          "why": "A stroke crosses the foot of प and runs to the right: the joined ra, or only a closing flourish."
+        }
+      ],
       "width": 1150,
       "height": 110
     },
@@ -206,6 +279,7 @@
       "written": "दफा ३५२ वो ३४१ पीनल कोड मवकुए",
       "normal": "दफा 352 वो 341 पीनल कोड ; मवकुए",
       "roman": "daphá 352 wo 341 pínal koḍ ; maw'kue",
+      "doubts": [],
       "width": 1084,
       "height": 110
     },
@@ -217,6 +291,7 @@
       "written": "२२ जुन श १८८० रोज मंगल वकत शात",
       "normal": "22 जुन स ... 1880, रोज मन्गल वकत सात",
       "roman": "22 Jun s ... 1880, roj mangal wak't sát",
+      "doubts": [],
       "width": 1182,
       "height": 110
     },
@@ -228,6 +303,24 @@
       "written": "बजे शुबह के इतलाए इशफा थाने",
       "normal": "बजे सुबह के. इतलाए उस्का थाने",
       "roman": "baje subah ke. It'láe uská tháne",
+      "doubts": [
+        {
+          "word": 5,
+          "written": "इशफा",
+          "could_be": [
+            "उशफा"
+          ],
+          "why": "The first letter is the three-tier इ of इतलाए in the same line; the print has u."
+        },
+        {
+          "word": 5,
+          "written": "इशफा",
+          "could_be": [
+            "इशका"
+          ],
+          "why": "The third letter has the अ-like head and the hooked right stem of this hand's फ (दफा, इलताफ), not its open क; the word meant must be iská or uská."
+        }
+      ],
       "width": 920,
       "height": 110
     },
@@ -239,6 +332,7 @@
       "written": "मे दीआ पुलीश ने बाद तहरीर रोज",
       "normal": "मे दीआ, पुलीस ने बाद तहरीर रोज-",
       "roman": "me díá, pulís ne bád tah'rír roj-",
+      "doubts": [],
       "width": 985,
       "height": 110
     },
@@ -250,6 +344,16 @@
       "written": "नामचे हेदाएत नालीश हजुर का दीआ",
       "normal": "नामचे हेदाएत नालिश हजूर का दीआ",
       "roman": "nám'che hedáet náliś hajúr ká díá",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "हेदाएत",
+          "could_be": [
+            "हदाएत"
+          ],
+          "why": "One long bar covers चे and ह and also meets the hook of पु from line 13; it is long enough for two e bars and is read as both."
+        }
+      ],
       "width": 1051,
       "height": 110
     },
@@ -261,6 +365,7 @@
       "written": "नाम गवाह",
       "normal": "नाम गवाह.",
       "roman": "Nám gawáh.",
+      "doubts": [],
       "width": 395,
       "height": 110
     },
@@ -272,6 +377,7 @@
       "written": "राम लाल शाकीन मौजे करतापुर",
       "normal": "राम लाल, साकिन मोजे करतापुर.",
       "roman": "Rám Lál, sákin moje Kar'tápur.",
+      "doubts": [],
       "width": 834,
       "height": 110
     },
@@ -283,6 +389,7 @@
       "written": "गोबरधन गोआला शा. ऐजन",
       "normal": "गोबरधन गोआला सा. ऐजन.",
       "roman": "Gobar'dhan Goálá sá. Aijan.",
+      "doubts": [],
       "width": 917,
       "height": 110
     },
@@ -294,6 +401,7 @@
       "written": "शेख हुशेन बकश शा. कुमरार",
       "normal": "शेख हुसेन बकश सा. कुमरार.",
       "roman": "Śekh Husen Bak'ś sá. Kum'rár.",
+      "doubts": [],
       "width": 797,
       "height": 110
     },
@@ -305,6 +413,7 @@
       "written": "शेख इलताफ हुशेन शा. कुमरार",
       "normal": "शेख इलताफ हुसेन सा. कुमरार.",
       "roman": "Śekh Il'táf Husen sá. Kum'rár.",
+      "doubts": [],
       "width": 729,
       "height": 110
     },
@@ -316,6 +425,7 @@
       "written": "हुकुम हुआ के",
       "normal": "हुकुम हूआ के",
       "roman": "Hukum húá ke",
+      "doubts": [],
       "width": 456,
       "height": 110
     },
@@ -327,6 +437,16 @@
       "written": "शपुरद पीफारड",
       "normal": "सपुरद जिफारड",
       "roman": "sapur'd Jifár'ḍ",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "पीफारड",
+          "could_be": [
+            "जीफारड"
+          ],
+          "why": "The first letter is an angular bowl whose stem runs below it, the pa of पीट and पीनल in this hand, not the rounded ja of मोलाजीम; the print reads Ji- and Grierson queries the name himself. In this hand ज also has a curled head (जीशटरेट, line 23), which is missing here."
+        }
+      ],
       "width": 569,
       "height": 110
     },
@@ -338,6 +458,7 @@
       "written": "शाहेब डीपोटी म",
       "normal": "साहेब डिपोटी म-",
       "roman": "Sáheb ḍipoṭí ma-",
+      "doubts": [],
       "width": 600,
       "height": 110
     },
@@ -349,6 +470,7 @@
       "written": "जीशटरेट बहादुर के",
       "normal": "जिसटरेट बहादुर के",
       "roman": "jis'ṭareṭ bahádur ke",
+      "doubts": [],
       "width": 631,
       "height": 110
     },
@@ -360,6 +482,7 @@
       "written": "कीआ जाए",
       "normal": "कीआ जाए.",
       "roman": "kíá jáe.",
+      "doubts": [],
       "width": 651,
       "height": 110
     },
@@ -371,6 +494,7 @@
       "written": "धरमा औतार",
       "normal": "धरमा औतार.",
       "roman": "Dhar'má Autár.",
+      "doubts": [],
       "width": 448,
       "height": 110
     },
@@ -382,6 +506,7 @@
       "written": "इश मोकदमे का वकु ता: ३१ मइ १८८० के रात को हुइ वो इतलाए",
       "normal": "इस मोकदमे का वकु ता. 31 मइ 1880 के रात को हुई, वो इतलाए",
       "roman": "Is mokadame ká waku Tá. 31 Ma-i 1880 ke rát ko huí, wo italáe",
+      "doubts": [],
       "width": 1567,
       "height": 110
     },
@@ -393,6 +518,7 @@
       "written": "इशटेशन पर दो पहर दीन को ता: १ जुन मे मारफत मुदइ के",
       "normal": "इसटेशन पर दो पहर दिन को, ता. 1 जुन मे मारफत मुदइ के",
       "roman": "is'ṭeśan par do pahar din ko, Tá. 1 Jun me már'phat muda-i ke",
+      "doubts": [],
       "width": 1771,
       "height": 110
     },
@@ -404,6 +530,7 @@
       "written": "हुइ ताबेदार इतलाए होने के शाथ रवाने शर जमीन तह",
       "normal": "हुई. ताबेदार इतलाए होने के साथ रवाने सर जमीन तह-",
       "roman": "huí. Tábedár italáe hone ke sáth rawáne sar jamín tah'-",
+      "doubts": [],
       "width": 2061,
       "height": 110
     },
@@ -415,6 +542,24 @@
       "written": "कीकात के वाशते हुआ २ जुन को शेंध देखा मुदइ के",
       "normal": "कीकात के वास्ते हुआ. 2 जुन को सेन्ध देखा. मुदइ के",
       "roman": "kíkát ke wáste huá. 2 Jun ko sendh dekhá. Muda-i ke",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "वाशते",
+          "could_be": [
+            "पाशते"
+          ],
+          "why": "No mark below the first letter; as drawn it is प."
+        },
+        {
+          "word": 8,
+          "written": "शेंध",
+          "could_be": [
+            "शेध"
+          ],
+          "why": "The nasal dot stands high, close to the mark under व in the line above, and may be stray."
+        }
+      ],
       "width": 1597,
       "height": 110
     },
@@ -426,6 +571,7 @@
       "written": "पुरब मुह के घर मे उतरवारी पाखे मे एक शेध डेढ़",
       "normal": "पुरब मुह के घर मे उतर्वारी पाखे मे एक सेन्ध डेढ़",
       "roman": "purab muh ke ghar me utarwárí pákhe me ek sendh ḍeṛh",
+      "doubts": [],
       "width": 1772,
       "height": 110
     },
@@ -437,6 +583,7 @@
       "written": "हाथ लामा वो एक हाथ चौरा पारवार काबील जाने आ",
       "normal": "हाथ लामा वो एक हाथ चौरा पारवार काबिल जाने आ-",
       "roman": "háth lámá wo ek háth chaurá pár'wár kábil jáne á-",
+      "doubts": [],
       "width": 1679,
       "height": 110
     },
@@ -448,6 +595,16 @@
       "written": "दमी के शेंधमरी का दीआ हुआ पाएआ गेआ माली",
       "normal": "दमी के सेन्ध-मरी का दीआ हुआ पाएआ गेआ. मालि-",
       "roman": "d'mí ke sendh-marí ká díá huá páeá geá. Máli-",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "शेंधमरी",
+          "could_be": [
+            "शैंधमरी"
+          ],
+          "why": "A second, much shorter stroke stands to the left of the e bar. The two bars of ai in this hand (चौरा, औतार) are nearly equal, so it is read as stray."
+        }
+      ],
       "width": 1507,
       "height": 110
     },
@@ -459,6 +616,16 @@
       "written": "क घर जाहीर करता हे के चोर घर मे पैठा आहट शे",
       "normal": "क घर जाहिर करता है के “चोर घर मे पैठा, आहट से",
       "roman": "k ghar jáhir kar'tá hai ke “Chor ghar me paiṭhá, áhaṭ se",
+      "doubts": [
+        {
+          "word": 5,
+          "written": "हे",
+          "could_be": [
+            "हें"
+          ],
+          "why": "A round dot stands high over the filler dash after the word, well clear of it."
+        }
+      ],
       "width": 2050,
       "height": 110
     },
@@ -470,6 +637,7 @@
       "written": "हम जागे चोर भाग गेआ कोइ चीज चोरी नही ग",
       "normal": "हम जागे, चोर भाग गेआ, कोई चीज चोरी नहि ग-",
       "roman": "ham jáge, chor bhág geá, koí chíz chorí nahi ga-",
+      "doubts": [],
       "width": 1881,
       "height": 110
     },
@@ -481,6 +649,7 @@
       "written": "इ चोर को पहचान नही कीआ कीशी पर शकशुभा नही",
       "normal": "ई. चोर को पहचान नहि कीआ, किसी पर शक्शुभा नहि",
       "roman": "í. Chor ko pah'chán nahi kíá, kisí par śakśubhá nahi",
+      "doubts": [],
       "width": 1725,
       "height": 110
     },
@@ -492,6 +661,7 @@
       "written": "करता हे गावो के लोग भी जाहीर करते हें के कोइ माल मुद",
       "normal": "करता है.” गावो के लोग भी जाहिर करते हैं के कोई माल मुद-",
       "roman": "kar'tá hai.” Gáwo ke log bhí jáhir kar'te haiñ ke koí mál muda-",
+      "doubts": [],
       "width": 1587,
       "height": 110
     },
@@ -503,6 +673,7 @@
       "written": "इ का चोरी नही गेआ गावो के लोग जाहीर करते हे",
       "normal": "ई का चोरी नहि गेआ. गावो के लोग जाहिर करते है",
       "roman": "í ká chorí nahi geá. Gáwo ke log jáhir kar'te hai",
+      "doubts": [],
       "width": 1655,
       "height": 110
     },
@@ -514,6 +685,7 @@
       "written": "के चोकीदार गशत मे था हम लोग को जगाएआ था मोजे",
       "normal": "के “चोकीदार गशत मे था, हम लोग को जगाएआ था.” मोजे",
       "roman": "ke “chokídár gaś't me thá, ham log ko jagáeá thá.” Moje",
+      "doubts": [],
       "width": 2096,
       "height": 110
     },
@@ -525,6 +697,7 @@
       "written": "नरहीआ वो घोघरीआ वो बरहमपुर मे जो बदमाशान",
       "normal": "नरहिआ वो घोघरिआ वो बरहमपूर मे जो बदमासान",
       "roman": "Narahiá wo Ghoghariá wo Bar'ham'púr me jo bad'másán",
+      "doubts": [],
       "width": 1700,
       "height": 110
     },
@@ -536,6 +709,7 @@
       "written": "थे तहकीकात करने शे जाहीर हुआ के उश रोज शब",
       "normal": "थे, तहकीकात करने से जाहिर हुआ के उस रोज सब",
       "roman": "the, tah'kíkát kar'ne se jáhir huá ke us roj sab",
+      "doubts": [],
       "width": 1892,
       "height": 110
     },
@@ -547,6 +721,7 @@
       "written": "अपने अपने घर पर हाजीर था चौकीदार मोजे वो",
       "normal": "अपने अपने घर पर हाजिर था. चौकीदार मोजे वो",
       "roman": "ap'ne ap'ne ghar par hájir thá. Chaukídár moje wo",
+      "doubts": [],
       "width": 1625,
       "height": 110
     },
@@ -558,6 +733,7 @@
       "written": "और और लोग जाहीर करते हे के तराइ नेपाल का ब",
       "normal": "और और लोग जाहिर करते है, के तराइ नेपाल का ब-",
       "roman": "aur aur log jáhir kar'te hai, ke Tarái Nepál ká ba-",
+      "doubts": [],
       "width": 1752,
       "height": 110
     },
@@ -569,6 +745,7 @@
       "written": "दमाश आकर वकु करता हे तहकीकात शे परना शे",
       "normal": "दमाश आकर वकु करता है. तहकीकात से परना सेन-",
       "roman": "d'máś ákar waku kar'tá hai. Tah'kíkát se par'ná sen-",
+      "doubts": [],
       "width": 2032,
       "height": 110
     },
@@ -580,6 +757,7 @@
       "written": "ध का शचा मालुम होता हे इश लीए नकशा शी",
       "normal": "ध का सचा मालुम होता है, इस लिए नकसा सी",
       "roman": "dh ká sachá málum hotá hai, is lie nak'sá sí",
+      "doubts": [],
       "width": 2067,
       "height": 110
     },
@@ -591,6 +769,24 @@
       "written": "शचा देते हैं वो चौकीदार मोज का हरचंद लोगों के",
       "normal": "सचा देते हैं, वो चौकीदार मोजे का हरचन्द लोगो के",
       "roman": "sachá dete haiñ, wo chaukídár moje ká har'chand logo ke",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "मोज",
+          "could_be": [
+            "मोजे"
+          ],
+          "why": "Only one bar above the word, and it belongs to मो."
+        },
+        {
+          "word": 9,
+          "written": "लोगों",
+          "could_be": [
+            "लोगो"
+          ],
+          "why": "A small black dot stands above गो, just left of its e bar, about where the nasal dot of हें stands in line 12, but smaller. The print has logo."
+        }
+      ],
       "width": 1728,
       "height": 110
     },
@@ -602,6 +798,7 @@
       "written": "बेआन शे हाजीर रहना जाहीर होता हे मगर बेशक",
       "normal": "बेआन से हाजिर रहना जाहिर होता है, मगर बेशक",
       "roman": "beán se hájir rah'ná jáhir hotá hai, magar beśak",
+      "doubts": [],
       "width": 2194,
       "height": 110
     },
@@ -613,6 +810,24 @@
       "written": "लोग शब चोकीदार के बचाने वाशते एशा बेआन",
       "normal": "लोग सब चोकीदार के बचाने वासते ऐसा बेआन",
       "roman": "log sab chokídár ke bacháne wás'te aisá beán",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "वाशते",
+          "could_be": [
+            "पाशते"
+          ],
+          "why": "Only a tiny speck below the first letter, not the usual tick of व."
+        },
+        {
+          "word": 7,
+          "written": "एशा",
+          "could_be": [
+            "ऐशा"
+          ],
+          "why": "One bar above the letter, as in every other ए of this hand; a small cross stroke on its head could be meant as the second bar of ai. The print has aisá."
+        }
+      ],
       "width": 1550,
       "height": 110
     },
@@ -624,6 +839,7 @@
       "written": "कीआ हे अशल मे अगर हाजीर रहता वकु नही होता इश",
       "normal": "कीआ है : असल मे, अगर हाजिर रहता वकु नहि होता. इस",
       "roman": "kíá hai : As'l me, agar hájir rah'tá waku nahi hotá. Is",
+      "doubts": [],
       "width": 1656,
       "height": 110
     },
@@ -635,6 +851,7 @@
       "written": "चौकीदार के इलाके २० अपरेल १८७९ को एक शेध परा था एक रुप",
       "normal": "चौकीदार के इलाके 20 अपरेल 1879 को एक सेन्ध परा था, एक रुप-",
       "roman": "chaukídár ke iláke 20 Ap'rel 1879 ko ek sendh pará thá, ek rupa-",
+      "doubts": [],
       "width": 1574,
       "height": 110
     },
@@ -646,6 +863,7 @@
       "written": "आ जुरबाना हजुर शे हुआ था ता: ४ जुन १८८०",
       "normal": "आ जुरबाना हजुर से हुआ था. ता. 4 जुन. 1880.",
       "roman": "á jur'báná hajur se huá thá. Tá. 4 Jun. 1880.",
+      "doubts": [],
       "width": 1549,
       "height": 110
     },
@@ -657,6 +875,16 @@
       "written": "मै सेख रहमन अली बेटा सेख अजीमउदी मतौफा कौम सेख पेशा कास्त",
       "normal": "मै सेख रहमन अली, बेट सेख अजीमुदी मतौफा, कौम सेख, पेशा कास्त",
       "roman": "Mai Sekh Rah'man Alí, beṭa Sekh Ajímudí matauphá, kaum Sekh, peśá kást",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "रहमन",
+          "could_be": [
+            "रहमत"
+          ],
+          "why": "The last letter is an arch with a filled blob on the left. त has that shape in ताआदाए (line 12); न at the end of a word has a longer tail and a tiny loop (सन, line 14; रजस्टरेसन, lines 2 and 6), but the loop may be filled with ink here."
+        }
+      ],
       "width": 1467,
       "height": 110
     },
@@ -668,6 +896,7 @@
       "written": "कारी घर मौजे परसौनी प्रगना जरैल एलाके रजस्टरेसन दीस्ट्रीकट दरभंगा",
       "normal": "कारी, घर मौजे परसौनी, प्रगना जरैल, एलाके रजस्टरेसन दीस्ट्रिकट दरभन्गा,",
       "roman": "kárí, Ghar mauje Par'sauní, Praganá Jarail, eláke rajasṭaresan Dísṭrikaṭ Dar'bhangá,",
+      "doubts": [],
       "width": 1289,
       "height": 110
     },
@@ -679,6 +908,7 @@
       "written": "वो सीब दीस्ट्रीकट मधुबनी थाना बेनीपटी के है आगे हम मोबलीग पैती",
       "normal": "वो सिब दीस्ट्रीकट मधुबनी, थाना बेनीपटी के है. आगे, हम मोबलिग पैती-",
       "roman": "wo Sib Dísṭríkaṭ Madhubaní, Tháná Benípaṭí ke hai. Áge, ham mob'lig paití-",
+      "doubts": [],
       "width": 1349,
       "height": 110
     },
@@ -690,6 +920,7 @@
       "written": "स रुपैआ ३५ के आधा उस का सतरह रुपैआ आठ आना १७॥ होता",
       "normal": "स रुपैआ रु॰ 35, के आधा उस का सतरह रुपैआ आठ आना रु॰ 17-8 होता",
       "roman": "s rupaiá Rs. 35, ke ádhá us ká satarah rupaiá áṭh áná Rs. 17-8 hotá",
+      "doubts": [],
       "width": 1283,
       "height": 110
     },
@@ -701,6 +932,7 @@
       "written": "है मोसमा सेख मजहर अली बेटा सेख मोअजम अली जात सेख पेसा ज्मी",
       "normal": "है, मोसमा सेख मजहर अली बेट, सेख मोअजम अली, जात सेख, पेश ज्मी-",
       "roman": "hai, Mosamá Sekh Maj'har Alí beṭa, Sekh Moajam Alí, ját Sekh, peśa jmí-",
+      "doubts": [],
       "width": 1339,
       "height": 110
     },
@@ -712,6 +944,7 @@
       "written": "दारी घर मौजे गोशाइपुर प्रगना नानपुर एलाके रजस्टरेसन दीस्ट्रीकट",
       "normal": "दारी, घर मौजे गोशाईपुर, प्रगना नानपुर, एलाके रजस्टरेसन दीस्ट्रिकट",
       "roman": "dárí, ghar Mauje Gośáípur, Praganá Nán'pur, Eláke rajasṭaresan dísṭrikaṭ",
+      "doubts": [],
       "width": 1394,
       "height": 110
     },
@@ -723,6 +956,7 @@
       "written": "मजफरपुर वो सीब दीस्ट्रीकट वो थाना सीतामढ़ी से करज सुदी बहीसा",
       "normal": "मजफरपुर, वो सिब दीस्ट्रीकट वो थाना सीतामढ़ी, से करज सुदी बहिसा-",
       "roman": "Majaphar'pur, wo Sib Dísṭríkaṭ wo Tháná Sítámaṛhí, se kar'j sudí bahisá-",
+      "doubts": [],
       "width": 1342,
       "height": 110
     },
@@ -734,6 +968,7 @@
       "written": "बफी सौ एक रुपैआ माहवारी लेकर कबज वो तसरुफ मे अपने दर लाए",
       "normal": "ब्फी सौ एक रुपैआ माहवारी लेकर कबज वो तसरुफ मे अपने दर लाए.",
       "roman": "bphí sau ek rupaiá máh'várí lekar kab'j wo tasaruph me ap'ne dar láe.",
+      "doubts": [],
       "width": 1460,
       "height": 110
     },
@@ -745,6 +980,16 @@
       "written": "तीस का करार करते है वो तमसुक हाजा लीख देते है के रुजैआ असल मै सु",
       "normal": "तिस का करार करते है, वो तमसुक हाजा लिख देते है, के रुपैआ असल मै सु-",
       "roman": "Tis ká karár kar'te hai, wo tamasuk hájá likh dete hai, ke rupaiá asal mai su-",
+      "doubts": [
+        {
+          "word": 13,
+          "written": "रुजैआ",
+          "could_be": [
+            "रुपैआ"
+          ],
+          "why": "The second letter ends in a rounded arch, the same as the j of हाजा in this line and of जात in line 5. In रुपैआ in lines 4, 8 and 12 the p has a pointed upright. A slip of the pen: the word is rupaiá."
+        }
+      ],
       "width": 1367,
       "height": 110
     },
@@ -756,6 +1001,7 @@
       "written": "द पुर्नमाशी माह आसीन सन १२८८ साल को नकद एक मुस्त आदाए",
       "normal": "द पुर्नमासी माह आसिन सन 1288 साल को नकद एक मुस्त आदाए",
       "roman": "d purnamásí máh Ásin san 1288 sál ko nak'd ek must ádáe",
+      "doubts": [],
       "width": 1503,
       "height": 110
     },
@@ -767,6 +1013,7 @@
       "written": "करके तमसुक हाजा वोआपस कर लेगे इस मे कुछ हीला वो उजुर नही करे",
       "normal": "करके तमसुक हाजा वोआपस कर लेगे, इस मे कुछ हीला वो उजुर नही करे-",
       "roman": "kar'ke tamasuk hájá woápas kar lege, is me kuchh hílá wo ujur nahí kare-",
+      "doubts": [],
       "width": 1590,
       "height": 110
     },
@@ -778,6 +1025,7 @@
       "written": "गे वो ताआदाए रुपैआ जर करजा के सुद बहीसाब मजकुरे सदर बहा",
       "normal": "गे, वो ताआदाए रुपैआ जर करजा के सुद बहिसाब मजकूरे सदर बहा-",
       "roman": "ge, wo táádáe rupaiá jar kar'já ke sud bahisáb maj'kúre sad'r bahá-",
+      "doubts": [],
       "width": 1297,
       "height": 110
     },
@@ -789,6 +1037,7 @@
       "written": "ल वो बरकरार रहेगा इस वास्ते एह चन्द कलमा बतरीक तमसुक के लीख दी",
       "normal": "ल वो बरकरार रहेगा. इस वास्ते ए चन्द कलमा बतरीक तमसुक के लिख दी-",
       "roman": "l wo bar'karár rahegá. Is wáste e chand kalamá bat'rík tamasuk ke likh dí-",
+      "doubts": [],
       "width": 1418,
       "height": 110
     },
@@ -800,6 +1049,17 @@
       "written": "आ के वोकत जरुरत को काम आवे ता: १२ मइ सन १८८० इसवी",
       "normal": "आ के वोकत जरूरत को काम आवे. त. 12 मइ सन 1880 ईसवि.—",
       "roman": "á ke wok't jarúrat ko kám áwe. Ta. 12 Ma'i san 1880 Ísawi.—",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "ता:",
+          "could_be": [
+            "तो:",
+            "तौ:"
+          ],
+          "why": "Over the word stand a short stroke and a looped flourish like the one over वो. Taken with the two dots as the sign of shortening for táríkh, not as a vowel."
+        }
+      ],
       "width": 1584,
       "height": 110
     },
@@ -811,6 +1071,7 @@
       "written": "कातीब तमसुक हाजा सेख मोहमद मनीर मोकामी मधुबनी प्रगना हाटी",
       "normal": "कातिब तमसुक हाजा सेख मोहमद मनीर, मोकामी मधुबनी, प्रगना हाटी.",
       "roman": "Kátib tamasuk hájá Sekh Mohamad Manír, Mokámí Madhubaní, Praganá Háṭí.",
+      "doubts": [],
       "width": 1568,
       "height": 110
     }

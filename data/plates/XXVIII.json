@@ -69,7 +69,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "एक बड़ आदिमी अण्गूर कै बारी वो खेत बोअलस ओ"
     },
     {
       "id": "XXVIII-02",
@@ -104,7 +105,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "के चार बेटवा रहलै: जब ऊ मरैलगल, तब बेटवन से"
     },
     {
       "id": "XXVIII-03",
@@ -139,7 +141,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "कहलस, ऐ बेटा मोर पास जवन धन रहल, तौने के मैञ अन-"
     },
     {
       "id": "XXVIII-04",
@@ -174,7 +177,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "गूर के खेतवा मे गाड़ दिहले बाटोञ; से तू लोगन खनब,"
     },
     {
       "id": "XXVIII-05",
@@ -227,7 +231,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "तो प-इबह. जब ऊ आदिमी मरी ग-एल, तब ओकर सब"
     },
     {
       "id": "XXVIII-06",
@@ -272,7 +277,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "बेटौआ मिल के खेत के चारो ओर से खने लगलन, ले-"
     },
     {
       "id": "XXVIII-07",
@@ -307,7 +313,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "किन धन कै खोज न मिलल; बाकी खेत अछी तरह से खो-"
     },
     {
       "id": "XXVIII-08",
@@ -342,7 +349,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "दल गएल; ओ से अन्गूर कै पेड़ खूब पनफलै और खूब"
     },
     {
       "id": "XXVIII-09",
@@ -377,7 +385,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "अन्गूर कै फल उपजलै. तब तो सब बेटा मिल के ओ के"
     },
     {
       "id": "XXVIII-10",
@@ -412,7 +421,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "बेचलैञ, और बहुत एक धन पौलैञ, बड़ा खुश भ-इलैञ."
     },
     {
       "id": "XXVIII-11",
@@ -456,7 +466,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "ए से हम लोगन के ई बात सीखै के चाही की बड़ा लोग जौ-"
     },
     {
       "id": "XXVIII-12",
@@ -491,7 +502,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "न बात कहैञ, तौने के जरूर मानै के चही, टारै के न चाही."
     },
     {
       "id": "XXVIII-13",
@@ -535,7 +547,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "एही मेञ हमरे लोगन कै कलेआन होई. ई लड़िकन के सी-"
     },
     {
       "id": "XXVIII-14",
@@ -570,7 +583,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "खै के बदे कहनी हौऐ."
     }
   ],
   "split": "test"

@@ -60,7 +60,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9231
-      }
+      },
+      "settled_normal": "गरीब परवर सलामत."
     },
     {
       "id": "XXIII-02",
@@ -95,7 +96,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9688
-      }
+      },
+      "settled_normal": "फिदवी कल के रोज मारुफगन्ज वासते लाने बूट"
     },
     {
       "id": "XXIII-03",
@@ -130,7 +132,8 @@
       "agreement": {
         "roman": 0.9783,
         "written": 1
-      }
+      },
+      "settled_normal": "के चला जाता था, के शेख मनू से हाजीगन्ज मे मुलाकात हुआ"
     },
     {
       "id": "XXIII-04",
@@ -165,7 +168,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "उन स हम ने कहा के “जो रुप-इआ तुमहारे जिमे बाकी है उस को देव.”"
     },
     {
       "id": "XXIII-05",
@@ -217,7 +221,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.973
-      }
+      },
+      "settled_normal": "इस पर दोनो आदमी स गारी गुफता हुआ; तुव मुदालहे ने"
     },
     {
       "id": "XXIII-06",
@@ -261,7 +266,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "हम को ऊठ कर पटक दीआ, वो लात मुका से मारपिट कीआ है"
     },
     {
       "id": "XXIII-07",
@@ -305,7 +311,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.975
-      }
+      },
+      "settled_normal": "इस बात के वासते गोदर वो ननहकू गवा है, तलब करके उन लोग"
     },
     {
       "id": "XXIII-08",
@@ -349,7 +356,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.973
-      }
+      },
+      "settled_normal": "का जुबानबन्दी लीआ जए वो तदारुक मुदालहे का कीआ"
     },
     {
       "id": "XXIII-09",
@@ -393,7 +401,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "जाए. वाजिब था अरज कीआ."
     }
   ],
   "split": "test"

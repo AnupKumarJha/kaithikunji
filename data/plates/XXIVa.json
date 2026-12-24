@@ -60,7 +60,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "गरीब परवर सलामत."
     },
     {
       "id": "XXIVa-02",
@@ -113,7 +114,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9583
-      }
+      },
+      "settled_normal": "सूरत ऐसा है, के ताबदार ने दो तीन"
     },
     {
       "id": "XXIVa-03",
@@ -148,7 +150,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "किता दरखासात वासते खुलवा देने ताला हजूर मे"
     },
     {
       "id": "XXIVa-04",
@@ -192,7 +195,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9643
-      }
+      },
+      "settled_normal": "दीआ है, लेकिन अब तक पुलीस ने ताला नही"
     },
     {
       "id": "XXIVa-05",
@@ -227,7 +231,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "खुला दीआ है, वो काम मेञ हरज होता है; इस लीए दर-"
     },
     {
       "id": "XXIVa-06",
@@ -271,7 +276,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "खासत गुजरान कर, उमीदवार है के पुलीस जलदी"
     },
     {
       "id": "XXIVa-07",
@@ -306,7 +312,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "जाकर ताला को खोलवा देवे."
     }
   ],
   "split": "test"

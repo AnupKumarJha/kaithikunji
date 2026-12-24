@@ -1,7 +1,7 @@
 {
   "width": 2336,
   "height": 1703,
-  "plainHindi": "अदालत से मेरी फ़रियाद यह है। रंजीत सिंह नाम का एक पेशेवर चोर मौज़ा मोहनपुर, परगना मनेर, ज़िला पटना में रहता है। उसका नाम बहुत दिनों से थाना मनेर के बदमाशी रजिस्टर में दर्ज है। आज दिन डूबने से लगभग चार घड़ी पहले, खेत में घास गढ़ने की बात पर, उसने बिना मेरे क़सूर के मुझे गालियाँ दीं। उम्मीद है कि जाँच के बाद अदालत उसे सज़ा देगी। 1 नवंबर 1880।",
+  "plainHindi": "हुज़ूर, जनाब आली, ख़ुदावंद नेमत, आपका इक़बाल बना रहे। अर्ज़ यह है कि मौज़ा मोहनपुर, परगना मनेर, ज़िला पटना में रंजीत सिंह नाम का एक बदमाश रहता है। बहुत दिनों से थाना मनेर के बदमाशी के रजिस्टर में उसका नाम लिखा हुआ है। आज के दिन, जब चार घड़ी दिन बाक़ी था, उसने खेत में घास गढ़ने की बात पर ताबेदार (मुझ) को बिना क़सूर गाली-गुफ़्ता किया। इसलिए उम्मीदवार हूँ कि तहक़ीक़ात के बाद मुद्दालेह को सज़ा दी जाए। तारीख़ 1 नवंबर सन् 1880।",
   "englishChunks": [
     {
       "lines": [
@@ -16,7 +16,7 @@
         3,
         4
       ],
-      "text": "That a professional thief named Ranjit Siñh lives in village Mohanpur, Parganah Maner, District Patna,"
+      "text": "That a professional thief named Raṇjit Siñh lives in village Mohanpur, Parganah Maner, District Patna,"
     },
     {
       "lines": [
@@ -31,7 +31,7 @@
         6,
         7
       ],
-      "text": "To-day, about four gharís before evening he used abusive language to me for no fault of mine, on account of his cutting (or “chilling”) grass in the field."
+      "text": "To-day, about four ghaṛís before evening he used abusive language to me for no fault of mine, on account of his cutting (or “chilling”) grass in the field."
     },
     {
       "lines": [
@@ -59,11 +59,12 @@
       "written": "बहजुर जनाब बंदेगान आली मोतआली खोदावंद नेआम",
       "normal": "बहजूर जनाब बन्देगान आली मोतआली खोदावन्द नेआम-",
       "roman": "Bahajúr janáb bandegán álí motaálí khodáwand neáma-",
-      "modern": "बहुज़ूर जनाब बंदगान आली मुतआली ख़ुदावंद नेमत-",
+      "modern": "बहुज़ूर जनाब बंदगान आली मुतआली ख़ुदावंद नेम-",
       "doubts": [],
       "words": [
         {
           "w": 1,
+          "doubts": [],
           "written": "बहजुर",
           "normal": "बहजूर",
           "roman": "Bahajúr",
@@ -75,6 +76,7 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "जनाब",
           "normal": "जनाब",
           "roman": "janáb",
@@ -86,6 +88,7 @@
         },
         {
           "w": 3,
+          "doubts": [],
           "written": "बंदेगान",
           "normal": "बन्देगान",
           "roman": "bandegán",
@@ -97,6 +100,7 @@
         },
         {
           "w": 4,
+          "doubts": [],
           "written": "आली",
           "normal": "आली",
           "roman": "álí",
@@ -108,6 +112,7 @@
         },
         {
           "w": 5,
+          "doubts": [],
           "written": "मोतआली",
           "normal": "मोतआली",
           "roman": "motaálí",
@@ -119,6 +124,7 @@
         },
         {
           "w": 6,
+          "doubts": [],
           "written": "खोदावंद",
           "normal": "खोदावन्द",
           "roman": "khodáwand",
@@ -130,10 +136,11 @@
         },
         {
           "w": 7,
+          "doubts": [],
           "written": "नेआम",
           "normal": "नेआम-",
           "roman": "neáma-",
-          "modern": "नेमत",
+          "modern": "नेम",
           "x": 1969,
           "y": 62,
           "width": 291,
@@ -151,7 +158,7 @@
       "written": "त दाम एकबालहु के अरज बरदाज होता है के मोजे मोहन",
       "normal": "त दाम एकबालहू के अरज परदाज होता है, के मोजे मोहन-",
       "roman": "t dám ek'bál'hú ke araj par'dáj hotá hai, ke moje Mohan-",
-      "modern": "-दाम इक़बालहू के, अर्ज़ परदाज़ होता है के मौज़े मोहन-",
+      "modern": "-त दाम इक़बालहू के, अर्ज़ परदाज़ होता है के मौज़े मोहन-",
       "doubts": [
         {
           "word": 6,
@@ -165,10 +172,11 @@
       "words": [
         {
           "w": 1,
+          "doubts": [],
           "written": "त",
           "normal": "त",
           "roman": "t",
-          "modern": "दाम",
+          "modern": "त",
           "x": 78,
           "y": 260,
           "width": 57,
@@ -176,10 +184,11 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "दाम",
           "normal": "दाम",
           "roman": "dám",
-          "modern": "इक़बालहू",
+          "modern": "दाम",
           "x": 142,
           "y": 232,
           "width": 179,
@@ -187,10 +196,11 @@
         },
         {
           "w": 3,
+          "doubts": [],
           "written": "एकबालहु",
           "normal": "एकबालहू",
           "roman": "ek'bál'hú",
-          "modern": "के,",
+          "modern": "इक़बालहू",
           "x": 306,
           "y": 204,
           "width": 383,
@@ -198,10 +208,11 @@
         },
         {
           "w": 4,
+          "doubts": [],
           "written": "के",
           "normal": "के",
           "roman": "ke",
-          "modern": "अर्ज़",
+          "modern": "के,",
           "x": 684,
           "y": 198,
           "width": 99,
@@ -209,10 +220,11 @@
         },
         {
           "w": 5,
+          "doubts": [],
           "written": "अरज",
           "normal": "अरज",
           "roman": "araj",
-          "modern": "परदाज़",
+          "modern": "अर्ज़",
           "x": 914,
           "y": 232,
           "width": 257,
@@ -220,10 +232,20 @@
         },
         {
           "w": 6,
+          "doubts": [
+            {
+              "word": 6,
+              "written": "बरदाज",
+              "could_be": [
+                "परदाज"
+              ],
+              "why": "The left arm of the first letter turns in at the top as in this hand's b, but less than in बे (line 6). The p of पुर and परगना (line 3) has a straight arm. The word itself has p."
+            }
+          ],
           "written": "बरदाज",
           "normal": "परदाज",
           "roman": "par'dáj",
-          "modern": "होता",
+          "modern": "परदाज़",
           "x": 1160,
           "y": 243,
           "width": 290,
@@ -231,10 +253,11 @@
         },
         {
           "w": 7,
+          "doubts": [],
           "written": "होता",
           "normal": "होता",
           "roman": "hotá",
-          "modern": "है",
+          "modern": "होता",
           "x": 1440,
           "y": 220,
           "width": 221,
@@ -242,10 +265,11 @@
         },
         {
           "w": 8,
+          "doubts": [],
           "written": "है",
           "normal": "है,",
           "roman": "hai,",
-          "modern": "के",
+          "modern": "है",
           "x": 1644,
           "y": 203,
           "width": 152,
@@ -253,10 +277,11 @@
         },
         {
           "w": 9,
+          "doubts": [],
           "written": "के",
           "normal": "के",
           "roman": "ke",
-          "modern": "मौज़े",
+          "modern": "के",
           "x": 1706,
           "y": 224,
           "width": 140,
@@ -264,10 +289,11 @@
         },
         {
           "w": 10,
+          "doubts": [],
           "written": "मोजे",
           "normal": "मोजे",
           "roman": "moje",
-          "modern": "मोहन",
+          "modern": "मौज़े",
           "x": 1828,
           "y": 234,
           "width": 218,
@@ -275,6 +301,7 @@
         },
         {
           "w": 11,
+          "doubts": [],
           "written": "मोहन",
           "normal": "मोहन-",
           "roman": "Mohan-",
@@ -301,6 +328,7 @@
       "words": [
         {
           "w": 1,
+          "doubts": [],
           "written": "पुर",
           "normal": "पुर",
           "roman": "pur",
@@ -312,6 +340,7 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "परगना",
           "normal": "परगना",
           "roman": "Par'ganá",
@@ -323,6 +352,7 @@
         },
         {
           "w": 3,
+          "doubts": [],
           "written": "मनेर",
           "normal": "मनेर",
           "roman": "Maner",
@@ -334,6 +364,7 @@
         },
         {
           "w": 4,
+          "doubts": [],
           "written": "जीला",
           "normal": "जिला",
           "roman": "Jilá",
@@ -345,6 +376,7 @@
         },
         {
           "w": 5,
+          "doubts": [],
           "written": "पटना",
           "normal": "पटना",
           "roman": "Paṭ'ná",
@@ -356,6 +388,7 @@
         },
         {
           "w": 6,
+          "doubts": [],
           "written": "मे",
           "normal": "मे",
           "roman": "me",
@@ -367,6 +400,7 @@
         },
         {
           "w": 7,
+          "doubts": [],
           "written": "रंजीत",
           "normal": "रनजित",
           "roman": "Ran'jit",
@@ -378,6 +412,7 @@
         },
         {
           "w": 8,
+          "doubts": [],
           "written": "शीघ",
           "normal": "सिघ",
           "roman": "Sigh",
@@ -389,6 +424,7 @@
         },
         {
           "w": 9,
+          "doubts": [],
           "written": "एक",
           "normal": "एक",
           "roman": "ek",
@@ -400,6 +436,7 @@
         },
         {
           "w": 10,
+          "doubts": [],
           "written": "बदमाश",
           "normal": "बदमाश",
           "roman": "bad'máś",
@@ -411,6 +448,7 @@
         },
         {
           "w": 11,
+          "doubts": [],
           "written": "र",
           "normal": "र-",
           "roman": "ra-",
@@ -437,6 +475,7 @@
       "words": [
         {
           "w": 1,
+          "doubts": [],
           "written": "हता",
           "normal": "हता",
           "roman": "h'tá",
@@ -448,6 +487,7 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "है",
           "normal": "है,",
           "roman": "hai,",
@@ -459,6 +499,7 @@
         },
         {
           "w": 3,
+          "doubts": [],
           "written": "वो",
           "normal": "वो",
           "roman": "wo",
@@ -470,6 +511,7 @@
         },
         {
           "w": 4,
+          "doubts": [],
           "written": "बहुत",
           "normal": "बहुत",
           "roman": "bahut",
@@ -481,6 +523,7 @@
         },
         {
           "w": 5,
+          "doubts": [],
           "written": "रोज",
           "normal": "रोज",
           "roman": "roj",
@@ -492,6 +535,7 @@
         },
         {
           "w": 6,
+          "doubts": [],
           "written": "शे",
           "normal": "से",
           "roman": "se",
@@ -503,6 +547,7 @@
         },
         {
           "w": 7,
+          "doubts": [],
           "written": "बदमाशी",
           "normal": "बदमाशी",
           "roman": "bad'máśí",
@@ -514,6 +559,7 @@
         },
         {
           "w": 8,
+          "doubts": [],
           "written": "मे",
           "normal": "मे",
           "roman": "me",
@@ -525,6 +571,7 @@
         },
         {
           "w": 9,
+          "doubts": [],
           "written": "नाम",
           "normal": "नाम",
           "roman": "nám",
@@ -536,6 +583,7 @@
         },
         {
           "w": 10,
+          "doubts": [],
           "written": "उशका",
           "normal": "उसका",
           "roman": "us'ká",
@@ -547,6 +595,7 @@
         },
         {
           "w": 11,
+          "doubts": [],
           "written": "थाने",
           "normal": "थाने",
           "roman": "Tháne",
@@ -558,6 +607,7 @@
         },
         {
           "w": 12,
+          "doubts": [],
           "written": "मनेर",
           "normal": "मनेर",
           "roman": "Maner",
@@ -569,6 +619,7 @@
         },
         {
           "w": 13,
+          "doubts": [],
           "written": "के",
           "normal": "के",
           "roman": "ke",
@@ -580,6 +631,7 @@
         },
         {
           "w": 14,
+          "doubts": [],
           "written": "र",
           "normal": "र-",
           "roman": "ra-",
@@ -606,6 +658,7 @@
       "words": [
         {
           "w": 1,
+          "doubts": [],
           "written": "जीशतर",
           "normal": "जिसतर",
           "roman": "jis'tar",
@@ -617,6 +670,7 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "मे",
           "normal": "मे",
           "roman": "me",
@@ -628,6 +682,7 @@
         },
         {
           "w": 3,
+          "doubts": [],
           "written": "लीखा",
           "normal": "लिखा",
           "roman": "likhá",
@@ -639,6 +694,7 @@
         },
         {
           "w": 4,
+          "doubts": [],
           "written": "हुआ",
           "normal": "हुआ",
           "roman": "huá",
@@ -650,6 +706,7 @@
         },
         {
           "w": 5,
+          "doubts": [],
           "written": "है",
           "normal": "है.",
           "roman": "hai.",
@@ -661,6 +718,7 @@
         },
         {
           "w": 6,
+          "doubts": [],
           "written": "वह",
           "normal": "वह",
           "roman": "Wah",
@@ -672,6 +730,7 @@
         },
         {
           "w": 7,
+          "doubts": [],
           "written": "आज",
           "normal": "आज",
           "roman": "áj",
@@ -683,6 +742,7 @@
         },
         {
           "w": 8,
+          "doubts": [],
           "written": "के",
           "normal": "के",
           "roman": "ke",
@@ -694,6 +754,7 @@
         },
         {
           "w": 9,
+          "doubts": [],
           "written": "रोज",
           "normal": "रोज",
           "roman": "roj",
@@ -705,6 +766,7 @@
         },
         {
           "w": 10,
+          "doubts": [],
           "written": "वखत",
           "normal": "वखत",
           "roman": "wakhat",
@@ -716,6 +778,7 @@
         },
         {
           "w": 11,
+          "doubts": [],
           "written": "बाकी",
           "normal": "बाकी",
           "roman": "bákí",
@@ -727,6 +790,7 @@
         },
         {
           "w": 12,
+          "doubts": [],
           "written": "रहने",
           "normal": "रहने",
           "roman": "rah'ne",
@@ -738,6 +802,7 @@
         },
         {
           "w": 13,
+          "doubts": [],
           "written": "चा",
           "normal": "चा-",
           "roman": "chá-",
@@ -764,6 +829,7 @@
       "words": [
         {
           "w": 1,
+          "doubts": [],
           "written": "र",
           "normal": "र",
           "roman": "'r",
@@ -775,6 +841,7 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "घडी",
           "normal": "घड़ी",
           "roman": "ghaṛí",
@@ -786,6 +853,7 @@
         },
         {
           "w": 3,
+          "doubts": [],
           "written": "दीन",
           "normal": "दिन",
           "roman": "din",
@@ -797,6 +865,7 @@
         },
         {
           "w": 4,
+          "doubts": [],
           "written": "के",
           "normal": "के",
           "roman": "ke",
@@ -808,6 +877,7 @@
         },
         {
           "w": 5,
+          "doubts": [],
           "written": "ताबेदार",
           "normal": "ताबेदार",
           "roman": "tábe'dár",
@@ -819,6 +889,7 @@
         },
         {
           "w": 6,
+          "doubts": [],
           "written": "शे",
           "normal": "से",
           "roman": "se",
@@ -830,6 +901,7 @@
         },
         {
           "w": 7,
+          "doubts": [],
           "written": "गाली",
           "normal": "गाली",
           "roman": "gálí",
@@ -841,6 +913,7 @@
         },
         {
           "w": 8,
+          "doubts": [],
           "written": "गुफता",
           "normal": "गुफता",
           "roman": "guph'tá",
@@ -852,6 +925,7 @@
         },
         {
           "w": 9,
+          "doubts": [],
           "written": "बे",
           "normal": "बे",
           "roman": "be",
@@ -863,6 +937,7 @@
         },
         {
           "w": 10,
+          "doubts": [],
           "written": "कशुर",
           "normal": "कसूर",
           "roman": "kasúr",
@@ -874,6 +949,7 @@
         },
         {
           "w": 11,
+          "doubts": [],
           "written": "खेत",
           "normal": "खेत",
           "roman": "khet",
@@ -885,6 +961,7 @@
         },
         {
           "w": 12,
+          "doubts": [],
           "written": "मे",
           "normal": "मे",
           "roman": "me",
@@ -896,6 +973,7 @@
         },
         {
           "w": 13,
+          "doubts": [],
           "written": "घाश",
           "normal": "घास",
           "roman": "ghás",
@@ -907,6 +985,7 @@
         },
         {
           "w": 14,
+          "doubts": [],
           "written": "ग",
           "normal": "ग-",
           "roman": "ga-",
@@ -928,7 +1007,7 @@
       "written": "ढने के वाशते कीआ है इश वाशते उमैदवार है के शजाए मु",
       "normal": "ढ़ने के वासते किआ है. इस वासते उमैदवार है के सजाए मु-",
       "roman": "ṛh'ne ke wás'te kiá hai. Is wás'te umaid'wár hai ke sajáe mu-",
-      "modern": "-ढ़ने के वास्ते किया है। इस वास्ते उम्मेदवार है के सज़ाए मु-",
+      "modern": "-ढ़ने के वास्ते किया है। इस वास्ते उम्मीदवार है के सज़ाए मु-",
       "doubts": [
         {
           "word": 8,
@@ -942,6 +1021,7 @@
       "words": [
         {
           "w": 1,
+          "doubts": [],
           "written": "ढने",
           "normal": "ढ़ने",
           "roman": "ṛh'ne",
@@ -953,6 +1033,7 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "के",
           "normal": "के",
           "roman": "ke",
@@ -964,6 +1045,7 @@
         },
         {
           "w": 3,
+          "doubts": [],
           "written": "वाशते",
           "normal": "वासते",
           "roman": "wás'te",
@@ -975,6 +1057,7 @@
         },
         {
           "w": 4,
+          "doubts": [],
           "written": "कीआ",
           "normal": "किआ",
           "roman": "kiá",
@@ -986,6 +1069,7 @@
         },
         {
           "w": 5,
+          "doubts": [],
           "written": "है",
           "normal": "है.",
           "roman": "hai.",
@@ -997,6 +1081,7 @@
         },
         {
           "w": 6,
+          "doubts": [],
           "written": "इश",
           "normal": "इस",
           "roman": "Is",
@@ -1008,6 +1093,7 @@
         },
         {
           "w": 7,
+          "doubts": [],
           "written": "वाशते",
           "normal": "वासते",
           "roman": "wás'te",
@@ -1019,10 +1105,20 @@
         },
         {
           "w": 8,
+          "doubts": [
+            {
+              "word": 8,
+              "written": "उमैदवार",
+              "could_be": [
+                "उमदैवार"
+              ],
+              "why": "The two strokes of ai begin in the gap between म and द and end over द. In है and के the stroke begins over its own letter or just after it, never before it, so they are given to म."
+            }
+          ],
           "written": "उमैदवार",
           "normal": "उमैदवार",
           "roman": "umaid'wár",
-          "modern": "उम्मेदवार",
+          "modern": "उम्मीदवार",
           "x": 1294,
           "y": 1113,
           "width": 446,
@@ -1030,6 +1126,7 @@
         },
         {
           "w": 9,
+          "doubts": [],
           "written": "है",
           "normal": "है",
           "roman": "hai",
@@ -1041,6 +1138,7 @@
         },
         {
           "w": 10,
+          "doubts": [],
           "written": "के",
           "normal": "के",
           "roman": "ke",
@@ -1052,6 +1150,7 @@
         },
         {
           "w": 11,
+          "doubts": [],
           "written": "शजाए",
           "normal": "सजाए",
           "roman": "sajáe",
@@ -1063,6 +1162,7 @@
         },
         {
           "w": 12,
+          "doubts": [],
           "written": "मु",
           "normal": "मु-",
           "roman": "mu-",
@@ -1089,6 +1189,7 @@
       "words": [
         {
           "w": 1,
+          "doubts": [],
           "written": "दालेह",
           "normal": "दालेह",
           "roman": "dáleh",
@@ -1100,6 +1201,7 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "का",
           "normal": "का",
           "roman": "ká",
@@ -1111,6 +1213,7 @@
         },
         {
           "w": 3,
+          "doubts": [],
           "written": "बजरीए",
           "normal": "बजरिए",
           "roman": "bajarie",
@@ -1122,6 +1225,7 @@
         },
         {
           "w": 4,
+          "doubts": [],
           "written": "तहकीकात",
           "normal": "तहकीकात",
           "roman": "tah'kíkát",
@@ -1133,6 +1237,7 @@
         },
         {
           "w": 5,
+          "doubts": [],
           "written": "के",
           "normal": "के",
           "roman": "ke",
@@ -1144,6 +1249,7 @@
         },
         {
           "w": 6,
+          "doubts": [],
           "written": "फरमाआ",
           "normal": "फरमाआ",
           "roman": "phar'máá",
@@ -1155,6 +1261,7 @@
         },
         {
           "w": 7,
+          "doubts": [],
           "written": "जाए",
           "normal": "जाए.",
           "roman": "jáe.",
@@ -1166,6 +1273,7 @@
         },
         {
           "w": 8,
+          "doubts": [],
           "written": "ता:",
           "normal": "ता.",
           "roman": "Tá.",
@@ -1177,6 +1285,7 @@
         },
         {
           "w": 9,
+          "doubts": [],
           "written": "१",
           "normal": "1",
           "roman": "1",
@@ -1188,6 +1297,7 @@
         },
         {
           "w": 10,
+          "doubts": [],
           "written": "नवम्र",
           "normal": "नवम्र,",
           "roman": "Navamr,",
@@ -1223,6 +1333,16 @@
       "words": [
         {
           "w": 1,
+          "doubts": [
+            {
+              "word": 1,
+              "written": "श",
+              "could_be": [
+                "शन"
+              ],
+              "why": "After श comes a tick with a long arm rising over the figure 1. It is like no n of this hand; taken as the sign for the year (san), not as a letter."
+            }
+          ],
           "written": "श",
           "normal": "सन",
           "roman": "san",
@@ -1234,6 +1354,7 @@
         },
         {
           "w": 2,
+          "doubts": [],
           "written": "१८८०",
           "normal": "1880.",
           "roman": "1880.",

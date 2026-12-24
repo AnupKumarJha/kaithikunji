@@ -1,6 +1,7 @@
 import { render } from 'preact';
 import { useState } from 'preact/hooks';
 import fiveHands from '../../data/plates/five-hands.json';
+import { Doubts, Draft } from './Evidence.tsx';
 import './bahi.css';
 import { T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
@@ -29,7 +30,7 @@ function FiveHandsApp() {
   const [wrongTarget, setWrongTarget] = useState<{ lineId: string; text: string } | null>(null);
 
   const word = fiveHands.words[wordIdx] ?? fiveHands.words[0]!;
-  const visibleWords = showAllWords ? fiveHands.words : fiveHands.words.slice(0, 26);
+  const visibleWords = showAllWords ? fiveHands.words : fiveHands.words.slice(0, 7);
 
   return (
     <Layout page="hands" lang={lang} onToggleLang={toggleLang}>
@@ -43,6 +44,7 @@ function FiveHandsApp() {
             : 'Five different Magahi scribes wrote the same 1880 Patna petition (Grierson 1881, Plates V, VI and VII). Choose any word to compare all five hands side by side.'}
         </p>
 
+        <Draft lang={lang} />
         {/* Word selector: opening sentence visible immediately, expandable to all 116 words */}
         <fieldset
           style={{
@@ -105,7 +107,7 @@ function FiveHandsApp() {
           </div>
           <p class="note-text" style={{ margin: '4px 0 0' }}>
             {lang === 'hi'
-              ? 'किसी भी पट्टी पर टैप कीजिए — वह शब्द अपनी पूरी पंक्ति में दिखेगा। (लेखन परत AI पाठकों की है, 1881 के उत्तर से मिलाई गई।)'
+              ? 'किसी भी पट्टी पर टैप कीजिए — वह शब्द अपनी पूरी पंक्ति में दिखेगा। (एआई ने लिखावट पढ़कर 1881 के पाठ से मिलाया है।)'
               : 'Tap any strip to see that word in its full line. (Written-letter layer was drafted by AI readers against the 1881 text.)'}
           </p>
         </div>
@@ -153,7 +155,8 @@ function FiveHandsApp() {
                             fontWeight: 400,
                           }}
                         >
-                          {occs.map((o) => o.written).join('-')}
+                          {occs.map((o) => o.written).join('-')}{' '}
+                          <Doubts items={occs.flatMap((o) => o.doubts)} lang={lang} />
                         </strong>
                       </div>
                     ) : (
@@ -261,10 +264,16 @@ function FiveHandsApp() {
                       })()}
                     </div>
                     <p style={{ margin: '6px 0 2px', fontFamily: 'var(--font-display)', fontSize: '20px' }}>
-                      {lineInfo.written}
+                      {lineInfo.written} <Doubts items={lineInfo.doubts} lang={lang} />
                     </p>
                     <p class="note-text" style={{ margin: 0 }}>
-                      {lineInfo.id}: {lineInfo.roman}{' '}
+                      {lineInfo.id}{' '}
+                      {lineInfo.roman_source === 'assembled'
+                        ? lang === 'hi'
+                          ? '(छपे शब्दों से जोड़ा गया)'
+                          : '(assembled from print)'
+                        : ''}
+                      : {lineInfo.roman}{' '}
                       <button
                         type="button"
                         class="btn-link"

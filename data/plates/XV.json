@@ -58,7 +58,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "गरीब परवर सलामत, अरज परदाज होता है के कल्ह के रोज,"
+      "normal": "गरीब परवर सलामत, अरज परदाज होता है के कल्ह के रोज,",
+      "settled_normal": "गरीब परवर सलामत, अरज परदाज होता है के कल्ह के रोज,"
     },
     {
       "id": "XV-02",
@@ -93,7 +94,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "हम अपना खेत बोनेको, हल बैल लिए, अपने खेत मे गए: तब गो-"
+      "normal": "हम अपना खेत बोनेको, हल बैल लिए, अपने खेत मे गए: तब गो-",
+      "settled_normal": "हम अपना खेत बोनेको, हल बैल लिए, अपने खेत मे ग-ए: तब गो-"
     },
     {
       "id": "XV-03",
@@ -137,7 +139,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "पी म्हतो, सा. सेमरिआ प्र. फुलवारी, चार आदमी साथ लिए"
+      "normal": "पी म्हतो, सा. सेमरिआ प्र. फुलवारी, चार आदमी साथ लिए",
+      "settled_normal": "पी म्हतो, सा. सेमरिआ प्र. फुलवारी, चार आदमी साथ लिए"
     },
     {
       "id": "XV-04",
@@ -189,7 +192,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "हुए आए, वो हल हमारा खोल दीअ, वो कहा के “खेत हमारा है, इ-"
+      "normal": "हुए आए, वो हल हमारा खोल दीअ, वो कहा के “खेत हमारा है, इ-",
+      "settled_normal": "हुए आए, वो हल हमारा खोल दीअ, वो कहा के “खेत हमारा है, इ-"
     },
     {
       "id": "XV-05",
@@ -233,7 +237,8 @@
         "roman": 1,
         "written": 0.9744
       },
-      "normal": "सको छोड़ दो, नही तो बेहतर नही होगा.” ताबेदार फौजदारी"
+      "normal": "सको छोड़ दो, नही तो बेहतर नही होगा.” ताबेदार फौजदारी",
+      "settled_normal": "सको छोड़ दो, नही तो बेहतर नही होगा.” ताबेदार फौजदारी"
     },
     {
       "id": "XV-06",
@@ -285,7 +290,8 @@
         "roman": 1,
         "written": 0.9268
       },
-      "normal": "के डर से खेत का बोना छोड़ कर, थाने मे इतलाए कर के अपने"
+      "normal": "के डर से खेत का बोना छोड़ कर, थाने मे इतलाए कर के अपने",
+      "settled_normal": "के डर से खेत का बोना छोड़ कर, थाने मे इतलाए कर के अपने"
     },
     {
       "id": "XV-07",
@@ -337,7 +343,8 @@
         "roman": 1,
         "written": 0.9394
       },
-      "normal": "घर चला गेआ; अब अरजी हाजा हजूर मे गुजरान कर,"
+      "normal": "घर चला गेआ; अब अरजी हाजा हजूर मे गुजरान कर,",
+      "settled_normal": "घर चला गेआ; अब अरजी हाजा हजूर मे गुजरान कर,"
     },
     {
       "id": "XV-08",
@@ -372,7 +379,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "उमैदवार है के तहकीकात खेत का फरमा कर बजरिए पुली-"
+      "normal": "उमैदवार है के तहकीकात खेत का फरमा कर बजरिए पुली-",
+      "settled_normal": "उमैदवार है के तहकीकात खेत का फरमा कर बजरिए पुली-"
     },
     {
       "id": "XV-09",
@@ -407,7 +415,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "स के खेत बोने का हुकुम सादिर फरमाआ जाए."
+      "normal": "स के खेत बोने का हुकुम सादिर फरमाआ जाए.",
+      "settled_normal": "स के खेत बोने का हुकुम सादिर फरमाआ जाए."
     }
   ],
   "translation_en": "May it please your Worship,—My complaint is that yesterday I took my plough and bullocks to my field to sow it. Thereupon Gopí Mahtoñ of Semariá, Parganah Phulwárí, with four others came to the spot, and unyoked my plough, saying that the field was his, and that if I did not leave it alone, it would be the worse for me. Through fear of a criminal case I stopped sowing the field, and, after lodging an information at the police station, returned home. I now file this petition in the hope that an investigation concerning the field be directed, and that an order be issued to the police for my being allowed to sow my field.",
@@ -415,5 +424,19 @@
   "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. A clear, upright hand with a thick pen. Only line 1 has a headline. No word spaces. v is the shape of प with a dot or dash below, sometimes joined to the stem. ba has a longer left arm that leans right and often curls over; pa has a short upright arm. Only श is used for s. Every i is the long sign except the full letter इ; one u sign, a long tail to the left. ल is a small angle and a hook. ए is like the figure 2 with one stroke on top. e is a thick stroke that starts over the letter and often reaches the next one; ai and au have two. ड has no dot where the print has ṛ. Two small dashes stand below the line (under हल in line 4 and under नही in line 5) and are read as stray marks. The dot under व is not transcribed as a nukta. The print has Mhato and día; the English has Mahtoñ. Roman: the book's curled apostrophe is given as '; its type has no letter for s with an acute, so the acute stands after the letter, and it is given here as ś, the letter the book uses in its own table. Conversion to Devanagari (field normal): día gives दीअ, as printed, where the scribe has दीआ; the abbreviations sá. and Pra. keep their stop; hyphens, stops and quotation marks are carried through (ग-ए).",
   "translation_hi": "ग़रीब परवर सलामत। अर्ज़ है कि कल के दिन मैं अपना खेत बोने के लिए हल-बैल लेकर अपने खेत में गया। तब गोपी महतो, रहने वाला सेमरिया, परगना फुलवारी, चार आदमी साथ लेकर आया। उसने हमारा हल खोल दिया और कहा, “खेत हमारा है, इसको छोड़ दो, नहीं तो अच्छा नहीं होगा।” मैं फ़ौजदारी के डर से खेत बोना छोड़कर, थाने में ख़बर देकर, अपने घर चला गया। अब यह अर्ज़ी हुज़ूर में पेश करके उम्मीद करता हूँ कि खेत की जाँच कराई जाए और पुलिस के ज़रिए मुझे खेत बोने देने का हुक्म जारी किया जाए।",
   "translation_hi_status": "machine draft, not checked by a person",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 388,
+      "identical_lines": 9
+    },
+    "written": {
+      "agreement": 0.982,
+      "distance": 6,
+      "length": 333,
+      "identical_lines": 6
+    }
+  },
   "split": "test"
 }

@@ -62,43 +62,43 @@
       "hand": "V",
       "split": "dev",
       "lines": 24,
-      "roman": null,
-      "written": null
+      "roman": 0.9821,
+      "written": 0.9933
     },
     {
       "hand": "VIII",
       "split": "test",
       "lines": 26,
-      "roman": null,
-      "written": null
+      "roman": 0.991,
+      "written": 0.9882
     },
     {
       "hand": "VIIa",
       "split": "dev",
       "lines": 22,
-      "roman": null,
-      "written": null
+      "roman": 0.9958,
+      "written": 0.9743
     },
     {
       "hand": "VIIb",
       "split": "dev",
       "lines": 18,
-      "roman": null,
-      "written": null
+      "roman": 0.9938,
+      "written": 0.9703
     },
     {
       "hand": "VIa",
       "split": "dev",
       "lines": 19,
-      "roman": null,
-      "written": null
+      "roman": 0.9815,
+      "written": 0.984
     },
     {
       "hand": "VIb",
       "split": "dev",
       "lines": 19,
-      "roman": null,
-      "written": null
+      "roman": 0.9813,
+      "written": 0.9886
     },
     {
       "hand": "X",
@@ -132,43 +132,43 @@
       "hand": "XIV",
       "split": "test",
       "lines": 9,
-      "roman": null,
-      "written": null
+      "roman": 1,
+      "written": 0.9783
     },
     {
       "hand": "XV",
       "split": "test",
       "lines": 9,
-      "roman": null,
-      "written": null
+      "roman": 1,
+      "written": 0.982
     },
     {
       "hand": "XVII",
       "split": "test",
       "lines": 18,
-      "roman": null,
-      "written": null
+      "roman": 1,
+      "written": 0.9978
     },
     {
       "hand": "XVIII",
       "split": "test",
       "lines": 10,
-      "roman": null,
-      "written": null
+      "roman": 1,
+      "written": 0.9937
     },
     {
       "hand": "XX",
       "split": "test",
       "lines": 13,
-      "roman": null,
-      "written": null
+      "roman": 1,
+      "written": 0.9971
     },
     {
       "hand": "XXII",
       "split": "test",
       "lines": 8,
-      "roman": null,
-      "written": null
+      "roman": 1,
+      "written": 0.9954
     },
     {
       "hand": "XXIII",

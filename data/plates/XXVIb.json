@@ -60,7 +60,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9231
-      }
+      },
+      "settled_normal": "गरीब परवर सलामत,—अरज परदाज है के ताबेदार बमोकदमे"
     },
     {
       "id": "XXVIb-02",
@@ -104,7 +105,8 @@
       "agreement": {
         "roman": 0.98,
         "written": 0.9762
-      }
+      },
+      "settled_normal": "राम नराएन सिघ बनाम सीतल परशाद के गवाह करार दीआ गेआ है,"
     },
     {
       "id": "XXVIb-03",
@@ -157,7 +159,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "लेकिन कल्ह के रोज से ताबेदार का तबीअत बहुत अलील है, के जिस"
     },
     {
       "id": "XXVIb-04",
@@ -225,7 +228,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9767
-      }
+      },
+      "settled_normal": "वजह से हाजरी से अपने लाचार है. इस वासते बजरिए अरजी हाजा"
     },
     {
       "id": "XXVIb-05",
@@ -269,7 +273,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "के उमीदवार है के तारीख मोकदमा का बठा (बढ़ा) दीआ जाए,"
     },
     {
       "id": "XXVIb-06",
@@ -314,7 +319,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "के ताबेदार हाजिर हो सके. जादे."
     },
     {
       "id": "XXVIb-07",
@@ -349,7 +355,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "अरजी."
     },
     {
       "id": "XXVIb-08",
@@ -410,7 +417,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "कुनकुन सिघ उमीदवार."
     }
   ],
   "split": "test"

@@ -28,6 +28,15 @@ export function Layout({ page, lang, onToggleLang, children }: LayoutProps) {
         <a class="bahi-brand" href="./" aria-current={page === 'sheet' ? 'page' : undefined}>
           {T.brand[lang]}
         </a>
+        <svg class="bahi-cord" viewBox="0 0 180 44" fill="none" aria-hidden="true">
+          <path
+            d="M1 20 Q50 23 86 20 Q126 17 179 20 M1 24Q54 27 87 23T179 24 M89 21 C40 -24 43 36 89 21 C137 -17 136 35 89 21 Q79 35 57 40 M89 21 Q99 35 124 38"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+          />
+          <path d="M86 18L92 25M91 18L86 25" stroke="currentColor" stroke-width="5" />
+        </svg>
         <div class="bahi-nav-wrap">
           <nav class="bahi-nav" aria-label={lang === 'hi' ? 'मुख्य पृष्ठ' : 'Primary navigation'}>
             {NAV_ITEMS.map((item) => (

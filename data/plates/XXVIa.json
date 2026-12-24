@@ -60,7 +60,8 @@
       "agreement": {
         "roman": 0.9783,
         "written": 1
-      }
+      },
+      "settled_normal": "गरीब परवर सलाम. आगे एक किता एहकाम बनाम फिदवी वासते"
     },
     {
       "id": "XXVIa-02",
@@ -95,7 +96,8 @@
       "agreement": {
         "roman": 0.9818,
         "written": 1
-      }
+      },
+      "settled_normal": "आदाए शहादत ब मोकदमे बिहारी सिन्घ मुद-इ बनाम सिव टहल सिन्घ"
     },
     {
       "id": "XXVIa-03",
@@ -130,7 +132,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "मा. नेआमत अली चपरासी मोहकमे फौजदारी जिले पटना से पहुचा."
     },
     {
       "id": "XXVIa-04",
@@ -165,7 +168,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "मजमून से उस के वाकिफ वो आगाह हुए. चुनानचे बमोजिब हुकुम"
     },
     {
       "id": "XXVIa-05",
@@ -200,7 +204,8 @@
       "agreement": {
         "roman": 0.9815,
         "written": 1
-      }
+      },
+      "settled_normal": "सरकार के तामिल हुकुम का कर के ब तारीख मोकररे के आदाए शहादत"
     },
     {
       "id": "XXVIa-06",
@@ -244,7 +249,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "करेगे. इस वसते इह रसीद लिख दीआ के वकत पर काम आवे."
     },
     {
       "id": "XXVIa-07",
@@ -297,7 +303,8 @@
       "agreement": {
         "roman": 0.9333,
         "written": 0.9333
-      }
+      },
+      "settled_normal": "अरजी दुरगा प्रशाद."
     }
   ],
   "split": "test"

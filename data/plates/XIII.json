@@ -66,7 +66,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "बहजूर जनाब बन्देगान आली मोतआली खोदावन्द नेआम-"
     },
     {
       "id": "XIII-02",
@@ -110,7 +111,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "त दाम एकबालहू के अरज परदाज होता है, के मोजे मोहन-"
     },
     {
       "id": "XIII-03",
@@ -145,7 +147,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "पुर परगना मनेर जिला पटना मे रनजित सिघ एक बदमाश र-"
     },
     {
       "id": "XIII-04",
@@ -180,7 +183,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "हता है, वो बहुत रोज से बदमाशी मे नाम उसका थाने मनेर के र-"
     },
     {
       "id": "XIII-05",
@@ -215,7 +219,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "जिसतर मे लिखा हुआ है. वह आज के रोज वखत बाकी रहने चा-"
     },
     {
       "id": "XIII-06",
@@ -250,7 +255,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "र घड़ी दिन के ताबेदार से गाली गुफता बे कसूर खेत मे घास ग-"
     },
     {
       "id": "XIII-07",
@@ -294,7 +300,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "ढ़ने के वासते किआ है. इस वासते उमैदवार है के सजाए मु-"
     },
     {
       "id": "XIII-08",
@@ -329,7 +336,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9737
-      }
+      },
+      "settled_normal": "दालेह का बजरिए तहकीकात के फरमाआ जाए. ता. 1 नवम्र,"
     },
     {
       "id": "XIII-09",
@@ -373,7 +381,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "सन 1880."
     }
   ],
   "split": "dev"

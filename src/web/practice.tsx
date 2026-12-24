@@ -4,6 +4,7 @@ import lettersIndex from '../../data/letters/index.json';
 import xiiiLens from '../../data/plates/XIII.lens.json';
 import practiceBundle from '../../data/practice/items.json';
 import { type Mark, markAnswer, RULES } from '../core/index.ts';
+import { Doubts, Draft } from './Evidence.tsx';
 import './bahi.css';
 import { T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
@@ -20,6 +21,7 @@ const WORD_ITEMS = xiiiLens.lines
       .map((w) => ({
         id: `${ln.id}-${w.w}`,
         lineId: ln.id,
+        doubts: w.doubts,
         written: w.written,
         printed: w.normal.replace(/[.,-]$/g, ''),
         modern: w.modern,
@@ -162,7 +164,7 @@ function PracticeApp() {
   }, [curIdx, letterItem]);
 
   const submitText = () => {
-    if (!answer.trim()) return;
+    if (checked || !answer.trim()) return;
     const writtenTarget = level === 'word' ? wordItem.written : lineItem.written;
     const printedTarget = level === 'word' ? wordItem.printed : lineItem.normal;
     const res = markAnswer(answer, writtenTarget, printedTarget);
@@ -212,6 +214,7 @@ function PracticeApp() {
             gap: '12px',
           }}
         >
+          <Draft lang={lang} />
           <h1 class="page-title">
             {lang === 'hi' ? 'अभ्यास — असली 1880 पन्नों पर' : 'Practice on real 1880 plates'}
           </h1>
@@ -379,6 +382,8 @@ function PracticeApp() {
               </label>
               <input
                 id="practice-ans"
+                maxLength={500}
+                disabled={!!checked}
                 class="field-input"
                 style={{
                   flex: '1 1 240px',
@@ -390,7 +395,7 @@ function PracticeApp() {
                 value={answer}
                 onInput={(e) => setAnswer((e.target as HTMLInputElement).value)}
               />
-              <button type="submit" class="btn">
+              <button disabled={!!checked} type="submit" class="btn">
                 {lang === 'hi' ? 'जाँचिए' : 'Check'}
               </button>
               <button type="button" class="btn btn-secondary" onClick={nextItem}>
@@ -496,9 +501,12 @@ function PracticeApp() {
                   ))}
                 </div>
                 <p class="note-text" style={{ margin: '0 0 6px' }}>
+                  <Doubts lang={lang} items={level === 'word' ? wordItem.doubts : lineItem.doubts} />{' '}
                   <strong>{T.asWritten[lang]}:</strong>{' '}
                   {level === 'word' ? wordItem.written : lineItem.written} ·{' '}
-                  <strong>{T.printed1881[lang]}:</strong>{' '}
+                  <strong>
+                    {lang === 'hi' ? '1881 के रोमन पाठ से देवनागरी में' : 'Converted from 1881 Roman text'}:
+                  </strong>{' '}
                   {level === 'word'
                     ? `${wordItem.printed} (${wordItem.roman})`
                     : `${lineItem.normal} (${lineItem.roman})`}

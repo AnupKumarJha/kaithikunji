@@ -58,7 +58,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "गरीब परवर सलामत,—"
+      "normal": "गरीब परवर सलामत,—",
+      "settled_normal": "गरीब परवर सलामत,—"
     },
     {
       "id": "XX-02",
@@ -93,7 +94,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "चुं. मोकदमा जीव लाल मुदइ बनाम सिरी कुसुन"
+      "normal": "चुं. मोकदमा जीव लाल मुदइ बनाम सिरी कुसुन",
+      "settled_normal": "चुञ. मोकदमा जीव लाल मुद-इ बनाम सिरी कुसुन"
     },
     {
       "id": "XX-03",
@@ -138,7 +140,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "मुदाले बइजलास साहेब जंनट मजिसटर बहा-"
+      "normal": "मुदाले बइजलास साहेब जंनट मजिसटर बहा-",
+      "settled_normal": "मुदाले ब-इजलास साहेब जञ्नट मजिसटर बहा-"
     },
     {
       "id": "XX-04",
@@ -182,7 +185,8 @@
         "roman": 1,
         "written": 0.9643
       },
-      "normal": "दूर ब तारीख 6 नोअमर सं. 1880 ईसवी को"
+      "normal": "दूर ब तारीख 6 नोअमर सं. 1880 ईसवी को",
+      "settled_normal": "दूर ब तारीख 6 नोअमर सञ. 1880 ईसवी को"
     },
     {
       "id": "XX-05",
@@ -217,7 +221,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "पेश होगा, इस लीए उमैदवार है के कोई दूसरे"
+      "normal": "पेश होगा, इस लीए उमैदवार है के कोई दूसरे",
+      "settled_normal": "पेश होगा, इस लीए उमैदवार है के कोई दूसरे"
     },
     {
       "id": "XX-06",
@@ -261,7 +266,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "तारीख को पेश हो, किस वासते के फिदवी को"
+      "normal": "तारीख को पेश हो, किस वासते के फिदवी को",
+      "settled_normal": "तारीख को पेश हो, किस वासते के फिदवी को"
     },
     {
       "id": "XX-07",
@@ -296,7 +302,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "हाजिर होना औरन्गाबाद जिले गआ मे तारीख"
+      "normal": "हाजिर होना औरन्गाबाद जिले गआ मे तारीख",
+      "settled_normal": "हाजिर होना औरन्गाबाद जिले गआ मे तारीख"
     },
     {
       "id": "XX-08",
@@ -331,7 +338,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "मजकूर को हाजिर होना जरूर है : पस ऐसे हा-"
+      "normal": "मजकूर को हाजिर होना जरूर है : पस ऐसे हा-",
+      "settled_normal": "मजकूर को हाजिर होना जरूर है : पस ऐसे हा-"
     },
     {
       "id": "XX-09",
@@ -366,7 +374,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "लत मे फिदवी तारीख मुअइने को हाजिर"
+      "normal": "लत मे फिदवी तारीख मुअइने को हाजिर",
+      "settled_normal": "लत मे फिदवी तारीख मुअ-इने को हाजिर"
     },
     {
       "id": "XX-10",
@@ -411,7 +420,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "साहेब जनट मजिसटर बहादूर के इहा होने से"
+      "normal": "साहेब जनट मजिसटर बहादूर के इहा होने से",
+      "settled_normal": "साहेब जनट मजिसटर बहादूर के इहा होने से"
     },
     {
       "id": "XX-11",
@@ -446,7 +456,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "मजबूर है. इस लीए अरज परदाज है के कोई दू-"
+      "normal": "मजबूर है. इस लीए अरज परदाज है के कोई दू-",
+      "settled_normal": "मजबूर है. इस लीए अरज परदाज है के कोई दू-"
     },
     {
       "id": "XX-12",
@@ -481,7 +492,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "सरा तारीख मोकरर कीआ जाए. ता. 2 दूसरी"
+      "normal": "सरा तारीख मोकरर कीआ जाए. ता. 2 दूसरी",
+      "settled_normal": "सरा तारीख मोकरर कीआ जाए. ता. 2 दूसरी"
     },
     {
       "id": "XX-13",
@@ -525,7 +537,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "नोअमर 1880 इ."
+      "normal": "नोअमर 1880 इ.",
+      "settled_normal": "नोअमर 1880 इ."
     }
   ],
   "translation_en": "May it please your Worship,—Inasmuch as the case Jív Lál v. Sirí Kusun will come forward for trial in the Joint-Magistrate's Court on the 6th November 1880 A. D., I beg that some other day may be chosen,for I have also to be present at Aurangábád in District Gayá on that date. Under these circumstances it will be impossible for me to appear before the Joint-Magistrate on the appointed day, and therefore pray that some other date be fixed. Dated 2nd November 1880.",
@@ -533,5 +546,19 @@
   "reader_notes": "A thin-penned, quick, rounded Patna hand; last letters often have long tails that run into the next line and have no value. Only line 1 has a headline. Some gaps, not regularly between words; no hyphens at line ends. b and v: ब, प and व share one sign, open at the top (ब often curls in at the top left); व is marked by a dot or short curved dash below in जीव, उमैदवार, वाशते and the फीदवी of line 9. Rule used: dot = व, no dot = ब. The mark is missing in परबर, इशबी and the फीदबी of line 6, and each is logged as a doubt. The ink does not surely tell ब from प; they are written by the word, and this is said once here. च (only in चुं) has a spur below the join. Only one s is used, given as श: a 2-like sign followed by a hook like र, close to the barred form that Plate II shows for ś in the Bhojpuri column. ल is an open c followed by the same hook. म has a small loop at the foot. अ is a hook followed by two arches. ए is one stroke, ऐ two, ओ one stroke joined to the upright. The full letter ए has one bar above, ऐ two; इ has a raised tick at the top left. Short and long i have one sign, written ी; the full letter i has one form, written इ. u is always a hook to the left, written ु, also where the print has ú. ट is open like the figure 8 of line 4. Not explained by rules R1 to R12: औरगाबाद (no nasal at all). Two dashes after शं mark the abbreviation and are written as a colon. The accent on s and I is a separate mark in the print and is given as ś, Í. The space before a colon is kept as printed. 'chosen,for' in the English has no space in the print; its opening words are in small capitals. Conversion to Devanagari (field normal) goes wrong in these places: ñ gives ञ, not a nasal dot (Chuñ चुञ, sañ सञ, Jañn'ṭ जञ्नट); n before g becomes a conjunct (Aurangábád औरन्गाबाद); hyphens and stops are carried through (मुद-इ, ब-इजलास, मुअ-इने, बहा-); figures stay in Latin digits.",
   "translation_hi": "ग़रीब-परवर, सलामत।\n\nजीव लाल मुद्दई बनाम सिरी कुसुन मुद्दालेह का मुक़दमा 6 नवंबर सन् 1880 ईसवी को जॉइंट मजिस्ट्रेट साहब बहादुर के इजलास में पेश होगा। इसलिए उम्मीद करता हूँ कि इसे किसी दूसरी तारीख़ को रखा जाए, क्योंकि उसी तारीख़ को मुझे ज़िला गया के औरंगाबाद में भी हाज़िर होना ज़रूरी है। ऐसी हालत में मैं तय तारीख़ को जॉइंट मजिस्ट्रेट साहब बहादुर के यहाँ हाज़िर नहीं हो सकता। इसलिए अर्ज़ है कि कोई दूसरी तारीख़ तय की जाए। तारीख़ 2 नवंबर 1880 ईसवी।",
   "translation_hi_status": "machine draft, not checked by a person",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 393,
+      "identical_lines": 13
+    },
+    "written": {
+      "agreement": 0.9971,
+      "distance": 1,
+      "length": 345,
+      "identical_lines": 12
+    }
+  },
   "split": "test"
 }

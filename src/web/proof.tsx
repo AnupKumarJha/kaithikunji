@@ -55,8 +55,8 @@ function ProofApp() {
             </h1>
             <p class="body-copy">
               {lang === 'hi'
-                ? 'यही 80 जाँचें आपके ब्राउज़र में, कमांड लाइन पर और टेस्ट सूट में एक साथ चलती हैं। हर मान 1881 की किताब (ग्रियर्सन), 1885 की बिहार पीज़ेंट लाइफ, 2007 के यूनिकोड प्रस्तावों (N3367, N3389), UnicodeData.txt या 2025 की बिहार राजस्व शब्दावली से लिया गया है।'
-                : 'These exact 80 checks run live in your browser, in the CLI, and in the test suite. Every expected value comes verbatim from Grierson (1881, 1885), Pandey (N3367, N3389), UnicodeData.txt, or the Bihar Revenue Glossary (2025).'}
+                ? 'यही 80 जाँचें आपके ब्राउज़र में, कमांड लाइन पर और टेस्ट सूट में एक साथ चलती हैं। इनमें मूल उदाहरण, उनसे निकले हिसाब और हमारे नियमों की जाँच है। सामग्री 1881 की किताब (ग्रियर्सन), 1885 की बिहार पीज़ेंट लाइफ, 2007 के यूनिकोड प्रस्तावों (N3367, N3389), UnicodeData.txt या 2025 की बिहार राजस्व शब्दावली से लिया गया है।'
+                : 'These exact 80 checks run live in your browser, in the CLI, and in the test suite. These include printed examples, derived calculations and software safeguards based on Grierson (1881, 1885), Pandey (N3367, N3389), UnicodeData.txt, or the Bihar Revenue Glossary (2025).'}
             </p>
 
             {/* Ledger check groups */}
@@ -144,8 +144,8 @@ function ProofApp() {
               </h2>
               <p class="body-copy">
                 {lang === 'hi'
-                  ? 'इन संख्याओं का कोई बाहरी प्रकाशित उत्तर नहीं है, इसलिए इन्हें ऊपर की 80 जाँचों में नहीं गिना गया है। सभी आँकड़े npm run measure से 25 हाथों (377 पंक्तियाँ) पर निकाले गए हैं। अक्षर परत AI पाठकों की है, किसी कैथी विशेषज्ञ ने अभी नहीं जाँची।'
-                  : 'These measurements have no outside published ground truth, so they are kept apart from the 80 proof checks above. All figures come directly from npm run measure on the 25 settled hands (377 lines). The written-letter input was drafted by AI readers.'}
+                  ? 'इन संख्याओं का कोई बाहरी प्रकाशित उत्तर नहीं है, इसलिए इन्हें ऊपर की 80 जाँचों में नहीं गिना गया है। आँकड़े data/results में हैं। एआई ने अक्षर पढ़े हैं, किसी कैथी विशेषज्ञ ने अभी नहीं जाँची।'
+                  : 'These measurements have no outside published ground truth, so they are kept apart from the 80 proof checks above. See data/results for measurements and scripts. The written-letter input was drafted by AI readers.'}
               </p>
 
               <h3 class="section-heading">

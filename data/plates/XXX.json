@@ -60,7 +60,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "कौनो बातक मन मेञ अन्देशा मती राखी, जे चीज बसत"
     },
     {
       "id": "XXX-02",
@@ -95,7 +96,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "सभ अञ्हाक नोकसान भेल अछ, से सभ पहुचत;"
     },
     {
       "id": "XXX-03",
@@ -130,7 +132,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "तखन हम निशचिन्त होएब."
     },
     {
       "id": "XXX-04",
@@ -175,7 +178,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "श्री समधी जी के प्रनाम. आगा भोला साहु के"
     },
     {
       "id": "XXX-05",
@@ -210,7 +214,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "बहुत दिन भेलैन, अञ्हाञ लोकनि तḳअजा नहिञ"
     },
     {
       "id": "XXX-06",
@@ -245,7 +250,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "करै छीऐन. हमरा बेटा जेहन छथ, से खूब"
     },
     {
       "id": "XXX-07",
@@ -280,7 +286,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "जनै छी; जलदी रुपैआ वोशुल करु, नहि तो"
     },
     {
       "id": "XXX-08",
@@ -315,7 +322,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "पीछु पछताएब. बखारीक धान सभ"
     },
     {
       "id": "XXX-09",
@@ -350,7 +358,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "बेञ्च लेलन्ह, एह बेकुफ के कहाञ तक नीक अकिल"
     },
     {
       "id": "XXX-10",
@@ -403,7 +412,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "हेतैक. श्री बाबू गोबिन्द के आसीख."
     },
     {
       "id": "XXX-11",
@@ -438,7 +448,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "रुपैआ. अमौट धारा."
     },
     {
       "id": "XXX-12",
@@ -473,7 +484,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "रहिकाक पहुना, 2 2"
     },
     {
       "id": "XXX-13",
@@ -518,7 +530,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "श्री लछमी दाइ, 2 2"
     },
     {
       "id": "XXX-14",
@@ -572,7 +585,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "श्री छोटी जनी, 2 2"
     }
   ],
   "split": "test"

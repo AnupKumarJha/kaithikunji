@@ -41,7 +41,8 @@
         "roman": 0.9655,
         "written": 1
       },
-      "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि"
+      "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि",
+      "settled_normal": "सनगम सिघ बराहिल मोलाजिम मुनशि"
     },
     {
       "id": "V-02",
@@ -76,7 +77,8 @@
         "roman": 0.8667,
         "written": 1
       },
-      "normal": "बिशेशर लाल मुदइ."
+      "normal": "बिशेशर लाल मुदइ.",
+      "settled_normal": "बिशेशर लाल मुद-इ."
     },
     {
       "id": "V-03",
@@ -111,7 +113,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "बनाम"
+      "normal": "बनाम",
+      "settled_normal": "बनाम"
     },
     {
       "id": "V-04",
@@ -146,7 +149,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु"
+      "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु",
+      "settled_normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु"
     },
     {
       "id": "V-05",
@@ -181,7 +185,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "धानुख, साकिनान मोजे करतापुर, इलाके"
+      "normal": "धानुख, साकिनान मोजे करतापुर, इलाके",
+      "settled_normal": "धानुख, साकिनान मोजे करतापुर, इलाके"
     },
     {
       "id": "V-06",
@@ -226,7 +231,8 @@
         "roman": 0.95,
         "written": 0.9412
       },
-      "normal": "थाना आलमगन्ज मुदाल इ."
+      "normal": "थाना आलमगन्ज मुदाल इ.",
+      "settled_normal": "थाना आलमगन्ज मुदाल इ."
     },
     {
       "id": "V-07",
@@ -270,7 +276,8 @@
         "roman": 0.9643,
         "written": 0.9615
       },
-      "normal": "जुरुम पकर ले जाने अश्नाए राह से, वो"
+      "normal": "जुरुम पकर ले जाने अश्नाए राह से, वो",
+      "settled_normal": "जुरुम पकर ले जाने अश्नाए राह से, वो"
     },
     {
       "id": "V-08",
@@ -305,7 +312,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "करने मार पीट लात मुका से, वो कमर मे"
+      "normal": "करने मार पीट लात मुका से, वो कमर मे",
+      "settled_normal": "करने मार पीट लात मुका से, वो कमर मे"
     },
     {
       "id": "V-09",
@@ -349,7 +357,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "अन्गवछा से बांध कर ले जाना थाना प्र ;"
+      "normal": "अन्गवछा से बांध कर ले जाना थाना प्र ;",
+      "settled_normal": "अन्गवछा से बाञ्ध कर ले जाना थाना प्र ;"
     },
     {
       "id": "V-10",
@@ -384,7 +393,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "दफा 352 वो 341 पीनल कोड ; मवकुए"
+      "normal": "दफा 352 वो 341 पीनल कोड ; मवकुए",
+      "settled_normal": "दफा 352 वो 341 पीनल कोड ; मवकुए"
     },
     {
       "id": "V-11",
@@ -419,7 +429,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "22 जुन स ... 1880, रोज मन्गल वकत सात"
+      "normal": "22 जुन स ... 1880, रोज मन्गल वकत सात",
+      "settled_normal": "22 जुन स ... 1880, रोज मन्गल वकत सात"
     },
     {
       "id": "V-12",
@@ -471,7 +482,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "बजे सुबह के. इतलाए उस्का थाने"
+      "normal": "बजे सुबह के. इतलाए उस्का थाने",
+      "settled_normal": "बजे सुबह के. इतलाए उस्का थाने"
     },
     {
       "id": "V-13",
@@ -506,7 +518,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "मे दीआ, पुलीस ने बाद तहरीर रोज-"
+      "normal": "मे दीआ, पुलीस ने बाद तहरीर रोज-",
+      "settled_normal": "मे दीआ, पुलीस ने बाद तहरीर रोज-"
     },
     {
       "id": "V-14",
@@ -550,7 +563,8 @@
         "roman": 0.963,
         "written": 1
       },
-      "normal": "नामचे हेदाएत नालिश हजूर का दीआ"
+      "normal": "नामचे हेदाएत नालिश हजूर का दीआ",
+      "settled_normal": "नामचे हेदाएत नालिश हजूर का दीआ"
     },
     {
       "id": "V-15",
@@ -585,7 +599,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "नाम गवाह."
+      "normal": "नाम गवाह.",
+      "settled_normal": "नाम गवाह."
     },
     {
       "id": "V-16",
@@ -620,7 +635,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "राम लाल, साकिन मोजे करतापुर."
+      "normal": "राम लाल, साकिन मोजे करतापुर.",
+      "settled_normal": "राम लाल, साकिन मोजे करतापुर."
     },
     {
       "id": "V-17",
@@ -655,7 +671,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "गोबरधन गोआला सा. ऐजन."
+      "normal": "गोबरधन गोआला सा. ऐजन.",
+      "settled_normal": "गोबरधन गोआला सा. ऐजन."
     },
     {
       "id": "V-18",
@@ -690,7 +707,8 @@
         "roman": 0.9048,
         "written": 1
       },
-      "normal": "शेख हुसेन बकश सा. कुमरार."
+      "normal": "शेख हुसेन बकश सा. कुमरार.",
+      "settled_normal": "शेख हुसेन बकश सा. कुमरार."
     },
     {
       "id": "V-19",
@@ -725,7 +743,8 @@
         "roman": 0.9545,
         "written": 1
       },
-      "normal": "शेख इलताफ हुसेन सा. कुमरार."
+      "normal": "शेख इलताफ हुसेन सा. कुमरार.",
+      "settled_normal": "शेख इलताफ हुसेन सा. कुमरार."
     },
     {
       "id": "V-20",
@@ -760,7 +779,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "हुकुम हूआ के"
+      "normal": "हुकुम हूआ के",
+      "settled_normal": "हुकुम हूआ के"
     },
     {
       "id": "V-21",
@@ -804,7 +824,8 @@
         "roman": 1,
         "written": 0.9091
       },
-      "normal": "सपुरद जिफारड"
+      "normal": "सपुरद जिफारड",
+      "settled_normal": "सपुरद जिफारड"
     },
     {
       "id": "V-22",
@@ -839,7 +860,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "साहेब डिपोटी म-"
+      "normal": "साहेब डिपोटी म-",
+      "settled_normal": "साहेब डिपोटी म-"
     },
     {
       "id": "V-23",
@@ -874,7 +896,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "जिसटरेट बहादुर के"
+      "normal": "जिसटरेट बहादुर के",
+      "settled_normal": "जिसटरेट बहादुर के"
     },
     {
       "id": "V-24",
@@ -909,7 +932,8 @@
         "roman": 1,
         "written": 1
       },
-      "normal": "कीआ जाए."
+      "normal": "कीआ जाए.",
+      "settled_normal": "कीआ जाए."
     }
   ],
   "translation_en": "Sangam Siñh baráhil, servant of Munshí Biśeśar Lál, ... ... ... Complainant.\nversus\nBulákí, Bihárí and Jhoṭí Mahto, and Dáhu Dhánukh, of Village Kartápur, Tháná Álamganj, ... ... ... ... ... ... Accused.\n\nCharge, seizing and carrying off from the public road, assaulting with kicks and blows, tying (Complainant round) the waist with a body cloth, and taking him to the police station. Secs. 352 and 341 I. P. C. Date of occurrence, Tuesday, 22nd June, at 7 A. M. Information concerning this was laid at the police station, and the police, after entering it in writing in the diary, directed a complaint to be laid before your Worship.\n\nNames of the Witnesses.\nRám Lál, of village Kartápur.\nGobardhan Gowálá, of ditto.\nShaikh Husain Bakhsh, of Kumrár.\nShaikh Iltáf Husain, of ditto.\n\nOrdered that,—\n\nThe case be made over to Mr. Giffard (?), Deputy Magistrate.",
@@ -917,5 +941,19 @@
   "reader_notes": "A clear upright hand without a headline; the lines follow the printed line breaks. Only श is used, never sa. Every i is the one arch after the letter and is written ी; every u is the one hook and is written ु. ब is an open bowl on a stem; व is the same with a small hook to the left at the foot, joined to the stem, in place of the separate dot of Plate II. The e sign is a detached bar that starts above the right edge of its letter and runs over the next; o is the aa stroke plus the bar; au and ai are one two-part wave. ल is an oval with a cross stroke. इ has three tiers and starts from the left, ह starts from the upper right. ज has a curled head and a rounded bowl, प a straight head and a stem that runs below the bowl. Printed reading (scan 29): the book gives one reading for five hands. Its type has no letter for s or capital A with an acute, so the acute stands after the letter (Mun's´i, Bis´es´ar, A´lam'ganj); it is a different mark from the curled apostrophe and is given here as ś, Ś, Á, the letters the book uses in its own table and translation. The apostrophe in San'gam is broken in the print and looks like a raised dot. 'Mudála i.' has a gap where a hyphen seems to have dropped out. Conversion to Devanagari (field normal) goes wrong in these places: n or ñ before a consonant becomes a full न्/ञ् conjunct instead of a nasal dot (báñdh gives बाञ्ध, angav'chhá अन्गवछा, mangal मन्गल, Álam'ganj आलमगन्ज); hyphens and stops are carried through (मुद-इ., मुदाल इ.); figures stay in Latin digits while the scribe's are Kaithi. The box of line 23 was widened a little upward after reading, so that vowel bars and dots are whole; the files in boxes/ are unchanged.",
   "translation_hi": "संगम सिंह बराहिल, मुंशी बिशेशर लाल का मुलाज़िम ... मुद्दई (शिकायत करने वाला)।\nबनाम\nबुलाकी, बिहारी और झोटी महतो, और दाहू धानुक; रहने वाले मौजा करतापुर, थाना आलमगंज ... मुद्दालेह (जिन पर आरोप है)।\n\nजुर्म: आम रास्ते से पकड़कर ले जाना, लात-मुक्कों से मारना-पीटना, और कमर में अंगोछा बाँधकर थाने ले जाना। दफ़ा 352 और 341, भारतीय दंड संहिता। घटना 22 जून सन् 1880, मंगलवार, सुबह सात बजे की है। इसकी ख़बर थाने में दी गई। पुलिस ने इसे रोज़नामचे में लिखने के बाद हुज़ूर के सामने नालिश करने की हिदायत दी।\n\nगवाहों के नाम\nराम लाल, रहने वाला मौजा करतापुर।\nगोबरधन ग्वाला, रहने वाला वहीं का।\nशेख़ हुसैन बख़्श, रहने वाला कुम्हरार।\nशेख़ इल्ताफ़ हुसैन, रहने वाला कुम्हरार।\n\nहुक्म हुआ कि मुक़दमा जिफ़र्ड (?) साहब, डिप्टी मजिस्ट्रेट बहादुर, के सुपुर्द किया जाए। (साहब का नाम पक्का नहीं पढ़ा गया।)",
   "translation_hi_status": "machine draft, not checked by a person",
+  "agreement": {
+    "roman": {
+      "agreement": 0.9821,
+      "distance": 9,
+      "length": 503,
+      "identical_lines": 17
+    },
+    "written": {
+      "agreement": 0.9933,
+      "distance": 3,
+      "length": 451,
+      "identical_lines": 21
+    }
+  },
   "split": "dev"
 }

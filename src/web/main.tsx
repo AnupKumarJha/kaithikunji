@@ -14,6 +14,7 @@ import {
   type WordResult,
 } from '../core/index.ts';
 import { loadLexicon } from '../data/lexicon.ts';
+import { Doubts, Draft } from './Evidence.tsx';
 import './bahi.css';
 import { type Lang, T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
@@ -81,42 +82,20 @@ function SheetApp() {
   const activeLine = xiiiLens.lines[cursor.lineIdx] ?? xiiiLens.lines[3]!;
   const activeWord = activeLine.words[cursor.wordIdx] ?? activeLine.words[0]!;
 
-  // Compute non-overlapping word label positions in sheet coordinates for the active line
-  const placedWords = useMemo(() => {
-    const out: { text: string; cx: number; cy: number; fontSize: number; idx: number }[] = [];
-    let prevRight = -1e9;
-    const cy = (activeLine.y0 + activeLine.y1) / 2;
-    for (let i = 0; i < activeLine.words.length; i++) {
-      const w = activeLine.words[i]!;
-      const estCharW = 54;
-      const baseW = Math.max(1, [...w.modern].length) * estCharW;
-      const k = Math.max(0.8, Math.min(1, (w.width * 1.02) / baseW));
-      const fontSize = Math.round(104 * k);
-      const halfW = (baseW * k) / 2;
-      const desiredCx = w.x + w.width / 2;
-      const cx = Math.max(desiredCx, prevRight + halfW + 26);
-      prevRight = cx + halfW;
-      out.push({ text: w.modern, cx, cy, fontSize, idx: i });
-    }
-    const last = out.at(-1);
-    if (last) {
-      const over = Math.max(0, last.cx + 120 - SHEET_W);
-      if (over > 0 && out.length > 1) {
-        out.forEach((item, j) => {
-          item.cx -= (over * j) / (out.length - 1);
-        });
-      }
-    }
-    return out;
-  }, [activeLine]);
-
-  const moveGlassToClient = (clientX: number, clientY: number, isTouch: boolean) => {
+  const grab = useRef({ x: 0, y: 0 });
+  // Preserve the grab point. A fixed finger offset used to jump several lines on phones.
+  const grabGlass = (e: PointerEvent) => {
+    const rect = sheetRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    grab.current = { x: e.clientX - rect.left - cursor.sheetX * s, y: e.clientY - rect.top - ly * s };
+  };
+  const moveGlassToClient = (clientX: number, clientY: number) => {
     const el = sheetRef.current;
     if (!el) return;
     const rect = el.getBoundingClientRect();
     const s = rect.width / SHEET_W;
     const px = Math.max(0, Math.min(rect.width, clientX - rect.left));
-    const py = Math.max(0, Math.min(rect.height, clientY - rect.top - (isTouch ? 100 : 0)));
+    const py = Math.max(0, Math.min(rect.height, clientY - rect.top));
     const sx = px / s;
     const sy = py / s;
 
@@ -229,30 +208,34 @@ function SheetApp() {
 
   const small = sheetPxW < 520;
   const s = sheetPxW / SHEET_W;
-  const R = small ? 84 : 136;
-  const mag = small ? 0.39 : 0.62;
-  const handleLen = small ? Math.round(R * 0.85) : 148;
+  const R = small ? 73 : 125;
+  const mag = Math.min((1.45 * R) / activeWord.width, (0.61 * R) / activeWord.height);
+  const handleLen = small ? 48 : 94;
   const ly = (activeLine.y0 + activeLine.y1) / 2;
-  const cx = Math.max(0, Math.min(sheetPxW, cursor.sheetX * s));
-  const cy = ly * s;
-  const bandA = ((activeLine.y0 - 6) / SHEET_H) * 100;
-  const bandB = ((activeLine.y1 + 10) / SHEET_H) * 100;
+  const cx = Math.max(R, Math.min(sheetPxW - R, cursor.sheetX * s));
+  const cy = Math.max(R, Math.min(SHEET_H * s - R, ly * s));
   const inkSrc = small ? './media/ink/XIII-1200.webp' : './media/ink/XIII-2336.webp';
 
   const inspectedLine = selectedWord ? xiiiLens.lines[selectedWord.lineIdx] : null;
   const inspectedWord = inspectedLine && selectedWord ? inspectedLine.words[selectedWord.wordIdx] : null;
   const wordAnalysis: WordResult | null = useMemo(() => {
     if (!inspectedWord || !lexicon) return null;
-    return readWord(inspectedWord.written, lexicon, { limit: 6 });
+    const name = /^(Mohan-|pur|Par'ganá|Maner|Jilá|Paṭ'ná|Ran'jit|Sigh)$/.test(inspectedWord.roman);
+    return readWord(inspectedWord.written, lexicon, { mode: name ? 'name' : 'word', limit: 6 });
   }, [inspectedWord, lexicon]);
 
-  const activeEnChunk = xiiiLens.englishChunks.find((c) => c.lines.includes(activeLine.n));
+  const activeEnChunk = xiiiLens.englishChunks
+    .filter((c) => c.lines.includes(activeLine.n))
+    .map((c) => c.text)
+    .join(' ');
 
   return (
     <Layout page="sheet" lang={lang} onToggleLang={toggleLang}>
       <div class="leaf">
         <LedgerRules columnWidth={270} />
-        <p class="lead">{T.lead[lang]}</p>
+        <p class="lead">
+          {T.lead[lang]} <Draft lang={lang} />
+        </p>
 
         <div class="ledger-grid">
           <div style={{ minWidth: 0 }}>
@@ -273,7 +256,7 @@ function SheetApp() {
                   touchStartRef.current = { x: e.clientX, y: e.clientY, active: false };
                 } else {
                   draggingRef.current = true;
-                  moveGlassToClient(e.clientX, e.clientY, false);
+                  moveGlassToClient(e.clientX, e.clientY);
                 }
               }}
               onPointerMove={(e) => {
@@ -284,10 +267,10 @@ function SheetApp() {
                     touchStartRef.current.active = true;
                   }
                   if (touchStartRef.current.active) {
-                    moveGlassToClient(e.clientX, e.clientY, true);
+                    moveGlassToClient(e.clientX, e.clientY);
                   }
                 } else if (draggingRef.current || e.buttons === 1) {
-                  moveGlassToClient(e.clientX, e.clientY, false);
+                  moveGlassToClient(e.clientX, e.clientY);
                 }
               }}
               onPointerUp={() => {
@@ -380,19 +363,21 @@ function SheetApp() {
                   borderRadius: '2px 2px 7px 7px',
                   transformOrigin: '50% 0',
                   transform: 'rotate(-38deg)',
+                  pointerEvents: 'auto',
                   boxShadow: '0 6px 12px rgba(0, 0, 0, 0.22)',
                   touchAction: 'none',
                   cursor: 'grab',
                 }}
                 onPointerDown={(e) => {
                   e.stopPropagation();
+                  grabGlass(e);
                   (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
                   draggingRef.current = true;
                 }}
                 onPointerMove={(e) => {
                   if (!draggingRef.current) return;
                   e.stopPropagation();
-                  moveGlassToClient(e.clientX, e.clientY, e.pointerType === 'touch');
+                  moveGlassToClient(e.clientX - grab.current.x, e.clientY - grab.current.y);
                 }}
                 onPointerUp={(e) => {
                   e.stopPropagation();
@@ -416,13 +401,14 @@ function SheetApp() {
                 onKeyDown={onKeyGlass}
                 onPointerDown={(e) => {
                   e.stopPropagation();
+                  grabGlass(e);
                   (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
                   draggingRef.current = true;
                 }}
                 onPointerMove={(e) => {
                   if (!draggingRef.current) return;
                   e.stopPropagation();
-                  moveGlassToClient(e.clientX, e.clientY, e.pointerType === 'touch');
+                  moveGlassToClient(e.clientX - grab.current.x, e.clientY - grab.current.y);
                 }}
                 onPointerUp={(e) => {
                   e.stopPropagation();
@@ -444,47 +430,23 @@ function SheetApp() {
                   cursor: 'grab',
                 }}
               >
-                <div
-                  style={{
-                    position: 'absolute',
-                    left: 0,
-                    top: 0,
-                    width: `${SHEET_W}px`,
-                    height: `${SHEET_H}px`,
-                    transformOrigin: '0 0',
-                    transform: `translate3d(${(R - (cx / s) * mag).toFixed(1)}px, ${(R - ly * mag).toFixed(1)}px, 0) scale(${mag})`,
-                    pointerEvents: 'none',
-                  }}
-                >
-                  {/* Ghost ink on active line, crisp ink above & below */}
-                  <div
+                <div class="glass-word" aria-hidden="true">
+                  <span
                     style={{
-                      position: 'absolute',
-                      inset: 0,
-                      background: `linear-gradient(var(--ink) ${bandA.toFixed(2)}%, var(--ghost) ${bandA.toFixed(2)}%, var(--ghost) ${bandB.toFixed(2)}%, var(--ink) ${bandB.toFixed(2)}%)`,
-                      WebkitMask: `url(${inkSrc}) 0 0 / 100% 100% no-repeat`,
-                      mask: `url(${inkSrc}) 0 0 / 100% 100% no-repeat`,
+                      width: activeWord.width * mag + 'px',
+                      height: activeWord.height * mag + 'px',
+                      background: 'var(--ink)',
+                      mask: `url(${inkSrc}) ${-activeWord.x * mag}px ${-activeWord.y * mag}px / ${SHEET_W * mag}px ${SHEET_H * mag}px no-repeat`,
                     }}
                   />
-                  {/* Modern Hindi words placed directly over the active line's word positions */}
-                  {placedWords.map((pw) => (
-                    <span
-                      key={pw.idx}
-                      style={{
-                        position: 'absolute',
-                        left: `${pw.cx}px`,
-                        top: `${pw.cy - 76}px`,
-                        transform: 'translateX(-50%)',
-                        fontFamily: 'var(--font-display)',
-                        fontSize: `${pw.fontSize}px`,
-                        lineHeight: '150px',
-                        whiteSpace: 'nowrap',
-                        color: 'var(--ink)',
-                      }}
-                    >
-                      {pw.text}
-                    </span>
-                  ))}
+                  <span
+                    style={{
+                      fontSize: Math.min(R * 0.43, (R * 2.7) / ([...activeWord.modern].length + 1)) + 'px',
+                    }}
+                  >
+                    {activeWord.modern}
+                    {activeWord.doubts.length > 0 ? ' ?' : ''}
+                  </span>
                 </div>
               </div>
             </div>
@@ -493,7 +455,7 @@ function SheetApp() {
             <div class="rule-top" style={{ maxWidth: '1060px' }}>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 10px', alignItems: 'baseline' }}>
                 {activeLine.words.map((w, idx) => {
-                  const isSel = selectedWord?.lineIdx === cursor.lineIdx && selectedWord?.wordIdx === idx;
+                  const isSel = cursor.wordIdx === idx;
                   return (
                     <button
                       key={`${activeLine.id}-${w.w}`}
@@ -518,18 +480,20 @@ function SheetApp() {
                       }}
                     >
                       {w.modern}
+                      {w.doubts.length > 0 ? ' ?' : ''}
                     </button>
                   );
                 })}
               </div>
               <p class="note-text" style={{ margin: '6px 0 0' }}>
                 {lang === 'hi'
-                  ? 'किसी भी शब्द पर टैप कीजिए — उसके लिखे अक्षर, सभी संभावित हिंदी शब्द और नियम दिखेंगे।'
-                  : 'Tap any word above to inspect its written letters, every possible Hindi reading, and the rule behind it.'}
+                  ? 'शब्द पर टैप करके लिखे हुए अक्षर और पढ़ने के नियम देखिए।'
+                  : 'Tap any word above to inspect its written letters, suggested Hindi readings, and the rule behind it.'}
               </p>
-              {activeEnChunk && (
+              <Doubts items={activeLine.doubts} lang={lang} />
+              {small && activeEnChunk && (
                 <p class="note-text" style={{ margin: '6px 0 0' }}>
-                  <strong>1881:</strong> {activeEnChunk.text}
+                  <strong>1881:</strong> {activeEnChunk}
                 </p>
               )}
 
@@ -615,6 +579,7 @@ function SheetApp() {
                     <span class="note-text">({inspectedWord.roman})</span>
                   </p>
 
+                  <Doubts items={inspectedWord.doubts} lang={lang} />
                   {wordAnalysis && (
                     <div style={{ marginTop: '10px' }}>
                       <p class="note-text" style={{ margin: '0 0 6px' }}>
@@ -750,7 +715,7 @@ function SheetApp() {
                 <>
                   <dt>{lang === 'hi' ? '1881 अंग्रेज़ी' : '1881 English'}</dt>
                   <dd style={{ fontSize: '16px', fontFamily: 'var(--font-body)', lineHeight: 1.5 }}>
-                    {activeEnChunk.text}
+                    {activeEnChunk}
                   </dd>
                 </>
               )}
@@ -845,7 +810,7 @@ function SheetApp() {
                   margin: '0 0 8px',
                 }}
               >
-                {lang === 'hi' ? 'आज की सरल हिंदी में पूरा मतलब' : 'Plain Hindi summary (machine draft)'}
+                {lang === 'hi' ? 'अर्ज़ी का सार (एआई का मसौदा)' : 'Plain Hindi summary (machine draft)'}
               </h3>
               <p style={{ margin: 0 }}>{xiiiLens.plainHindi}</p>
             </div>
@@ -911,7 +876,9 @@ function SheetApp() {
                       </button>
                     </td>
                     <td style={{ fontFamily: 'var(--font-display)', fontSize: '20px' }}>{ln.modern}</td>
-                    <td>{ln.written}</td>
+                    <td>
+                      {ln.written} <Doubts items={ln.doubts} lang={lang} />
+                    </td>
                     <td class="note-text">{ln.roman}</td>
                   </tr>
                 ))}

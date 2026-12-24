@@ -20,6 +20,8 @@
           "written": "शंगम शीघ बराहील मोलाजीम मुनशी",
           "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि",
           "roman": "San'gam Sigh baráhil molájim Mun'śi",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 69,
             "y": 27,
@@ -33,6 +35,8 @@
           "written": "बीशेशर लाल मुदइ",
           "normal": "बिशेशर लाल मुदइ.",
           "roman": "Biśeśar Lál Muda-i.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 54,
             "y": 110,
@@ -46,6 +50,8 @@
           "written": "बनाम",
           "normal": "बनाम",
           "roman": "banám",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 463,
             "y": 222,
@@ -59,6 +65,8 @@
           "written": "बुलाकी वो बीहारी वो झोटी महतो वो दाहु",
           "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु",
           "roman": "Bulákí wo Bihárí wo Jhoṭí Mah'to wo Dáhu",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 62,
             "y": 287,
@@ -72,6 +80,8 @@
           "written": "धानुख शाकीनान मौजे करतापुर इलाके",
           "normal": "धानुख, साकिनान मोजे करतापुर, इलाके",
           "roman": "Dhánukh, sákinán moje Kar'tápur, iláke",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 40,
             "y": 389,
@@ -85,6 +95,18 @@
           "written": "थाना आलमगंज मुदालेह",
           "normal": "थाना आलमगन्ज मुदाल इ.",
           "roman": "Tháná Álam'ganj Mudála i.",
+          "doubts": [
+            {
+              "word": 3,
+              "written": "मुदालेह",
+              "could_be": [
+                "मुदालेइ",
+                "मुदालइ"
+              ],
+              "why": "The bar over ल runs straight into the top of the last letter. From the bar's end the letter goes down exactly like the ह of शुबह (line 12) and of हेदाएत (line 14). If the bar is instead the head of the letter, it is इ, as printed."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 29,
             "y": 475,
@@ -98,6 +120,17 @@
           "written": "जुरुम पकर ले जाने अशनाए राह शे वो",
           "normal": "जुरुम पकर ले जाने अश्नाए राह से, वो",
           "roman": "Jurum pakar le jáne aśnáe ráh se, wo",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "अशनाए",
+              "could_be": [
+                "अशनाऐ"
+              ],
+              "why": "A separate slanting bar stands above the letter e. Plate II gives e with one stroke on top and ai with two, so it is read ए; but the other four ए of this hand have no bar."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 80,
             "y": 617,
@@ -111,6 +144,8 @@
           "written": "करने मार पीट लात मुका शे वो कमर मे",
           "normal": "करने मार पीट लात मुका से, वो कमर मे",
           "roman": "kar'ne már píṭ lát muká se, wo kamar me",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 47,
             "y": 730,
@@ -124,6 +159,17 @@
           "written": "अंगवछा शे बांध कर ले जाना थाना प्र",
           "normal": "अन्गवछा से बांध कर ले जाना थाना प्र ;",
           "roman": "angav'chhá se báñdh kar le jáná tháná pr ;",
+          "doubts": [
+            {
+              "word": 8,
+              "written": "प्र",
+              "could_be": [
+                "प"
+              ],
+              "why": "A stroke crosses the foot of प and runs to the right: the joined ra, or only a closing flourish."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 43,
             "y": 832,
@@ -137,6 +183,8 @@
           "written": "दफा ३५२ वो ३४१ पीनल कोड मवकुए",
           "normal": "दफा 352 वो 341 पीनल कोड ; मवकुए",
           "roman": "daphá 352 wo 341 pínal koḍ ; maw'kue",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 43,
             "y": 931,
@@ -150,6 +198,8 @@
           "written": "२२ जुन श १८८० रोज मंगल वकत शात",
           "normal": "22 जुन स ... 1880, रोज मन्गल वकत सात",
           "roman": "22 Jun s ... 1880, roj mangal wak't sát",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 43,
             "y": 1027,
@@ -163,6 +213,25 @@
           "written": "बजे शुबह के इतलाए इशफा थाने",
           "normal": "बजे सुबह के. इतलाए उस्का थाने",
           "roman": "baje subah ke. It'láe uská tháne",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "इशफा",
+              "could_be": [
+                "उशफा"
+              ],
+              "why": "The first letter is the three-tier इ of इतलाए in the same line; the print has u."
+            },
+            {
+              "word": 5,
+              "written": "इशफा",
+              "could_be": [
+                "इशका"
+              ],
+              "why": "The third letter has the अ-like head and the hooked right stem of this hand's फ (दफा, इलताफ), not its open क; the word meant must be iská or uská."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 43,
             "y": 1114,
@@ -176,6 +245,8 @@
           "written": "मे दीआ पुलीश ने बाद तहरीर रोज",
           "normal": "मे दीआ, पुलीस ने बाद तहरीर रोज-",
           "roman": "me díá, pulís ne bád tah'rír roj-",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 43,
             "y": 1213,
@@ -189,6 +260,17 @@
           "written": "नामचे हेदाएत नालीश हजुर का दीआ",
           "normal": "नामचे हेदाएत नालिश हजूर का दीआ",
           "roman": "nám'che hedáet náliś hajúr ká díá",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "हेदाएत",
+              "could_be": [
+                "हदाएत"
+              ],
+              "why": "One long bar covers चे and ह and also meets the hook of पु from line 13; it is long enough for two e bars and is read as both."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 43,
             "y": 1304,
@@ -202,6 +284,8 @@
           "written": "नाम गवाह",
           "normal": "नाम गवाह.",
           "roman": "Nám gawáh.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 83,
             "y": 1416,
@@ -215,6 +299,8 @@
           "written": "राम लाल शाकीन मौजे करतापुर",
           "normal": "राम लाल, साकिन मोजे करतापुर.",
           "roman": "Rám Lál, sákin moje Kar'tápur.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 40,
             "y": 1492,
@@ -228,6 +314,8 @@
           "written": "गोबरधन गोआला शा. ऐजन",
           "normal": "गोबरधन गोआला सा. ऐजन.",
           "roman": "Gobar'dhan Goálá sá. Aijan.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 33,
             "y": 1572,
@@ -241,6 +329,8 @@
           "written": "शेख हुशेन बकश शा. कुमरार",
           "normal": "शेख हुसेन बकश सा. कुमरार.",
           "roman": "Śekh Husen Bak'ś sá. Kum'rár.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 22,
             "y": 1651,
@@ -254,6 +344,8 @@
           "written": "शेख इलताफ हुशेन शा. कुमरार",
           "normal": "शेख इलताफ हुसेन सा. कुमरार.",
           "roman": "Śekh Il'táf Husen sá. Kum'rár.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 29,
             "y": 1738,
@@ -267,6 +359,8 @@
           "written": "हुकुम हुआ के",
           "normal": "हुकुम हूआ के",
           "roman": "Hukum húá ke",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 908,
             "y": 1405,
@@ -280,6 +374,17 @@
           "written": "शपुरद पीफारड",
           "normal": "सपुरद जिफारड",
           "roman": "sapur'd Jifár'ḍ",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "पीफारड",
+              "could_be": [
+                "जीफारड"
+              ],
+              "why": "The first letter is an angular bowl whose stem runs below it, the pa of पीट and पीनल in this hand, not the rounded ja of मोलाजीम; the print reads Ji- and Grierson queries the name himself. In this hand ज also has a curled head (जीशटरेट, line 23), which is missing here."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 1006,
             "y": 1402,
@@ -293,6 +398,8 @@
           "written": "शाहेब डीपोटी म",
           "normal": "साहेब डिपोटी म-",
           "roman": "Sáheb ḍipoṭí ma-",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 1080,
             "y": 1402,
@@ -306,6 +413,8 @@
           "written": "जीशटरेट बहादुर के",
           "normal": "जिसटरेट बहादुर के",
           "roman": "jis'ṭareṭ bahádur ke",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 1131,
             "y": 1344,
@@ -319,6 +428,8 @@
           "written": "कीआ जाए",
           "normal": "कीआ जाए.",
           "roman": "kíá jáe.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 1198,
             "y": 1112,
@@ -339,6 +450,18 @@
           "written": "शंगम शीघ बराहील मोलाजीम मुनशी बेशेशर लाल मुदइ",
           "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि बिशेशर लाल मुदइ.",
           "roman": "San'gam Sigh baráhil molájim Mun'śi Biśeśar Lál Muda-i.",
+          "doubts": [
+            {
+              "word": 6,
+              "written": "बेशेशर",
+              "could_be": [
+                "बशेशर",
+                "बीशेशर"
+              ],
+              "why": "Two bars stand over the word. A bar in this hand starts over the right edge of its own letter and lands on the next one, so they belong to ब and to the first श; there is no i arch after ब although the print has Bi-."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 32,
             "y": 28,
@@ -352,6 +475,8 @@
           "written": "बनाम",
           "normal": "बनाम",
           "roman": "banám",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 523,
             "y": 134,
@@ -365,6 +490,18 @@
           "written": "बुलाकी वो बीहारी वो झांटी महतो वो दाहु धानुख शाकीनान",
           "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु धानुख, साकिनान",
           "roman": "Bulákí wo Bihárí wo Jhoṭí Mah'to wo Dáhu Dhánukh, sákinán",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "झांटी",
+              "could_be": [
+                "झोंटी",
+                "झोटी"
+              ],
+              "why": "झां was added above the line. The level line over it is thin and centred on the letter like a small ruled headline, not thick and curved like the e bars of this hand, so aa is read; the print has o. The dot above it is read as a nasal mark."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 28,
             "y": 138,
@@ -378,6 +515,8 @@
           "written": "मौजे करतापुर इलाके थाने आलमगंज मुदालेह",
           "normal": "मोजे करतापुर, इलाके थाना आलमगन्ज मुदाल इ.",
           "roman": "moje Kar'tápur, iláke Tháná Álam'ganj Mudála i.",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 32,
             "y": 296,
@@ -391,6 +530,8 @@
           "written": "जुरुम पकर ले जाने अशनाए राह शे वो कर",
           "normal": "जुरुम पकर ले जाने अश्नाए राह से, वो कर",
           "roman": "Jurum pakar le jáne aśnáe ráh se, wo kar'",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 24,
             "y": 579,
@@ -404,6 +545,8 @@
           "written": "ने मार पीट लात मुके शे वो कमर मे अगवछा",
           "normal": "ने मार पीट लात मुका से, वो कमर मे अन्गवछा",
           "roman": "ne már píṭ lát muká se, wo kamar me angav'chhá",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 49,
             "y": 675,
@@ -417,6 +560,8 @@
           "written": "शे बाध कर ले जाना थाना पर दफा ३५२",
           "normal": "से बांध कर ले जाना थाना प्र ; दफा 352",
           "roman": "se báñdh kar le jáná tháná pr ; daphá 352",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 49,
             "y": 782,
@@ -430,6 +575,8 @@
           "written": "वो ३४१ पीनल कोड मौवकुए २२ जुन",
           "normal": "वो 341 पीनल कोड ; मवकुए 22 जुन",
           "roman": "wo 341 pínal koḍ ; maw'kue 22 Jun",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 49,
             "y": 841,
@@ -443,6 +590,8 @@
           "written": "शन १८८० रोज मंगल वकत शात बजे शुबह के",
           "normal": "स ... 1880, रोज मन्गल वकत सात बजे सुबह के.",
           "roman": "s ... 1880, roj mangal wak't sát baje subah ke.",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 53,
             "y": 968,
@@ -456,6 +605,8 @@
           "written": "इतलाए इशका थाने मे दीआ पुलीश ने बाद",
           "normal": "इतलाए उस्का थाने मे दीआ, पुलीस ने बाद",
           "roman": "It'láe uská tháne me díá, pulís ne bád",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 53,
             "y": 1077,
@@ -469,6 +620,8 @@
           "written": "तहरीर रोजनामचे हेदाएत नालीश हजुर का",
           "normal": "तहरीर रोज-नामचे हेदाएत नालिश हजूर का",
           "roman": "tah'rír roj-nám'che hedáet náliś hajúr ká",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 57,
             "y": 1172,
@@ -482,6 +635,8 @@
           "written": "दीआ",
           "normal": "दीआ",
           "roman": "díá",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 53,
             "y": 1304,
@@ -495,6 +650,8 @@
           "written": "नाम गवाह",
           "normal": "नाम गवाह.",
           "roman": "Nám gawáh.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 502,
             "y": 1389,
@@ -508,6 +665,8 @@
           "written": "राम लाल शाकीन मोजे करतापुर",
           "normal": "राम लाल, साकिन मोजे करतापुर.",
           "roman": "Rám Lál, sákin moje Kar'tápur.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 53,
             "y": 1487,
@@ -521,6 +680,26 @@
           "written": "गोब्रधन गोआला शा: ओजन",
           "normal": "गोबरधन गोआला सा. ऐजन.",
           "roman": "Gobar'dhan Goálá sá. Aijan.",
+          "doubts": [
+            {
+              "word": 1,
+              "written": "गोब्रधन",
+              "could_be": [
+                "गोबधन",
+                "गोबरधन"
+              ],
+              "why": "There is no separate र. A thick slanting stroke under the foot of ब runs up into ध; it has the shape of the joined ra but could be only a joining stroke."
+            },
+            {
+              "word": 4,
+              "written": "ओजन",
+              "could_be": [
+                "ऐजन"
+              ],
+              "why": "After अ stands a bar that turns down into an upright, which is how this hand writes o in रोज (lines 9, 11); the word meant is aijan."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 53,
             "y": 1611,
@@ -534,6 +713,8 @@
           "written": "शेख हुशेन बकश शा। कुमरार",
           "normal": "शेख हुसेन बकश सा. कुमरार.",
           "roman": "Śekh Husen Bak'ś sá. Kum'rár.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 49,
             "y": 1754,
@@ -547,6 +728,18 @@
           "written": "शेख इलताफ हुशेन शा। कुममार",
           "normal": "शेख इलताफ हुसेन सा. कुमरार.",
           "roman": "Śekh Il'táf Husen sá. Kum'rár.",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "कुममार",
+              "could_be": [
+                "कुमरार",
+                "कुमलार"
+              ],
+              "why": "The letter after म has a second upright on its left with a raised tip, like the म before it; line 16 has a plain र in this place. Quick writing may have joined म and र."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 61,
             "y": 1839,
@@ -560,6 +753,17 @@
           "written": "हुकुम हुआ की शपुरद पीफारड शाहेब",
           "normal": "हुकुम हूआ के सपुरद जिफारड साहेब",
           "roman": "Hukum húá ke sapur'd Jifár'ḍ Sáheb",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "पीफारड",
+              "could_be": [
+                "जीफारड"
+              ],
+              "why": "The first letter is an angular bowl whose stem runs below it, the pa of पीट and पीनल in this hand, not the rounded ja of मोलाजीम; the print reads Ji- and Grierson queries the name himself."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 774,
             "y": 1349,
@@ -573,6 +777,18 @@
           "written": "टीपटी के कीआ जाए",
           "normal": "डिपोटी के कीआ जाए.",
           "roman": "ḍipoṭí ke kíá jáe.",
+          "doubts": [
+            {
+              "word": 4,
+              "written": "जाए",
+              "could_be": [
+                "जाह",
+                "जाहु"
+              ],
+              "why": "The last letter is one thin curved stroke with a long tail and lacks the middle arm of ए."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 928,
             "y": 1649,
@@ -593,6 +809,17 @@
           "written": "शंगम शींघ बराहील मोलाजीम मुनशी बीशेशर लाल मुदइ",
           "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि बिशेशर लाल मुदइ.",
           "roman": "San'gam Sigh baráhil molájim Mun'śi Biśeśar Lál Muda-i.",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "शींघ",
+              "could_be": [
+                "शीघ"
+              ],
+              "why": "A small cup-shaped mark stands over the long i, larger than the dot of शंगम; read as a nasal mark. The print has Sigh."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 54,
             "y": 22,
@@ -606,6 +833,8 @@
           "written": "बनाम",
           "normal": "बनाम",
           "roman": "banám",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 474,
             "y": 163,
@@ -619,6 +848,18 @@
           "written": "बुलाकी वो बीहारी वो झोटी महंतो वो दाहु धानुख शाकीनान मौ",
           "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु धानुख, साकिनान मो",
           "roman": "Bulákí wo Bihárí wo Jhoṭí Mah'to wo Dáhu Dhánukh, sákinán mo",
+          "doubts": [
+            {
+              "word": 6,
+              "written": "महंतो",
+              "could_be": [
+                "महतो",
+                "मंहतो"
+              ],
+              "why": "A clear dot stands above ह, but it is also level with बनाम and could be a stop after that word. The print has no nasal."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 22,
             "y": 153,
@@ -632,6 +873,8 @@
           "written": "जे करतापुर थाने आलमगंज मुदालेह",
           "normal": "जे करतापुर, थाना आलमगन्ज मुदाल इ.",
           "roman": "je Kar'tápur, Tháná Álam'ganj Mudála i.",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 72,
             "y": 296,
@@ -645,6 +888,26 @@
           "written": "जुरम पकर ले जाने अशनाए राह शे वो करने मार पीठ लात मुंके",
           "normal": "जुरुम पकर ले जाने अश्नाए राह से, वो करने मार पीट लात मुका",
           "roman": "Jurum pakar le jáne aśnáe ráh se, wo kar'ne már píṭ lát muká",
+          "doubts": [
+            {
+              "word": 11,
+              "written": "पीठ",
+              "could_be": [
+                "पीट",
+                "पीढ"
+              ],
+              "why": "The last letter is a short neck on a closed ring with a clear opening in it, the ठ of Plate II; ट in झोटी (line 3) is open. Both readers had पीढ, but ढ on Plate II is a 2 with a curl inside. The word needs ट, whose base may have been closed by ink."
+            },
+            {
+              "word": 13,
+              "written": "मुंके",
+              "could_be": [
+                "मुके"
+              ],
+              "why": "A short thick dash over मु, the same as the nasal mark over मंगल in line 8; then the e bar over क. The print has muká."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 119,
             "y": 409,
@@ -658,6 +921,17 @@
           "written": "शे वो कमर मे अंगवछा शे बांध कर ले जाना थाना प्र दफा",
           "normal": "से, वो कमर मे अन्गवछा से बांध कर ले जाना थाना प्र ; दफा",
           "roman": "se, wo kamar me angav'chhá se báñdh kar le jáná tháná pr ; daphá",
+          "doubts": [
+            {
+              "word": 12,
+              "written": "प्र",
+              "could_be": [
+                "प"
+              ],
+              "why": "A stroke crosses the foot of प and runs on under दफा: the joined ra, as in the print, or a flourish."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 163,
             "y": 495,
@@ -671,6 +945,17 @@
           "written": "३५२ वो ३४१ पीनल कोड मौकुए २२ जुन श १८८० रोज",
           "normal": "352 वो 341 पीनल कोड ; मवकुए 22 जुन स ... 1880, रोज",
           "roman": "352 wo 341 pínal koḍ ; maw'kue 22 Jun s ... 1880, roj",
+          "doubts": [
+            {
+              "word": 6,
+              "written": "मौकुए",
+              "could_be": [
+                "मौकुऐ"
+              ],
+              "why": "One stroke stands over the letter e. Plate II gives e with one stroke and ai with two, so it is read ए; but ए has no stroke in lines 5, 8 and 19."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 152,
             "y": 584,
@@ -684,6 +969,17 @@
           "written": "मंगल वोखत शात बजे शुबेह के इतलाए इशका थाने मे",
           "normal": "मन्गल वकत सात बजे सुबह के. इतलाए उस्का थाने मे",
           "roman": "mangal wak't sát baje subah ke. It'láe uská tháne me",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "शुबेह",
+              "could_be": [
+                "शुबह"
+              ],
+              "why": "A bar stands over ब. The hook of कु from line 7 ends on it, but the tip of that hook can be seen as a separate point, so the bar is read as an e sign."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 177,
             "y": 652,
@@ -697,6 +993,17 @@
           "written": "दीआ पुलीश ने बाद तहरीर रोजनामचे हेदाएत नाली",
           "normal": "दीआ, पुलीस ने बाद तहरीर रोज-नामचे हेदाएत नालि",
           "roman": "díá, pulís ne bád tah'rír roj-nám'che hedáet náli",
+          "doubts": [
+            {
+              "word": 7,
+              "written": "हेदाएत",
+              "could_be": [
+                "हेदाऐत"
+              ],
+              "why": "One short stroke stands above the letter e, as in line 7."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 184,
             "y": 748,
@@ -710,6 +1017,8 @@
           "written": "श हजुर का दीआ",
           "normal": "श हजूर का दीआ",
           "roman": "ś hajúr ká díá",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 184,
             "y": 861,
@@ -723,6 +1032,8 @@
           "written": "नाम गवाह",
           "normal": "नाम गवाह.",
           "roman": "Nám gawáh.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 492,
             "y": 929,
@@ -736,6 +1047,8 @@
           "written": "राम लाल शाकीन मौजे करातापुर",
           "normal": "राम लाल, साकिन मोजे करतापुर.",
           "roman": "Rám Lál, sákin moje Kar'tápur.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 83,
             "y": 998,
@@ -749,6 +1062,8 @@
           "written": "गोबरधन गोआला शा: अइ",
           "normal": "गोबरधन गोआला सा. ऐ",
           "roman": "Gobar'dhan Goálá sá. Ai",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 90,
             "y": 1103,
@@ -762,6 +1077,8 @@
           "written": "जन",
           "normal": "जन.",
           "roman": "jan.",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 94,
             "y": 1200,
@@ -775,6 +1092,8 @@
           "written": "शेख हुशेन बखश शा: कुमरार",
           "normal": "शेख हुसेन बकश सा. कुमरार.",
           "roman": "Śekh Husen Bak'ś sá. Kum'rár.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 80,
             "y": 1229,
@@ -788,6 +1107,8 @@
           "written": "शेख इलताफ हुशेन शा: कुमरार",
           "normal": "शेख इलताफ हुसेन सा. कुमरार.",
           "roman": "Śekh Il'táf Husen sá. Kum'rár.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 83,
             "y": 1294,
@@ -801,6 +1122,8 @@
           "written": "हुकुम हुआ के",
           "normal": "हुकुम हूआ के",
           "roman": "Hukum húá ke",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 723,
             "y": 1172,
@@ -814,6 +1137,43 @@
           "written": "शपुरद पीफाड शाहेब डीपटी के कीआ",
           "normal": "सपुरद जिफारड साहेब डिपोटी के कीआ",
           "roman": "sapur'd Jifár'ḍ Sáheb ḍipoṭí ke kíá",
+          "doubts": [
+            {
+              "word": 1,
+              "written": "शपुरद",
+              "could_be": [
+                "शपुरट"
+              ],
+              "why": "The last letter has a closed top and looks more like a 2 than the open द of this hand."
+            },
+            {
+              "word": 2,
+              "written": "पीफाड",
+              "could_be": [
+                "जीफाड",
+                "जीफारड"
+              ],
+              "why": "The first letter is an angular bowl whose stem runs below it, the pa of पीट and पीनल in this hand, not the rounded ja of मोलाजीम; the print reads Ji- and Grierson queries the name himself."
+            },
+            {
+              "word": 2,
+              "written": "पीफाड",
+              "could_be": [
+                "पीफ्राड"
+              ],
+              "why": "A separate slanting stroke lies under फ: the joined ra, or a stray stroke."
+            },
+            {
+              "word": 2,
+              "written": "पीफाड",
+              "could_be": [
+                "पीफारड",
+                "पीफाछ"
+              ],
+              "why": "After the aa stroke stands one large sign, a slanting stroke joined to a loop with a tail. It is not the S-shaped ड of डीपटी. It may be र and ड run together."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 817,
             "y": 947,
@@ -827,6 +1187,8 @@
           "written": "जाए",
           "normal": "जाए.",
           "roman": "jáe.",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 955,
             "y": 1591,
@@ -847,6 +1209,25 @@
           "written": "संगम सीघ बराहील मोलाजीम मुनसी बीमेसर",
           "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि बिशेशर",
           "roman": "San'gam Sigh baráhil molájim Mun'śi Biśeśar",
+          "doubts": [
+            {
+              "word": 6,
+              "written": "बीमेसर",
+              "could_be": [
+                "बीसेसर"
+              ],
+              "why": "The word needs स, but the letter has the filled lower left corner of the म of संगम and no falling tail; every other स of this line has the tail."
+            },
+            {
+              "word": 6,
+              "written": "बीमेसर",
+              "could_be": [
+                "बीमेशर"
+              ],
+              "why": "The second-last letter is blotted and written over something else."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 24,
@@ -860,6 +1241,8 @@
           "written": "लाल मुदइ",
           "normal": "लाल मुदइ.",
           "roman": "Lál Muda-i.",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 45,
             "y": 198,
@@ -873,6 +1256,8 @@
           "written": "बनाम",
           "normal": "बनाम",
           "roman": "banám",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 521,
             "y": 217,
@@ -886,6 +1271,25 @@
           "written": "बुलाकी वो बीहारी वो झोटी महतो वो दाहु धानुक",
           "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु धानुख,",
           "roman": "Bulákí wo Bihárí wo Jhoṭí Mah'to wo Dáhu Dhánukh,",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "झोटी",
+              "could_be": [
+                "दोटी"
+              ],
+              "why": "A body like द with a separate hook below; the only झ of this hand."
+            },
+            {
+              "word": 9,
+              "written": "धानुक",
+              "could_be": [
+                "धानुकु"
+              ],
+              "why": "The 3-shaped क ends in a hook longer than usual, which could be a u sign."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 49,
             "y": 281,
@@ -899,6 +1303,8 @@
           "written": "साकीनान मोजे करतापुर इलाके थाने आ",
           "normal": "साकिनान मोजे करतापुर, इलाके थाना आ",
           "roman": "sákinán moje Kar'tápur, iláke Tháná Á",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 384,
@@ -912,6 +1318,17 @@
           "written": "लमगंज मुदालेह",
           "normal": "लमगन्ज मुदाल इ.",
           "roman": "lam'ganj Mudála i.",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "मुदालेह",
+              "could_be": [
+                "मुदालेइ"
+              ],
+              "why": "The print has i. The tail leaves from the left and runs down to the right, as in the ह of राह and गवाह; the tail of the इ of मुदइ and इलाके curls to the left."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 49,
             "y": 514,
@@ -925,6 +1342,8 @@
           "written": "जुरुम पकर ले जाने असनाए राह से",
           "normal": "जुरुम पकर ले जाने अश्नाए राह से,",
           "roman": "Jurum pakar le jáne aśnáe ráh se,",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 33,
             "y": 628,
@@ -938,6 +1357,25 @@
           "written": "वो करने मार पीट लात मुंके श वो क",
           "normal": "वो करने मार पीट लात मुका से, वो क",
           "roman": "wo kar'ne már píṭ lát muká se, wo ka",
+          "doubts": [
+            {
+              "word": 6,
+              "written": "मुंके",
+              "could_be": [
+                "मुंक"
+              ],
+              "why": "One long e bar starts above क and ends above the next letter, so it may belong to either."
+            },
+            {
+              "word": 7,
+              "written": "श",
+              "could_be": [
+                "शे"
+              ],
+              "why": "The same bar may belong here; the word is se."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 33,
             "y": 753,
@@ -951,6 +1389,17 @@
           "written": "मर मे अगवछा से बाध कर ले जाना",
           "normal": "मर मे अन्गवछा से बांध कर ले जाना",
           "roman": "mar me angav'chhá se báñdh kar le jáná",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "बाध",
+              "could_be": [
+                "बाघ"
+              ],
+              "why": "ध and घ are very close in this hand."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 854,
@@ -964,6 +1413,17 @@
           "written": "थाना प्र दफा ३५२ वो ३४१ पीनल",
           "normal": "थाना प्र ; दफा 352 वो 341 पीनल",
           "roman": "tháná pr ; daphá 352 wo 341 pínal",
+          "doubts": [
+            {
+              "word": 1,
+              "written": "थाना",
+              "could_be": [
+                "याना"
+              ],
+              "why": "The upper loop of थ is not closed here, unlike थाने in lines 5 and 13."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 936,
@@ -977,6 +1437,8 @@
           "written": "कोड मवकुए २२ जुन शन १८८०",
           "normal": "कोड ; मवकुए 22 जुन स ... 1880,",
           "roman": "koḍ ; maw'kue 22 Jun s ... 1880,",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 41,
             "y": 1076,
@@ -990,6 +1452,17 @@
           "written": "रोज मंगल वखत सात बजे शुबह के",
           "normal": "रोज मन्गल वकत सात बजे सुबह के.",
           "roman": "roj mangal wak't sát baje subah ke.",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "मंगल",
+              "could_be": [
+                "मंगर"
+              ],
+              "why": "The last letter is cramped under the headline: a tiny curve turned to the right at its foot, run together with the arch. The curve is the first half of ल and has no place in र, but it is much smaller than in any other ल."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 33,
             "y": 1152,
@@ -1003,6 +1476,17 @@
           "written": "इतलाए इसका थाने मे दीआ पुली",
           "normal": "इतलाए उस्का थाने मे दीआ, पुली",
           "roman": "It'láe uská tháne me díá, pulí",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "इसका",
+              "could_be": [
+                "उसका"
+              ],
+              "why": "The print has uská; the sign is the zigzag इ, not the round उ."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 33,
             "y": 1275,
@@ -1016,6 +1500,8 @@
           "written": "स ने बाद तहरीर रोजनामचे हेदाएत",
           "normal": "स ने बाद तहरीर रोज-नामचे हेदाएत",
           "roman": "s ne bád tah'rír roj-nám'che hedáet",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 33,
             "y": 1359,
@@ -1029,6 +1515,17 @@
           "written": "नालीस हजुर का दीआ",
           "normal": "नालिश हजूर का दीआ",
           "roman": "náliś hajúr ká díá",
+          "doubts": [
+            {
+              "word": 4,
+              "written": "दीआ",
+              "could_be": [
+                "कीआ"
+              ],
+              "why": "The first letter is written over another sign, perhaps क."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 33,
             "y": 1478,
@@ -1042,6 +1539,8 @@
           "written": "नाम गवाह",
           "normal": "नाम गवाह.",
           "roman": "Nám gawáh.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 439,
             "y": 1582,
@@ -1055,6 +1554,17 @@
           "written": "राम लाल साकीन मोज अतापुर",
           "normal": "राम लाल, साकिन मोजे करतापुर.",
           "roman": "Rám Lál, sákin moje Kar'tápur.",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "अतापुर",
+              "could_be": [
+                "आतापुर"
+              ],
+              "why": "A short separate upright stands after अ. It starts below the headline like the detached left leg of त in लात (line 8) and इलताफ (line 20), so it is read as part of त and not as a long a. The print has Kar'tápur; क and र are not there. The scribe of the right-hand petition writes the same अतापुर."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 30,
             "y": 1650,
@@ -1068,6 +1578,18 @@
           "written": "गोबरधन गोआला शा: अुजन",
           "normal": "गोबरधन गोआला सा. ऐजन.",
           "roman": "Gobar'dhan Goálá sá. Aijan.",
+          "doubts": [
+            {
+              "word": 4,
+              "written": "अुजन",
+              "could_be": [
+                "ऐजन",
+                "अीजन"
+              ],
+              "why": "अ is followed by an upright hooked to the left at its foot, like a u sign, and there is no bar above. The print has Aijan."
+            }
+          ],
+          "roman_source": "printed",
           "box": {
             "x": 30,
             "y": 1748,
@@ -1081,6 +1603,8 @@
           "written": "सेख हुशेन बकश सा: कुमरार",
           "normal": "शेख हुसेन बकश सा. कुमरार.",
           "roman": "Śekh Husen Bak'ś sá. Kum'rár.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 25,
             "y": 1845,
@@ -1094,6 +1618,8 @@
           "written": "से: इलताफ हुशेन शा: कुमरार",
           "normal": "शेख इलताफ हुसेन सा. कुमरार.",
           "roman": "Śekh Il'táf Husen sá. Kum'rár.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 25,
             "y": 1949,
@@ -1107,6 +1633,18 @@
           "written": "हुकुम हुआ के सपुरद पीफारड",
           "normal": "हुकुम हूआ के सपुरद जिफारड",
           "roman": "Hukum húá ke sapur'd Jifár'ḍ",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "पीफारड",
+              "could_be": [
+                "जीफारड",
+                "बीफारड"
+              ],
+              "why": "The first letter is an open bowl on a straight stem, the प of पीट and पीनल in this hand, not its ज, whose right side is a rounded arch. The print reads Ji- and Grierson queries the name himself. ब is more closed at the top."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 941,
             "y": 1295,
@@ -1120,6 +1658,8 @@
           "written": "साहेब के कीआ जाए",
           "normal": "साहेब के कीआ जाए.",
           "roman": "Sáheb ke kíá jáe.",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 1065,
             "y": 1441,
@@ -1140,6 +1680,25 @@
           "written": "शंगम शीघ वराहील मोलाजीम मुनशी बेशेशर लाल मुदइ",
           "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि बिशेशर लाल मुदइ.",
           "roman": "San'gam Sigh baráhil molájim Mun'śi Biśeśar Lál Muda-i.",
+          "doubts": [
+            {
+              "word": 6,
+              "written": "बेशेशर",
+              "could_be": [
+                "बीशेशर"
+              ],
+              "why": "A flat e bar over the first letter where the print has i."
+            },
+            {
+              "word": 8,
+              "written": "मुदइ",
+              "could_be": [
+                "मुदई"
+              ],
+              "why": "An arch joins the top of the last letter, but this hand puts it on every full letter इ, whatever its length."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 73,
             "y": 22,
@@ -1153,6 +1712,8 @@
           "written": "बनाम",
           "normal": "बनाम",
           "roman": "banám",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 567,
             "y": 154,
@@ -1166,6 +1727,17 @@
           "written": "बुलाकी वो बीहारी वो झोटी महतो वो दाहु धानुख शाकी",
           "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु धानुख, साकि",
           "roman": "Bulákí wo Bihárí wo Jhoṭí Mah'to wo Dáhu Dhánukh, sáki",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "झोटी",
+              "could_be": [
+                "दोटी"
+              ],
+              "why": "A body like द with a second hook below; the only झ of this hand."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 219,
@@ -1179,6 +1751,17 @@
           "written": "नान मौजे करतापुर इलाके थाने आलमगंज मुदालेह",
           "normal": "नान मोजे करतापुर, इलाके थाना आलमगन्ज मुदाल इ.",
           "roman": "nán moje Kar'tápur, iláke Tháná Álam'ganj Mudála i.",
+          "doubts": [
+            {
+              "word": 7,
+              "written": "मुदालेह",
+              "could_be": [
+                "मुदालेइ"
+              ],
+              "why": "The print has i. ल runs into the last letter. That letter lacks the arch this hand puts on every इ and has the zigzag and right-hand tail of its ह."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 44,
             "y": 315,
@@ -1192,6 +1775,17 @@
           "written": "जुरम पकर ले जाने आशनाए राह शे वो करने मार",
           "normal": "जुरुम पकर ले जाने अश्नाए राह से, वो करने मार",
           "roman": "Jurum pakar le jáne aśnáe ráh se, wo kar'ne már",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "आशनाए",
+              "could_be": [
+                "अशनाए"
+              ],
+              "why": "A separate upright follows अ, as in आलमगंज (line 4); the print has a short a."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 611,
@@ -1205,6 +1799,25 @@
           "written": "पीट लात मुके शे वो कम्र मे अगवोछा शे बाध कर",
           "normal": "पीट लात मुका से, वो कमर मे अन्गवछा से बांध कर",
           "roman": "píṭ lát muká se, wo kamar me angav'chhá se báñdh kar",
+          "doubts": [
+            {
+              "word": 6,
+              "written": "कम्र",
+              "could_be": [
+                "कमर"
+              ],
+              "why": "A slanting stroke below म and no separate र."
+            },
+            {
+              "word": 8,
+              "written": "अगवोछा",
+              "could_be": [
+                "अगवछा"
+              ],
+              "why": "An upright and a bar after व give o; the print has av'."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 51,
             "y": 709,
@@ -1218,6 +1831,8 @@
           "written": "ले जाना थाना पर दफा ३५२ वो ३४१",
           "normal": "ले जाना थाना प्र ; दफा 352 वो 341",
           "roman": "le jáná tháná pr ; daphá 352 wo 341",
+          "doubts": [],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 823,
@@ -1231,6 +1846,17 @@
           "written": "पीनल कोट मौकुए २२ जुन शन १८८० रोज मं",
           "normal": "पीनल कोड ; मवकुए 22 जुन स ... 1880, रोज मन",
           "roman": "pínal koḍ ; maw'kue 22 Jun s ... 1880, roj man",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "कोट",
+              "could_be": [
+                "कोड"
+              ],
+              "why": "The print has ḍ. The sign is the ट of पीट (line 6), not the ड of the margin."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 39,
             "y": 923,
@@ -1244,6 +1870,25 @@
           "written": "गल वोकत शात बजे शुबह के इतलाए इशका था",
           "normal": "गल वकत सात बजे सुबह के. इतलाए उस्का था",
           "roman": "gal wak't sát baje subah ke. It'láe uská thá",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "वोकत",
+              "could_be": [
+                "वाकत"
+              ],
+              "why": "The bar above is clear, but the print has wa."
+            },
+            {
+              "word": 8,
+              "written": "इशका",
+              "could_be": [
+                "उशका"
+              ],
+              "why": "The print has uská. The sign is इ with its arch, not the round उ."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 1047,
@@ -1257,6 +1902,17 @@
           "written": "ने मे दीआ पुलीश ने बाद तहरीर रोजनामचे",
           "normal": "ने मे दीआ, पुलीस ने बाद तहरीर रोज-नामचे",
           "roman": "ne me díá, pulís ne bád tah'rír roj-nám'che",
+          "doubts": [
+            {
+              "word": 8,
+              "written": "रोजनामचे",
+              "could_be": [
+                "रोजनामपे"
+              ],
+              "why": "च is open at the top here and close to प."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 1189,
@@ -1270,6 +1926,17 @@
           "written": "हेदाएत नालीश हजुर का दीआ",
           "normal": "हेदाएत नालिश हजूर का दीआ",
           "roman": "hedáet náliś hajúr ká díá",
+          "doubts": [
+            {
+              "word": 1,
+              "written": "हेदाएत",
+              "could_be": [
+                "हेदाइत"
+              ],
+              "why": "The fourth letter is an S-shape under a bar, not quite the ए of इतलाए (line 9)."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 22,
             "y": 1311,
@@ -1283,6 +1950,8 @@
           "written": "नाम गवाह",
           "normal": "नाम गवाह.",
           "roman": "Nám gawáh.",
+          "doubts": [],
+          "roman_source": "printed",
           "box": {
             "x": 501,
             "y": 1426,
@@ -1296,6 +1965,18 @@
           "written": "राम लाल शाकीन मौजे अ",
           "normal": "राम लाल, साकिन मोजे कर",
           "roman": "Rám Lál, sákin moje Kar'",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "अ",
+              "could_be": [
+                "कर",
+                "क"
+              ],
+              "why": "The print has Kar'. The sign is plainly अ. The left-hand petition has अ in the same word (line 17)."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 37,
             "y": 1474,
@@ -1309,6 +1990,17 @@
           "written": "तापुर गोबरध्रन गोआला शा:",
           "normal": "तापुर. गोबरधन गोआला सा.",
           "roman": "tápur. Gobar'dhan Goálá sá.",
+          "doubts": [
+            {
+              "word": 2,
+              "written": "गोबरध्रन",
+              "could_be": [
+                "गोबरधन"
+              ],
+              "why": "A slanting stroke below ध, the same as in कम्र (line 6); no sound r is wanted here."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 26,
             "y": 1595,
@@ -1322,6 +2014,17 @@
           "written": "ऐजन शेख हुशेन वखश शा: कुम",
           "normal": "ऐजन. शेख हुसेन बकश सा. कुम",
           "roman": "Aijan. Śekh Husen Bak'ś sá. Kum'",
+          "doubts": [
+            {
+              "word": 4,
+              "written": "वखश",
+              "could_be": [
+                "बखश"
+              ],
+              "why": "A clear dot below the first letter, the mark of व in this hand; the word needs ब."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 24,
             "y": 1686,
@@ -1335,6 +2038,17 @@
           "written": "रार शेख इलताफ हुशेन शा: कुमरार",
           "normal": "रार. शेख इलताफ हुसेन सा. कुमरार.",
           "roman": "rár. Śekh Il'táf Husen sá. Kum'rár.",
+          "doubts": [
+            {
+              "word": 5,
+              "written": "शा:",
+              "could_be": [
+                "शां:"
+              ],
+              "why": "Besides the colon after the word, two dots stand above it. A nasal mark would be one dot, so they are read as a stray or first try at the colon."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 29,
             "y": 1739,
@@ -1348,6 +2062,17 @@
           "written": "हुकुम हुआ की शपुरद",
           "normal": "हुकुम हूआ के सपुरद",
           "roman": "Hukum húá ke sapur'd",
+          "doubts": [
+            {
+              "word": 3,
+              "written": "की",
+              "could_be": [
+                "के"
+              ],
+              "why": "The print has ke. The letter has the upright and arch of long i, and no e bar."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 958,
             "y": 1290,
@@ -1361,6 +2086,25 @@
           "written": "पीफारड शाहेब टीपटी के कीआ जाए",
           "normal": "जिफारड साहेब डिपोटी के कीआ जाए.",
           "roman": "Jifár'ḍ Sáheb ḍipoṭí ke kíá jáe.",
+          "doubts": [
+            {
+              "word": 1,
+              "written": "पीफारड",
+              "could_be": [
+                "जीफारड"
+              ],
+              "why": "The first letter is an open bowl on a straight stem, the प of पीट and पीनल in this hand, not its ज, whose right side is a rounded arch. The print reads Ji- and Grierson queries the name himself."
+            },
+            {
+              "word": 3,
+              "written": "टीपटी",
+              "could_be": [
+                "डीपटी"
+              ],
+              "why": "The first letter is the ट of the same word's ending, not the ड of पीफारड."
+            }
+          ],
+          "roman_source": "assembled",
           "box": {
             "x": 1050,
             "y": 960,
@@ -1382,6 +2126,8 @@
         {
           "hand": "V",
           "line": "V-01",
+          "w": 1,
+          "doubts": [],
           "written": "शंगम",
           "box": {
             "x": 78,
@@ -1393,6 +2139,8 @@
         {
           "hand": "VIa",
           "line": "VIa-01",
+          "w": 1,
+          "doubts": [],
           "written": "शंगम",
           "box": {
             "x": 32,
@@ -1404,6 +2152,8 @@
         {
           "hand": "VIb",
           "line": "VIb-01",
+          "w": 1,
+          "doubts": [],
           "written": "शंगम",
           "box": {
             "x": 56,
@@ -1415,6 +2165,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-01",
+          "w": 1,
+          "doubts": [],
           "written": "संगम",
           "box": {
             "x": 45,
@@ -1426,6 +2178,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-01",
+          "w": 1,
+          "doubts": [],
           "written": "शंगम",
           "box": {
             "x": 84,
@@ -1446,6 +2200,8 @@
         {
           "hand": "V",
           "line": "V-01",
+          "w": 2,
+          "doubts": [],
           "written": "शीघ",
           "box": {
             "x": 242,
@@ -1457,6 +2213,8 @@
         {
           "hand": "VIa",
           "line": "VIa-01",
+          "w": 2,
+          "doubts": [],
           "written": "शीघ",
           "box": {
             "x": 163,
@@ -1468,6 +2226,17 @@
         {
           "hand": "VIb",
           "line": "VIb-01",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "शींघ",
+              "could_be": [
+                "शीघ"
+              ],
+              "why": "A small cup-shaped mark stands over the long i, larger than the dot of शंगम; read as a nasal mark. The print has Sigh."
+            }
+          ],
           "written": "शींघ",
           "box": {
             "x": 202,
@@ -1479,6 +2248,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-01",
+          "w": 2,
+          "doubts": [],
           "written": "सीघ",
           "box": {
             "x": 228,
@@ -1490,6 +2261,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-01",
+          "w": 2,
+          "doubts": [],
           "written": "शीघ",
           "box": {
             "x": 211,
@@ -1510,6 +2283,8 @@
         {
           "hand": "V",
           "line": "V-01",
+          "w": 3,
+          "doubts": [],
           "written": "बराहील",
           "box": {
             "x": 365,
@@ -1521,6 +2296,8 @@
         {
           "hand": "VIa",
           "line": "VIa-01",
+          "w": 3,
+          "doubts": [],
           "written": "बराहील",
           "box": {
             "x": 280,
@@ -1532,6 +2309,8 @@
         {
           "hand": "VIb",
           "line": "VIb-01",
+          "w": 3,
+          "doubts": [],
           "written": "बराहील",
           "box": {
             "x": 304,
@@ -1543,6 +2322,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-01",
+          "w": 3,
+          "doubts": [],
           "written": "बराहील",
           "box": {
             "x": 372,
@@ -1554,6 +2335,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-01",
+          "w": 3,
+          "doubts": [],
           "written": "वराहील",
           "box": {
             "x": 311,
@@ -1574,6 +2357,8 @@
         {
           "hand": "V",
           "line": "V-01",
+          "w": 4,
+          "doubts": [],
           "written": "मोलाजीम",
           "box": {
             "x": 614,
@@ -1585,6 +2370,8 @@
         {
           "hand": "VIa",
           "line": "VIa-01",
+          "w": 4,
+          "doubts": [],
           "written": "मोलाजीम",
           "box": {
             "x": 497,
@@ -1596,6 +2383,8 @@
         {
           "hand": "VIb",
           "line": "VIb-01",
+          "w": 4,
+          "doubts": [],
           "written": "मोलाजीम",
           "box": {
             "x": 491,
@@ -1607,6 +2396,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-01",
+          "w": 4,
+          "doubts": [],
           "written": "मोलाजीम",
           "box": {
             "x": 591,
@@ -1618,6 +2409,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-01",
+          "w": 4,
+          "doubts": [],
           "written": "मोलाजीम",
           "box": {
             "x": 506,
@@ -1638,6 +2431,8 @@
         {
           "hand": "V",
           "line": "V-01",
+          "w": 5,
+          "doubts": [],
           "written": "मुनशी",
           "box": {
             "x": 896,
@@ -1649,6 +2444,8 @@
         {
           "hand": "VIa",
           "line": "VIa-01",
+          "w": 5,
+          "doubts": [],
           "written": "मुनशी",
           "box": {
             "x": 701,
@@ -1660,6 +2457,8 @@
         {
           "hand": "VIb",
           "line": "VIb-01",
+          "w": 5,
+          "doubts": [],
           "written": "मुनशी",
           "box": {
             "x": 692,
@@ -1671,6 +2470,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-01",
+          "w": 5,
+          "doubts": [],
           "written": "मुनसी",
           "box": {
             "x": 865,
@@ -1682,6 +2483,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-01",
+          "w": 5,
+          "doubts": [],
           "written": "मुनशी",
           "box": {
             "x": 699,
@@ -1702,6 +2505,8 @@
         {
           "hand": "V",
           "line": "V-02",
+          "w": 1,
+          "doubts": [],
           "written": "बीशेशर",
           "box": {
             "x": 61,
@@ -1713,6 +2518,18 @@
         {
           "hand": "VIa",
           "line": "VIa-01",
+          "w": 6,
+          "doubts": [
+            {
+              "word": 6,
+              "written": "बेशेशर",
+              "could_be": [
+                "बशेशर",
+                "बीशेशर"
+              ],
+              "why": "Two bars stand over the word. A bar in this hand starts over the right edge of its own letter and lands on the next one, so they belong to ब and to the first श; there is no i arch after ब although the print has Bi-."
+            }
+          ],
           "written": "बेशेशर",
           "box": {
             "x": 849,
@@ -1724,6 +2541,8 @@
         {
           "hand": "VIb",
           "line": "VIb-01",
+          "w": 6,
+          "doubts": [],
           "written": "बीशेशर",
           "box": {
             "x": 832,
@@ -1735,6 +2554,25 @@
         {
           "hand": "VIIa",
           "line": "VIIa-01",
+          "w": 6,
+          "doubts": [
+            {
+              "word": 6,
+              "written": "बीमेसर",
+              "could_be": [
+                "बीसेसर"
+              ],
+              "why": "The word needs स, but the letter has the filled lower left corner of the म of संगम and no falling tail; every other स of this line has the tail."
+            },
+            {
+              "word": 6,
+              "written": "बीमेसर",
+              "could_be": [
+                "बीमेशर"
+              ],
+              "why": "The second-last letter is blotted and written over something else."
+            }
+          ],
           "written": "बीमेसर",
           "box": {
             "x": 1049,
@@ -1746,6 +2584,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-01",
+          "w": 6,
+          "doubts": [
+            {
+              "word": 6,
+              "written": "बेशेशर",
+              "could_be": [
+                "बीशेशर"
+              ],
+              "why": "A flat e bar over the first letter where the print has i."
+            }
+          ],
           "written": "बेशेशर",
           "box": {
             "x": 836,
@@ -1766,6 +2615,8 @@
         {
           "hand": "V",
           "line": "V-02",
+          "w": 2,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 310,
@@ -1777,6 +2628,8 @@
         {
           "hand": "VIa",
           "line": "VIa-01",
+          "w": 7,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 1009,
@@ -1788,6 +2641,8 @@
         {
           "hand": "VIb",
           "line": "VIb-01",
+          "w": 7,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 995,
@@ -1799,6 +2654,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-02",
+          "w": 1,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 51,
@@ -1810,6 +2667,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-01",
+          "w": 7,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 993,
@@ -1830,6 +2689,8 @@
         {
           "hand": "V",
           "line": "V-02",
+          "w": 3,
+          "doubts": [],
           "written": "मुदइ",
           "box": {
             "x": 836,
@@ -1841,6 +2702,8 @@
         {
           "hand": "VIa",
           "line": "VIa-01",
+          "w": 8,
+          "doubts": [],
           "written": "मुदइ",
           "box": {
             "x": 1113,
@@ -1852,6 +2715,8 @@
         {
           "hand": "VIb",
           "line": "VIb-01",
+          "w": 8,
+          "doubts": [],
           "written": "मुदइ",
           "box": {
             "x": 1073,
@@ -1863,6 +2728,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-02",
+          "w": 2,
+          "doubts": [],
           "written": "मुदइ",
           "box": {
             "x": 1049,
@@ -1874,6 +2741,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-01",
+          "w": 8,
+          "doubts": [
+            {
+              "word": 8,
+              "written": "मुदइ",
+              "could_be": [
+                "मुदई"
+              ],
+              "why": "An arch joins the top of the last letter, but this hand puts it on every full letter इ, whatever its length."
+            }
+          ],
           "written": "मुदइ",
           "box": {
             "x": 1104,
@@ -1894,6 +2772,8 @@
         {
           "hand": "V",
           "line": "V-03",
+          "w": 1,
+          "doubts": [],
           "written": "बनाम",
           "box": {
             "x": 472,
@@ -1905,6 +2785,8 @@
         {
           "hand": "VIa",
           "line": "VIa-02",
+          "w": 1,
+          "doubts": [],
           "written": "बनाम",
           "box": {
             "x": 529,
@@ -1916,6 +2798,8 @@
         {
           "hand": "VIb",
           "line": "VIb-02",
+          "w": 1,
+          "doubts": [],
           "written": "बनाम",
           "box": {
             "x": 477,
@@ -1927,6 +2811,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-03",
+          "w": 1,
+          "doubts": [],
           "written": "बनाम",
           "box": {
             "x": 524,
@@ -1938,6 +2824,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-02",
+          "w": 1,
+          "doubts": [],
           "written": "बनाम",
           "box": {
             "x": 571,
@@ -1958,6 +2846,8 @@
         {
           "hand": "V",
           "line": "V-04",
+          "w": 1,
+          "doubts": [],
           "written": "बुलाकी",
           "box": {
             "x": 62,
@@ -1969,6 +2859,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 1,
+          "doubts": [],
           "written": "बुलाकी",
           "box": {
             "x": 28,
@@ -1980,6 +2872,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 1,
+          "doubts": [],
           "written": "बुलाकी",
           "box": {
             "x": 24,
@@ -1991,6 +2885,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 1,
+          "doubts": [],
           "written": "बुलाकी",
           "box": {
             "x": 47,
@@ -2002,6 +2898,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 1,
+          "doubts": [],
           "written": "बुलाकी",
           "box": {
             "x": 42,
@@ -2022,6 +2920,8 @@
         {
           "hand": "V",
           "line": "V-04",
+          "w": 2,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 277,
@@ -2033,6 +2933,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 2,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 204,
@@ -2044,6 +2946,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 2,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 239,
@@ -2055,6 +2959,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 2,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 235,
@@ -2066,6 +2972,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 2,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 216,
@@ -2086,6 +2994,8 @@
         {
           "hand": "V",
           "line": "V-04",
+          "w": 3,
+          "doubts": [],
           "written": "बीहारी",
           "box": {
             "x": 334,
@@ -2097,6 +3007,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 3,
+          "doubts": [],
           "written": "बीहारी",
           "box": {
             "x": 251,
@@ -2108,6 +3020,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 3,
+          "doubts": [],
           "written": "बीहारी",
           "box": {
             "x": 289,
@@ -2119,6 +3033,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 3,
+          "doubts": [],
           "written": "बीहारी",
           "box": {
             "x": 300,
@@ -2130,6 +3046,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 3,
+          "doubts": [],
           "written": "बीहारी",
           "box": {
             "x": 260,
@@ -2150,6 +3068,8 @@
         {
           "hand": "V",
           "line": "V-04",
+          "w": 4,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 548,
@@ -2161,6 +3081,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 4,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 411,
@@ -2172,6 +3094,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 4,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 413,
@@ -2183,6 +3107,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 4,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 514,
@@ -2194,6 +3120,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 4,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 426,
@@ -2214,6 +3142,8 @@
         {
           "hand": "V",
           "line": "V-04",
+          "w": 5,
+          "doubts": [],
           "written": "झोटी",
           "box": {
             "x": 590,
@@ -2225,6 +3155,18 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "झांटी",
+              "could_be": [
+                "झोंटी",
+                "झोटी"
+              ],
+              "why": "झां was added above the line. The level line over it is thin and centred on the letter like a small ruled headline, not thick and curved like the e bars of this hand, so aa is read; the print has o. The dot above it is read as a nasal mark."
+            }
+          ],
           "written": "झांटी",
           "box": {
             "x": 476,
@@ -2236,6 +3178,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 5,
+          "doubts": [],
           "written": "झोटी",
           "box": {
             "x": 472,
@@ -2247,6 +3191,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "झोटी",
+              "could_be": [
+                "दोटी"
+              ],
+              "why": "A body like द with a separate hook below; the only झ of this hand."
+            }
+          ],
           "written": "झोटी",
           "box": {
             "x": 584,
@@ -2258,6 +3213,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "झोटी",
+              "could_be": [
+                "दोटी"
+              ],
+              "why": "A body like द with a second hook below; the only झ of this hand."
+            }
+          ],
           "written": "झोटी",
           "box": {
             "x": 481,
@@ -2278,6 +3244,8 @@
         {
           "hand": "V",
           "line": "V-04",
+          "w": 6,
+          "doubts": [],
           "written": "महतो",
           "box": {
             "x": 771,
@@ -2289,6 +3257,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 6,
+          "doubts": [],
           "written": "महतो",
           "box": {
             "x": 591,
@@ -2300,6 +3270,18 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 6,
+          "doubts": [
+            {
+              "word": 6,
+              "written": "महंतो",
+              "could_be": [
+                "महतो",
+                "मंहतो"
+              ],
+              "why": "A clear dot stands above ह, but it is also level with बनाम and could be a stop after that word. The print has no nasal."
+            }
+          ],
           "written": "महंतो",
           "box": {
             "x": 573,
@@ -2311,6 +3293,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 6,
+          "doubts": [],
           "written": "महतो",
           "box": {
             "x": 732,
@@ -2322,6 +3306,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 6,
+          "doubts": [],
           "written": "महतो",
           "box": {
             "x": 606,
@@ -2342,6 +3328,8 @@
         {
           "hand": "V",
           "line": "V-04",
+          "w": 7,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 891,
@@ -2353,6 +3341,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 7,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 700,
@@ -2364,6 +3354,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 7,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 686,
@@ -2375,6 +3367,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 7,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 885,
@@ -2386,6 +3380,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 7,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 726,
@@ -2406,6 +3402,8 @@
         {
           "hand": "V",
           "line": "V-04",
+          "w": 8,
+          "doubts": [],
           "written": "दाहु",
           "box": {
             "x": 940,
@@ -2417,6 +3415,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 8,
+          "doubts": [],
           "written": "दाहु",
           "box": {
             "x": 762,
@@ -2428,6 +3428,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 8,
+          "doubts": [],
           "written": "दाहु",
           "box": {
             "x": 737,
@@ -2439,6 +3441,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 8,
+          "doubts": [],
           "written": "दाहु",
           "box": {
             "x": 964,
@@ -2450,6 +3454,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 8,
+          "doubts": [],
           "written": "दाहु",
           "box": {
             "x": 802,
@@ -2470,6 +3476,8 @@
         {
           "hand": "V",
           "line": "V-05",
+          "w": 1,
+          "doubts": [],
           "written": "धानुख",
           "box": {
             "x": 47,
@@ -2481,6 +3489,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 9,
+          "doubts": [],
           "written": "धानुख",
           "box": {
             "x": 844,
@@ -2492,6 +3502,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 9,
+          "doubts": [],
           "written": "धानुख",
           "box": {
             "x": 825,
@@ -2503,6 +3515,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-04",
+          "w": 9,
+          "doubts": [
+            {
+              "word": 9,
+              "written": "धानुक",
+              "could_be": [
+                "धानुकु"
+              ],
+              "why": "The 3-shaped क ends in a hook longer than usual, which could be a u sign."
+            }
+          ],
           "written": "धानुक",
           "box": {
             "x": 1066,
@@ -2514,6 +3537,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 9,
+          "doubts": [],
           "written": "धानुख",
           "box": {
             "x": 889,
@@ -2534,6 +3559,8 @@
         {
           "hand": "V",
           "line": "V-05",
+          "w": 2,
+          "doubts": [],
           "written": "शाकीनान",
           "box": {
             "x": 250,
@@ -2545,6 +3572,8 @@
         {
           "hand": "VIa",
           "line": "VIa-03",
+          "w": 10,
+          "doubts": [],
           "written": "शाकीनान",
           "box": {
             "x": 1000,
@@ -2556,6 +3585,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 10,
+          "doubts": [],
           "written": "शाकीनान",
           "box": {
             "x": 973,
@@ -2567,6 +3598,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-05",
+          "w": 1,
+          "doubts": [],
           "written": "साकीनान",
           "box": {
             "x": 38,
@@ -2578,6 +3611,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-03",
+          "w": 10,
+          "doubts": [],
           "written": "शाकी",
           "box": {
             "x": 1044,
@@ -2589,6 +3624,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-04",
+          "w": 1,
+          "doubts": [],
           "written": "नान",
           "box": {
             "x": 59,
@@ -2609,6 +3646,8 @@
         {
           "hand": "V",
           "line": "V-05",
+          "w": 3,
+          "doubts": [],
           "written": "मौजे",
           "box": {
             "x": 524,
@@ -2620,6 +3659,8 @@
         {
           "hand": "VIa",
           "line": "VIa-04",
+          "w": 1,
+          "doubts": [],
           "written": "मौजे",
           "box": {
             "x": 41,
@@ -2631,6 +3672,8 @@
         {
           "hand": "VIb",
           "line": "VIb-03",
+          "w": 11,
+          "doubts": [],
           "written": "मौ",
           "box": {
             "x": 1175,
@@ -2642,6 +3685,8 @@
         {
           "hand": "VIb",
           "line": "VIb-04",
+          "w": 1,
+          "doubts": [],
           "written": "जे",
           "box": {
             "x": 73,
@@ -2653,6 +3698,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-05",
+          "w": 2,
+          "doubts": [],
           "written": "मोजे",
           "box": {
             "x": 365,
@@ -2664,6 +3711,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-04",
+          "w": 2,
+          "doubts": [],
           "written": "मौजे",
           "box": {
             "x": 162,
@@ -2684,6 +3733,8 @@
         {
           "hand": "V",
           "line": "V-05",
+          "w": 4,
+          "doubts": [],
           "written": "करतापुर",
           "box": {
             "x": 611,
@@ -2695,6 +3746,8 @@
         {
           "hand": "VIa",
           "line": "VIa-04",
+          "w": 2,
+          "doubts": [],
           "written": "करतापुर",
           "box": {
             "x": 140,
@@ -2706,6 +3759,8 @@
         {
           "hand": "VIb",
           "line": "VIb-04",
+          "w": 2,
+          "doubts": [],
           "written": "करतापुर",
           "box": {
             "x": 129,
@@ -2717,6 +3772,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-05",
+          "w": 3,
+          "doubts": [],
           "written": "करतापुर",
           "box": {
             "x": 506,
@@ -2728,6 +3785,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-04",
+          "w": 3,
+          "doubts": [],
           "written": "करतापुर",
           "box": {
             "x": 249,
@@ -2750,6 +3809,8 @@
         {
           "hand": "V",
           "line": "V-05",
+          "w": 5,
+          "doubts": [],
           "written": "इलाके",
           "box": {
             "x": 893,
@@ -2761,6 +3822,8 @@
         {
           "hand": "VIa",
           "line": "VIa-04",
+          "w": 3,
+          "doubts": [],
           "written": "इलाके",
           "box": {
             "x": 324,
@@ -2772,6 +3835,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-05",
+          "w": 4,
+          "doubts": [],
           "written": "इलाके",
           "box": {
             "x": 755,
@@ -2783,6 +3848,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-04",
+          "w": 4,
+          "doubts": [],
           "written": "इलाके",
           "box": {
             "x": 406,
@@ -2803,6 +3870,8 @@
         {
           "hand": "V",
           "line": "V-06",
+          "w": 1,
+          "doubts": [],
           "written": "थाना",
           "box": {
             "x": 31,
@@ -2814,6 +3883,8 @@
         {
           "hand": "VIa",
           "line": "VIa-04",
+          "w": 4,
+          "doubts": [],
           "written": "थाने",
           "box": {
             "x": 463,
@@ -2825,6 +3896,8 @@
         {
           "hand": "VIb",
           "line": "VIb-04",
+          "w": 3,
+          "doubts": [],
           "written": "थाने",
           "box": {
             "x": 293,
@@ -2836,6 +3909,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-05",
+          "w": 5,
+          "doubts": [],
           "written": "थाने",
           "box": {
             "x": 943,
@@ -2847,6 +3922,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-04",
+          "w": 5,
+          "doubts": [],
           "written": "थाने",
           "box": {
             "x": 505,
@@ -2867,6 +3944,8 @@
         {
           "hand": "V",
           "line": "V-06",
+          "w": 2,
+          "doubts": [],
           "written": "आलमगंज",
           "box": {
             "x": 179,
@@ -2878,6 +3957,8 @@
         {
           "hand": "VIa",
           "line": "VIa-04",
+          "w": 5,
+          "doubts": [],
           "written": "आलमगंज",
           "box": {
             "x": 564,
@@ -2889,6 +3970,8 @@
         {
           "hand": "VIb",
           "line": "VIb-04",
+          "w": 4,
+          "doubts": [],
           "written": "आलमगंज",
           "box": {
             "x": 388,
@@ -2900,6 +3983,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-05",
+          "w": 6,
+          "doubts": [],
           "written": "आ",
           "box": {
             "x": 1088,
@@ -2911,6 +3996,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-06",
+          "w": 1,
+          "doubts": [],
           "written": "लमगंज",
           "box": {
             "x": 46,
@@ -2922,6 +4009,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-04",
+          "w": 6,
+          "doubts": [],
           "written": "आलमगंज",
           "box": {
             "x": 598,
@@ -2942,6 +4031,18 @@
         {
           "hand": "V",
           "line": "V-06",
+          "w": 3,
+          "doubts": [
+            {
+              "word": 3,
+              "written": "मुदालेह",
+              "could_be": [
+                "मुदालेइ",
+                "मुदालइ"
+              ],
+              "why": "The bar over ल runs straight into the top of the last letter. From the bar's end the letter goes down exactly like the ह of शुबह (line 12) and of हेदाएत (line 14). If the bar is instead the head of the letter, it is इ, as printed."
+            }
+          ],
           "written": "मुदालेह",
           "box": {
             "x": 815,
@@ -2953,6 +4054,8 @@
         {
           "hand": "VIa",
           "line": "VIa-04",
+          "w": 6,
+          "doubts": [],
           "written": "मुदालेह",
           "box": {
             "x": 993,
@@ -2964,6 +4067,8 @@
         {
           "hand": "VIb",
           "line": "VIb-04",
+          "w": 5,
+          "doubts": [],
           "written": "मुदालेह",
           "box": {
             "x": 1041,
@@ -2975,6 +4080,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-06",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "मुदालेह",
+              "could_be": [
+                "मुदालेइ"
+              ],
+              "why": "The print has i. The tail leaves from the left and runs down to the right, as in the ह of राह and गवाह; the tail of the इ of मुदइ and इलाके curls to the left."
+            }
+          ],
           "written": "मुदालेह",
           "box": {
             "x": 974,
@@ -2986,6 +4102,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-04",
+          "w": 7,
+          "doubts": [
+            {
+              "word": 7,
+              "written": "मुदालेह",
+              "could_be": [
+                "मुदालेइ"
+              ],
+              "why": "The print has i. ल runs into the last letter. That letter lacks the arch this hand puts on every इ and has the zigzag and right-hand tail of its ह."
+            }
+          ],
           "written": "मुदालेह",
           "box": {
             "x": 854,
@@ -3006,6 +4133,8 @@
         {
           "hand": "V",
           "line": "V-07",
+          "w": 1,
+          "doubts": [],
           "written": "जुरुम",
           "box": {
             "x": 86,
@@ -3017,6 +4146,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 1,
+          "doubts": [],
           "written": "जुरुम",
           "box": {
             "x": 24,
@@ -3028,6 +4159,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 1,
+          "doubts": [],
           "written": "जुरम",
           "box": {
             "x": 121,
@@ -3039,6 +4172,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-07",
+          "w": 1,
+          "doubts": [],
           "written": "जुरुम",
           "box": {
             "x": 35,
@@ -3050,6 +4185,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 1,
+          "doubts": [],
           "written": "जुरम",
           "box": {
             "x": 42,
@@ -3070,6 +4207,8 @@
         {
           "hand": "V",
           "line": "V-07",
+          "w": 2,
+          "doubts": [],
           "written": "पकर",
           "box": {
             "x": 276,
@@ -3081,6 +4220,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 2,
+          "doubts": [],
           "written": "पकर",
           "box": {
             "x": 169,
@@ -3092,6 +4233,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 2,
+          "doubts": [],
           "written": "पकर",
           "box": {
             "x": 253,
@@ -3103,6 +4246,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-07",
+          "w": 2,
+          "doubts": [],
           "written": "पकर",
           "box": {
             "x": 212,
@@ -3114,6 +4259,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 2,
+          "doubts": [],
           "written": "पकर",
           "box": {
             "x": 158,
@@ -3134,6 +4281,8 @@
         {
           "hand": "V",
           "line": "V-07",
+          "w": 3,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 437,
@@ -3145,6 +4294,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 3,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 282,
@@ -3156,6 +4307,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 3,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 344,
@@ -3167,6 +4320,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-07",
+          "w": 3,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 334,
@@ -3178,6 +4333,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 3,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 250,
@@ -3198,6 +4355,8 @@
         {
           "hand": "V",
           "line": "V-07",
+          "w": 4,
+          "doubts": [],
           "written": "जाने",
           "box": {
             "x": 451,
@@ -3209,6 +4368,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 4,
+          "doubts": [],
           "written": "जाने",
           "box": {
             "x": 323,
@@ -3220,6 +4381,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 4,
+          "doubts": [],
           "written": "जाने",
           "box": {
             "x": 397,
@@ -3231,6 +4394,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-07",
+          "w": 4,
+          "doubts": [],
           "written": "जाने",
           "box": {
             "x": 402,
@@ -3242,6 +4407,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 4,
+          "doubts": [],
           "written": "जाने",
           "box": {
             "x": 298,
@@ -3262,6 +4429,17 @@
         {
           "hand": "V",
           "line": "V-07",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "अशनाए",
+              "could_be": [
+                "अशनाऐ"
+              ],
+              "why": "A separate slanting bar stands above the letter e. Plate II gives e with one stroke on top and ai with two, so it is read ए; but the other four ए of this hand have no bar."
+            }
+          ],
           "written": "अशनाए",
           "box": {
             "x": 605,
@@ -3273,6 +4451,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 5,
+          "doubts": [],
           "written": "अशनाए",
           "box": {
             "x": 445,
@@ -3284,6 +4464,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 5,
+          "doubts": [],
           "written": "अशनाए",
           "box": {
             "x": 493,
@@ -3295,6 +4477,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-07",
+          "w": 5,
+          "doubts": [],
           "written": "असनाए",
           "box": {
             "x": 547,
@@ -3306,6 +4490,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "आशनाए",
+              "could_be": [
+                "अशनाए"
+              ],
+              "why": "A separate upright follows अ, as in आलमगंज (line 4); the print has a short a."
+            }
+          ],
           "written": "आशनाए",
           "box": {
             "x": 405,
@@ -3326,6 +4521,8 @@
         {
           "hand": "V",
           "line": "V-07",
+          "w": 6,
+          "doubts": [],
           "written": "राह",
           "box": {
             "x": 847,
@@ -3337,6 +4534,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 6,
+          "doubts": [],
           "written": "राह",
           "box": {
             "x": 655,
@@ -3348,6 +4547,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 6,
+          "doubts": [],
           "written": "राह",
           "box": {
             "x": 651,
@@ -3359,6 +4560,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-07",
+          "w": 6,
+          "doubts": [],
           "written": "राह",
           "box": {
             "x": 836,
@@ -3370,6 +4573,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 6,
+          "doubts": [],
           "written": "राह",
           "box": {
             "x": 588,
@@ -3390,6 +4595,8 @@
         {
           "hand": "V",
           "line": "V-07",
+          "w": 7,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 980,
@@ -3401,6 +4608,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 7,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 759,
@@ -3412,6 +4621,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 7,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 713,
@@ -3423,6 +4634,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-07",
+          "w": 7,
+          "doubts": [],
           "written": "से",
           "box": {
             "x": 936,
@@ -3434,6 +4647,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 7,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 650,
@@ -3454,6 +4669,8 @@
         {
           "hand": "V",
           "line": "V-07",
+          "w": 8,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 1017,
@@ -3465,6 +4682,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 8,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 803,
@@ -3476,6 +4695,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 8,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 750,
@@ -3487,6 +4708,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 1,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 33,
@@ -3498,6 +4721,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 8,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 699,
@@ -3518,6 +4743,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 1,
+          "doubts": [],
           "written": "करने",
           "box": {
             "x": 48,
@@ -3529,6 +4756,8 @@
         {
           "hand": "VIa",
           "line": "VIa-05",
+          "w": 9,
+          "doubts": [],
           "written": "कर",
           "box": {
             "x": 868,
@@ -3540,6 +4769,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 1,
+          "doubts": [],
           "written": "ने",
           "box": {
             "x": 57,
@@ -3551,6 +4782,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 9,
+          "doubts": [],
           "written": "करने",
           "box": {
             "x": 793,
@@ -3562,6 +4795,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 2,
+          "doubts": [],
           "written": "करने",
           "box": {
             "x": 116,
@@ -3573,6 +4808,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 9,
+          "doubts": [],
           "written": "करने",
           "box": {
             "x": 756,
@@ -3593,6 +4830,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 2,
+          "doubts": [],
           "written": "मार",
           "box": {
             "x": 204,
@@ -3604,6 +4843,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 2,
+          "doubts": [],
           "written": "मार",
           "box": {
             "x": 110,
@@ -3615,6 +4856,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 10,
+          "doubts": [],
           "written": "मार",
           "box": {
             "x": 887,
@@ -3626,6 +4869,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 3,
+          "doubts": [],
           "written": "मार",
           "box": {
             "x": 266,
@@ -3637,6 +4882,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-05",
+          "w": 10,
+          "doubts": [],
           "written": "मार",
           "box": {
             "x": 876,
@@ -3657,6 +4904,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 3,
+          "doubts": [],
           "written": "पीट",
           "box": {
             "x": 343,
@@ -3668,6 +4917,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 3,
+          "doubts": [],
           "written": "पीट",
           "box": {
             "x": 191,
@@ -3679,6 +4930,18 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 11,
+          "doubts": [
+            {
+              "word": 11,
+              "written": "पीठ",
+              "could_be": [
+                "पीट",
+                "पीढ"
+              ],
+              "why": "The last letter is a short neck on a closed ring with a clear opening in it, the ठ of Plate II; ट in झोटी (line 3) is open. Both readers had पीढ, but ढ on Plate II is a 2 with a curl inside. The word needs ट, whose base may have been closed by ink."
+            }
+          ],
           "written": "पीठ",
           "box": {
             "x": 957,
@@ -3690,6 +4953,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 4,
+          "doubts": [],
           "written": "पीट",
           "box": {
             "x": 369,
@@ -3701,6 +4966,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 1,
+          "doubts": [],
           "written": "पीट",
           "box": {
             "x": 53,
@@ -3721,6 +4988,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 4,
+          "doubts": [],
           "written": "लात",
           "box": {
             "x": 468,
@@ -3732,6 +5001,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 4,
+          "doubts": [],
           "written": "लात",
           "box": {
             "x": 282,
@@ -3743,6 +5014,8 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 12,
+          "doubts": [],
           "written": "लात",
           "box": {
             "x": 1038,
@@ -3754,6 +5027,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 5,
+          "doubts": [],
           "written": "लात",
           "box": {
             "x": 530,
@@ -3765,6 +5040,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 2,
+          "doubts": [],
           "written": "लात",
           "box": {
             "x": 143,
@@ -3785,6 +5062,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 5,
+          "doubts": [],
           "written": "मुका",
           "box": {
             "x": 542,
@@ -3796,6 +5075,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 5,
+          "doubts": [],
           "written": "मुके",
           "box": {
             "x": 380,
@@ -3807,6 +5088,17 @@
         {
           "hand": "VIb",
           "line": "VIb-05",
+          "w": 13,
+          "doubts": [
+            {
+              "word": 13,
+              "written": "मुंके",
+              "could_be": [
+                "मुके"
+              ],
+              "why": "A short thick dash over मु, the same as the nasal mark over मंगल in line 8; then the e bar over क. The print has muká."
+            }
+          ],
           "written": "मुंके",
           "box": {
             "x": 1111,
@@ -3818,6 +5110,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 6,
+          "doubts": [
+            {
+              "word": 6,
+              "written": "मुंके",
+              "could_be": [
+                "मुंक"
+              ],
+              "why": "One long e bar starts above क and ends above the next letter, so it may belong to either."
+            }
+          ],
           "written": "मुंके",
           "box": {
             "x": 654,
@@ -3829,6 +5132,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 3,
+          "doubts": [],
           "written": "मुके",
           "box": {
             "x": 225,
@@ -3849,6 +5154,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 6,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 755,
@@ -3860,6 +5167,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 6,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 476,
@@ -3871,6 +5180,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 1,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 164,
@@ -3882,6 +5193,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 7,
+          "doubts": [
+            {
+              "word": 7,
+              "written": "श",
+              "could_be": [
+                "शे"
+              ],
+              "why": "The same bar may belong here; the word is se."
+            }
+          ],
           "written": "श",
           "box": {
             "x": 760,
@@ -3893,6 +5215,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 4,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 293,
@@ -3913,6 +5237,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 7,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 789,
@@ -3924,6 +5250,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 7,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 529,
@@ -3935,6 +5263,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 2,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 209,
@@ -3946,6 +5276,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 8,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 825,
@@ -3957,6 +5289,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 5,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 338,
@@ -3977,6 +5311,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 8,
+          "doubts": [],
           "written": "कमर",
           "box": {
             "x": 898,
@@ -3988,6 +5324,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 8,
+          "doubts": [],
           "written": "कमर",
           "box": {
             "x": 586,
@@ -3999,6 +5337,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 3,
+          "doubts": [],
           "written": "कमर",
           "box": {
             "x": 246,
@@ -4010,6 +5350,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-08",
+          "w": 9,
+          "doubts": [],
           "written": "क",
           "box": {
             "x": 901,
@@ -4021,6 +5363,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-09",
+          "w": 1,
+          "doubts": [],
           "written": "मर",
           "box": {
             "x": 43,
@@ -4032,6 +5376,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 6,
+          "doubts": [
+            {
+              "word": 6,
+              "written": "कम्र",
+              "could_be": [
+                "कमर"
+              ],
+              "why": "A slanting stroke below म and no separate र."
+            }
+          ],
           "written": "कम्र",
           "box": {
             "x": 389,
@@ -4052,6 +5407,8 @@
         {
           "hand": "V",
           "line": "V-08",
+          "w": 9,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 1080,
@@ -4063,6 +5420,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 9,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 696,
@@ -4074,6 +5433,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 4,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 335,
@@ -4085,6 +5446,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-09",
+          "w": 2,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 143,
@@ -4096,6 +5459,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 7,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 444,
@@ -4116,6 +5481,8 @@
         {
           "hand": "V",
           "line": "V-09",
+          "w": 1,
+          "doubts": [],
           "written": "अंगवछा",
           "box": {
             "x": 55,
@@ -4127,6 +5494,8 @@
         {
           "hand": "VIa",
           "line": "VIa-06",
+          "w": 10,
+          "doubts": [],
           "written": "अगवछा",
           "box": {
             "x": 738,
@@ -4138,6 +5507,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 5,
+          "doubts": [],
           "written": "अंगवछा",
           "box": {
             "x": 372,
@@ -4149,6 +5520,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-09",
+          "w": 3,
+          "doubts": [],
           "written": "अगवछा",
           "box": {
             "x": 206,
@@ -4160,6 +5533,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 8,
+          "doubts": [
+            {
+              "word": 8,
+              "written": "अगवोछा",
+              "could_be": [
+                "अगवछा"
+              ],
+              "why": "An upright and a bar after व give o; the print has av'."
+            }
+          ],
           "written": "अगवोछा",
           "box": {
             "x": 481,
@@ -4180,6 +5564,8 @@
         {
           "hand": "V",
           "line": "V-09",
+          "w": 2,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 349,
@@ -4191,6 +5577,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 1,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 55,
@@ -4202,6 +5590,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 6,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 574,
@@ -4213,6 +5603,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-09",
+          "w": 4,
+          "doubts": [],
           "written": "से",
           "box": {
             "x": 523,
@@ -4224,6 +5616,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 9,
+          "doubts": [],
           "written": "शे",
           "box": {
             "x": 712,
@@ -4244,6 +5638,8 @@
         {
           "hand": "V",
           "line": "V-09",
+          "w": 3,
+          "doubts": [],
           "written": "बांध",
           "box": {
             "x": 400,
@@ -4255,6 +5651,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 2,
+          "doubts": [],
           "written": "बाध",
           "box": {
             "x": 103,
@@ -4266,6 +5664,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 7,
+          "doubts": [],
           "written": "बांध",
           "box": {
             "x": 615,
@@ -4277,6 +5677,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-09",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "बाध",
+              "could_be": [
+                "बाघ"
+              ],
+              "why": "ध and घ are very close in this hand."
+            }
+          ],
           "written": "बाध",
           "box": {
             "x": 583,
@@ -4288,6 +5699,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 10,
+          "doubts": [],
           "written": "बाध",
           "box": {
             "x": 769,
@@ -4308,6 +5721,8 @@
         {
           "hand": "V",
           "line": "V-09",
+          "w": 4,
+          "doubts": [],
           "written": "कर",
           "box": {
             "x": 590,
@@ -4319,6 +5734,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 3,
+          "doubts": [],
           "written": "कर",
           "box": {
             "x": 208,
@@ -4330,6 +5747,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 8,
+          "doubts": [],
           "written": "कर",
           "box": {
             "x": 710,
@@ -4341,6 +5760,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-09",
+          "w": 6,
+          "doubts": [],
           "written": "कर",
           "box": {
             "x": 714,
@@ -4352,6 +5773,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-06",
+          "w": 11,
+          "doubts": [],
           "written": "कर",
           "box": {
             "x": 876,
@@ -4372,6 +5795,8 @@
         {
           "hand": "V",
           "line": "V-09",
+          "w": 5,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 713,
@@ -4383,6 +5808,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 4,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 277,
@@ -4394,6 +5821,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 9,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 775,
@@ -4405,6 +5834,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-09",
+          "w": 7,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 809,
@@ -4416,6 +5847,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-07",
+          "w": 1,
+          "doubts": [],
           "written": "ले",
           "box": {
             "x": 42,
@@ -4436,6 +5869,8 @@
         {
           "hand": "V",
           "line": "V-09",
+          "w": 6,
+          "doubts": [],
           "written": "जाना",
           "box": {
             "x": 734,
@@ -4447,6 +5882,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 5,
+          "doubts": [],
           "written": "जाना",
           "box": {
             "x": 334,
@@ -4458,6 +5895,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 10,
+          "doubts": [],
           "written": "जाना",
           "box": {
             "x": 819,
@@ -4469,6 +5908,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-09",
+          "w": 8,
+          "doubts": [],
           "written": "जाना",
           "box": {
             "x": 866,
@@ -4480,6 +5921,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-07",
+          "w": 2,
+          "doubts": [],
           "written": "जाना",
           "box": {
             "x": 87,
@@ -4500,6 +5943,8 @@
         {
           "hand": "V",
           "line": "V-09",
+          "w": 7,
+          "doubts": [],
           "written": "थाना",
           "box": {
             "x": 913,
@@ -4511,6 +5956,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 6,
+          "doubts": [],
           "written": "थाना",
           "box": {
             "x": 460,
@@ -4522,6 +5969,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 11,
+          "doubts": [],
           "written": "थाना",
           "box": {
             "x": 937,
@@ -4533,6 +5982,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-10",
+          "w": 1,
+          "doubts": [
+            {
+              "word": 1,
+              "written": "थाना",
+              "could_be": [
+                "याना"
+              ],
+              "why": "The upper loop of थ is not closed here, unlike थाने in lines 5 and 13."
+            }
+          ],
           "written": "थाना",
           "box": {
             "x": 45,
@@ -4544,6 +6004,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-07",
+          "w": 3,
+          "doubts": [],
           "written": "थाना",
           "box": {
             "x": 214,
@@ -4564,6 +6026,17 @@
         {
           "hand": "V",
           "line": "V-09",
+          "w": 8,
+          "doubts": [
+            {
+              "word": 8,
+              "written": "प्र",
+              "could_be": [
+                "प"
+              ],
+              "why": "A stroke crosses the foot of प and runs to the right: the joined ra, or only a closing flourish."
+            }
+          ],
           "written": "प्र",
           "box": {
             "x": 1039,
@@ -4575,6 +6048,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 7,
+          "doubts": [],
           "written": "पर",
           "box": {
             "x": 604,
@@ -4586,6 +6061,17 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 12,
+          "doubts": [
+            {
+              "word": 12,
+              "written": "प्र",
+              "could_be": [
+                "प"
+              ],
+              "why": "A stroke crosses the foot of प and runs on under दफा: the joined ra, as in the print, or a flourish."
+            }
+          ],
           "written": "प्र",
           "box": {
             "x": 1041,
@@ -4597,6 +6083,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-10",
+          "w": 2,
+          "doubts": [],
           "written": "प्र",
           "box": {
             "x": 214,
@@ -4608,6 +6096,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-07",
+          "w": 4,
+          "doubts": [],
           "written": "पर",
           "box": {
             "x": 339,
@@ -4628,6 +6118,8 @@
         {
           "hand": "V",
           "line": "V-10",
+          "w": 1,
+          "doubts": [],
           "written": "दफा",
           "box": {
             "x": 47,
@@ -4639,6 +6131,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 8,
+          "doubts": [],
           "written": "दफा",
           "box": {
             "x": 669,
@@ -4650,6 +6144,8 @@
         {
           "hand": "VIb",
           "line": "VIb-06",
+          "w": 13,
+          "doubts": [],
           "written": "दफा",
           "box": {
             "x": 1072,
@@ -4661,6 +6157,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-10",
+          "w": 3,
+          "doubts": [],
           "written": "दफा",
           "box": {
             "x": 269,
@@ -4672,6 +6170,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-07",
+          "w": 5,
+          "doubts": [],
           "written": "दफा",
           "box": {
             "x": 408,
@@ -4692,6 +6192,8 @@
         {
           "hand": "V",
           "line": "V-10",
+          "w": 2,
+          "doubts": [],
           "written": "३५२",
           "box": {
             "x": 212,
@@ -4703,6 +6205,8 @@
         {
           "hand": "VIa",
           "line": "VIa-07",
+          "w": 9,
+          "doubts": [],
           "written": "३५२",
           "box": {
             "x": 813,
@@ -4714,6 +6218,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 1,
+          "doubts": [],
           "written": "३५२",
           "box": {
             "x": 154,
@@ -4725,6 +6231,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-10",
+          "w": 4,
+          "doubts": [],
           "written": "३५२",
           "box": {
             "x": 423,
@@ -4736,6 +6244,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-07",
+          "w": 6,
+          "doubts": [],
           "written": "३५२",
           "box": {
             "x": 612,
@@ -4756,6 +6266,8 @@
         {
           "hand": "V",
           "line": "V-10",
+          "w": 3,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 383,
@@ -4767,6 +6279,8 @@
         {
           "hand": "VIa",
           "line": "VIa-08",
+          "w": 1,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 55,
@@ -4778,6 +6292,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 2,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 268,
@@ -4789,6 +6305,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-10",
+          "w": 5,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 566,
@@ -4800,6 +6318,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-07",
+          "w": 7,
+          "doubts": [],
           "written": "वो",
           "box": {
             "x": 770,
@@ -4820,6 +6340,8 @@
         {
           "hand": "V",
           "line": "V-10",
+          "w": 4,
+          "doubts": [],
           "written": "३४१",
           "box": {
             "x": 424,
@@ -4831,6 +6353,8 @@
         {
           "hand": "VIa",
           "line": "VIa-08",
+          "w": 2,
+          "doubts": [],
           "written": "३४१",
           "box": {
             "x": 110,
@@ -4842,6 +6366,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 3,
+          "doubts": [],
           "written": "३४१",
           "box": {
             "x": 322,
@@ -4853,6 +6379,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-10",
+          "w": 6,
+          "doubts": [],
           "written": "३४१",
           "box": {
             "x": 650,
@@ -4864,6 +6392,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-07",
+          "w": 8,
+          "doubts": [],
           "written": "३४१",
           "box": {
             "x": 821,
@@ -4884,6 +6414,8 @@
         {
           "hand": "V",
           "line": "V-10",
+          "w": 5,
+          "doubts": [],
           "written": "पीनल",
           "box": {
             "x": 622,
@@ -4895,6 +6427,8 @@
         {
           "hand": "VIa",
           "line": "VIa-08",
+          "w": 3,
+          "doubts": [],
           "written": "पीनल",
           "box": {
             "x": 239,
@@ -4906,6 +6440,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 4,
+          "doubts": [],
           "written": "पीनल",
           "box": {
             "x": 438,
@@ -4917,6 +6453,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-10",
+          "w": 7,
+          "doubts": [],
           "written": "पीनल",
           "box": {
             "x": 815,
@@ -4928,6 +6466,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 1,
+          "doubts": [],
           "written": "पीनल",
           "box": {
             "x": 44,
@@ -4948,6 +6488,8 @@
         {
           "hand": "V",
           "line": "V-10",
+          "w": 6,
+          "doubts": [],
           "written": "कोड",
           "box": {
             "x": 798,
@@ -4959,6 +6501,8 @@
         {
           "hand": "VIa",
           "line": "VIa-08",
+          "w": 4,
+          "doubts": [],
           "written": "कोड",
           "box": {
             "x": 378,
@@ -4970,6 +6514,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 5,
+          "doubts": [],
           "written": "कोड",
           "box": {
             "x": 558,
@@ -4981,6 +6527,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-11",
+          "w": 1,
+          "doubts": [],
           "written": "कोड",
           "box": {
             "x": 45,
@@ -4992,6 +6540,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "कोट",
+              "could_be": [
+                "कोड"
+              ],
+              "why": "The print has ḍ. The sign is the ट of पीट (line 6), not the ड of the margin."
+            }
+          ],
           "written": "कोट",
           "box": {
             "x": 192,
@@ -5012,6 +6571,8 @@
         {
           "hand": "V",
           "line": "V-10",
+          "w": 7,
+          "doubts": [],
           "written": "मवकुए",
           "box": {
             "x": 925,
@@ -5023,6 +6584,8 @@
         {
           "hand": "VIa",
           "line": "VIa-08",
+          "w": 5,
+          "doubts": [],
           "written": "मौवकुए",
           "box": {
             "x": 490,
@@ -5034,6 +6597,17 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 6,
+          "doubts": [
+            {
+              "word": 6,
+              "written": "मौकुए",
+              "could_be": [
+                "मौकुऐ"
+              ],
+              "why": "One stroke stands over the letter e. Plate II gives e with one stroke and ai with two, so it is read ए; but ए has no stroke in lines 5, 8 and 19."
+            }
+          ],
           "written": "मौकुए",
           "box": {
             "x": 642,
@@ -5045,6 +6619,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-11",
+          "w": 2,
+          "doubts": [],
           "written": "मवकुए",
           "box": {
             "x": 192,
@@ -5056,6 +6632,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 3,
+          "doubts": [],
           "written": "मौकुए",
           "box": {
             "x": 301,
@@ -5076,6 +6654,8 @@
         {
           "hand": "V",
           "line": "V-11",
+          "w": 1,
+          "doubts": [],
           "written": "२२",
           "box": {
             "x": 50,
@@ -5087,6 +6667,8 @@
         {
           "hand": "VIa",
           "line": "VIa-08",
+          "w": 6,
+          "doubts": [],
           "written": "२२",
           "box": {
             "x": 680,
@@ -5098,6 +6680,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 7,
+          "doubts": [],
           "written": "२२",
           "box": {
             "x": 750,
@@ -5109,6 +6693,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-11",
+          "w": 3,
+          "doubts": [],
           "written": "२२",
           "box": {
             "x": 441,
@@ -5120,6 +6706,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 4,
+          "doubts": [],
           "written": "२२",
           "box": {
             "x": 447,
@@ -5140,6 +6728,8 @@
         {
           "hand": "V",
           "line": "V-11",
+          "w": 2,
+          "doubts": [],
           "written": "जुन",
           "box": {
             "x": 120,
@@ -5151,6 +6741,8 @@
         {
           "hand": "VIa",
           "line": "VIa-08",
+          "w": 7,
+          "doubts": [],
           "written": "जुन",
           "box": {
             "x": 736,
@@ -5162,6 +6754,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 8,
+          "doubts": [],
           "written": "जुन",
           "box": {
             "x": 814,
@@ -5173,6 +6767,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-11",
+          "w": 4,
+          "doubts": [],
           "written": "जुन",
           "box": {
             "x": 537,
@@ -5184,6 +6780,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 5,
+          "doubts": [],
           "written": "जुन",
           "box": {
             "x": 511,
@@ -5204,6 +6802,8 @@
         {
           "hand": "V",
           "line": "V-11",
+          "w": 3,
+          "doubts": [],
           "written": "श",
           "box": {
             "x": 258,
@@ -5215,6 +6815,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 1,
+          "doubts": [],
           "written": "शन",
           "box": {
             "x": 62,
@@ -5226,6 +6828,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 9,
+          "doubts": [],
           "written": "श",
           "box": {
             "x": 889,
@@ -5237,6 +6841,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-11",
+          "w": 5,
+          "doubts": [],
           "written": "शन",
           "box": {
             "x": 673,
@@ -5248,6 +6854,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 6,
+          "doubts": [],
           "written": "शन",
           "box": {
             "x": 615,
@@ -5268,6 +6876,8 @@
         {
           "hand": "V",
           "line": "V-11",
+          "w": 4,
+          "doubts": [],
           "written": "१८८०",
           "box": {
             "x": 386,
@@ -5279,6 +6889,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 2,
+          "doubts": [],
           "written": "१८८०",
           "box": {
             "x": 147,
@@ -5290,6 +6902,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 10,
+          "doubts": [],
           "written": "१८८०",
           "box": {
             "x": 963,
@@ -5301,6 +6915,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-11",
+          "w": 6,
+          "doubts": [],
           "written": "१८८०",
           "box": {
             "x": 791,
@@ -5312,6 +6928,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 7,
+          "doubts": [],
           "written": "१८८०",
           "box": {
             "x": 694,
@@ -5332,6 +6950,8 @@
         {
           "hand": "V",
           "line": "V-11",
+          "w": 5,
+          "doubts": [],
           "written": "रोज",
           "box": {
             "x": 568,
@@ -5343,6 +6963,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 3,
+          "doubts": [],
           "written": "रोज",
           "box": {
             "x": 286,
@@ -5354,6 +6976,8 @@
         {
           "hand": "VIb",
           "line": "VIb-07",
+          "w": 11,
+          "doubts": [],
           "written": "रोज",
           "box": {
             "x": 1086,
@@ -5365,6 +6989,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-12",
+          "w": 1,
+          "doubts": [],
           "written": "रोज",
           "box": {
             "x": 37,
@@ -5376,6 +7002,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 8,
+          "doubts": [],
           "written": "रोज",
           "box": {
             "x": 825,
@@ -5396,6 +7024,8 @@
         {
           "hand": "V",
           "line": "V-11",
+          "w": 6,
+          "doubts": [],
           "written": "मंगल",
           "box": {
             "x": 713,
@@ -5407,6 +7037,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 4,
+          "doubts": [],
           "written": "मंगल",
           "box": {
             "x": 385,
@@ -5418,6 +7050,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 1,
+          "doubts": [],
           "written": "मंगल",
           "box": {
             "x": 179,
@@ -5429,6 +7063,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-12",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "मंगल",
+              "could_be": [
+                "मंगर"
+              ],
+              "why": "The last letter is cramped under the headline: a tiny curve turned to the right at its foot, run together with the arch. The curve is the first half of ल and has no place in र, but it is much smaller than in any other ल."
+            }
+          ],
           "written": "मंगल",
           "box": {
             "x": 151,
@@ -5440,6 +7085,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-08",
+          "w": 9,
+          "doubts": [],
           "written": "मं",
           "box": {
             "x": 914,
@@ -5451,6 +7098,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 1,
+          "doubts": [],
           "written": "गल",
           "box": {
             "x": 40,
@@ -5471,6 +7120,8 @@
         {
           "hand": "V",
           "line": "V-11",
+          "w": 7,
+          "doubts": [],
           "written": "वकत",
           "box": {
             "x": 889,
@@ -5482,6 +7133,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 5,
+          "doubts": [],
           "written": "वकत",
           "box": {
             "x": 517,
@@ -5493,6 +7146,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 2,
+          "doubts": [],
           "written": "वोखत",
           "box": {
             "x": 296,
@@ -5504,6 +7159,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-12",
+          "w": 3,
+          "doubts": [],
           "written": "वखत",
           "box": {
             "x": 317,
@@ -5515,6 +7172,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "वोकत",
+              "could_be": [
+                "वाकत"
+              ],
+              "why": "The bar above is clear, but the print has wa."
+            }
+          ],
           "written": "वोकत",
           "box": {
             "x": 118,
@@ -5535,6 +7203,8 @@
         {
           "hand": "V",
           "line": "V-11",
+          "w": 8,
+          "doubts": [],
           "written": "शात",
           "box": {
             "x": 1049,
@@ -5546,6 +7216,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 6,
+          "doubts": [],
           "written": "शात",
           "box": {
             "x": 638,
@@ -5557,6 +7229,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 3,
+          "doubts": [],
           "written": "शात",
           "box": {
             "x": 429,
@@ -5568,6 +7242,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-12",
+          "w": 4,
+          "doubts": [],
           "written": "सात",
           "box": {
             "x": 514,
@@ -5579,6 +7255,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 3,
+          "doubts": [],
           "written": "शात",
           "box": {
             "x": 271,
@@ -5599,6 +7277,8 @@
         {
           "hand": "V",
           "line": "V-12",
+          "w": 1,
+          "doubts": [],
           "written": "बजे",
           "box": {
             "x": 46,
@@ -5610,6 +7290,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 7,
+          "doubts": [],
           "written": "बजे",
           "box": {
             "x": 732,
@@ -5621,6 +7303,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 4,
+          "doubts": [],
           "written": "बजे",
           "box": {
             "x": 524,
@@ -5632,6 +7316,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-12",
+          "w": 5,
+          "doubts": [],
           "written": "बजे",
           "box": {
             "x": 642,
@@ -5643,6 +7329,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 4,
+          "doubts": [],
           "written": "बजे",
           "box": {
             "x": 368,
@@ -5663,6 +7351,8 @@
         {
           "hand": "V",
           "line": "V-12",
+          "w": 2,
+          "doubts": [],
           "written": "शुबह",
           "box": {
             "x": 131,
@@ -5674,6 +7364,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 8,
+          "doubts": [],
           "written": "शुबह",
           "box": {
             "x": 808,
@@ -5685,6 +7377,17 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "शुबेह",
+              "could_be": [
+                "शुबह"
+              ],
+              "why": "A bar stands over ब. The hook of कु from line 7 ends on it, but the tip of that hook can be seen as a separate point, so the bar is read as an e sign."
+            }
+          ],
           "written": "शुबेह",
           "box": {
             "x": 600,
@@ -5696,6 +7399,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-12",
+          "w": 6,
+          "doubts": [],
           "written": "शुबह",
           "box": {
             "x": 752,
@@ -5707,6 +7412,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 5,
+          "doubts": [],
           "written": "शुबह",
           "box": {
             "x": 446,
@@ -5727,6 +7434,8 @@
         {
           "hand": "V",
           "line": "V-12",
+          "w": 3,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 382,
@@ -5738,6 +7447,8 @@
         {
           "hand": "VIa",
           "line": "VIa-09",
+          "w": 9,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 919,
@@ -5749,6 +7460,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 6,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 714,
@@ -5760,6 +7473,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-12",
+          "w": 7,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 913,
@@ -5771,6 +7486,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 6,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 560,
@@ -5791,6 +7508,8 @@
         {
           "hand": "V",
           "line": "V-12",
+          "w": 4,
+          "doubts": [],
           "written": "इतलाए",
           "box": {
             "x": 423,
@@ -5802,6 +7521,8 @@
         {
           "hand": "VIa",
           "line": "VIa-10",
+          "w": 1,
+          "doubts": [],
           "written": "इतलाए",
           "box": {
             "x": 57,
@@ -5813,6 +7534,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 7,
+          "doubts": [],
           "written": "इतलाए",
           "box": {
             "x": 757,
@@ -5824,6 +7547,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-13",
+          "w": 1,
+          "doubts": [],
           "written": "इतलाए",
           "box": {
             "x": 37,
@@ -5835,6 +7560,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 7,
+          "doubts": [],
           "written": "इतलाए",
           "box": {
             "x": 595,
@@ -5855,6 +7582,25 @@
         {
           "hand": "V",
           "line": "V-12",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "इशफा",
+              "could_be": [
+                "उशफा"
+              ],
+              "why": "The first letter is the three-tier इ of इतलाए in the same line; the print has u."
+            },
+            {
+              "word": 5,
+              "written": "इशफा",
+              "could_be": [
+                "इशका"
+              ],
+              "why": "The third letter has the अ-like head and the hooked right stem of this hand's फ (दफा, इलताफ), not its open क; the word meant must be iská or uská."
+            }
+          ],
           "written": "इशफा",
           "box": {
             "x": 721,
@@ -5866,6 +7612,8 @@
         {
           "hand": "VIa",
           "line": "VIa-10",
+          "w": 2,
+          "doubts": [],
           "written": "इशका",
           "box": {
             "x": 203,
@@ -5877,6 +7625,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 8,
+          "doubts": [],
           "written": "इशका",
           "box": {
             "x": 910,
@@ -5888,6 +7638,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-13",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "इसका",
+              "could_be": [
+                "उसका"
+              ],
+              "why": "The print has uská; the sign is the zigzag इ, not the round उ."
+            }
+          ],
           "written": "इसका",
           "box": {
             "x": 245,
@@ -5899,6 +7660,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 8,
+          "doubts": [
+            {
+              "word": 8,
+              "written": "इशका",
+              "could_be": [
+                "उशका"
+              ],
+              "why": "The print has uská. The sign is इ with its arch, not the round उ."
+            }
+          ],
           "written": "इशका",
           "box": {
             "x": 769,
@@ -5919,6 +7691,8 @@
         {
           "hand": "V",
           "line": "V-12",
+          "w": 6,
+          "doubts": [],
           "written": "थाने",
           "box": {
             "x": 973,
@@ -5930,6 +7704,8 @@
         {
           "hand": "VIa",
           "line": "VIa-10",
+          "w": 3,
+          "doubts": [],
           "written": "थाने",
           "box": {
             "x": 338,
@@ -5941,6 +7717,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 9,
+          "doubts": [],
           "written": "थाने",
           "box": {
             "x": 1023,
@@ -5952,6 +7730,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-13",
+          "w": 3,
+          "doubts": [],
           "written": "थाने",
           "box": {
             "x": 420,
@@ -5963,6 +7743,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-09",
+          "w": 9,
+          "doubts": [],
           "written": "था",
           "box": {
             "x": 900,
@@ -5974,6 +7756,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-10",
+          "w": 1,
+          "doubts": [],
           "written": "ने",
           "box": {
             "x": 40,
@@ -5994,6 +7778,8 @@
         {
           "hand": "V",
           "line": "V-13",
+          "w": 1,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 49,
@@ -6005,6 +7791,8 @@
         {
           "hand": "VIa",
           "line": "VIa-10",
+          "w": 4,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 461,
@@ -6016,6 +7804,8 @@
         {
           "hand": "VIb",
           "line": "VIb-08",
+          "w": 10,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 1130,
@@ -6027,6 +7817,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-13",
+          "w": 4,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 566,
@@ -6038,6 +7830,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-10",
+          "w": 2,
+          "doubts": [],
           "written": "मे",
           "box": {
             "x": 77,
@@ -6058,6 +7852,8 @@
         {
           "hand": "V",
           "line": "V-13",
+          "w": 2,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 97,
@@ -6069,6 +7865,8 @@
         {
           "hand": "VIa",
           "line": "VIa-10",
+          "w": 5,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 510,
@@ -6080,6 +7878,8 @@
         {
           "hand": "VIb",
           "line": "VIb-09",
+          "w": 1,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 187,
@@ -6091,6 +7891,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-13",
+          "w": 5,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 635,
@@ -6102,6 +7904,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-10",
+          "w": 3,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 139,
@@ -6122,6 +7926,8 @@
         {
           "hand": "V",
           "line": "V-13",
+          "w": 3,
+          "doubts": [],
           "written": "पुलीश",
           "box": {
             "x": 306,
@@ -6133,6 +7939,8 @@
         {
           "hand": "VIa",
           "line": "VIa-10",
+          "w": 6,
+          "doubts": [],
           "written": "पुलीश",
           "box": {
             "x": 638,
@@ -6144,6 +7952,8 @@
         {
           "hand": "VIb",
           "line": "VIb-09",
+          "w": 2,
+          "doubts": [],
           "written": "पुलीश",
           "box": {
             "x": 306,
@@ -6155,6 +7965,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-13",
+          "w": 6,
+          "doubts": [],
           "written": "पुली",
           "box": {
             "x": 812,
@@ -6166,6 +7978,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-14",
+          "w": 1,
+          "doubts": [],
           "written": "स",
           "box": {
             "x": 36,
@@ -6177,6 +7991,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-10",
+          "w": 4,
+          "doubts": [],
           "written": "पुलीश",
           "box": {
             "x": 249,
@@ -6197,6 +8013,8 @@
         {
           "hand": "V",
           "line": "V-13",
+          "w": 4,
+          "doubts": [],
           "written": "ने",
           "box": {
             "x": 541,
@@ -6208,6 +8026,8 @@
         {
           "hand": "VIa",
           "line": "VIa-10",
+          "w": 7,
+          "doubts": [],
           "written": "ने",
           "box": {
             "x": 800,
@@ -6219,6 +8039,8 @@
         {
           "hand": "VIb",
           "line": "VIb-09",
+          "w": 3,
+          "doubts": [],
           "written": "ने",
           "box": {
             "x": 443,
@@ -6230,6 +8052,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-14",
+          "w": 2,
+          "doubts": [],
           "written": "ने",
           "box": {
             "x": 96,
@@ -6241,6 +8065,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-10",
+          "w": 5,
+          "doubts": [],
           "written": "ने",
           "box": {
             "x": 417,
@@ -6261,6 +8087,8 @@
         {
           "hand": "V",
           "line": "V-13",
+          "w": 5,
+          "doubts": [],
           "written": "बाद",
           "box": {
             "x": 589,
@@ -6272,6 +8100,8 @@
         {
           "hand": "VIa",
           "line": "VIa-10",
+          "w": 8,
+          "doubts": [],
           "written": "बाद",
           "box": {
             "x": 851,
@@ -6283,6 +8113,8 @@
         {
           "hand": "VIb",
           "line": "VIb-09",
+          "w": 4,
+          "doubts": [],
           "written": "बाद",
           "box": {
             "x": 490,
@@ -6294,6 +8126,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-14",
+          "w": 3,
+          "doubts": [],
           "written": "बाद",
           "box": {
             "x": 153,
@@ -6305,6 +8139,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-10",
+          "w": 6,
+          "doubts": [],
           "written": "बाद",
           "box": {
             "x": 470,
@@ -6325,6 +8161,8 @@
         {
           "hand": "V",
           "line": "V-13",
+          "w": 6,
+          "doubts": [],
           "written": "तहरीर",
           "box": {
             "x": 777,
@@ -6336,6 +8174,8 @@
         {
           "hand": "VIa",
           "line": "VIa-11",
+          "w": 1,
+          "doubts": [],
           "written": "तहरीर",
           "box": {
             "x": 63,
@@ -6347,6 +8187,8 @@
         {
           "hand": "VIb",
           "line": "VIb-09",
+          "w": 5,
+          "doubts": [],
           "written": "तहरीर",
           "box": {
             "x": 582,
@@ -6358,6 +8200,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-14",
+          "w": 4,
+          "doubts": [],
           "written": "तहरीर",
           "box": {
             "x": 256,
@@ -6369,6 +8213,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-10",
+          "w": 7,
+          "doubts": [],
           "written": "तहरीर",
           "box": {
             "x": 569,
@@ -6389,6 +8235,8 @@
         {
           "hand": "V",
           "line": "V-13",
+          "w": 7,
+          "doubts": [],
           "written": "रोज",
           "box": {
             "x": 986,
@@ -6400,6 +8248,8 @@
         {
           "hand": "V",
           "line": "V-14",
+          "w": 1,
+          "doubts": [],
           "written": "नामचे",
           "box": {
             "x": 43,
@@ -6411,6 +8261,8 @@
         {
           "hand": "VIa",
           "line": "VIa-11",
+          "w": 2,
+          "doubts": [],
           "written": "रोजनामचे",
           "box": {
             "x": 196,
@@ -6422,6 +8274,8 @@
         {
           "hand": "VIb",
           "line": "VIb-09",
+          "w": 6,
+          "doubts": [],
           "written": "रोजनामचे",
           "box": {
             "x": 717,
@@ -6433,6 +8287,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-14",
+          "w": 5,
+          "doubts": [],
           "written": "रोजनामचे",
           "box": {
             "x": 445,
@@ -6444,6 +8300,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-10",
+          "w": 8,
+          "doubts": [
+            {
+              "word": 8,
+              "written": "रोजनामचे",
+              "could_be": [
+                "रोजनामपे"
+              ],
+              "why": "च is open at the top here and close to प."
+            }
+          ],
           "written": "रोजनामचे",
           "box": {
             "x": 730,
@@ -6464,6 +8331,17 @@
         {
           "hand": "V",
           "line": "V-14",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "हेदाएत",
+              "could_be": [
+                "हदाएत"
+              ],
+              "why": "One long bar covers चे and ह and also meets the hook of पु from line 13; it is long enough for two e bars and is read as both."
+            }
+          ],
           "written": "हेदाएत",
           "box": {
             "x": 260,
@@ -6475,6 +8353,8 @@
         {
           "hand": "VIa",
           "line": "VIa-11",
+          "w": 3,
+          "doubts": [],
           "written": "हेदाएत",
           "box": {
             "x": 453,
@@ -6486,6 +8366,17 @@
         {
           "hand": "VIb",
           "line": "VIb-09",
+          "w": 7,
+          "doubts": [
+            {
+              "word": 7,
+              "written": "हेदाएत",
+              "could_be": [
+                "हेदाऐत"
+              ],
+              "why": "One short stroke stands above the letter e, as in line 7."
+            }
+          ],
           "written": "हेदाएत",
           "box": {
             "x": 948,
@@ -6497,6 +8388,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-14",
+          "w": 6,
+          "doubts": [],
           "written": "हेदाएत",
           "box": {
             "x": 770,
@@ -6508,6 +8401,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-11",
+          "w": 1,
+          "doubts": [
+            {
+              "word": 1,
+              "written": "हेदाएत",
+              "could_be": [
+                "हेदाइत"
+              ],
+              "why": "The fourth letter is an S-shape under a bar, not quite the ए of इतलाए (line 9)."
+            }
+          ],
           "written": "हेदाएत",
           "box": {
             "x": 26,
@@ -6528,6 +8432,8 @@
         {
           "hand": "V",
           "line": "V-14",
+          "w": 3,
+          "doubts": [],
           "written": "नालीश",
           "box": {
             "x": 525,
@@ -6539,6 +8445,8 @@
         {
           "hand": "VIa",
           "line": "VIa-11",
+          "w": 4,
+          "doubts": [],
           "written": "नालीश",
           "box": {
             "x": 615,
@@ -6550,6 +8458,8 @@
         {
           "hand": "VIb",
           "line": "VIb-09",
+          "w": 8,
+          "doubts": [],
           "written": "नाली",
           "box": {
             "x": 1078,
@@ -6561,6 +8471,8 @@
         {
           "hand": "VIb",
           "line": "VIb-10",
+          "w": 1,
+          "doubts": [],
           "written": "श",
           "box": {
             "x": 186,
@@ -6572,6 +8484,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-15",
+          "w": 1,
+          "doubts": [],
           "written": "नालीस",
           "box": {
             "x": 35,
@@ -6583,6 +8497,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-11",
+          "w": 2,
+          "doubts": [],
           "written": "नालीश",
           "box": {
             "x": 200,
@@ -6603,6 +8519,8 @@
         {
           "hand": "V",
           "line": "V-14",
+          "w": 4,
+          "doubts": [],
           "written": "हजुर",
           "box": {
             "x": 763,
@@ -6614,6 +8532,8 @@
         {
           "hand": "VIa",
           "line": "VIa-11",
+          "w": 5,
+          "doubts": [],
           "written": "हजुर",
           "box": {
             "x": 793,
@@ -6625,6 +8545,8 @@
         {
           "hand": "VIb",
           "line": "VIb-10",
+          "w": 2,
+          "doubts": [],
           "written": "हजुर",
           "box": {
             "x": 231,
@@ -6636,6 +8558,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-15",
+          "w": 2,
+          "doubts": [],
           "written": "हजुर",
           "box": {
             "x": 285,
@@ -6647,6 +8571,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-11",
+          "w": 3,
+          "doubts": [],
           "written": "हजुर",
           "box": {
             "x": 365,
@@ -6667,6 +8593,8 @@
         {
           "hand": "V",
           "line": "V-14",
+          "w": 5,
+          "doubts": [],
           "written": "का",
           "box": {
             "x": 908,
@@ -6678,6 +8606,8 @@
         {
           "hand": "VIa",
           "line": "VIa-11",
+          "w": 6,
+          "doubts": [],
           "written": "का",
           "box": {
             "x": 906,
@@ -6689,6 +8619,8 @@
         {
           "hand": "VIb",
           "line": "VIb-10",
+          "w": 3,
+          "doubts": [],
           "written": "का",
           "box": {
             "x": 335,
@@ -6700,6 +8632,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-15",
+          "w": 3,
+          "doubts": [],
           "written": "का",
           "box": {
             "x": 430,
@@ -6711,6 +8645,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-11",
+          "w": 4,
+          "doubts": [],
           "written": "का",
           "box": {
             "x": 483,
@@ -6731,6 +8667,8 @@
         {
           "hand": "V",
           "line": "V-14",
+          "w": 6,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 988,
@@ -6742,6 +8680,8 @@
         {
           "hand": "VIa",
           "line": "VIa-12",
+          "w": 1,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 56,
@@ -6753,6 +8693,8 @@
         {
           "hand": "VIb",
           "line": "VIb-10",
+          "w": 4,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 387,
@@ -6764,6 +8706,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-15",
+          "w": 4,
+          "doubts": [
+            {
+              "word": 4,
+              "written": "दीआ",
+              "could_be": [
+                "कीआ"
+              ],
+              "why": "The first letter is written over another sign, perhaps क."
+            }
+          ],
           "written": "दीआ",
           "box": {
             "x": 505,
@@ -6775,6 +8728,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-11",
+          "w": 5,
+          "doubts": [],
           "written": "दीआ",
           "box": {
             "x": 543,
@@ -6795,6 +8750,8 @@
         {
           "hand": "V",
           "line": "V-15",
+          "w": 1,
+          "doubts": [],
           "written": "नाम",
           "box": {
             "x": 90,
@@ -6806,6 +8763,8 @@
         {
           "hand": "VIa",
           "line": "VIa-13",
+          "w": 1,
+          "doubts": [],
           "written": "नाम",
           "box": {
             "x": 508,
@@ -6817,6 +8776,8 @@
         {
           "hand": "VIb",
           "line": "VIb-11",
+          "w": 1,
+          "doubts": [],
           "written": "नाम",
           "box": {
             "x": 493,
@@ -6828,6 +8789,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-16",
+          "w": 1,
+          "doubts": [],
           "written": "नाम",
           "box": {
             "x": 441,
@@ -6839,6 +8802,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-12",
+          "w": 1,
+          "doubts": [],
           "written": "नाम",
           "box": {
             "x": 503,
@@ -6859,6 +8824,8 @@
         {
           "hand": "V",
           "line": "V-15",
+          "w": 2,
+          "doubts": [],
           "written": "गवाह",
           "box": {
             "x": 186,
@@ -6870,6 +8837,8 @@
         {
           "hand": "VIa",
           "line": "VIa-13",
+          "w": 2,
+          "doubts": [],
           "written": "गवाह",
           "box": {
             "x": 608,
@@ -6881,6 +8850,8 @@
         {
           "hand": "VIb",
           "line": "VIb-11",
+          "w": 2,
+          "doubts": [],
           "written": "गवाह",
           "box": {
             "x": 586,
@@ -6892,6 +8863,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-16",
+          "w": 2,
+          "doubts": [],
           "written": "गवाह",
           "box": {
             "x": 580,
@@ -6903,6 +8876,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-12",
+          "w": 2,
+          "doubts": [],
           "written": "गवाह",
           "box": {
             "x": 592,
@@ -6923,6 +8898,8 @@
         {
           "hand": "V",
           "line": "V-16",
+          "w": 1,
+          "doubts": [],
           "written": "राम",
           "box": {
             "x": 41,
@@ -6934,6 +8911,8 @@
         {
           "hand": "VIa",
           "line": "VIa-14",
+          "w": 1,
+          "doubts": [],
           "written": "राम",
           "box": {
             "x": 54,
@@ -6945,6 +8924,8 @@
         {
           "hand": "VIb",
           "line": "VIb-12",
+          "w": 1,
+          "doubts": [],
           "written": "राम",
           "box": {
             "x": 83,
@@ -6956,6 +8937,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-17",
+          "w": 1,
+          "doubts": [],
           "written": "राम",
           "box": {
             "x": 32,
@@ -6967,6 +8950,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-13",
+          "w": 1,
+          "doubts": [],
           "written": "राम",
           "box": {
             "x": 43,
@@ -6987,6 +8972,8 @@
         {
           "hand": "V",
           "line": "V-16",
+          "w": 2,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 160,
@@ -6998,6 +8985,8 @@
         {
           "hand": "VIa",
           "line": "VIa-14",
+          "w": 2,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 140,
@@ -7009,6 +8998,8 @@
         {
           "hand": "VIb",
           "line": "VIb-12",
+          "w": 2,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 167,
@@ -7020,6 +9011,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-17",
+          "w": 2,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 138,
@@ -7031,6 +9024,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-13",
+          "w": 2,
+          "doubts": [],
           "written": "लाल",
           "box": {
             "x": 127,
@@ -7051,6 +9046,8 @@
         {
           "hand": "V",
           "line": "V-16",
+          "w": 3,
+          "doubts": [],
           "written": "शाकीन",
           "box": {
             "x": 254,
@@ -7062,6 +9059,8 @@
         {
           "hand": "VIa",
           "line": "VIa-14",
+          "w": 3,
+          "doubts": [],
           "written": "शाकीन",
           "box": {
             "x": 220,
@@ -7073,6 +9072,8 @@
         {
           "hand": "VIb",
           "line": "VIb-12",
+          "w": 3,
+          "doubts": [],
           "written": "शाकीन",
           "box": {
             "x": 251,
@@ -7084,6 +9085,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-17",
+          "w": 3,
+          "doubts": [],
           "written": "साकीन",
           "box": {
             "x": 273,
@@ -7095,6 +9098,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-13",
+          "w": 3,
+          "doubts": [],
           "written": "शाकीन",
           "box": {
             "x": 264,
@@ -7115,6 +9120,8 @@
         {
           "hand": "V",
           "line": "V-16",
+          "w": 4,
+          "doubts": [],
           "written": "मौजे",
           "box": {
             "x": 465,
@@ -7126,6 +9133,8 @@
         {
           "hand": "VIa",
           "line": "VIa-14",
+          "w": 4,
+          "doubts": [],
           "written": "मोजे",
           "box": {
             "x": 370,
@@ -7137,6 +9146,8 @@
         {
           "hand": "VIb",
           "line": "VIb-12",
+          "w": 4,
+          "doubts": [],
           "written": "मौजे",
           "box": {
             "x": 393,
@@ -7148,6 +9159,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-17",
+          "w": 4,
+          "doubts": [],
           "written": "मोज",
           "box": {
             "x": 488,
@@ -7159,6 +9172,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-13",
+          "w": 4,
+          "doubts": [],
           "written": "मौजे",
           "box": {
             "x": 426,
@@ -7179,6 +9194,8 @@
         {
           "hand": "V",
           "line": "V-16",
+          "w": 5,
+          "doubts": [],
           "written": "करतापुर",
           "box": {
             "x": 535,
@@ -7190,6 +9207,8 @@
         {
           "hand": "VIa",
           "line": "VIa-14",
+          "w": 5,
+          "doubts": [],
           "written": "करतापुर",
           "box": {
             "x": 454,
@@ -7201,6 +9220,8 @@
         {
           "hand": "VIb",
           "line": "VIb-12",
+          "w": 5,
+          "doubts": [],
           "written": "करातापुर",
           "box": {
             "x": 503,
@@ -7212,6 +9233,17 @@
         {
           "hand": "VIIa",
           "line": "VIIa-17",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "अतापुर",
+              "could_be": [
+                "आतापुर"
+              ],
+              "why": "A short separate upright stands after अ. It starts below the headline like the detached left leg of त in लात (line 8) and इलताफ (line 20), so it is read as part of त and not as a long a. The print has Kar'tápur; क and र are not there. The scribe of the right-hand petition writes the same अतापुर."
+            }
+          ],
           "written": "अतापुर",
           "box": {
             "x": 625,
@@ -7223,6 +9255,18 @@
         {
           "hand": "VIIb",
           "line": "VIIb-13",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "अ",
+              "could_be": [
+                "कर",
+                "क"
+              ],
+              "why": "The print has Kar'. The sign is plainly अ. The left-hand petition has अ in the same word (line 17)."
+            }
+          ],
           "written": "अ",
           "box": {
             "x": 541,
@@ -7234,6 +9278,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-14",
+          "w": 1,
+          "doubts": [],
           "written": "तापुर",
           "box": {
             "x": 30,
@@ -7254,6 +9300,8 @@
         {
           "hand": "V",
           "line": "V-17",
+          "w": 1,
+          "doubts": [],
           "written": "गोबरधन",
           "box": {
             "x": 40,
@@ -7265,6 +9313,18 @@
         {
           "hand": "VIa",
           "line": "VIa-15",
+          "w": 1,
+          "doubts": [
+            {
+              "word": 1,
+              "written": "गोब्रधन",
+              "could_be": [
+                "गोबधन",
+                "गोबरधन"
+              ],
+              "why": "There is no separate र. A thick slanting stroke under the foot of ब runs up into ध; it has the shape of the joined ra but could be only a joining stroke."
+            }
+          ],
           "written": "गोब्रधन",
           "box": {
             "x": 56,
@@ -7276,6 +9336,8 @@
         {
           "hand": "VIb",
           "line": "VIb-13",
+          "w": 1,
+          "doubts": [],
           "written": "गोबरधन",
           "box": {
             "x": 90,
@@ -7287,6 +9349,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-18",
+          "w": 1,
+          "doubts": [],
           "written": "गोबरधन",
           "box": {
             "x": 37,
@@ -7298,6 +9362,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-14",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "गोबरध्रन",
+              "could_be": [
+                "गोबरधन"
+              ],
+              "why": "A slanting stroke below ध, the same as in कम्र (line 6); no sound r is wanted here."
+            }
+          ],
           "written": "गोबरध्रन",
           "box": {
             "x": 129,
@@ -7318,6 +9393,8 @@
         {
           "hand": "V",
           "line": "V-17",
+          "w": 2,
+          "doubts": [],
           "written": "गोआला",
           "box": {
             "x": 327,
@@ -7329,6 +9406,8 @@
         {
           "hand": "VIa",
           "line": "VIa-15",
+          "w": 2,
+          "doubts": [],
           "written": "गोआला",
           "box": {
             "x": 235,
@@ -7340,6 +9419,8 @@
         {
           "hand": "VIb",
           "line": "VIb-13",
+          "w": 2,
+          "doubts": [],
           "written": "गोआला",
           "box": {
             "x": 286,
@@ -7351,6 +9432,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-18",
+          "w": 2,
+          "doubts": [],
           "written": "गोआला",
           "box": {
             "x": 323,
@@ -7362,6 +9445,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-14",
+          "w": 3,
+          "doubts": [],
           "written": "गोआला",
           "box": {
             "x": 326,
@@ -7382,6 +9467,8 @@
         {
           "hand": "V",
           "line": "V-17",
+          "w": 3,
+          "doubts": [],
           "written": "शा.",
           "box": {
             "x": 554,
@@ -7393,6 +9480,8 @@
         {
           "hand": "VIa",
           "line": "VIa-15",
+          "w": 3,
+          "doubts": [],
           "written": "शा:",
           "box": {
             "x": 405,
@@ -7404,6 +9493,8 @@
         {
           "hand": "VIb",
           "line": "VIb-13",
+          "w": 3,
+          "doubts": [],
           "written": "शा:",
           "box": {
             "x": 487,
@@ -7415,6 +9506,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-18",
+          "w": 3,
+          "doubts": [],
           "written": "शा:",
           "box": {
             "x": 587,
@@ -7426,6 +9519,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-14",
+          "w": 4,
+          "doubts": [],
           "written": "शा:",
           "box": {
             "x": 524,
@@ -7446,6 +9541,8 @@
         {
           "hand": "V",
           "line": "V-17",
+          "w": 4,
+          "doubts": [],
           "written": "ऐजन",
           "box": {
             "x": 658,
@@ -7457,6 +9554,17 @@
         {
           "hand": "VIa",
           "line": "VIa-15",
+          "w": 4,
+          "doubts": [
+            {
+              "word": 4,
+              "written": "ओजन",
+              "could_be": [
+                "ऐजन"
+              ],
+              "why": "After अ stands a bar that turns down into an upright, which is how this hand writes o in रोज (lines 9, 11); the word meant is aijan."
+            }
+          ],
           "written": "ओजन",
           "box": {
             "x": 475,
@@ -7468,6 +9576,8 @@
         {
           "hand": "VIb",
           "line": "VIb-13",
+          "w": 4,
+          "doubts": [],
           "written": "अइ",
           "box": {
             "x": 581,
@@ -7479,6 +9589,8 @@
         {
           "hand": "VIb",
           "line": "VIb-14",
+          "w": 1,
+          "doubts": [],
           "written": "जन",
           "box": {
             "x": 95,
@@ -7490,6 +9602,18 @@
         {
           "hand": "VIIa",
           "line": "VIIa-18",
+          "w": 4,
+          "doubts": [
+            {
+              "word": 4,
+              "written": "अुजन",
+              "could_be": [
+                "ऐजन",
+                "अीजन"
+              ],
+              "why": "अ is followed by an upright hooked to the left at its foot, like a u sign, and there is no bar above. The print has Aijan."
+            }
+          ],
           "written": "अुजन",
           "box": {
             "x": 696,
@@ -7501,6 +9625,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-15",
+          "w": 1,
+          "doubts": [],
           "written": "ऐजन",
           "box": {
             "x": 28,
@@ -7521,6 +9647,8 @@
         {
           "hand": "V",
           "line": "V-18",
+          "w": 1,
+          "doubts": [],
           "written": "शेख",
           "box": {
             "x": 22,
@@ -7532,6 +9660,8 @@
         {
           "hand": "VIa",
           "line": "VIa-16",
+          "w": 1,
+          "doubts": [],
           "written": "शेख",
           "box": {
             "x": 53,
@@ -7543,6 +9673,8 @@
         {
           "hand": "VIb",
           "line": "VIb-15",
+          "w": 1,
+          "doubts": [],
           "written": "शेख",
           "box": {
             "x": 77,
@@ -7554,6 +9686,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-19",
+          "w": 1,
+          "doubts": [],
           "written": "सेख",
           "box": {
             "x": 24,
@@ -7565,6 +9699,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-15",
+          "w": 2,
+          "doubts": [],
           "written": "शेख",
           "box": {
             "x": 146,
@@ -7585,6 +9721,8 @@
         {
           "hand": "V",
           "line": "V-18",
+          "w": 2,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 145,
@@ -7596,6 +9734,8 @@
         {
           "hand": "VIa",
           "line": "VIa-16",
+          "w": 2,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 147,
@@ -7607,6 +9747,8 @@
         {
           "hand": "VIb",
           "line": "VIb-15",
+          "w": 2,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 185,
@@ -7618,6 +9760,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-19",
+          "w": 2,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 160,
@@ -7629,6 +9773,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-15",
+          "w": 3,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 237,
@@ -7649,6 +9795,8 @@
         {
           "hand": "V",
           "line": "V-18",
+          "w": 3,
+          "doubts": [],
           "written": "बकश",
           "box": {
             "x": 339,
@@ -7660,6 +9808,8 @@
         {
           "hand": "VIa",
           "line": "VIa-16",
+          "w": 3,
+          "doubts": [],
           "written": "बकश",
           "box": {
             "x": 252,
@@ -7671,6 +9821,8 @@
         {
           "hand": "VIb",
           "line": "VIb-15",
+          "w": 3,
+          "doubts": [],
           "written": "बखश",
           "box": {
             "x": 302,
@@ -7682,6 +9834,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-19",
+          "w": 3,
+          "doubts": [],
           "written": "बकश",
           "box": {
             "x": 318,
@@ -7693,6 +9847,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-15",
+          "w": 4,
+          "doubts": [
+            {
+              "word": 4,
+              "written": "वखश",
+              "could_be": [
+                "बखश"
+              ],
+              "why": "A clear dot below the first letter, the mark of व in this hand; the word needs ब."
+            }
+          ],
           "written": "वखश",
           "box": {
             "x": 350,
@@ -7713,6 +9878,8 @@
         {
           "hand": "V",
           "line": "V-18",
+          "w": 4,
+          "doubts": [],
           "written": "शा.",
           "box": {
             "x": 535,
@@ -7724,6 +9891,8 @@
         {
           "hand": "VIa",
           "line": "VIa-16",
+          "w": 4,
+          "doubts": [],
           "written": "शा।",
           "box": {
             "x": 365,
@@ -7735,6 +9904,8 @@
         {
           "hand": "VIb",
           "line": "VIb-15",
+          "w": 4,
+          "doubts": [],
           "written": "शा:",
           "box": {
             "x": 437,
@@ -7746,6 +9917,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-19",
+          "w": 4,
+          "doubts": [],
           "written": "सा:",
           "box": {
             "x": 493,
@@ -7757,6 +9930,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-15",
+          "w": 5,
+          "doubts": [],
           "written": "शा:",
           "box": {
             "x": 469,
@@ -7777,6 +9952,8 @@
         {
           "hand": "V",
           "line": "V-18",
+          "w": 5,
+          "doubts": [],
           "written": "कुमरार",
           "box": {
             "x": 643,
@@ -7788,6 +9965,8 @@
         {
           "hand": "VIa",
           "line": "VIa-16",
+          "w": 5,
+          "doubts": [],
           "written": "कुमरार",
           "box": {
             "x": 417,
@@ -7799,6 +9978,8 @@
         {
           "hand": "VIb",
           "line": "VIb-15",
+          "w": 5,
+          "doubts": [],
           "written": "कुमरार",
           "box": {
             "x": 525,
@@ -7810,6 +9991,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-19",
+          "w": 5,
+          "doubts": [],
           "written": "कुमरार",
           "box": {
             "x": 599,
@@ -7821,6 +10004,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-15",
+          "w": 6,
+          "doubts": [],
           "written": "कुम",
           "box": {
             "x": 527,
@@ -7832,6 +10017,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-16",
+          "w": 1,
+          "doubts": [],
           "written": "रार",
           "box": {
             "x": 32,
@@ -7852,6 +10039,8 @@
         {
           "hand": "V",
           "line": "V-19",
+          "w": 1,
+          "doubts": [],
           "written": "शेख",
           "box": {
             "x": 33,
@@ -7863,6 +10052,8 @@
         {
           "hand": "VIa",
           "line": "VIa-17",
+          "w": 1,
+          "doubts": [],
           "written": "शेख",
           "box": {
             "x": 64,
@@ -7874,6 +10065,8 @@
         {
           "hand": "VIb",
           "line": "VIb-16",
+          "w": 1,
+          "doubts": [],
           "written": "शेख",
           "box": {
             "x": 80,
@@ -7885,6 +10078,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-20",
+          "w": 1,
+          "doubts": [],
           "written": "से:",
           "box": {
             "x": 28,
@@ -7896,6 +10091,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-16",
+          "w": 2,
+          "doubts": [],
           "written": "शेख",
           "box": {
             "x": 100,
@@ -7916,6 +10113,8 @@
         {
           "hand": "V",
           "line": "V-19",
+          "w": 2,
+          "doubts": [],
           "written": "इलताफ",
           "box": {
             "x": 192,
@@ -7927,6 +10126,8 @@
         {
           "hand": "VIa",
           "line": "VIa-17",
+          "w": 2,
+          "doubts": [],
           "written": "इलताफ",
           "box": {
             "x": 169,
@@ -7938,6 +10139,8 @@
         {
           "hand": "VIb",
           "line": "VIb-16",
+          "w": 2,
+          "doubts": [],
           "written": "इलताफ",
           "box": {
             "x": 168,
@@ -7949,6 +10152,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-20",
+          "w": 2,
+          "doubts": [],
           "written": "इलताफ",
           "box": {
             "x": 143,
@@ -7960,6 +10165,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-16",
+          "w": 3,
+          "doubts": [],
           "written": "इलताफ",
           "box": {
             "x": 184,
@@ -7980,6 +10187,8 @@
         {
           "hand": "V",
           "line": "V-19",
+          "w": 3,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 423,
@@ -7991,6 +10200,8 @@
         {
           "hand": "VIa",
           "line": "VIa-17",
+          "w": 3,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 339,
@@ -8002,6 +10213,8 @@
         {
           "hand": "VIb",
           "line": "VIb-16",
+          "w": 3,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 323,
@@ -8013,6 +10226,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-20",
+          "w": 3,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 371,
@@ -8024,6 +10239,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-16",
+          "w": 4,
+          "doubts": [],
           "written": "हुशेन",
           "box": {
             "x": 324,
@@ -8044,6 +10261,8 @@
         {
           "hand": "V",
           "line": "V-19",
+          "w": 4,
+          "doubts": [],
           "written": "शा.",
           "box": {
             "x": 632,
@@ -8055,6 +10274,8 @@
         {
           "hand": "VIa",
           "line": "VIa-17",
+          "w": 4,
+          "doubts": [],
           "written": "शा।",
           "box": {
             "x": 441,
@@ -8066,6 +10287,8 @@
         {
           "hand": "VIb",
           "line": "VIb-16",
+          "w": 4,
+          "doubts": [],
           "written": "शा:",
           "box": {
             "x": 432,
@@ -8077,6 +10300,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-20",
+          "w": 4,
+          "doubts": [],
           "written": "शा:",
           "box": {
             "x": 552,
@@ -8088,6 +10313,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-16",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "शा:",
+              "could_be": [
+                "शां:"
+              ],
+              "why": "Besides the colon after the word, two dots stand above it. A nasal mark would be one dot, so they are read as a stray or first try at the colon."
+            }
+          ],
           "written": "शा:",
           "box": {
             "x": 448,
@@ -8108,6 +10344,8 @@
         {
           "hand": "V",
           "line": "V-19",
+          "w": 5,
+          "doubts": [],
           "written": "कुमरार",
           "box": {
             "x": 723,
@@ -8119,6 +10357,18 @@
         {
           "hand": "VIa",
           "line": "VIa-17",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "कुममार",
+              "could_be": [
+                "कुमरार",
+                "कुमलार"
+              ],
+              "why": "The letter after म has a second upright on its left with a raised tip, like the म before it; line 16 has a plain र in this place. Quick writing may have joined म and र."
+            }
+          ],
           "written": "कुममार",
           "box": {
             "x": 502,
@@ -8130,6 +10380,8 @@
         {
           "hand": "VIb",
           "line": "VIb-16",
+          "w": 5,
+          "doubts": [],
           "written": "कुमरार",
           "box": {
             "x": 521,
@@ -8141,6 +10393,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-20",
+          "w": 5,
+          "doubts": [],
           "written": "कुमरार",
           "box": {
             "x": 670,
@@ -8152,6 +10406,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-16",
+          "w": 6,
+          "doubts": [],
           "written": "कुमरार",
           "box": {
             "x": 523,
@@ -8172,6 +10428,8 @@
         {
           "hand": "V",
           "line": "V-20",
+          "w": 1,
+          "doubts": [],
           "written": "हुकुम",
           "box": {
             "x": 935,
@@ -8183,6 +10441,8 @@
         {
           "hand": "VIa",
           "line": "VIa-18",
+          "w": 1,
+          "doubts": [],
           "written": "हुकुम",
           "box": {
             "x": 768,
@@ -8194,6 +10454,8 @@
         {
           "hand": "VIb",
           "line": "VIb-17",
+          "w": 1,
+          "doubts": [],
           "written": "हुकुम",
           "box": {
             "x": 729,
@@ -8205,6 +10467,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-21",
+          "w": 1,
+          "doubts": [],
           "written": "हुकुम",
           "box": {
             "x": 966,
@@ -8216,6 +10480,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-17",
+          "w": 1,
+          "doubts": [],
           "written": "हुकुम",
           "box": {
             "x": 955,
@@ -8236,6 +10502,8 @@
         {
           "hand": "V",
           "line": "V-20",
+          "w": 2,
+          "doubts": [],
           "written": "हुआ",
           "box": {
             "x": 934,
@@ -8247,6 +10515,8 @@
         {
           "hand": "VIa",
           "line": "VIa-18",
+          "w": 2,
+          "doubts": [],
           "written": "हुआ",
           "box": {
             "x": 821,
@@ -8258,6 +10528,8 @@
         {
           "hand": "VIb",
           "line": "VIb-17",
+          "w": 2,
+          "doubts": [],
           "written": "हुआ",
           "box": {
             "x": 746,
@@ -8269,6 +10541,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-21",
+          "w": 2,
+          "doubts": [],
           "written": "हुआ",
           "box": {
             "x": 966,
@@ -8280,6 +10554,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-17",
+          "w": 2,
+          "doubts": [],
           "written": "हुआ",
           "box": {
             "x": 965,
@@ -8300,6 +10576,8 @@
         {
           "hand": "V",
           "line": "V-20",
+          "w": 3,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 907,
@@ -8311,6 +10589,8 @@
         {
           "hand": "VIa",
           "line": "VIa-18",
+          "w": 3,
+          "doubts": [],
           "written": "की",
           "box": {
             "x": 827,
@@ -8322,6 +10602,8 @@
         {
           "hand": "VIb",
           "line": "VIb-17",
+          "w": 3,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 722,
@@ -8333,6 +10615,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-21",
+          "w": 3,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 940,
@@ -8344,6 +10628,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-17",
+          "w": 3,
+          "doubts": [
+            {
+              "word": 3,
+              "written": "की",
+              "could_be": [
+                "के"
+              ],
+              "why": "The print has ke. The letter has the upright and arch of long i, and no e bar."
+            }
+          ],
           "written": "की",
           "box": {
             "x": 972,
@@ -8364,6 +10659,8 @@
         {
           "hand": "V",
           "line": "V-21",
+          "w": 1,
+          "doubts": [],
           "written": "शपुरद",
           "box": {
             "x": 1014,
@@ -8375,6 +10672,8 @@
         {
           "hand": "VIa",
           "line": "VIa-18",
+          "w": 4,
+          "doubts": [],
           "written": "शपुरद",
           "box": {
             "x": 838,
@@ -8386,6 +10685,17 @@
         {
           "hand": "VIb",
           "line": "VIb-18",
+          "w": 1,
+          "doubts": [
+            {
+              "word": 1,
+              "written": "शपुरद",
+              "could_be": [
+                "शपुरट"
+              ],
+              "why": "The last letter has a closed top and looks more like a 2 than the open द of this hand."
+            }
+          ],
           "written": "शपुरद",
           "box": {
             "x": 856,
@@ -8397,6 +10707,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-21",
+          "w": 4,
+          "doubts": [],
           "written": "सपुरद",
           "box": {
             "x": 971,
@@ -8408,6 +10720,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-17",
+          "w": 4,
+          "doubts": [],
           "written": "शपुरद",
           "box": {
             "x": 965,
@@ -8428,6 +10742,17 @@
         {
           "hand": "V",
           "line": "V-21",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "पीफारड",
+              "could_be": [
+                "जीफारड"
+              ],
+              "why": "The first letter is an angular bowl whose stem runs below it, the pa of पीट and पीनल in this hand, not the rounded ja of मोलाजीम; the print reads Ji- and Grierson queries the name himself. In this hand ज also has a curled head (जीशटरेट, line 23), which is missing here."
+            }
+          ],
           "written": "पीफारड",
           "box": {
             "x": 1007,
@@ -8439,6 +10764,17 @@
         {
           "hand": "VIa",
           "line": "VIa-18",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "पीफारड",
+              "could_be": [
+                "जीफारड"
+              ],
+              "why": "The first letter is an angular bowl whose stem runs below it, the pa of पीट and पीनल in this hand, not the rounded ja of मोलाजीम; the print reads Ji- and Grierson queries the name himself."
+            }
+          ],
           "written": "पीफारड",
           "box": {
             "x": 851,
@@ -8450,6 +10786,35 @@
         {
           "hand": "VIb",
           "line": "VIb-18",
+          "w": 2,
+          "doubts": [
+            {
+              "word": 2,
+              "written": "पीफाड",
+              "could_be": [
+                "जीफाड",
+                "जीफारड"
+              ],
+              "why": "The first letter is an angular bowl whose stem runs below it, the pa of पीट and पीनल in this hand, not the rounded ja of मोलाजीम; the print reads Ji- and Grierson queries the name himself."
+            },
+            {
+              "word": 2,
+              "written": "पीफाड",
+              "could_be": [
+                "पीफ्राड"
+              ],
+              "why": "A separate slanting stroke lies under फ: the joined ra, or a stray stroke."
+            },
+            {
+              "word": 2,
+              "written": "पीफाड",
+              "could_be": [
+                "पीफारड",
+                "पीफाछ"
+              ],
+              "why": "After the aa stroke stands one large sign, a slanting stroke joined to a loop with a tail. It is not the S-shaped ड of डीपटी. It may be र and ड run together."
+            }
+          ],
           "written": "पीफाड",
           "box": {
             "x": 848,
@@ -8461,6 +10826,18 @@
         {
           "hand": "VIIa",
           "line": "VIIa-21",
+          "w": 5,
+          "doubts": [
+            {
+              "word": 5,
+              "written": "पीफारड",
+              "could_be": [
+                "जीफारड",
+                "बीफारड"
+              ],
+              "why": "The first letter is an open bowl on a straight stem, the प of पीट and पीनल in this hand, not its ज, whose right side is a rounded arch. The print reads Ji- and Grierson queries the name himself. ब is more closed at the top."
+            }
+          ],
           "written": "पीफारड",
           "box": {
             "x": 944,
@@ -8472,6 +10849,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-18",
+          "w": 1,
+          "doubts": [
+            {
+              "word": 1,
+              "written": "पीफारड",
+              "could_be": [
+                "जीफारड"
+              ],
+              "why": "The first letter is an open bowl on a straight stem, the प of पीट and पीनल in this hand, not its ज, whose right side is a rounded arch. The print reads Ji- and Grierson queries the name himself."
+            }
+          ],
           "written": "पीफारड",
           "box": {
             "x": 1058,
@@ -8492,6 +10880,8 @@
         {
           "hand": "V",
           "line": "V-22",
+          "w": 1,
+          "doubts": [],
           "written": "शाहेब",
           "box": {
             "x": 1079,
@@ -8503,6 +10893,8 @@
         {
           "hand": "VIa",
           "line": "VIa-18",
+          "w": 6,
+          "doubts": [],
           "written": "शाहेब",
           "box": {
             "x": 864,
@@ -8514,6 +10906,8 @@
         {
           "hand": "VIb",
           "line": "VIb-18",
+          "w": 3,
+          "doubts": [],
           "written": "शाहेब",
           "box": {
             "x": 830,
@@ -8525,6 +10919,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-22",
+          "w": 1,
+          "doubts": [],
           "written": "साहेब",
           "box": {
             "x": 1064,
@@ -8536,6 +10932,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-18",
+          "w": 2,
+          "doubts": [],
           "written": "शाहेब",
           "box": {
             "x": 1066,
@@ -8558,6 +10956,8 @@
         {
           "hand": "V",
           "line": "V-22",
+          "w": 2,
+          "doubts": [],
           "written": "डीपोटी",
           "box": {
             "x": 1068,
@@ -8569,6 +10969,8 @@
         {
           "hand": "VIa",
           "line": "VIa-19",
+          "w": 1,
+          "doubts": [],
           "written": "टीपटी",
           "box": {
             "x": 927,
@@ -8580,6 +10982,8 @@
         {
           "hand": "VIb",
           "line": "VIb-18",
+          "w": 4,
+          "doubts": [],
           "written": "डीपटी",
           "box": {
             "x": 832,
@@ -8591,6 +10995,17 @@
         {
           "hand": "VIIb",
           "line": "VIIb-18",
+          "w": 3,
+          "doubts": [
+            {
+              "word": 3,
+              "written": "टीपटी",
+              "could_be": [
+                "डीपटी"
+              ],
+              "why": "The first letter is the ट of the same word's ending, not the ड of पीफारड."
+            }
+          ],
           "written": "टीपटी",
           "box": {
             "x": 1091,
@@ -8616,6 +11031,8 @@
         {
           "hand": "V",
           "line": "V-22",
+          "w": 3,
+          "doubts": [],
           "written": "म",
           "box": {
             "x": 1081,
@@ -8627,6 +11044,8 @@
         {
           "hand": "V",
           "line": "V-23",
+          "w": 1,
+          "doubts": [],
           "written": "जीशटरेट",
           "box": {
             "x": 1131,
@@ -8652,6 +11071,8 @@
         {
           "hand": "V",
           "line": "V-23",
+          "w": 2,
+          "doubts": [],
           "written": "बहादुर",
           "box": {
             "x": 1139,
@@ -8672,6 +11093,8 @@
         {
           "hand": "V",
           "line": "V-23",
+          "w": 3,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 1128,
@@ -8683,6 +11106,8 @@
         {
           "hand": "VIa",
           "line": "VIa-19",
+          "w": 2,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 934,
@@ -8694,6 +11119,8 @@
         {
           "hand": "VIb",
           "line": "VIb-18",
+          "w": 5,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 817,
@@ -8705,6 +11132,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-22",
+          "w": 2,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 1093,
@@ -8716,6 +11145,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-18",
+          "w": 4,
+          "doubts": [],
           "written": "के",
           "box": {
             "x": 1073,
@@ -8736,6 +11167,8 @@
         {
           "hand": "V",
           "line": "V-24",
+          "w": 1,
+          "doubts": [],
           "written": "कीआ",
           "box": {
             "x": 1205,
@@ -8747,6 +11180,8 @@
         {
           "hand": "VIa",
           "line": "VIa-19",
+          "w": 3,
+          "doubts": [],
           "written": "कीआ",
           "box": {
             "x": 939,
@@ -8758,6 +11193,8 @@
         {
           "hand": "VIb",
           "line": "VIb-18",
+          "w": 6,
+          "doubts": [],
           "written": "कीआ",
           "box": {
             "x": 817,
@@ -8769,6 +11206,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-22",
+          "w": 3,
+          "doubts": [],
           "written": "कीआ",
           "box": {
             "x": 1060,
@@ -8780,6 +11219,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-18",
+          "w": 5,
+          "doubts": [],
           "written": "कीआ",
           "box": {
             "x": 1047,
@@ -8800,6 +11241,8 @@
         {
           "hand": "V",
           "line": "V-24",
+          "w": 2,
+          "doubts": [],
           "written": "जाए",
           "box": {
             "x": 1187,
@@ -8811,6 +11254,18 @@
         {
           "hand": "VIa",
           "line": "VIa-19",
+          "w": 4,
+          "doubts": [
+            {
+              "word": 4,
+              "written": "जाए",
+              "could_be": [
+                "जाह",
+                "जाहु"
+              ],
+              "why": "The last letter is one thin curved stroke with a long tail and lacks the middle arm of ए."
+            }
+          ],
           "written": "जाए",
           "box": {
             "x": 955,
@@ -8822,6 +11277,8 @@
         {
           "hand": "VIb",
           "line": "VIb-19",
+          "w": 1,
+          "doubts": [],
           "written": "जाए",
           "box": {
             "x": 958,
@@ -8833,6 +11290,8 @@
         {
           "hand": "VIIa",
           "line": "VIIa-22",
+          "w": 4,
+          "doubts": [],
           "written": "जाए",
           "box": {
             "x": 1076,
@@ -8844,6 +11303,8 @@
         {
           "hand": "VIIb",
           "line": "VIIb-18",
+          "w": 6,
+          "doubts": [],
           "written": "जाए",
           "box": {
             "x": 1059,

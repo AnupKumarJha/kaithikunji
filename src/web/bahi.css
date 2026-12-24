@@ -652,3 +652,93 @@ textarea:focus-visible,
     padding: 8pt 0;
   }
 }
+
+/* A woven binding and doubled cord across the top of the folded leaf. */
+.bahi-header {
+  background-image:
+    repeating-linear-gradient(27deg, #30000014 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(-31deg, #ffdbcb0d 0 1px, transparent 1px 3px);
+  box-shadow: inset 0 -4px 0 #37030542;
+}
+.bahi-header :focus-visible {
+  outline-color: var(--thread);
+}
+.bahi-brand {
+  line-height: 1.28;
+}
+.bahi-cord {
+  width: clamp(90px, 12vw, 175px);
+  align-self: center;
+  color: var(--thread);
+}
+.draft-note {
+  display: block;
+  font: 400 16px / 1.55 var(--font-body);
+  color: var(--note);
+  margin: 4px 0 8px;
+}
+.glass-word {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8%;
+  pointer-events: none;
+  font-family: var(--font-display);
+  line-height: 1.2;
+}
+.glass-word span:last-child {
+  color: var(--stamp);
+  border-top: 1px solid var(--rule);
+  padding: 6% 5% 0;
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .bahi-header {
+    align-items: center;
+    gap: 0 12px;
+  }
+  .bahi-cord {
+    flex: 1;
+    max-width: 145px;
+    margin-right: 78px;
+  }
+  .lang-toggle {
+    position: absolute;
+    top: 9px;
+    right: 16px;
+  }
+  .bahi-nav {
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+    padding: 0;
+    gap: 0 7px;
+    overflow: visible;
+  }
+  .bahi-nav a {
+    font-size: 16px;
+  }
+  :lang(en) .bahi-nav a {
+    font-size: 15px;
+  }
+  .lead {
+    margin-bottom: 8px;
+  }
+  .sheet-stage {
+    margin-bottom: 18px;
+  }
+  .leaf {
+    background: linear-gradient(
+      to right,
+      transparent 6px,
+      var(--rule) 6px 7px,
+      transparent 7px 10px,
+      var(--rule) 10px 11px,
+      transparent 11px
+    );
+    padding-left: 20px;
+  }
+}

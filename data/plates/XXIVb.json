@@ -69,7 +69,8 @@
       "agreement": {
         "roman": 1,
         "written": 0.9722
-      }
+      },
+      "settled_normal": "गरीब परवर सलामत, अरज परदाज होता है के बमोकदमे"
     },
     {
       "id": "XXIVb-02",
@@ -113,7 +114,8 @@
       "agreement": {
         "roman": 0.9792,
         "written": 0.975
-      }
+      },
+      "settled_normal": "गुरशरन लाल मुद-इ बनाम फिदवी मुदालहे तलब होना मिसि-"
     },
     {
       "id": "XXIVb-03",
@@ -157,7 +159,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "ल मोहकमे दीवानी से जरूर है. इस वासते दरखासत हाजा"
     },
     {
       "id": "XXIVb-04",
@@ -201,7 +204,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "गुजरानकर उममैदवार है के हक रसी ताबेदार ब तलब"
     },
     {
       "id": "XXIVb-05",
@@ -236,7 +240,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "मिसिल मजकूरे बाला के फरमाआ जाए, के फिदवी"
     },
     {
       "id": "XXIVb-06",
@@ -271,7 +276,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "अपने हक को पहुच कर ब दोआ गोई एकबाल दौलत ह-"
     },
     {
       "id": "XXIVb-07",
@@ -306,7 +312,8 @@
       "agreement": {
         "roman": 1,
         "written": 1
-      }
+      },
+      "settled_normal": "जूर के मसरूफ रहे."
     }
   ],
   "split": "test"
