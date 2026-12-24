@@ -2,7 +2,7 @@
 
 ## Who wrote the code
 
-The code, documentation, and site in this repository were written by AI coding assistants — **Claude (Anthropic)** and **Gemini (Google)** — under the direction of the maintainer, **Anup Kumar Jha**, in December 2026.
+The code, documentation, and site in this repository were written by AI coding assistants — **Claude (Anthropic)**, **Gemini (Google)** and **OpenAI Codex** — under the direction of the maintainer, **Anup Kumar Jha**, in December 2026.
 
 ## How the handwriting data was produced
 

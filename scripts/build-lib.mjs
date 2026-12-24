@@ -1,7 +1,7 @@
 // Bundles the library and the command-line tool with esbuild and emits type declarations.
 import { execFileSync } from 'node:child_process';
 import { chmodSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { dirname, relative, resolve } from 'node:path';
 
 const quiet = process.argv.includes('--quiet');
 let esbuild;
@@ -17,7 +17,7 @@ const rawQueryPlugin = {
   name: 'raw-query',
   setup(build) {
     build.onResolve({ filter: /\?raw$/ }, (args) => ({
-      path: resolve(dirname(args.importer), args.path.replace(/\?raw$/, '')),
+      path: relative(process.cwd(), resolve(dirname(args.importer), args.path.replace(/\?raw$/, ''))),
       namespace: 'raw-text',
     }));
     build.onLoad({ filter: /.*/, namespace: 'raw-text' }, (args) => ({
@@ -53,4 +53,4 @@ if (existsSync('src/cli/main.ts')) {
   });
   chmodSync('bin/cli.js', 0o755);
 }
-if (!quiet) execFileSync('npx', ['tsc', '-p', 'tsconfig.lib.json'], { stdio: 'inherit' });
+execFileSync('npx', ['tsc', '-p', 'tsconfig.lib.json'], { stdio: 'inherit' });

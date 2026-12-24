@@ -2,6 +2,7 @@ import { render } from 'preact';
 import { useState } from 'preact/hooks';
 import numbersIndex from '../../data/numbers/index.json';
 import {
+  asciiDigits,
   type Laggi,
   type Land,
   type LengthUnit,
@@ -75,7 +76,7 @@ function NumbersApp() {
 
   // Laggi selection: NOTHING preselected (spec §4.6)
   const [laggiMode, setLaggiMode] = useState<'none' | 'patna' | 'common' | 'custom' | 'unknown'>('none');
-  const [customLen, setCustomLen] = useState('5.5');
+  const [customLen, setCustomLen] = useState('');
   const [customUnit, setCustomUnit] = useState<LengthUnit>('hath');
 
   // Date tab state: pre-loaded with Plate V date (22 June 1880 = Tuesday)
@@ -107,13 +108,19 @@ function NumbersApp() {
       : laggiMode === 'common'
         ? { length: 6, unit: 'hath' }
         : laggiMode === 'custom'
-          ? { length: Number(customLen), unit: customUnit }
+          ? {
+              length: /^\d+(?:\.\d+)?$/.test(asciiDigits(customLen)) ? Number(asciiDigits(customLen)) : NaN,
+              unit: customUnit,
+            }
           : null;
 
-  const primaryLand = landRes?.readings[0]?.value ?? null;
+  // A laggi resolves scale, never a disagreement between the two notations.
+  const primaryLand = landRes?.readings.length === 1 ? landRes.readings[0]?.value : null;
   const areaResult = primaryLand && chosenLaggi ? landArea(primaryLand, chosenLaggi) : null;
-  const patnaCompare = primaryLand ? landArea(primaryLand, { length: 5.5, unit: 'hath' }) : null;
-  const commonCompare = primaryLand ? landArea(primaryLand, { length: 6, unit: 'hath' }) : null;
+  const patnaCompare =
+    primaryLand && chosenLaggi ? landArea(primaryLand, { length: 5.5, unit: 'hath' }) : null;
+  const commonCompare =
+    primaryLand && chosenLaggi ? landArea(primaryLand, { length: 6, unit: 'hath' }) : null;
 
   const tapKey = (k: string) => {
     setActiveExampleFile(null);
@@ -133,6 +140,7 @@ function NumbersApp() {
             { label: '7 रुपये 10 आना 4 पाई', marks: '7||--)|1', file: 'money-7-rupee-10-anna-4-pie.webp' },
             { label: '17 रुपये 8 आना (प्लेट X)', marks: '17||o', file: null },
             { label: '5 आना (| - ))', marks: '|-)', file: 'money-5-anna.webp' },
+            { label: '6 पाई (शक)', marks: ')||', file: 'money-6-pie.webp' },
             { label: '9 पाई () |||)', marks: ')|||', file: 'money-9-pie.webp' },
           ]
         : [
@@ -197,11 +205,17 @@ function NumbersApp() {
                     setActiveExampleFile(ex.file);
                   }}
                 >
-                  {ex.label}
+                  {lang === 'hi' ? ex.label : ex.marks}
                 </button>
               ))}
             </div>
 
+            <p class="doubt-label">
+              {T.warning[lang]}{' '}
+              {lang === 'hi'
+                ? 'निशान एआई ने पहचाने हैं। मूल काग़ज़ से मिलाइए।'
+                : 'AI-drafted mark descriptions. Check the original.'}
+            </p>
             {/* Real 1881 Plate IV cut-out + immediate live decoded headline above the pad */}
             <div
               style={{ marginBottom: '14px', paddingBottom: '12px', borderBottom: '2px solid var(--ink)' }}
@@ -386,9 +400,7 @@ function NumbersApp() {
                         <div class="note-text" style={{ marginTop: '4px' }}>
                           {SYSTEM_LABEL[r.system]?.[lang] ?? r.system}
                           {!r.attested &&
-                            (lang === 'hi'
-                              ? ' · किताब में बिना गोले का उदाहरण नहीं, N3367 के नियम से'
-                              : ' · unattested without circle (N3367 §5.2)')}
+                            (lang === 'hi' ? ' · नियम से निकाला गया अनुमान' : ' · inferred from the rule')}
                         </div>
                         <ul style={{ listStyle: 'none', padding: 0, margin: '10px 0 0' }}>
                           {r.parts.map((p, pi) => (
@@ -404,6 +416,13 @@ function NumbersApp() {
                     ))}
                   </div>
 
+                  {landRes.readings.length > 1 && (
+                    <p class="doubt-box">
+                      {lang === 'hi'
+                        ? 'निशान के एक से ज़्यादा अर्थ हैं। पक्का किए बिना एकड़ नहीं बता सकते।'
+                        : 'Ambiguous marks. Verify the units before converting to acres.'}
+                    </p>
+                  )}
                   {/* Laggi-gated area conversion (spec §4.6 — NEVER preselected!) */}
                   {primaryLand && landRes.readings.length > 0 && (
                     <section class="rule-red" style={{ marginTop: '24px' }}>
@@ -417,13 +436,18 @@ function NumbersApp() {
                           : 'Acres cannot be computed without your local laggi, because laggi length varies by district and village.'}
                       </p>
 
-                      {patnaCompare && 'area' in patnaCompare && commonCompare && 'area' in commonCompare && (
-                        <p class="note-text">
-                          {lang === 'hi'
-                            ? `तुलना के लिए: यही ज़मीन 5.5 हाथ (8 फुट 3 इंच) की लग्गी पर ${patnaCompare.area.acre.toFixed(2)} एकड़ और 6 हाथ (9 फुट) की लग्गी पर ${commonCompare.area.acre.toFixed(2)} एकड़ बनती है — एक सवाल न पूछने से ${Math.abs(commonCompare.area.acre - patnaCompare.area.acre).toFixed(2)} एकड़ का फ़र्क।`
-                            : `For comparison: this same land is ${patnaCompare.area.acre.toFixed(2)} acres with a 5.5 hath (8 ft 3 in) laggi and ${commonCompare.area.acre.toFixed(2)} acres with a 6 hath (9 ft) laggi — a difference of ${Math.abs(commonCompare.area.acre - patnaCompare.area.acre).toFixed(2)} acres.`}
-                        </p>
-                      )}
+                      {areaResult &&
+                        'area' in areaResult &&
+                        patnaCompare &&
+                        'area' in patnaCompare &&
+                        commonCompare &&
+                        'area' in commonCompare && (
+                          <p class="note-text">
+                            {lang === 'hi'
+                              ? `तुलना के लिए: यही ज़मीन 5.5 हाथ (8 फुट 3 इंच) की लग्गी पर ${patnaCompare.area.acre.toFixed(2)} एकड़ और 6 हाथ (9 फुट) की लग्गी पर ${commonCompare.area.acre.toFixed(2)} एकड़ बनती है — एक सवाल न पूछने से ${Math.abs(commonCompare.area.acre - patnaCompare.area.acre).toFixed(2)} एकड़ का फ़र्क।`
+                              : `For comparison: this same land is ${patnaCompare.area.acre.toFixed(2)} acres with a 5.5 hath (8 ft 3 in) laggi and ${commonCompare.area.acre.toFixed(2)} acres with a 6 hath (9 ft) laggi — a difference of ${Math.abs(commonCompare.area.acre - patnaCompare.area.acre).toFixed(2)} acres.`}
+                          </p>
+                        )}
 
                       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', margin: '12px 0' }}>
                         <button
@@ -475,8 +499,7 @@ function NumbersApp() {
                           </label>
                           <input
                             id="custom-laggi-len"
-                            type="number"
-                            step="0.25"
+                            inputMode="decimal"
                             class="field-input tabular"
                             style={{ width: '110px' }}
                             value={customLen}
@@ -527,6 +550,7 @@ function NumbersApp() {
               {tab === 'money' && moneyRes && (
                 <>
                   {moneyRes.problem && <div class="doubt-box">{moneyRes.problem.message[lang]}</div>}
+                  {moneyRes.readings[0]?.note && <p class="doubt-box">{moneyRes.readings[0].note[lang]}</p>}
                   {moneyRes.readings.map((r, idx) => (
                     <div key={idx} style={{ borderBottom: '1px solid var(--rule)', paddingBottom: '14px' }}>
                       <div class="answer-large tabular">{fmtMoney(r.value, lang)}</div>
@@ -671,7 +695,7 @@ function NumbersApp() {
                 </label>
                 <input
                   id="wd-year"
-                  type="number"
+                  inputMode="numeric"
                   class="field-input tabular"
                   style={{ width: '120px' }}
                   value={yearStr}
@@ -684,7 +708,7 @@ function NumbersApp() {
                 </label>
                 <input
                   id="wd-month"
-                  type="number"
+                  inputMode="numeric"
                   class="field-input tabular"
                   style={{ width: '100px' }}
                   value={monthStr}
@@ -697,7 +721,7 @@ function NumbersApp() {
                 </label>
                 <input
                   id="wd-day"
-                  type="number"
+                  inputMode="numeric"
                   class="field-input tabular"
                   style={{ width: '100px' }}
                   value={dayStr}
@@ -706,9 +730,9 @@ function NumbersApp() {
               </div>
             </div>
             {(() => {
-              const y = Number(yearStr);
-              const m = Number(monthStr);
-              const d = Number(dayStr);
+              const y = Number(asciiDigits(yearStr));
+              const m = Number(asciiDigits(monthStr));
+              const d = Number(asciiDigits(dayStr));
               const wd = weekday(y, m, d);
               if (wd === null) {
                 return (

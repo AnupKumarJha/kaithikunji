@@ -41,7 +41,7 @@ function formatLaggi(laggi: Laggi, lang: 'hi' | 'en'): string {
       return lang === 'hi' ? `${whole} फुट ${inches} इंच` : `${whole} ft ${inches} in`;
     }
   }
-  const num = Number.isInteger(laggi.length) ? String(laggi.length) : String(Number(laggi.length.toFixed(3)));
+  const num = Number.isInteger(laggi.length) ? String(laggi.length) : String(laggi.length);
   return `${num} ${lang === 'hi' ? UNIT_HI[laggi.unit] : UNIT_EN[laggi.unit]}`;
 }
 
@@ -66,7 +66,12 @@ export function toPie(value: Money): number {
  * Refuses to answer without a local laggi length (between 4 and 15 ft).
  */
 export function landArea(value: Land, laggi: Laggi): { area: Area } | { problem: Problem } {
-  if (!laggi || !Number.isFinite(laggi.length) || laggi.length <= 0) {
+  if (
+    !laggi ||
+    !['ft', 'm', 'hath'].includes(laggi.unit) ||
+    !Number.isFinite(laggi.length) ||
+    laggi.length <= 0
+  ) {
     return {
       problem: {
         code: 'missing-laggi',
@@ -78,7 +83,12 @@ export function landArea(value: Land, laggi: Laggi): { area: Area } | { problem:
     };
   }
   if (
-    !Number.isFinite(value.bigha) ||
+    !Number.isSafeInteger(value.bigha) ||
+    !Number.isSafeInteger(value.kattha) ||
+    !Number.isSafeInteger(value.dhur) ||
+    !Number.isSafeInteger(toDhur(value)) ||
+    value.kattha >= 20 ||
+    value.dhur >= 20 ||
     !Number.isFinite(value.kattha) ||
     !Number.isFinite(value.dhur) ||
     value.bigha < 0 ||
@@ -89,8 +99,8 @@ export function landArea(value: Land, laggi: Laggi): { area: Area } | { problem:
       problem: {
         code: 'invalid-land',
         message: {
-          hi: 'बीघा, कट्ठा या धुर का मान सही नहीं है।',
-          en: 'Bigha, kattha or dhur value is not valid.',
+          hi: 'पूरी संख्याएँ लिखिए। कट्ठा और धुर 0 से 19 के बीच रखें।',
+          en: 'Use whole numbers. Kattha and dhur must each be between 0 and 19.',
         },
       },
     };

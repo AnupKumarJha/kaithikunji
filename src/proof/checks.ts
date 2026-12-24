@@ -265,6 +265,7 @@ export const groups: Group[] = [
       },
       {
         id: 'num-weight-odd-drawn',
+        knownActual: '1 maund 10 chhatank',
         claim: 'Read strictly as drawn, the irregular weight example disagrees with its 1881 label',
         source: handbook('Plate IV (PDF 25)'),
         expected: '1 maund 10 ser 10 chhatank',
@@ -657,6 +658,7 @@ export const groups: Group[] = [
       },
       {
         id: 'sp-r6b',
+        knownActual: 'no rule',
         claim: 'The proposal example जोग → योग्य drops the final य too',
         source: n3389('p. 25'),
         expected: 'R6',

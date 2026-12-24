@@ -3,6 +3,7 @@ import termsTxt from '../../data/lexicon/terms.txt?raw';
 import wordsTsv from '../../data/lexicon/words.tsv?raw';
 import testsetJsonl from '../../data/testset/lines.jsonl?raw';
 import {
+  asciiDigits,
   buildLexicon,
   devanagariToKaithi,
   kaithiToDevanagari,
@@ -75,7 +76,7 @@ function describeRules(ids: readonly RuleId[]): string {
 }
 
 function parseLaggiArg(raw: string): Laggi | null {
-  const m = /^(\d+(?:\.\d+)?)\s*(ft|feet|hath|m|meter|metre)$/i.exec(raw.trim());
+  const m = /^(\d+(?:\.\d+)?)\s*(ft|feet|hath|m|meter|metre)$/i.exec(asciiDigits(raw.trim()));
   if (!m) return null;
   const length = Number(m[1]);
   const u = (m[2] as string).toLowerCase();
@@ -189,7 +190,7 @@ function main(argv: string[]): number {
     const spec = args[1] ?? '';
     const laggiIdx = args.indexOf('--laggi');
     const laggiRaw = laggiIdx >= 0 ? (args[laggiIdx + 1] ?? '') : '';
-    const m = /^(\d+)-(\d+)-(\d+)$/.exec(spec);
+    const m = /^(\d+)-(\d+)-(\d+)$/.exec(asciiDigits(spec));
     if (!m) {
       console.error('Usage: kaithikunji area <bigha-kattha-dhur> --laggi <length(ft|hath|m)>');
       return 1;
@@ -227,7 +228,7 @@ function main(argv: string[]): number {
 
   if (cmd === 'weekday') {
     const raw = args[1] ?? '';
-    const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(raw);
+    const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(asciiDigits(raw));
     if (!m) {
       console.error('Usage: kaithikunji weekday <YYYY-MM-DD> (Gregorian dates 1800 to 1960 only)');
       return 1;

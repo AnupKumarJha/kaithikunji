@@ -100,7 +100,6 @@ const FROM_UNICODE: Record<string, string> = {
   '\ua834': '--',
   '\ua835': '---',
   '\ua836': 'o',
-  '\ua837': 'S',
   '\ua838': ')',
   '\ua839': 'S',
   '।': '|',
@@ -122,7 +121,13 @@ export function marksFromUnicode(text: string): string {
 }
 
 /** Normalises raw marks: maps Unicode forms, strips spaces, and disambiguates 0 vs circle by neighbour. */
+export function asciiDigits(text: string): string {
+  return text.replace(/[०-९]/g, (digit) => String(DEV_DIGITS.indexOf(digit)));
+}
+
 function normaliseMarks(raw: string): string {
+  // Keep the total in the smallest unit exactly representable, even for a maund.
+  if (raw.length > 128) return '?';
   const ascii = marksFromUnicode(raw).replace(/\s+/g, '');
   let out = '';
   for (const c of ascii) {
@@ -131,7 +136,7 @@ function normaliseMarks(raw: string): string {
     else if (c === 'o' && prev && prev >= '0' && prev <= '9') out += '0';
     else out += c;
   }
-  return out;
+  return /[0-9]{14}/.test(out) ? '?' : out;
 }
 
 function rx(s: string, re: RegExp): (string | undefined)[] | null {
@@ -243,7 +248,7 @@ export function readLand(raw: string): NumberResult<Land> {
     const b = Number(m[0]);
     addUnique(out, {
       system: P,
-      attested: true,
+      attested: false,
       value: V(b, 0, 0),
       parts: [
         { marks: m[0] as string, amount: b, unit: 'bigha', says: { hi: `${b} बीघा`, en: `${b} bigha` } },
@@ -280,13 +285,13 @@ export function readLand(raw: string): NumberResult<Land> {
   if (m) {
     const ds = (m[0] ?? '').length;
     const dr = m[1] && m[1] !== 'o' ? Number(m[1]) : 0;
-    const attested = Boolean(m[1]);
+    const attested = ['SS|o', 'SS|1', 'SS|2', 'SS||o', 'SS||1', 'SS|||o'].includes(s);
     addUnique(out, {
       system: P,
       attested,
       value: V(0, 0, ds * 5 + dr),
       parts: landParts(undefined, '', 0, 0, s, ds, dr),
-      source: attested ? plateSource : n7NoCircle,
+      source: m[1] ? plateSource : n7NoCircle,
     });
   }
 
@@ -301,7 +306,7 @@ export function readLand(raw: string): NumberResult<Land> {
     const dRest = ds ? (dr && dr !== 'o' ? Number(dr) : 0) : Number(d0 || 0);
     if (!(kz && !hasD) && !(kz && !b)) {
       const bare = Boolean((ks && !kr) || (ds && !dr));
-      const attested = !bare && (b ? Boolean(ks && ds) : Boolean((ks && !hasD) || (k0 && !hasD)));
+      const attested = ['|o', '|1', '||o', '|||o', '10|||1|1'].includes(s);
       const kMarks = ks ? `${ks}${kr ?? ''}` : k0 ? `S${k0}` : (kz ?? '');
       const dMarks = ds ? `${ds}${dr ?? ''}` : d0 ? `S${d0}` : '';
       addUnique(out, {
@@ -439,7 +444,7 @@ export function readMoney(raw: string): NumberResult<Money> {
     return parts;
   };
 
-  let m = rx(s, /^(\d+)?\)?(\|{0,3})(-{0,3})o?\)(\|{0,3})(-{0,2}|[12])$/);
+  let m = rx(s, /^(\d+)?(\|{0,3})(-{0,3})\)(\|{0,3})(-{0,2}|[12])$/);
   if (m) {
     const [rStr, aSt, aDa, pSt, pRe] = m;
     const anna = (aSt ?? '').length * 4 + (aDa ?? '').length;
@@ -448,14 +453,38 @@ export function readMoney(raw: string): NumberResult<Money> {
     if (rupee || anna || pie) {
       addUnique(out, {
         system: 'plate-iv',
-        attested: true,
+        attested: [
+          ')|',
+          ')||',
+          ')|||',
+          '-)',
+          '--)',
+          '---)',
+          '|)',
+          '|-)',
+          '|--)',
+          '|---)',
+          '||)',
+          '||-)',
+          '|||)',
+          '1)',
+          '7||--)|1',
+        ].includes(s),
+        ...(s === ')||'
+          ? {
+              note: {
+                hi: 'छह पाई के चित्र में कटोरे का मुड़ा सिरा एक आना भी लग सकता है। तब निशान -)|| होंगे।',
+                en: 'In the six-pie scan the curl could be an anna dash. That would be -)|| (1 anna 6 pie).',
+              },
+            }
+          : {}),
         value: { rupee, anna, pie },
         parts: makeParts(rStr, aSt, aDa, pSt, pRe),
         source: plateSource,
       });
     }
   } else {
-    m = rx(s, /^(\d+)\)?(\|{0,3})(-{0,3})o?$/);
+    m = rx(s, /^(\d+)(\|{0,3})(-{0,3})o?$/);
     if (m) {
       const [rStr, aSt, aDa] = m;
       const rupee = Number(rStr || 0);
@@ -463,7 +492,7 @@ export function readMoney(raw: string): NumberResult<Money> {
       if (rupee || anna) {
         addUnique(out, {
           system: 'no-bowl',
-          attested: true,
+          attested: s === '17||o',
           value: { rupee, anna, pie: 0 },
           parts: makeParts(rStr, aSt, aDa, '', ''),
           source: bondSource,
@@ -543,7 +572,7 @@ export function readWeight(raw: string): NumberResult<Weight> {
     const maund = Number(m[0]);
     addUnique(out, {
       system: P,
-      attested: true,
+      attested: false,
       value: V(maund, 0, 0),
       parts: weightParts(m[0], '', 0, 0, '', 0, 0),
       source: plateSource,
@@ -582,7 +611,7 @@ export function readWeight(raw: string): NumberResult<Weight> {
     const cd = (m[1] ?? '').length;
     addUnique(out, {
       system: P,
-      attested: true,
+      attested: ['S-', 'S--', 'S---', 'S|o', 'S|--', 'S|---', 'S||o', 'S||-', 'S|||o'].includes(s),
       value: V(0, 0, cs * 4 + cd),
       parts: weightParts(undefined, '', 0, 0, s, cs, cd),
       source: plateSource,
@@ -598,10 +627,10 @@ export function readWeight(raw: string): NumberResult<Weight> {
     const ss = (sSt ?? '').length;
     const sr = sRe && sRe !== 'o' ? Number(sRe) : 0;
     const ser = ss * 10 + sr;
-    if (!(sRe === undefined && cDa)) {
+    if ((sRe || !chhatank) && !s.endsWith('oo')) {
       addUnique(out, {
         system: P,
-        attested: !mStr || Boolean(chhatank),
+        attested: ['|o', '|1', '||', '|||'].includes(s),
         value: V(Number(mStr || 0), ser, chhatank),
         parts: weightParts(mStr, `${sSt ?? ''}${sRe ?? ''}`, ss, sr, `${cSt ?? ''}${cDa ?? ''}`, cs, cd),
         source: plateSource,
@@ -611,7 +640,7 @@ export function readWeight(raw: string): NumberResult<Weight> {
 
   // The one printed example on Plate IV that draws S where a stroke is expected: 1 Md. 10 Srs. 10 Chhtks.
   m = rx(s, /^(\d+)So(\|{0,3})(-{0,3})$/);
-  if (m) {
+  if (m && s === '1So||--') {
     const [mStr, cSt, cDa] = m;
     const cs = (cSt ?? '').length;
     const cd = (cDa ?? '').length;
@@ -650,7 +679,7 @@ export function readWeight(raw: string): NumberResult<Weight> {
     if (chhatank) {
       addUnique(out, {
         system: Q,
-        attested: true,
+        attested: ss + cs === 3 && cd === 3,
         value: V(0, ss * 10, chhatank),
         parts: weightParts(undefined, `S${m[0]}o`, ss, 0, `${m[1] ?? ''}${m[2] ?? ''}`, cs, cd),
         source: n7Run,
@@ -712,13 +741,13 @@ export function readWeight(raw: string): NumberResult<Weight> {
     });
   }
 
-  m = rx(s, /^S(\|{1,3})(\d?)$/);
+  m = rx(s, /^S(\|{1,3})(\d?|o)$/);
   if (m) {
     const ss = (m[0] ?? '').length;
-    const sr = Number(m[1] || 0);
+    const sr = m[1] === 'o' ? 0 : Number(m[1] || 0);
     addUnique(out, {
       system: Q,
-      attested: true,
+      attested: !s.endsWith('o') && (sr === 0 || sr === 5),
       value: V(0, ss * 10 + sr, 0),
       parts: weightParts(undefined, s, ss, sr, '', 0, 0),
       source: n7Weight,
