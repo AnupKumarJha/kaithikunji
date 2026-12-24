@@ -58,7 +58,15 @@ it('preserves every settled target and evidence flag alongside the scoring conve
     .map((l) => JSON.parse(l));
   expect(lines).toHaveLength(377);
   expect(lines.filter((l) => l.roman_source === 'assembled')).toHaveLength(68);
-  expect(lines.flatMap((l) => l.doubts)).toHaveLength(229);
+  const doubts = lines.flatMap((l) => l.doubts.map((d: object) => ({ id: l.id, ...d })));
+  expect(
+    doubts.filter((d) => !audit.doubts_added.some((a) => a.id === d.id && a.why === d.why)),
+  ).toHaveLength(229);
+  expect(doubts).toEqual(expect.arrayContaining(audit.doubts_added));
+  expect(doubts).toHaveLength(229 + audit.doubts_added.length);
+  for (const row of audit.lines)
+    expect(lines.find((l) => l.id === row.id)).toMatchObject(row.final_after_audit);
+
   expect(metrics.agreement.filter((r) => typeof r.written === 'number')).toHaveLength(25);
   for (const hand of metrics.agreement) {
     const source = JSON.parse(readFileSync(`data/plates/${hand.hand}.json`, 'utf8'));
@@ -132,4 +140,51 @@ it('never presents a small plot as zero acres and declares the assumed hath leng
       assumption: { en: expect.stringContaining('<0.01 acres'), hi: expect.stringContaining('18 इंच') },
     },
   });
+});
+
+import { claims } from '../src/web/proof-hi.ts';
+
+it('keeps the Hindi ledger aligned with every check', () => {
+  expect(Object.keys(claims).sort()).toEqual(groups.flatMap((g) => g.checks.map((c) => c.id)).sort());
+});
+
+import audit from '../data/results/audit.json';
+
+it('reproduces the separate audit denominators from the blind readings', () => {
+  const blind = audit.lines.filter((l) => l.blind);
+  const summary = audit.figures.headline_40_blind_lines;
+  expect(blind).toHaveLength(summary.lines);
+  for (const field of ['written', 'roman'] as const) {
+    expect(blind.reduce((total, l) => total + l[field].different, 0)).toBe(summary[field].different);
+    expect(blind.reduce((total, l) => total + l[field].of, 0)).toBe(summary[field].of);
+    expect(blind.filter((l) => l[field].different === 0)).toHaveLength(summary[field].identical_lines);
+  }
+});
+
+import counts from '../data/results/source-counts.json';
+
+it('accounts for every source hand, shared scribe, annotation and scoring flag', () => {
+  const rows = readFileSync('data/testset/lines.jsonl', 'utf8')
+    .trim()
+    .split('\n')
+    .map((s) => JSON.parse(s));
+  const c = counts.counts;
+  expect(new Set(rows.map((l) => l.hand)).size).toBe(c.hands);
+  expect(new Set(rows.map((l) => l.plate)).size).toBe(c.plates);
+  expect(new Set(rows.map((l) => l.scribe)).size).toBe(c.scribes_at_most);
+  for (const l of rows)
+    expect(rows.some((other) => other.scribe === l.scribe && other.split !== l.split)).toBe(false);
+  const text = rows
+    .map((l) => l.written)
+    .join(' ')
+    .normalize('NFC');
+  expect(text.split(/\s+/).filter((w) => /[\p{L}\p{M}\p{N}]/u.test(w))).toHaveLength(c.words);
+  expect(text.match(/[\p{L}\p{M}\p{N}]/gu)).toHaveLength(c.letters);
+  expect(rows.filter((l) => l.doubts.length)).toHaveLength(c.lines_with_a_doubt);
+  expect(rows.flatMap((l) => l.doubts)).toHaveLength(c.doubts);
+  const flag = /न्[कगचजटडतदबपसध]|[ञA-Za-zḥḳṇ(]/;
+  const flagged = rows.filter((l) => flag.test(l.settled_normal));
+  expect(flagged).toHaveLength(c.normal_lines_with_a_known_converter_fault);
+  expect(flagged.filter((l) => l.settled_normal !== l.normal)).toHaveLength(33);
+  expect(rows.filter((l) => flag.test(l.normal))).toHaveLength(52);
 });

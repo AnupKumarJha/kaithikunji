@@ -172,7 +172,16 @@
       "roman_source": "printed",
       "written": "रुद होकर सरफराजी हासील कीआ दरबारे तामील करने मेडवं",
       "normal": "रुद होकर सरफराजी हासिल कीआ. दर्बारे तामिल करने मेड़बन-",
-      "doubts": [],
+      "doubts": [
+        {
+          "word": 9,
+          "written": "मेडवं",
+          "could_be": [
+            "मेड़बं"
+          ],
+          "why": "One dot stands below, between the ड and the foot of the next letter. By the rule of this hand it is taken as the mark of व, but the word needs ब and an ड with a dot (meṛ'ban-), so the dot may belong to the ड. Added at the audit."
+        }
+      ],
       "notes": "व has a dot below although the word needs ब. A gap after कीआ. The word is split over the line end with no hyphen.",
       "agreement": {
         "roman": 1,

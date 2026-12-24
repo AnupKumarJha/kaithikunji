@@ -1,0 +1,2971 @@
+{
+ "what": "How the spelling rules R1 to R12 show up when each scribe's letters (written) are set against Grierson's printed reading (roman). Made by count_rules.py.",
+ "lines_counted": 377,
+ "hands_counted": 25,
+ "units": {
+  "total": 6984,
+  "differs in a way R1, R2, R3, R5 or R9 describes": 917,
+  "same in ink and print": 5827,
+  "left over": 226,
+  "only the dot of ṛ is missing": 14,
+  "note": "A unit is one consonant with its vowel, one vowel alone, or one nasal mark. \"same\" treats a silent vowel and an unwritten a as equal. \"left over\" is every difference no rule describes: slips, dialect, other word forms, short forms, print errors, and any remaining misreadings."
+ },
+ "limits": [
+  "The letters were read by language models, not by a person who reads Kaithi. Doubtful words are counted as they stand.",
+  "The readers had the printed text beside them, so a slip of the scribe may have been read as the print has it. The differences counted here are therefore more likely too few than too many.",
+  "The five hands of Plates V to VII wrote the same petition and are set against one printed text, so their words count five times. XI and XII are one scribe, and so are XXIX and XXX.",
+  "Totals mix 25 hands of very different length; use by_hand before saying anything general."
+ ],
+ "rules": {
+  "R1": {
+   "rule": "long i sign for i or í",
+   "in_short": "All 269 short i signs of the print, and all 369 long ones, are written with the one sign.",
+   "counts": {
+    "printed short i, sign: written ी": {
+     "total": 269,
+     "by_hand": {
+      "V": 12,
+      "VIa": 10,
+      "VIb": 11,
+      "VIIa": 10,
+      "VIIb": 10,
+      "VIII": 21,
+      "IX": 8,
+      "X": 13,
+      "XI": 32,
+      "XII": 29,
+      "XIII": 8,
+      "XIV": 6,
+      "XV": 5,
+      "XVII": 18,
+      "XVIII": 1,
+      "XX": 10,
+      "XXII": 5,
+      "XXIII": 4,
+      "XXIVa": 2,
+      "XXIVb": 6,
+      "XXVIa": 11,
+      "XXVIb": 6,
+      "XXVIII": 8,
+      "XXIX": 14,
+      "XXX": 9
+     },
+     "examples": [
+      "V-01 शी for si",
+      "V-02 बी for bi",
+      "V-04 बी for bi",
+      "V-05 की for ki"
+     ]
+    },
+    "printed short i, full letter: written इ": {
+     "total": 96,
+     "by_hand": {
+      "V": 4,
+      "VIa": 4,
+      "VIb": 3,
+      "VIIa": 4,
+      "VIIb": 4,
+      "VIII": 11,
+      "IX": 11,
+      "X": 3,
+      "XI": 3,
+      "XII": 11,
+      "XIII": 1,
+      "XIV": 3,
+      "XV": 2,
+      "XVII": 3,
+      "XVIII": 3,
+      "XX": 7,
+      "XXII": 2,
+      "XXIII": 3,
+      "XXIVa": 1,
+      "XXIVb": 2,
+      "XXVIa": 3,
+      "XXVIb": 1,
+      "XXVIII": 2,
+      "XXIX": 4,
+      "XXX": 1
+     },
+     "examples": [
+      "V-02 इ for i",
+      "V-05 इ for i",
+      "V-12 इ for i",
+      "V-19 इ for i"
+     ]
+    },
+    "printed long í, sign: written ी": {
+     "total": 369,
+     "by_hand": {
+      "V": 11,
+      "VIa": 11,
+      "VIb": 11,
+      "VIIa": 10,
+      "VIIb": 11,
+      "VIII": 21,
+      "IX": 12,
+      "X": 33,
+      "XI": 32,
+      "XII": 36,
+      "XIII": 7,
+      "XIV": 14,
+      "XV": 11,
+      "XVII": 23,
+      "XVIII": 12,
+      "XX": 15,
+      "XXII": 7,
+      "XXIII": 12,
+      "XXIVa": 10,
+      "XXIVb": 6,
+      "XXVIa": 10,
+      "XXVIb": 12,
+      "XXVIII": 14,
+      "XXIX": 9,
+      "XXX": 19
+     },
+     "examples": [
+      "V-04 की for kí",
+      "V-08 पी for pí",
+      "V-10 पी for pí",
+      "V-13 दी for dí"
+     ]
+    },
+    "printed long í, full letter: written इ": {
+     "total": 22,
+     "by_hand": {
+      "VIII": 6,
+      "IX": 2,
+      "X": 2,
+      "XI": 1,
+      "XII": 3,
+      "XVIII": 1,
+      "XX": 3,
+      "XXIVb": 1,
+      "XXVIII": 3
+     },
+     "examples": [
+      "VIII-02 इ for í",
+      "VIII-04 इ for í",
+      "VIII-10 इ for í",
+      "VIII-11 इ for í"
+     ]
+    }
+   },
+   "cannot_separate": "One sign serves both lengths in every hand, so the ink never tells short from long. It is typed ी because the tall arch is the shape Grierson gives for í; that choice is ours. ि and ई never occur in written."
+  },
+  "R2": {
+   "rule": "long u sign for u or ú",
+   "in_short": "Of 290 short u signs 281 are written ु; of 74 long ones 68 are also written ु.",
+   "counts": {
+    "printed short u, sign: written ु": {
+     "total": 281,
+     "by_hand": {
+      "V": 23,
+      "VIa": 22,
+      "VIb": 21,
+      "VIIa": 22,
+      "VIIb": 21,
+      "VIII": 22,
+      "IX": 13,
+      "X": 22,
+      "XI": 8,
+      "XII": 5,
+      "XIII": 5,
+      "XIV": 7,
+      "XV": 6,
+      "XVII": 12,
+      "XVIII": 2,
+      "XX": 6,
+      "XXII": 5,
+      "XXIII": 13,
+      "XXIVa": 5,
+      "XXIVb": 5,
+      "XXVIa": 9,
+      "XXVIb": 3,
+      "XXVIII": 2,
+      "XXIX": 12,
+      "XXX": 10
+     },
+     "examples": [
+      "V-01 मु for mu",
+      "V-02 मु for mu",
+      "V-04 बु for bu",
+      "V-05 नु for nu"
+     ]
+    },
+    "printed long ú, sign: written ु": {
+     "total": 68,
+     "by_hand": {
+      "V": 2,
+      "VIa": 2,
+      "VIb": 2,
+      "VIIa": 2,
+      "VIIb": 2,
+      "VIII": 1,
+      "IX": 5,
+      "X": 2,
+      "XI": 9,
+      "XII": 1,
+      "XIII": 3,
+      "XIV": 1,
+      "XV": 1,
+      "XVII": 4,
+      "XX": 8,
+      "XXII": 4,
+      "XXIII": 3,
+      "XXIVa": 1,
+      "XXIVb": 4,
+      "XXVIa": 1,
+      "XXVIII": 8,
+      "XXX": 2
+     },
+     "examples": [
+      "V-14 जु for jú",
+      "V-20 हु for hú",
+      "VIa-11 जु for jú",
+      "VIa-18 हु for hú"
+     ]
+    },
+    "printed short u, full letter: written उ": {
+     "total": 46,
+     "by_hand": {
+      "VIII": 2,
+      "IX": 3,
+      "X": 2,
+      "XI": 10,
+      "XII": 9,
+      "XIII": 2,
+      "XV": 1,
+      "XVII": 4,
+      "XVIII": 1,
+      "XX": 1,
+      "XXII": 2,
+      "XXIII": 3,
+      "XXIVa": 1,
+      "XXIVb": 1,
+      "XXVIa": 1,
+      "XXVIb": 2,
+      "XXVIII": 1
+     },
+     "examples": [
+      "VIII-06 उ for u",
+      "VIII-16 उ for u",
+      "IX-15 उ for u",
+      "IX-24 उ for u"
+     ]
+    },
+    "printed short u, sign: written ू": {
+     "total": 9,
+     "by_hand": {
+      "IX": 1,
+      "XI": 7,
+      "XII": 1
+     },
+     "examples": [
+      "IX-09 कू for ku",
+      "XI-09 दू for ṭu",
+      "XI-11 दू for ṭu",
+      "XI-13 दू for ṭu"
+     ]
+    },
+    "printed long ú, sign: written ू": {
+     "total": 6,
+     "by_hand": {
+      "XI": 2,
+      "XII": 3,
+      "XXIVa": 1
+     },
+     "examples": [
+      "XI-15 पू for pú",
+      "XI-19 दू for dú",
+      "XII-03 वू for bú",
+      "XII-12 नू for nú"
+     ]
+    },
+    "printed long ú, full letter: written उ": {
+     "total": 7,
+     "by_hand": {
+      "XVII": 4,
+      "XXIII": 1,
+      "XXVIII": 2
+     },
+     "examples": [
+      "XVII-02 उ for ú",
+      "XVII-06 उ for ú",
+      "XVII-10 उ for ú",
+      "XXIII-06 उ for ú"
+     ]
+    }
+   },
+   "cannot_separate": "As R1: most hands have one u sign, typed ु. Only XI and XII (one scribe), IX (once or twice) and XXIVa (once) show a second sign, typed ू, and it does not follow the length of the vowel."
+  },
+  "R3": {
+   "rule": "sha for s, ś or sh",
+   "in_short": "Where the print has s, the scribe wrote sha 364 times out of 450 (81%). 20 of 25 hands never write sa. Hand X writes sa nearly always.",
+   "counts": {
+    "printed s: written श": {
+     "total": 364,
+     "by_hand": {
+      "V": 20,
+      "VIa": 19,
+      "VIb": 19,
+      "VIIa": 7,
+      "VIIb": 19,
+      "VIII": 29,
+      "IX": 25,
+      "X": 1,
+      "XI": 14,
+      "XII": 25,
+      "XIII": 12,
+      "XIV": 13,
+      "XV": 8,
+      "XVII": 15,
+      "XVIII": 17,
+      "XX": 20,
+      "XXII": 11,
+      "XXIII": 10,
+      "XXIVa": 9,
+      "XXIVb": 9,
+      "XXVIa": 13,
+      "XXVIb": 11,
+      "XXVIII": 13,
+      "XXIX": 15,
+      "XXX": 10
+     },
+     "examples": [
+      "V-01 श for sa",
+      "V-05 शा for sá",
+      "V-07 शे for se",
+      "V-08 शे for se"
+     ]
+    },
+    "printed ś: written श": {
+     "total": 96,
+     "by_hand": {
+      "V": 8,
+      "VIa": 8,
+      "VIb": 8,
+      "VIIa": 1,
+      "VIIb": 8,
+      "VIII": 6,
+      "IX": 5,
+      "X": 2,
+      "XI": 7,
+      "XII": 8,
+      "XIII": 2,
+      "XIV": 1,
+      "XVII": 5,
+      "XVIII": 2,
+      "XX": 2,
+      "XXIII": 1,
+      "XXIVb": 1,
+      "XXVIa": 3,
+      "XXVIb": 1,
+      "XXIX": 10,
+      "XXX": 7
+     },
+     "examples": [
+      "V-01 शी for śi",
+      "V-02 शे for śe",
+      "V-07 श for ś",
+      "V-14 श for ś"
+     ]
+    },
+    "printed s: written स": {
+     "total": 86,
+     "by_hand": {
+      "VIIa": 12,
+      "X": 49,
+      "XI": 21,
+      "XII": 3,
+      "XXVIII": 1
+     },
+     "examples": [
+      "VIIa-01 स for sa",
+      "VIIa-05 सा for sá",
+      "VIIa-07 से for se",
+      "VIIa-09 से for se"
+     ]
+    },
+    "printed ś: written स": {
+     "total": 7,
+     "by_hand": {
+      "VIIa": 6,
+      "X": 1
+     },
+     "examples": [
+      "VIIa-01 सी for śi",
+      "VIIa-07 स for ś",
+      "VIIa-15 स for ś",
+      "VIIa-19 से for śe"
+     ]
+    },
+    "printed ś: written another letter": {
+     "total": 1,
+     "by_hand": {
+      "VIIa": 1
+     },
+     "examples": [
+      "VIIa-01 मे for śe"
+     ]
+    }
+   },
+   "cannot_separate": "The print has s and ś only, no sh, so sha for an original ष cannot be seen: it is hidden in the count for ś or s."
+  },
+  "R4": {
+   "rule": "kha for kh or sh",
+   "in_short": "kh is written ख 106 times out of 107. ख also stands for a printed k 4 times (wakht, bakhsh).",
+   "counts": {
+    "printed kh: written ख": {
+     "total": 106,
+     "by_hand": {
+      "V": 3,
+      "VIa": 3,
+      "VIb": 3,
+      "VIIa": 1,
+      "VIIb": 3,
+      "VIII": 2,
+      "IX": 4,
+      "X": 9,
+      "XI": 4,
+      "XII": 11,
+      "XIII": 4,
+      "XIV": 3,
+      "XV": 7,
+      "XVII": 4,
+      "XVIII": 4,
+      "XX": 5,
+      "XXII": 3,
+      "XXIII": 1,
+      "XXIVa": 5,
+      "XXIVb": 1,
+      "XXVIa": 2,
+      "XXVIb": 1,
+      "XXVIII": 13,
+      "XXIX": 5,
+      "XXX": 5
+     },
+     "examples": [
+      "V-05 ख for kh",
+      "V-18 ख for kh",
+      "V-19 ख for kh",
+      "VIa-03 ख for kh"
+     ]
+    },
+    "ख written where the print has k'": {
+     "total": 4,
+     "by_hand": {
+      "VIb": 2,
+      "VIIa": 1,
+      "VIIb": 1
+     },
+     "examples": [
+      "VIb-08 ख for k'",
+      "VIb-15 ख for k'",
+      "VIIa-12 ख for k'",
+      "VIIb-15 ख for k'"
+     ]
+    },
+    "printed kh: written another letter": {
+     "total": 1,
+     "by_hand": {
+      "VIIa": 1
+     },
+     "examples": [
+      "VIIa-04 क for kh"
+     ]
+    }
+   },
+   "cannot_separate": "The print gives kh in every such word, whatever its origin. Whether a kh stands for ष of the standard spelling cannot be read from ink or print. ष never occurs in written."
+  },
+  "R5": {
+   "rule": "ba for b or v",
+   "in_short": "Of 264 printed w or v outside hand X, 80 (30%) have no mark and look like b. 63 of these are by the one scribe of XI and XII, who leaves the mark off 63 times out of 71. In all other hands it is 17 out of 193.",
+   "counts": {
+    "printed b: written ब": {
+     "total": 299,
+     "by_hand": {
+      "V": 13,
+      "VIa": 12,
+      "VIb": 12,
+      "VIIa": 12,
+      "VIIb": 10,
+      "VIII": 13,
+      "IX": 12,
+      "XI": 30,
+      "XII": 23,
+      "XIII": 11,
+      "XIV": 6,
+      "XV": 10,
+      "XVII": 18,
+      "XVIII": 7,
+      "XX": 10,
+      "XXII": 7,
+      "XXIII": 8,
+      "XXIVa": 3,
+      "XXIVb": 10,
+      "XXVIa": 8,
+      "XXVIb": 10,
+      "XXVIII": 28,
+      "XXIX": 13,
+      "XXX": 13
+     },
+     "examples": [
+      "V-01 ब for ba",
+      "V-02 बी for bi",
+      "V-03 ब for ba",
+      "V-04 बु for bu"
+     ]
+    },
+    "printed w or v: written with the mark of व": {
+     "total": 184,
+     "by_hand": {
+      "V": 10,
+      "VIa": 10,
+      "VIb": 9,
+      "VIIa": 10,
+      "VIIb": 9,
+      "VIII": 16,
+      "IX": 12,
+      "XI": 2,
+      "XII": 6,
+      "XIII": 8,
+      "XIV": 8,
+      "XV": 5,
+      "XVII": 7,
+      "XVIII": 12,
+      "XX": 4,
+      "XXII": 7,
+      "XXIII": 10,
+      "XXIVa": 7,
+      "XXIVb": 6,
+      "XXVIa": 8,
+      "XXVIb": 5,
+      "XXVIII": 5,
+      "XXIX": 7,
+      "XXX": 1
+     },
+     "examples": [
+      "V-04 वो for wo",
+      "V-07 वो for wo",
+      "V-08 वो for wo",
+      "V-09 व for v'"
+     ]
+    },
+    "printed b: written with the mark of व": {
+     "total": 8,
+     "by_hand": {
+      "VIIb": 2,
+      "XI": 4,
+      "XII": 2
+     },
+     "examples": [
+      "VIIb-01 व for ba",
+      "VIIb-15 व for ba",
+      "XI-04 व for ba",
+      "XI-05 व for ba"
+     ]
+    },
+    "printed w or v: written without the mark (ब, or प by the word)": {
+     "total": 80,
+     "by_hand": {
+      "IX": 2,
+      "XI": 38,
+      "XII": 25,
+      "XVII": 5,
+      "XVIII": 4,
+      "XX": 3,
+      "XXIII": 1,
+      "XXVIa": 1,
+      "XXVIb": 1
+     },
+     "examples": [
+      "IX-15 बी for vi",
+      "IX-35 पी for wí",
+      "XI-01 ब for wa",
+      "XI-02 बी for wí"
+     ]
+    },
+    "printed b, hand X (one letter for both, not countable)": {
+     "total": 17,
+     "by_hand": {
+      "X": 17
+     },
+     "examples": [
+      "X-01 बे for be",
+      "X-03 ब for b",
+      "X-05 बे for be",
+      "X-07 ब for b"
+     ]
+    },
+    "printed w or v, hand X (one letter for both, not countable)": {
+     "total": 14,
+     "by_hand": {
+      "X": 14
+     },
+     "examples": [
+      "X-03 वो for wo",
+      "X-07 वो for wo",
+      "X-08 वा for vá",
+      "X-09 वो for wo"
+     ]
+    },
+    "printed b: written प": {
+     "total": 5,
+     "by_hand": {
+      "XIV": 3,
+      "XVII": 2
+     },
+     "examples": [
+      "XIV-02 पा for bá",
+      "XIV-03 प for ba",
+      "XIV-05 पी for bi",
+      "XVII-06 प for b'"
+     ]
+    }
+   },
+   "cannot_separate": "In most hands v is told from b only by a dot or short stroke below. A faint or lost dot counts as no mark. In hand X the two are one letter and the typed choice follows the word, so X is left out. In XVIII, XX and XXII b and p also share a sign, and the typed choice between those two follows the word."
+  },
+  "R6": {
+   "rule": "ja for j or y",
+   "in_short": "ज is written 319 times for j. य is never written.",
+   "counts": {
+    "printed j: written ज": {
+     "total": 318,
+     "by_hand": {
+      "V": 15,
+      "VIa": 14,
+      "VIb": 14,
+      "VIIa": 14,
+      "VIIb": 14,
+      "VIII": 24,
+      "IX": 7,
+      "X": 21,
+      "XI": 31,
+      "XII": 20,
+      "XIII": 14,
+      "XIV": 9,
+      "XV": 10,
+      "XVII": 20,
+      "XVIII": 9,
+      "XX": 16,
+      "XXII": 7,
+      "XXIII": 12,
+      "XXIVa": 5,
+      "XXIVb": 8,
+      "XXVIa": 5,
+      "XXVIb": 13,
+      "XXVIII": 7,
+      "XXIX": 2,
+      "XXX": 7
+     },
+     "examples": [
+      "V-01 जी for ji",
+      "V-05 जे for je",
+      "V-06 ज for j",
+      "V-07 जु for ju"
+     ]
+    },
+    "printed j: written another letter": {
+     "total": 5,
+     "by_hand": {
+      "V": 1,
+      "VIa": 1,
+      "VIb": 1,
+      "VIIa": 1,
+      "VIIb": 1
+     },
+     "examples": [
+      "V-21 पी for ji",
+      "VIa-18 पी for ji",
+      "VIb-18 पी for ji",
+      "VIIa-21 पी for ji"
+     ]
+    },
+    "printed j: written ज़": {
+     "total": 1,
+     "by_hand": {
+      "XXX": 1
+     },
+     "examples": [
+      "XXX-05 ज़ा for zá"
+     ]
+    }
+   },
+   "cannot_separate": "The print has no y at all in these lines and the ink no य. Grierson writes j where the scribe has ja, so ja for y (jog for yogya) cannot be separated from a real j."
+  },
+  "R7": {
+   "rule": "single consonant for a doubled one",
+   "in_short": "Doubled consonants are too rare in print and ink to count (see counts).",
+   "counts": {
+    "printed double consonant: written as a vowel sign between": {
+     "total": 1,
+     "by_hand": {
+      "IX": 1
+     },
+     "examples": [
+      "IX-07 लु for l"
+     ]
+    },
+    "printed double consonant: written joined": {
+     "total": 2,
+     "by_hand": {
+      "XI": 1,
+      "XII": 1
+     },
+     "examples": [
+      "XI-02 न् for n",
+      "XII-19 न् for n"
+     ]
+    },
+    "printed double consonant: written as plain letters side by side": {
+     "total": 1,
+     "by_hand": {
+      "XXIVb": 1
+     },
+     "examples": [
+      "XXIVb-04 म for m'"
+     ]
+    }
+   },
+   "cannot_separate": "Grierson prints single what the scribe wrote single (muká, patar), so the print does not show where the standard spelling doubles. Only the places where print or ink has a double are listed."
+  },
+  "R8": {
+   "rule": "two plain consonants for a joined one",
+   "in_short": "Where the print marks a silent vowel with an apostrophe, the letters stand side by side unjoined 433 times and joined 1. Where the print has a plain cluster, 57 are joined and 24 are not.",
+   "counts": {
+    "print has an apostrophe: plain letters side by side": {
+     "total": 433,
+     "by_hand": {
+      "V": 19,
+      "VIa": 18,
+      "VIb": 15,
+      "VIIa": 17,
+      "VIIb": 15,
+      "VIII": 32,
+      "IX": 12,
+      "X": 19,
+      "XI": 45,
+      "XII": 36,
+      "XIII": 18,
+      "XIV": 17,
+      "XV": 17,
+      "XVII": 20,
+      "XVIII": 22,
+      "XX": 15,
+      "XXII": 13,
+      "XXIII": 11,
+      "XXIVa": 11,
+      "XXIVb": 16,
+      "XXVIa": 14,
+      "XXVIb": 10,
+      "XXVIII": 2,
+      "XXIX": 11,
+      "XXX": 8
+     },
+     "examples": [
+      "V-04 ह for h'",
+      "V-05 र for r'",
+      "V-06 म for m'",
+      "V-08 र for r'"
+     ]
+    },
+    "print has a plain cluster: plain letters side by side": {
+     "total": 24,
+     "by_hand": {
+      "V": 2,
+      "VIa": 3,
+      "VIb": 2,
+      "VIIa": 2,
+      "VIIb": 3,
+      "VIII": 3,
+      "X": 1,
+      "XI": 2,
+      "XII": 3,
+      "XXVIII": 1,
+      "XXIX": 2
+     },
+     "examples": [
+      "V-07 श for ś",
+      "V-12 श for s",
+      "VIa-05 श for ś",
+      "VIa-07 प for p"
+     ]
+    },
+    "print has a plain cluster: joined": {
+     "total": 57,
+     "by_hand": {
+      "V": 1,
+      "VIb": 1,
+      "VIIa": 1,
+      "IX": 9,
+      "X": 18,
+      "XI": 3,
+      "XII": 6,
+      "XIII": 1,
+      "XV": 3,
+      "XVII": 3,
+      "XXVIa": 1,
+      "XXVIb": 1,
+      "XXIX": 4,
+      "XXX": 5
+     },
+     "examples": [
+      "V-09 प् for p",
+      "VIb-06 प् for p",
+      "VIIa-10 प् for p",
+      "IX-05 ल् for l"
+     ]
+    },
+    "print breaks the word here: plain letters side by side": {
+     "total": 3,
+     "by_hand": {
+      "V": 1,
+      "IX": 1,
+      "XXIVa": 1
+     },
+     "examples": [
+      "V-13 ज for j",
+      "IX-31 र for r",
+      "XXIVa-05 र for r"
+     ]
+    },
+    "print has an apostrophe: left out": {
+     "total": 3,
+     "by_hand": {
+      "VIb": 2,
+      "VIIb": 1
+     },
+     "examples": [
+      "VIb-07 (nothing) for w'",
+      "VIb-18 (nothing) for r'",
+      "VIIb-08 (nothing) for w'"
+     ]
+    },
+    "print has an apostrophe: a vowel sign between": {
+     "total": 4,
+     "by_hand": {
+      "VIb": 1,
+      "VIIa": 1,
+      "VIIb": 2
+     },
+     "examples": [
+      "VIb-12 रा for r'",
+      "VIIa-17 अ for r'",
+      "VIIb-06 वो for v'",
+      "VIIb-13 अ for r'"
+     ]
+    },
+    "print has an apostrophe: joined": {
+     "total": 1,
+     "by_hand": {
+      "XII": 1
+     },
+     "examples": [
+      "XII-17 र् for r'"
+     ]
+    }
+   },
+   "cannot_separate": "The apostrophe of the print means only that no vowel is spoken. It stands both where the standard spelling joins the letters (wak't) and where it does not (kar'ne). The count shows how rarely letters are joined in the ink, not how often a standard conjunct was undone."
+  },
+  "R9": {
+   "rule": "na or a nasal dot for any nasal",
+   "in_short": "Before a consonant the printed n or ṇ is a nasal dot 41 times, a plain न 23 times, a joined न् 9 times, dot and न together 8 times, and left out 8 times.",
+   "counts": {
+    "printed n or ṇ before a consonant: nasal dot or ring": {
+     "total": 41,
+     "by_hand": {
+      "V": 4,
+      "VIa": 3,
+      "VIb": 4,
+      "VIIa": 3,
+      "VIIb": 2,
+      "VIII": 3,
+      "X": 1,
+      "XI": 2,
+      "XII": 2,
+      "XIII": 3,
+      "XIV": 1,
+      "XVII": 1,
+      "XXIII": 3,
+      "XXVIa": 2,
+      "XXVIII": 3,
+      "XXIX": 1,
+      "XXX": 3
+     },
+     "examples": [
+      "V-01 ं for n'",
+      "V-06 ं for n",
+      "V-09 ं for n",
+      "V-11 ं for n"
+     ]
+    },
+    "printed n or ṇ before a consonant: plain letter न": {
+     "total": 23,
+     "by_hand": {
+      "V": 1,
+      "VIa": 1,
+      "VIb": 1,
+      "VIIa": 1,
+      "VIIb": 1,
+      "IX": 1,
+      "X": 1,
+      "XI": 3,
+      "XII": 2,
+      "XIII": 1,
+      "XVII": 1,
+      "XVIII": 1,
+      "XX": 2,
+      "XXIII": 2,
+      "XXIVb": 1,
+      "XXVIa": 1,
+      "XXVIb": 1,
+      "XXVIII": 1
+     },
+     "examples": [
+      "V-01 न for n'",
+      "VIa-01 न for n'",
+      "VIb-01 न for n'",
+      "VIIa-01 न for n'"
+     ]
+    },
+    "printed ñ: nasal dot or ring": {
+     "total": 35,
+     "by_hand": {
+      "V": 1,
+      "VIb": 1,
+      "VIII": 2,
+      "XIV": 2,
+      "XX": 3,
+      "XXVIII": 7,
+      "XXIX": 12,
+      "XXX": 7
+     },
+     "examples": [
+      "V-09 ं for ñ",
+      "VIb-06 ं for ñ",
+      "VIII-12 ं for ñ",
+      "VIII-21 ं for ñ"
+     ]
+    },
+    "nasal mark written where the print has none": {
+     "total": 11,
+     "by_hand": {
+      "VIa": 1,
+      "VIb": 3,
+      "VIIa": 1,
+      "VIII": 1,
+      "XIV": 1,
+      "XXIII": 1,
+      "XXVIII": 1,
+      "XXIX": 1,
+      "XXX": 1
+     },
+     "examples": [
+      "VIa-03 ं for (nothing)",
+      "VIb-01 ं for (nothing)",
+      "VIb-03 ं for (nothing)",
+      "VIb-05 ं for (nothing)"
+     ]
+    },
+    "printed n or ṇ before a consonant: nothing written": {
+     "total": 8,
+     "by_hand": {
+      "VIa": 1,
+      "VIIa": 1,
+      "VIIb": 1,
+      "VIII": 3,
+      "XX": 1,
+      "XXVIII": 1
+     },
+     "examples": [
+      "VIa-06 (nothing) for n",
+      "VIIa-09 (nothing) for n",
+      "VIIb-06 (nothing) for n",
+      "VIII-06 (nothing) for n"
+     ]
+    },
+    "printed ñ: nothing written": {
+     "total": 4,
+     "by_hand": {
+      "VIa": 1,
+      "VIIa": 1,
+      "VIIb": 1,
+      "XXIVa": 1
+     },
+     "examples": [
+      "VIa-07 (nothing) for ñ",
+      "VIIa-09 (nothing) for ñ",
+      "VIIb-06 (nothing) for ñ",
+      "XXIVa-05 (nothing) for ñ"
+     ]
+    },
+    "printed m before b or p: plain letter म": {
+     "total": 8,
+     "by_hand": {
+      "VIII": 1,
+      "XI": 4,
+      "XII": 2,
+      "XXIX": 1
+     },
+     "examples": [
+      "VIII-15 म for m'",
+      "XI-05 म for m'",
+      "XI-07 म for m'",
+      "XI-08 म for m'"
+     ]
+    },
+    "printed n or ṇ before a consonant: joined न्": {
+     "total": 9,
+     "by_hand": {
+      "IX": 2,
+      "X": 1,
+      "XI": 2,
+      "XII": 3,
+      "XXX": 1
+     },
+     "examples": [
+      "IX-15 न् for n",
+      "IX-22 न् for n",
+      "X-13 न् for n",
+      "XI-02 न् for n"
+     ]
+    },
+    "printed m before b or p: joined म्": {
+     "total": 2,
+     "by_hand": {
+      "IX": 1,
+      "XVII": 1
+     },
+     "examples": [
+      "IX-22 म् for m",
+      "XVII-10 म् for m"
+     ]
+    },
+    "printed n or ṇ before a consonant: nasal mark and न together": {
+     "total": 8,
+     "by_hand": {
+      "XI": 4,
+      "XII": 3,
+      "XXIX": 1
+     },
+     "examples": [
+      "XI-03 न् for n",
+      "XI-13 न् for n",
+      "XI-20 न् for n",
+      "XI-22 न् for n"
+     ]
+    },
+    "printed m before b or p: nasal dot or ring": {
+     "total": 1,
+     "by_hand": {
+      "XXIX": 1
+     },
+     "examples": [
+      "XXIX-02 ं for m"
+     ]
+    }
+   },
+   "cannot_separate": "The print has n, ṇ, m and ñ. Its ñ marks a nasal vowel or a nasal before a consonant without saying which class. A faint nasal dot may have been missed, or a speck read as one."
+  },
+  "R10": {
+   "rule": "no space between words",
+   "in_short": "19 of 25 hands leave no gaps between words; one (XXVIII) sets words apart.",
+   "counts": {
+    "no gaps between words": {
+     "total": 19,
+     "hands": [
+      "V",
+      "VIa",
+      "VIb",
+      "VIIa",
+      "VIIb",
+      "IX",
+      "X",
+      "XI",
+      "XII",
+      "XIII",
+      "XIV",
+      "XV",
+      "XVIII",
+      "XXIII",
+      "XXIVb",
+      "XXVIa",
+      "XXVIb",
+      "XXIX",
+      "XXX"
+     ]
+    },
+    "some gaps, not regularly at word ends": {
+     "total": 3,
+     "hands": [
+      "VIII",
+      "XX",
+      "XXII"
+     ]
+    },
+    "dashes or dots between many words": {
+     "total": 2,
+     "hands": [
+      "XVII",
+      "XXIVa"
+     ]
+    },
+    "words set apart": {
+     "total": 1,
+     "hands": [
+      "XXVIII"
+     ]
+    }
+   },
+   "cannot_separate": "The spaces in written were put in by the readers, following the print; they are not in the ink. So a count of spaces would say nothing. What is given is a look at each hand."
+  },
+  "R11": {
+   "rule": "word split at the line end with no hyphen",
+   "in_short": "77 of 352 line ends fall inside a word. No scribe marks it with a hyphen.",
+   "counts": {
+    "line ends looked at": 352,
+    "word broken there": 77,
+    "hyphens written by a scribe": 0,
+    "by_hand": {
+     "V": [
+      "V-13 रोज | नामचे",
+      "V-22 म | जीशटरेट"
+     ],
+     "VIa": [
+      "VIa-05 कर | ने"
+     ],
+     "VIb": [
+      "VIb-03 मौ | जे",
+      "VIb-09 नाली | श",
+      "VIb-13 अइ | जन"
+     ],
+     "VIIa": [
+      "VIIa-05 आ | लमगंज",
+      "VIIa-08 क | मर",
+      "VIIa-13 पुली | स"
+     ],
+     "VIIb": [
+      "VIIb-03 शाकी | नान",
+      "VIIb-08 मं | गल",
+      "VIIb-09 था | ने",
+      "VIIb-13 अ | तापुर",
+      "VIIb-15 कुम | रार"
+     ],
+     "VIII": [
+      "VIII-04 तह | कीकात",
+      "VIII-07 आ | दमी",
+      "VIII-08 माली | क",
+      "VIII-10 ग | इ",
+      "VIII-12 मुद | इ",
+      "VIII-18 ब | दमाश",
+      "VIII-19 शे | ध",
+      "VIII-25 रुप | आ"
+     ],
+     "IX": [
+      "IX-02 शकू | नत",
+      "IX-05 श | कुनत",
+      "IX-10 गवा | हान",
+      "IX-25 उठा | ते",
+      "IX-26 हमा | रा",
+      "IX-31 कर | तै",
+      "IX-33 मु | दइ"
+     ],
+     "X": [
+      "X-03 पैती | स",
+      "X-05 ज्मी | दारी",
+      "X-07 बहीसा | बफी",
+      "X-09 सु | द",
+      "X-11 करे | गे",
+      "X-12 बहा | ल",
+      "X-13 दी | आ"
+     ],
+     "XI": [
+      "XI-04 मेडवं | दी",
+      "XI-08 ही | शा",
+      "XI-09 मोनतशी | र",
+      "XI-10 मो | नतशीर",
+      "XI-21 मतसौ | अर"
+     ],
+     "XII": [
+      "XII-02 अमी | न",
+      "XII-11 का | नूनगोए",
+      "XII-12 मोता | बीक"
+     ],
+     "XIII": [
+      "XIII-01 नेआम | त",
+      "XIII-02 मोहन | पुर",
+      "XIII-03 र | हता",
+      "XIII-04 र | जीशतर",
+      "XIII-05 चा | र",
+      "XIII-06 ग | ढने",
+      "XIII-07 मु | दालेह"
+     ],
+     "XIV": [
+      "XIV-03 ला | ल",
+      "XIV-05 जो | तो",
+      "XIV-06 मालगुज | री"
+     ],
+     "XV": [
+      "XV-02 गो | पी",
+      "XV-04 इ | शको",
+      "XV-08 पुली | श"
+     ],
+     "XVII": [
+      "XVII-01 डी | गरीदार",
+      "XVII-05 मदी | उन",
+      "XVII-13 खर | चा",
+      "XVII-17 अ | कतुबर"
+     ],
+     "XX": [
+      "XX-03 बहा | दुर",
+      "XX-08 हा | लत",
+      "XX-11 दु | शरा"
+     ],
+     "XXII": [
+      "XXII-05 दरखाश | त",
+      "XXII-07 दा | खील"
+     ],
+     "XXIVa": [
+      "XXIVa-05 दर | खाशत"
+     ],
+     "XXIVb": [
+      "XXIVb-02 मीशी | ल",
+      "XXIVb-06 ह | जुर"
+     ],
+     "XXVIII": [
+      "XXVIII-03 अ | गुर",
+      "XXVIII-06 ले | कीन",
+      "XXVIII-07 खो | दल",
+      "XXVIII-11 जौ | न",
+      "XXVIII-13 शी | खै"
+     ],
+     "XXIX": [
+      "XXIX-07 नी | गाह",
+      "XXIX-10 खो | ली",
+      "XXIX-12 म | शाला"
+     ]
+    }
+   },
+   "cannot_separate": "A break between two parts of a compound printed as two words is not seen."
+  },
+  "R12": {
+   "rule": "short forms",
+   "in_short": "47 short forms; ta with two dots for tarikh 9 times, sha with two dots for sakin 13 times.",
+   "counts": {
+    "शा (two dots)": {
+     "total": 13,
+     "by_hand": {
+      "VIa": 1,
+      "VIb": 3,
+      "VIIa": 2,
+      "VIIb": 3,
+      "IX": 3,
+      "XV": 1
+     },
+     "lines": [
+      "VIa-15",
+      "VIb-13",
+      "VIb-15",
+      "VIb-16",
+      "VIIa-18",
+      "VIIa-20",
+      "VIIb-14",
+      "VIIb-15",
+      "VIIb-16",
+      "IX-14",
+      "IX-18",
+      "IX-21",
+      "XV-03"
+     ]
+    },
+    "ता (two dots)": {
+     "total": 9,
+     "by_hand": {
+      "VIII": 3,
+      "IX": 2,
+      "X": 1,
+      "XII": 1,
+      "XIII": 1,
+      "XVII": 1
+     },
+     "lines": [
+      "VIII-02",
+      "VIII-03",
+      "VIII-26",
+      "IX-16",
+      "IX-34",
+      "X-14",
+      "XII-19",
+      "XIII-08",
+      "XVII-17"
+     ]
+    },
+    "प्र (two dots)": {
+     "total": 5,
+     "by_hand": {
+      "IX": 4,
+      "XV": 1
+     },
+     "lines": [
+      "IX-14",
+      "IX-15",
+      "IX-19",
+      "IX-21",
+      "XV-03"
+     ]
+    },
+    "श (no mark typed)": {
+     "total": 4,
+     "by_hand": {
+      "V": 1,
+      "VIb": 1,
+      "XII": 1,
+      "XIII": 1
+     },
+     "lines": [
+      "V-11",
+      "VIb-07",
+      "XII-20",
+      "XIII-09"
+     ]
+    },
+    "शा (one dot or loop)": {
+     "total": 3,
+     "by_hand": {
+      "V": 3
+     },
+     "lines": [
+      "V-17",
+      "V-18",
+      "V-19"
+     ]
+    },
+    "शा (upright bar)": {
+     "total": 2,
+     "by_hand": {
+      "VIa": 2
+     },
+     "lines": [
+      "VIa-16",
+      "VIa-17"
+     ]
+    },
+    "इ (two dots)": {
+     "total": 2,
+     "by_hand": {
+      "XVII": 2
+     },
+     "lines": [
+      "XVII-10",
+      "XVII-18"
+     ]
+    },
+    "सा (two dots)": {
+     "total": 1,
+     "by_hand": {
+      "VIIa": 1
+     },
+     "lines": [
+      "VIIa-19"
+     ]
+    },
+    "से (two dots)": {
+     "total": 1,
+     "by_hand": {
+      "VIIa": 1
+     },
+     "lines": [
+      "VIIa-20"
+     ]
+    },
+    "ता (one dot or loop)": {
+     "total": 1,
+     "by_hand": {
+      "XI": 1
+     },
+     "lines": [
+      "XI-01"
+     ]
+    },
+    "स (two dots)": {
+     "total": 1,
+     "by_hand": {
+      "XII": 1
+     },
+     "lines": [
+      "XII-17"
+     ]
+    },
+    "मो (two dots)": {
+     "total": 1,
+     "by_hand": {
+      "XVIII": 1
+     },
+     "lines": [
+      "XVIII-06"
+     ]
+    },
+    "शं (two dots)": {
+     "total": 1,
+     "by_hand": {
+      "XX": 1
+     },
+     "lines": [
+      "XX-04"
+     ]
+    },
+    "ता (no mark typed)": {
+     "total": 1,
+     "by_hand": {
+      "XX": 1
+     },
+     "lines": [
+      "XX-12"
+     ]
+    },
+    "इ (no mark typed)": {
+     "total": 1,
+     "by_hand": {
+      "XX": 1
+     },
+     "lines": [
+      "XX-13"
+     ]
+    },
+    "मा (two dots)": {
+     "total": 1,
+     "by_hand": {
+      "XXVIa": 1
+     },
+     "lines": [
+      "XXVIa-03"
+     ]
+    }
+   },
+   "cannot_separate": "Only the marks typed in written are counted (two dots, a dot or loop, an upright bar). No line of the set begins with li for likhitam. The two dots are typed as a colon."
+  }
+ },
+ "also_seen": {
+  "retroflex r and ai": {
+   "printed e: written with one stroke or bare (े, ए)": {
+    "total": 774,
+    "by_hand": {
+     "V": 32,
+     "VIa": 30,
+     "VIb": 30,
+     "VIIa": 29,
+     "VIIb": 30,
+     "VIII": 76,
+     "IX": 32,
+     "X": 50,
+     "XI": 68,
+     "XII": 57,
+     "XIII": 33,
+     "XIV": 19,
+     "XV": 34,
+     "XVII": 21,
+     "XVIII": 14,
+     "XX": 21,
+     "XXII": 19,
+     "XXIII": 21,
+     "XXIVa": 13,
+     "XXIVb": 16,
+     "XXVIa": 24,
+     "XXVIb": 22,
+     "XXVIII": 44,
+     "XXIX": 19,
+     "XXX": 20
+    },
+    "examples": [
+     "V-02 शे for śe",
+     "V-05 जे for je",
+     "V-07 ले for le",
+     "V-08 ने for ne"
+    ]
+   },
+   "printed ai: written with two strokes (ै, ऐ)": {
+    "total": 125,
+    "by_hand": {
+     "V": 1,
+     "VIIb": 1,
+     "VIII": 2,
+     "IX": 5,
+     "X": 13,
+     "XI": 10,
+     "XII": 6,
+     "XIII": 6,
+     "XIV": 7,
+     "XV": 4,
+     "XVII": 8,
+     "XVIII": 4,
+     "XX": 6,
+     "XXII": 2,
+     "XXIII": 1,
+     "XXIVa": 4,
+     "XXIVb": 4,
+     "XXVIb": 5,
+     "XXVIII": 20,
+     "XXIX": 9,
+     "XXX": 7
+    },
+    "examples": [
+     "V-17 ऐ for ai",
+     "VIIb-15 ऐ for ai",
+     "VIII-09 पै for pai",
+     "VIII-21 है for hai"
+    ]
+   },
+   "printed ai: written otherwise": {
+    "total": 5,
+    "by_hand": {
+     "VIa": 1,
+     "VIb": 1,
+     "VIIa": 1,
+     "XXIVa": 2
+    },
+    "examples": [
+     "VIa-15 ओ for ai",
+     "VIb-13 इ for ai",
+     "VIIa-18 अ for ai",
+     "XXIVa-02 इ for ai"
+    ]
+   },
+   "printed e: written otherwise": {
+    "total": 8,
+    "by_hand": {
+     "VIa": 1,
+     "VIIa": 2,
+     "VIIb": 1,
+     "VIII": 1,
+     "XII": 1,
+     "XXIII": 1,
+     "XXVIb": 1
+    },
+    "examples": [
+     "VIa-18 की for ke",
+     "VIIa-08 श for se",
+     "VIIa-17 ज for je",
+     "VIIb-17 की for ke"
+    ]
+   },
+   "printed ṛ or ṛh: dot written": {
+    "total": 7,
+    "by_hand": {
+     "VIII": 1,
+     "X": 1,
+     "XI": 2,
+     "XII": 3
+    },
+    "examples": [
+     "VIII-06 ढ़ for ṛh",
+     "X-07 ढ़ी for ṛhí",
+     "XI-20 ढ़े for ṛhe",
+     "XI-22 ड़ for ṛ'"
+    ]
+   },
+   "printed ai: written with one stroke (े, ए)": {
+    "total": 18,
+    "by_hand": {
+     "VIII": 10,
+     "XI": 4,
+     "XII": 1,
+     "XV": 1,
+     "XXIII": 2
+    },
+    "examples": [
+     "VIII-09 हे for hai",
+     "VIII-12 हे for hai",
+     "VIII-13 हे for hai",
+     "VIII-18 हे for hai"
+    ]
+   },
+   "printed e: written with two strokes, or a letter typed ऐ (ै, ऐ)": {
+    "total": 4,
+    "by_hand": {
+     "IX": 1,
+     "XXVIII": 3
+    },
+    "examples": [
+     "IX-32 तै for te",
+     "XXVIII-01 ऐ for e",
+     "XXVIII-11 ऐ for e",
+     "XXVIII-13 ऐ for e"
+    ]
+   },
+   "printed ṛ or ṛh: ड or ढ without the dot": {
+    "total": 16,
+    "by_hand": {
+     "XI": 3,
+     "XII": 2,
+     "XIII": 2,
+     "XV": 2,
+     "XVIII": 1,
+     "XXVIII": 6
+    },
+    "examples": [
+     "XI-03 ड for ṛ'",
+     "XI-04 ड for ṛ'",
+     "XI-20 ड for ṛ'",
+     "XII-04 ड for ṛ'"
+    ]
+   }
+  },
+  "note": "Not among the twelve rules. ḍ usually lacks the dot the print gives for ṛ. hai is often written with one stroke (he) in VIII, XI, XII, XV and XXIII. The full letter e with one stroke is typed ए in every hand but XXVIII, where it is typed ऐ after Plate II."
+ },
+ "ink_letters": {
+  "श": {
+   "total": 460,
+   "by_hand": {
+    "V": 28,
+    "VIa": 27,
+    "VIb": 27,
+    "VIIa": 8,
+    "VIIb": 27,
+    "VIII": 35,
+    "IX": 30,
+    "X": 3,
+    "XI": 21,
+    "XII": 33,
+    "XIII": 14,
+    "XIV": 14,
+    "XV": 8,
+    "XVII": 20,
+    "XVIII": 19,
+    "XX": 22,
+    "XXII": 11,
+    "XXIII": 11,
+    "XXIVa": 9,
+    "XXIVb": 10,
+    "XXVIa": 16,
+    "XXVIb": 12,
+    "XXVIII": 13,
+    "XXIX": 25,
+    "XXX": 17
+   }
+  },
+  "nasal dot or ring": {
+   "total": 97,
+   "by_hand": {
+    "V": 5,
+    "VIa": 4,
+    "VIb": 8,
+    "VIIa": 4,
+    "VIIb": 3,
+    "VIII": 6,
+    "X": 1,
+    "XI": 6,
+    "XII": 5,
+    "XIII": 3,
+    "XIV": 4,
+    "XVII": 1,
+    "XX": 3,
+    "XXIII": 4,
+    "XXVIa": 2,
+    "XXVIII": 11,
+    "XXIX": 16,
+    "XXX": 11
+   }
+  },
+  "ी": {
+   "total": 643,
+   "by_hand": {
+    "V": 23,
+    "VIa": 22,
+    "VIb": 22,
+    "VIIa": 20,
+    "VIIb": 22,
+    "VIII": 42,
+    "IX": 21,
+    "X": 46,
+    "XI": 64,
+    "XII": 65,
+    "XIII": 15,
+    "XIV": 20,
+    "XV": 16,
+    "XVII": 41,
+    "XVIII": 13,
+    "XX": 25,
+    "XXII": 12,
+    "XXIII": 16,
+    "XXIVa": 12,
+    "XXIVb": 12,
+    "XXVIa": 21,
+    "XXVIb": 18,
+    "XXVIII": 23,
+    "XXIX": 24,
+    "XXX": 28
+   }
+  },
+  "ब": {
+   "total": 395,
+   "by_hand": {
+    "V": 13,
+    "VIa": 12,
+    "VIb": 12,
+    "VIIa": 12,
+    "VIIb": 10,
+    "VIII": 13,
+    "IX": 13,
+    "X": 17,
+    "XI": 68,
+    "XII": 48,
+    "XIII": 12,
+    "XIV": 6,
+    "XV": 10,
+    "XVII": 23,
+    "XVIII": 11,
+    "XX": 13,
+    "XXII": 7,
+    "XXIII": 9,
+    "XXIVa": 3,
+    "XXIVb": 10,
+    "XXVIa": 8,
+    "XXVIb": 11,
+    "XXVIII": 28,
+    "XXIX": 13,
+    "XXX": 13
+   }
+  },
+  "ज": {
+   "total": 321,
+   "by_hand": {
+    "V": 15,
+    "VIa": 14,
+    "VIb": 14,
+    "VIIa": 14,
+    "VIIb": 14,
+    "VIII": 24,
+    "IX": 7,
+    "X": 22,
+    "XI": 31,
+    "XII": 20,
+    "XIII": 14,
+    "XIV": 9,
+    "XV": 10,
+    "XVII": 20,
+    "XVIII": 9,
+    "XX": 16,
+    "XXII": 7,
+    "XXIII": 12,
+    "XXIVa": 6,
+    "XXIVb": 8,
+    "XXVIa": 5,
+    "XXVIb": 13,
+    "XXVIII": 7,
+    "XXIX": 2,
+    "XXX": 8
+   }
+  },
+  "ु": {
+   "total": 351,
+   "by_hand": {
+    "V": 25,
+    "VIa": 24,
+    "VIb": 23,
+    "VIIa": 25,
+    "VIIb": 23,
+    "VIII": 23,
+    "IX": 19,
+    "X": 24,
+    "XI": 17,
+    "XII": 6,
+    "XIII": 8,
+    "XIV": 8,
+    "XV": 7,
+    "XVII": 16,
+    "XVIII": 2,
+    "XX": 14,
+    "XXII": 9,
+    "XXIII": 16,
+    "XXIVa": 6,
+    "XXIVb": 9,
+    "XXVIa": 10,
+    "XXVIb": 3,
+    "XXVIII": 10,
+    "XXIX": 12,
+    "XXX": 12
+   }
+  },
+  "इ": {
+   "total": 126,
+   "by_hand": {
+    "V": 5,
+    "VIa": 5,
+    "VIb": 5,
+    "VIIa": 5,
+    "VIIb": 5,
+    "VIII": 17,
+    "IX": 13,
+    "X": 5,
+    "XI": 4,
+    "XII": 14,
+    "XIII": 1,
+    "XIV": 3,
+    "XV": 2,
+    "XVII": 3,
+    "XVIII": 4,
+    "XX": 10,
+    "XXII": 2,
+    "XXIII": 4,
+    "XXIVa": 2,
+    "XXIVb": 3,
+    "XXVIa": 3,
+    "XXVIb": 1,
+    "XXVIII": 5,
+    "XXIX": 4,
+    "XXX": 1
+   }
+  },
+  "व": {
+   "total": 206,
+   "by_hand": {
+    "V": 10,
+    "VIa": 10,
+    "VIb": 9,
+    "VIIa": 10,
+    "VIIb": 11,
+    "VIII": 16,
+    "IX": 12,
+    "X": 14,
+    "XI": 6,
+    "XII": 8,
+    "XIII": 8,
+    "XIV": 8,
+    "XV": 5,
+    "XVII": 7,
+    "XVIII": 12,
+    "XX": 4,
+    "XXII": 7,
+    "XXIII": 10,
+    "XXIVa": 7,
+    "XXIVb": 6,
+    "XXVIa": 8,
+    "XXVIb": 5,
+    "XXVIII": 5,
+    "XXIX": 7,
+    "XXX": 1
+   }
+  },
+  "ख": {
+   "total": 110,
+   "by_hand": {
+    "V": 3,
+    "VIa": 3,
+    "VIb": 5,
+    "VIIa": 2,
+    "VIIb": 4,
+    "VIII": 2,
+    "IX": 4,
+    "X": 9,
+    "XI": 4,
+    "XII": 11,
+    "XIII": 4,
+    "XIV": 3,
+    "XV": 7,
+    "XVII": 4,
+    "XVIII": 4,
+    "XX": 5,
+    "XXII": 3,
+    "XXIII": 1,
+    "XXIVa": 5,
+    "XXIVb": 1,
+    "XXVIa": 2,
+    "XXVIb": 1,
+    "XXVIII": 13,
+    "XXIX": 5,
+    "XXX": 5
+   }
+  },
+  "virama (letters joined)": {
+   "total": 79,
+   "by_hand": {
+    "V": 1,
+    "VIa": 1,
+    "VIb": 1,
+    "VIIa": 1,
+    "VIIb": 2,
+    "IX": 11,
+    "X": 19,
+    "XI": 9,
+    "XII": 13,
+    "XIII": 1,
+    "XV": 4,
+    "XVII": 3,
+    "XXVIa": 1,
+    "XXVIb": 1,
+    "XXIX": 5,
+    "XXX": 6
+   }
+  },
+  "स": {
+   "total": 93,
+   "by_hand": {
+    "VIIa": 18,
+    "X": 50,
+    "XI": 21,
+    "XII": 3,
+    "XXVIII": 1
+   }
+  },
+  "उ": {
+   "total": 54,
+   "by_hand": {
+    "VIII": 2,
+    "IX": 3,
+    "X": 3,
+    "XI": 10,
+    "XII": 9,
+    "XIII": 2,
+    "XV": 1,
+    "XVII": 8,
+    "XVIII": 1,
+    "XX": 1,
+    "XXII": 2,
+    "XXIII": 4,
+    "XXIVa": 1,
+    "XXIVb": 1,
+    "XXVIa": 1,
+    "XXVIb": 2,
+    "XXVIII": 3
+   }
+  },
+  "dot below (ड़ ढ़ क़ ज़)": {
+   "total": 10,
+   "by_hand": {
+    "VIII": 1,
+    "X": 1,
+    "XI": 2,
+    "XII": 3,
+    "XXIX": 1,
+    "XXX": 2
+   }
+  },
+  "ू": {
+   "total": 16,
+   "by_hand": {
+    "IX": 2,
+    "XI": 9,
+    "XII": 4,
+    "XXIVa": 1
+   }
+  }
+ },
+ "never_written": [
+  "ि",
+  "ई",
+  "ऊ",
+  "ष",
+  "य",
+  "ङ",
+  "ञ",
+  "ण"
+ ],
+ "left_over_by_hand": {
+  "V": {
+   "units": 292,
+   "left_over": 8
+  },
+  "VIa": {
+   "units": 284,
+   "left_over": 20
+  },
+  "VIb": {
+   "units": 283,
+   "left_over": 25
+  },
+  "VIIa": {
+   "units": 281,
+   "left_over": 20
+  },
+  "VIIb": {
+   "units": 284,
+   "left_over": 30
+  },
+  "VIII": {
+   "units": 554,
+   "left_over": 15
+  },
+  "IX": {
+   "units": 329,
+   "left_over": 7
+  },
+  "X": {
+   "units": 457,
+   "left_over": 8
+  },
+  "XI": {
+   "units": 618,
+   "left_over": 21
+  },
+  "XII": {
+   "units": 487,
+   "left_over": 9
+  },
+  "XIII": {
+   "units": 210,
+   "left_over": 2
+  },
+  "XIV": {
+   "units": 184,
+   "left_over": 8
+  },
+  "XV": {
+   "units": 223,
+   "left_over": 4
+  },
+  "XVII": {
+   "units": 303,
+   "left_over": 4
+  },
+  "XVIII": {
+   "units": 220,
+   "left_over": 3
+  },
+  "XX": {
+   "units": 226,
+   "left_over": 1
+  },
+  "XXII": {
+   "units": 145,
+   "left_over": 2
+  },
+  "XXIII": {
+   "units": 197,
+   "left_over": 5
+  },
+  "XXIVa": {
+   "units": 120,
+   "left_over": 4
+  },
+  "XXIVb": {
+   "units": 158,
+   "left_over": 1
+  },
+  "XXVIa": {
+   "units": 185,
+   "left_over": 2
+  },
+  "XXVIb": {
+   "units": 167,
+   "left_over": 5
+  },
+  "XXVIII": {
+   "units": 312,
+   "left_over": 10
+  },
+  "XXIX": {
+   "units": 252,
+   "left_over": 8
+  },
+  "XXX": {
+   "units": 213,
+   "left_over": 4
+  }
+ },
+ "left_over": [
+  {
+   "difference": "हे for hai",
+   "times": 16,
+   "lines": [
+    "VIII-09",
+    "VIII-12",
+    "VIII-12",
+    "VIII-13",
+    "VIII-18",
+    "VIII-19",
+    "VIII-20",
+    "VIII-22",
+    "VIII-24",
+    "XI-13",
+    "XI-19",
+    "XI-22",
+    "XII-08",
+    "XV-04",
+    "XXIII-04",
+    "XXIII-07"
+   ]
+  },
+  {
+   "difference": "ं for (nothing)",
+   "times": 11,
+   "lines": [
+    "VIa-03",
+    "VIb-01",
+    "VIb-03",
+    "VIb-05",
+    "VIIa-08",
+    "VIII-21",
+    "XIV-03",
+    "XXIII-06",
+    "XXVIII-09",
+    "XXIX-03",
+    "XXX-14"
+   ]
+  },
+  {
+   "difference": "(nothing) for n",
+   "times": 9,
+   "lines": [
+    "VIa-06",
+    "VIIa-09",
+    "VIIb-06",
+    "VIII-06",
+    "VIII-19",
+    "VIII-25",
+    "XIII-09",
+    "XX-07",
+    "XXVIII-03"
+   ]
+  },
+  {
+   "difference": "मौ for mo",
+   "times": 7,
+   "lines": [
+    "V-05",
+    "V-16",
+    "VIa-04",
+    "VIb-03",
+    "VIb-12",
+    "VIIb-04",
+    "VIIb-13"
+   ]
+  },
+  {
+   "difference": "ह for (nothing)",
+   "times": 6,
+   "lines": [
+    "V-06",
+    "VIa-04",
+    "VIb-04",
+    "VIIa-06",
+    "VIIb-04",
+    "X-13"
+   ]
+  },
+  {
+   "difference": "ले for la",
+   "times": 5,
+   "lines": [
+    "V-06",
+    "VIa-04",
+    "VIb-04",
+    "VIIa-06",
+    "VIIb-04"
+   ]
+  },
+  {
+   "difference": "(nothing) for i",
+   "times": 5,
+   "lines": [
+    "V-06",
+    "VIa-04",
+    "VIb-04",
+    "VIIa-06",
+    "VIIb-04"
+   ]
+  },
+  {
+   "difference": "इ for u",
+   "times": 5,
+   "lines": [
+    "V-12",
+    "VIa-10",
+    "VIb-08",
+    "VIIa-13",
+    "VIIb-09"
+   ]
+  },
+  {
+   "difference": "पी for ji",
+   "times": 5,
+   "lines": [
+    "V-21",
+    "VIa-18",
+    "VIb-18",
+    "VIIa-21",
+    "VIIb-18"
+   ]
+  },
+  {
+   "difference": "आ for a",
+   "times": 5,
+   "lines": [
+    "VIIb-05",
+    "XI-13",
+    "XI-19",
+    "XII-08",
+    "XV-04"
+   ]
+  },
+  {
+   "difference": "न for (nothing)",
+   "times": 5,
+   "lines": [
+    "VIa-09",
+    "VIIa-11",
+    "VIIb-08",
+    "XVII-10",
+    "XVII-18"
+   ]
+  },
+  {
+   "difference": "दू for ṭu",
+   "times": 5,
+   "lines": [
+    "XI-09",
+    "XI-11",
+    "XI-13",
+    "XI-14",
+    "XI-16"
+   ]
+  },
+  {
+   "difference": "व for ba",
+   "times": 4,
+   "lines": [
+    "VIIb-01",
+    "VIIb-15",
+    "XI-04",
+    "XI-05"
+   ]
+  },
+  {
+   "difference": "ने for ná",
+   "times": 4,
+   "lines": [
+    "VIa-04",
+    "VIb-04",
+    "VIIa-05",
+    "VIIb-04"
+   ]
+  },
+  {
+   "difference": "के for ká",
+   "times": 4,
+   "lines": [
+    "VIa-06",
+    "VIb-05",
+    "VIIa-08",
+    "VIIb-06"
+   ]
+  },
+  {
+   "difference": "(nothing) for ñ",
+   "times": 4,
+   "lines": [
+    "VIa-07",
+    "VIIa-09",
+    "VIIb-06",
+    "XXIVa-05"
+   ]
+  },
+  {
+   "difference": "ख for k'",
+   "times": 4,
+   "lines": [
+    "VIb-08",
+    "VIb-15",
+    "VIIa-12",
+    "VIIb-15"
+   ]
+  },
+  {
+   "difference": "र for (nothing)",
+   "times": 3,
+   "lines": [
+    "VIIb-14",
+    "XII-17",
+    "XXVIb-04"
+   ]
+  },
+  {
+   "difference": "मौ for ma",
+   "times": 3,
+   "lines": [
+    "VIa-08",
+    "VIb-07",
+    "VIIb-08"
+   ]
+  },
+  {
+   "difference": "प for po",
+   "times": 3,
+   "lines": [
+    "VIa-19",
+    "VIb-18",
+    "VIIb-18"
+   ]
+  },
+  {
+   "difference": "व for b",
+   "times": 3,
+   "lines": [
+    "XI-15",
+    "XI-16",
+    "XII-03"
+   ]
+  },
+  {
+   "difference": "ऐ for e",
+   "times": 3,
+   "lines": [
+    "XXVIII-01",
+    "XXVIII-11",
+    "XXVIII-13"
+   ]
+  },
+  {
+   "difference": "ता for ta",
+   "times": 2,
+   "lines": [
+    "IX-34",
+    "X-14"
+   ]
+  },
+  {
+   "difference": "ज for je",
+   "times": 2,
+   "lines": [
+    "VIIa-17",
+    "VIII-21"
+   ]
+  },
+  {
+   "difference": "(nothing) for ka",
+   "times": 2,
+   "lines": [
+    "VIIa-17",
+    "VIIb-13"
+   ]
+  },
+  {
+   "difference": "अ for r'",
+   "times": 2,
+   "lines": [
+    "VIIa-17",
+    "VIIb-13"
+   ]
+  },
+  {
+   "difference": "बे for bi",
+   "times": 2,
+   "lines": [
+    "VIa-01",
+    "VIIb-01"
+   ]
+  },
+  {
+   "difference": "की for ke",
+   "times": 2,
+   "lines": [
+    "VIa-18",
+    "VIIb-17"
+   ]
+  },
+  {
+   "difference": "टी for ḍi",
+   "times": 2,
+   "lines": [
+    "VIa-19",
+    "VIIb-18"
+   ]
+  },
+  {
+   "difference": "र for ru",
+   "times": 2,
+   "lines": [
+    "VIb-05",
+    "VIIb-05"
+   ]
+  },
+  {
+   "difference": "ठ for ṭ",
+   "times": 2,
+   "lines": [
+    "VIb-05",
+    "XXX-11"
+   ]
+  },
+  {
+   "difference": "(nothing) for w'",
+   "times": 2,
+   "lines": [
+    "VIb-07",
+    "VIIb-08"
+   ]
+  },
+  {
+   "difference": "वो for wa",
+   "times": 2,
+   "lines": [
+    "VIb-08",
+    "VIIb-09"
+   ]
+  },
+  {
+   "difference": "इ for ai",
+   "times": 2,
+   "lines": [
+    "VIb-13",
+    "XXIVa-02"
+   ]
+  },
+  {
+   "difference": "टा for ṭa",
+   "times": 2,
+   "lines": [
+    "X-01",
+    "X-05"
+   ]
+  },
+  {
+   "difference": "मा for ma",
+   "times": 2,
+   "lines": [
+    "XIV-06",
+    "XXII-03"
+   ]
+  },
+  {
+   "difference": "प for b'",
+   "times": 2,
+   "lines": [
+    "XVII-06",
+    "XVII-13"
+   ]
+  },
+  {
+   "difference": "जा for ja",
+   "times": 2,
+   "lines": [
+    "XVIII-07",
+    "XXIII-08"
+   ]
+  },
+  {
+   "difference": "कू for ká",
+   "times": 1,
+   "lines": [
+    "IX-02"
+   ]
+  },
+  {
+   "difference": "ना for na",
+   "times": 1,
+   "lines": [
+    "IX-04"
+   ]
+  },
+  {
+   "difference": "लु for l",
+   "times": 1,
+   "lines": [
+    "IX-07"
+   ]
+  },
+  {
+   "difference": "ली for l",
+   "times": 1,
+   "lines": [
+    "IX-15"
+   ]
+  },
+  {
+   "difference": "शा for sa",
+   "times": 1,
+   "lines": [
+    "IX-21"
+   ]
+  },
+  {
+   "difference": "तै for te",
+   "times": 1,
+   "lines": [
+    "IX-32"
+   ]
+  },
+  {
+   "difference": "फा for ká",
+   "times": 1,
+   "lines": [
+    "V-12"
+   ]
+  },
+  {
+   "difference": "ए for ai",
+   "times": 1,
+   "lines": [
+    "VIII-23"
+   ]
+  },
+  {
+   "difference": "मे for śe",
+   "times": 1,
+   "lines": [
+    "VIIa-01"
+   ]
+  },
+  {
+   "difference": "क for kh",
+   "times": 1,
+   "lines": [
+    "VIIa-04"
+   ]
+  },
+  {
+   "difference": "श for se",
+   "times": 1,
+   "lines": [
+    "VIIa-08"
+   ]
+  },
+  {
+   "difference": "अ for ai",
+   "times": 1,
+   "lines": [
+    "VIIa-18"
+   ]
+  },
+  {
+   "difference": "(nothing) for kh",
+   "times": 1,
+   "lines": [
+    "VIIa-20"
+   ]
+  },
+  {
+   "difference": "वो for v'",
+   "times": 1,
+   "lines": [
+    "VIIb-06"
+   ]
+  },
+  {
+   "difference": "ट for ḍ",
+   "times": 1,
+   "lines": [
+    "VIIb-08"
+   ]
+  },
+  {
+   "difference": "ं for n",
+   "times": 1,
+   "lines": [
+    "VIIb-08"
+   ]
+  },
+  {
+   "difference": "झा for jho",
+   "times": 1,
+   "lines": [
+    "VIa-03"
+   ]
+  },
+  {
+   "difference": "ओ for ai",
+   "times": 1,
+   "lines": [
+    "VIa-15"
+   ]
+  },
+  {
+   "difference": "मा for rá",
+   "times": 1,
+   "lines": [
+    "VIa-17"
+   ]
+  },
+  {
+   "difference": "बे for ba",
+   "times": 1,
+   "lines": [
+    "VIb-08"
+   ]
+  },
+  {
+   "difference": "रा for r'",
+   "times": 1,
+   "lines": [
+    "VIb-12"
+   ]
+  },
+  {
+   "difference": "अ for (nothing)",
+   "times": 1,
+   "lines": [
+    "VIb-13"
+   ]
+  },
+  {
+   "difference": "(nothing) for r'",
+   "times": 1,
+   "lines": [
+    "VIb-18"
+   ]
+  },
+  {
+   "difference": "म for mu",
+   "times": 1,
+   "lines": [
+    "X-01"
+   ]
+  },
+  {
+   "difference": "उ for (nothing)",
+   "times": 1,
+   "lines": [
+    "X-01"
+   ]
+  },
+  {
+   "difference": "सा for śa",
+   "times": 1,
+   "lines": [
+    "X-05"
+   ]
+  },
+  {
+   "difference": "जै for pai",
+   "times": 1,
+   "lines": [
+    "X-09"
+   ]
+  },
+  {
+   "difference": "है for ha",
+   "times": 1,
+   "lines": [
+    "XI-05"
+   ]
+  },
+  {
+   "difference": "(nothing) for í",
+   "times": 1,
+   "lines": [
+    "XI-05"
+   ]
+  },
+  {
+   "difference": "डा for ḍa",
+   "times": 1,
+   "lines": [
+    "XI-08"
+   ]
+  },
+  {
+   "difference": "पा for chá",
+   "times": 1,
+   "lines": [
+    "XI-09"
+   ]
+  },
+  {
+   "difference": "च for r",
+   "times": 1,
+   "lines": [
+    "XI-09"
+   ]
+  },
+  {
+   "difference": "धे for dhai",
+   "times": 1,
+   "lines": [
+    "XI-15"
+   ]
+  },
+  {
+   "difference": "दी for hi",
+   "times": 1,
+   "lines": [
+    "XI-20"
+   ]
+  },
+  {
+   "difference": "वू for bú",
+   "times": 1,
+   "lines": [
+    "XII-03"
+   ]
+  },
+  {
+   "difference": "ले for l",
+   "times": 1,
+   "lines": [
+    "XII-05"
+   ]
+  },
+  {
+   "difference": "त for n",
+   "times": 1,
+   "lines": [
+    "XII-13"
+   ]
+  },
+  {
+   "difference": "का for ka",
+   "times": 1,
+   "lines": [
+    "XII-14"
+   ]
+  },
+  {
+   "difference": "स for se",
+   "times": 1,
+   "lines": [
+    "XII-17"
+   ]
+  },
+  {
+   "difference": "ब for pa",
+   "times": 1,
+   "lines": [
+    "XIII-02"
+   ]
+  },
+  {
+   "difference": "म for má",
+   "times": 1,
+   "lines": [
+    "XIV-01"
+   ]
+  },
+  {
+   "difference": "पा for bá",
+   "times": 1,
+   "lines": [
+    "XIV-02"
+   ]
+  },
+  {
+   "difference": "प for ba",
+   "times": 1,
+   "lines": [
+    "XIV-03"
+   ]
+  },
+  {
+   "difference": "नो for nau",
+   "times": 1,
+   "lines": [
+    "XIV-03"
+   ]
+  },
+  {
+   "difference": "पी for bi",
+   "times": 1,
+   "lines": [
+    "XIV-05"
+   ]
+  },
+  {
+   "difference": "ज for já",
+   "times": 1,
+   "lines": [
+    "XIV-06"
+   ]
+  },
+  {
+   "difference": "च् for (nothing)",
+   "times": 1,
+   "lines": [
+    "XV-06"
+   ]
+  },
+  {
+   "difference": "लो for lá",
+   "times": 1,
+   "lines": [
+    "XV-07"
+   ]
+  },
+  {
+   "difference": "श for sá",
+   "times": 1,
+   "lines": [
+    "XVIII-07"
+   ]
+  },
+  {
+   "difference": "क for ká",
+   "times": 1,
+   "lines": [
+    "XVIII-07"
+   ]
+  },
+  {
+   "difference": "न for nu",
+   "times": 1,
+   "lines": [
+    "XXII-03"
+   ]
+  },
+  {
+   "difference": "इ for e",
+   "times": 1,
+   "lines": [
+    "XXIII-09"
+   ]
+  },
+  {
+   "difference": "जे for le",
+   "times": 1,
+   "lines": [
+    "XXIVa-04"
+   ]
+  },
+  {
+   "difference": "ह for hai",
+   "times": 1,
+   "lines": [
+    "XXIVa-05"
+   ]
+  },
+  {
+   "difference": "हा for ho",
+   "times": 1,
+   "lines": [
+    "XXIVb-02"
+   ]
+  },
+  {
+   "difference": "ट for t",
+   "times": 1,
+   "lines": [
+    "XXIX-01"
+   ]
+  },
+  {
+   "difference": "ते for ṭe",
+   "times": 1,
+   "lines": [
+    "XXIX-07"
+   ]
+  },
+  {
+   "difference": "क़ for k'",
+   "times": 1,
+   "lines": [
+    "XXIX-09"
+   ]
+  },
+  {
+   "difference": "छै for chai",
+   "times": 1,
+   "lines": [
+    "XXIX-10"
+   ]
+  },
+  {
+   "difference": "(nothing) for á",
+   "times": 1,
+   "lines": [
+    "XXIX-11"
+   ]
+  },
+  {
+   "difference": "(nothing) for dhá",
+   "times": 1,
+   "lines": [
+    "XXIX-11"
+   ]
+  },
+  {
+   "difference": "ही for há",
+   "times": 1,
+   "lines": [
+    "XXIX-13"
+   ]
+  },
+  {
+   "difference": "डा for ṛa",
+   "times": 1,
+   "lines": [
+    "XXVIII-01"
+   ]
+  },
+  {
+   "difference": "रे for r",
+   "times": 1,
+   "lines": [
+    "XXVIII-03"
+   ]
+  },
+  {
+   "difference": "टी for ṭo",
+   "times": 1,
+   "lines": [
+    "XXVIII-04"
+   ]
+  },
+  {
+   "difference": "(nothing) for h",
+   "times": 1,
+   "lines": [
+    "XXVIII-10"
+   ]
+  },
+  {
+   "difference": "चा for cha",
+   "times": 1,
+   "lines": [
+    "XXVIII-12"
+   ]
+  },
+  {
+   "difference": "मा for mo",
+   "times": 1,
+   "lines": [
+    "XXVIa-05"
+   ]
+  },
+  {
+   "difference": "वा for wa",
+   "times": 1,
+   "lines": [
+    "XXVIa-06"
+   ]
+  },
+  {
+   "difference": "ब for be",
+   "times": 1,
+   "lines": [
+    "XXVIb-03"
+   ]
+  },
+  {
+   "difference": "न for l",
+   "times": 1,
+   "lines": [
+    "XXVIb-03"
+   ]
+  },
+  {
+   "difference": "च for chá",
+   "times": 1,
+   "lines": [
+    "XXVIb-04"
+   ]
+  },
+  {
+   "difference": "घे for gh",
+   "times": 1,
+   "lines": [
+    "XXVIb-08"
+   ]
+  },
+  {
+   "difference": "क़ा for ḳa",
+   "times": 1,
+   "lines": [
+    "XXX-05"
+   ]
+  },
+  {
+   "difference": "ज़ा for zá",
+   "times": 1,
+   "lines": [
+    "XXX-05"
+   ]
+  }
+ ]
+}

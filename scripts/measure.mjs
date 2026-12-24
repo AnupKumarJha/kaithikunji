@@ -379,7 +379,7 @@ const misc = {
   nameCues: { dev: evalNameCues(devPlates), test: evalNameCues(testPlates), all: evalNameCues(plates) },
   numberRoundTrips: { landTotal, landOk, moneyTotal, moneyOk },
   agreementNote:
-    'Both independent readers were the same family of AI vision-language model, so agreement overstates accuracy against a human Kaithi expert.',
+    'The same AI model read each line twice with the print in view. Shared mistakes are invisible to this comparison.',
   agreement,
 };
 writeFileSync(join(resultsDir, 'metrics.json'), `${JSON.stringify(misc, null, 2)}\n`);

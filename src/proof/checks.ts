@@ -584,7 +584,7 @@ export const groups: Group[] = [
     id: 'spelling',
     title: 'Spelling rules: Kaithi to Hindi',
     about:
-      'Checks every published and observed spelling rule against attested examples from Grierson (1881) and Pandey N3389 (2007).',
+      'Selected examples from Grierson and Pandey, observations from the AI readings and checks on our own safeguards.',
     checks: [
       {
         id: 'sp-r1',

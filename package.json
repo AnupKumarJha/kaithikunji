@@ -37,7 +37,7 @@
     "format": "biome check --write .",
     "types": "tsc --noEmit",
     "test": "vitest run",
-    "proof": "node scripts/proof.mjs",
+    "proof": "node scripts/build-lib.mjs --quiet && node scripts/proof.mjs",
     "measure": "node scripts/measure.mjs",
     "build": "npm run build:lib && npm run build:site",
     "build:lib": "node scripts/build-lib.mjs",

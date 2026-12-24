@@ -1,0 +1,1452 @@
+{
+ "what": "Audit of 40 lines drawn at random. The auditor read each line from a crop of the scan, with the printed Roman page beside it, wrote the reading down, and only then compared it with final/.",
+ "date": "2026-12-25",
+ "seed": 1881,
+ "draw": "random.Random(1881): one line per hand in book order with rng.choice, then rng.sample of 15 from the remaining lines in book order. One line per hand first means that short hands weigh more than in a plain random draw.",
+ "measure": "Edit distance over code points after NFC. Letters, vowel signs, nasal marks and digits count; spaces, stops, hyphens and apostrophes do not. Divided by the longer of the two.",
+ "blindness": "36 of the 40 readings were blind. For four lines (VIb-13, IX-14, XVIII-04, XX-04) the stored text had been on the auditor's screen earlier, in a listing of short forms, so agreement there proves nothing. For each a new line of the same hand was drawn from the same random sequence and read blind. For VIb a first new draw, VIb-02, was thrown away because its one word was already known. The auditor had also read the makers' summary of doubtful words before starting, so a few hard words were not new.",
+ "who": "Two language models, no person. The 40 drawn lines were read by Claude Fable 5.2. The four replacement lines were read, and every difference settled on the enlarged scan, by Claude Opus 5.6. Opus 5.6 is also the model that made both first readings and settled them, so the four replacements and the settling are not independent of the makers. No person who reads Kaithi took part.",
+ "figures": {
+  "headline_40_blind_lines": {
+   "lines": 40,
+   "written": {
+    "different": 16,
+    "of": 1079,
+    "disagreement": 0.0148,
+    "identical_lines": 29
+   },
+   "roman": {
+    "different": 2,
+    "of": 1261,
+    "disagreement": 0.0016,
+    "identical_lines": 38
+   }
+  },
+  "as_drawn_40_lines_4_not_blind": {
+   "lines": 40,
+   "written": {
+    "different": 16,
+    "of": 1137,
+    "disagreement": 0.0141,
+    "identical_lines": 29
+   },
+   "roman": {
+    "different": 2,
+    "of": 1332,
+    "disagreement": 0.0015,
+    "identical_lines": 38
+   }
+  }
+ },
+ "after_settling": {
+  "lines_with_a_clear_mistake_in_final": 0,
+  "spots_left_open": 3,
+  "characters_left_open": 4,
+  "share_left_open": 0.0037,
+  "note": "Every other difference was a slip of the auditor, seen on the enlarged scan. The disagreement figure is therefore the rate at which one quick reading differs from the settled one, and most of it is the auditor's own error."
+ },
+ "what_it_can_and_cannot_show": [
+  "No clear mistake in 40 lines still allows up to about 7 lines in 100 with one (95% upper bound, 1 - 0.05^(1/40)), if lines are independent.",
+  "It cannot show a mistake that the readers and the auditor share. All were language models, and all had the printed text beside them. Letters that the print makes likely may have been read as the print has them.",
+  "The second look settled differences with the stored reading in view.",
+  "Only a person who reads Kaithi can give the true error rate. Until then treat these figures as consistency, not as accuracy."
+ ],
+ "corrections_to_readings": [],
+ "doubts_added": [
+  {
+   "id": "XI-04",
+   "word": 9,
+   "written": "मेडवं",
+   "could_be": [
+    "मेड़बं"
+   ],
+   "why": "One dot stands below, between the ड and the foot of the next letter. By the rule of this hand it is taken as the mark of व, but the word needs ब and an ड with a dot (meṛ'ban-), so the dot may belong to the ड. Added at the audit."
+  }
+ ],
+ "mechanical_fixes": [
+  {
+   "id": "IX-14",
+   "field": "rotate",
+   "was": 0,
+   "now": 270,
+   "why": "the polygon runs at 91 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-15",
+   "field": "rotate",
+   "was": 0,
+   "now": 270,
+   "why": "the polygon runs at 91 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-16",
+   "field": "rotate",
+   "was": 0,
+   "now": 270,
+   "why": "the polygon runs at 90 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-17",
+   "field": "rotate",
+   "was": 0,
+   "now": 326,
+   "why": "the polygon runs at 34 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-18",
+   "field": "rotate",
+   "was": 0,
+   "now": 323,
+   "why": "the polygon runs at 37 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-19",
+   "field": "rotate",
+   "was": 0,
+   "now": 327,
+   "why": "the polygon runs at 33 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-20",
+   "field": "rotate",
+   "was": 0,
+   "now": 324,
+   "why": "the polygon runs at 36 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-21",
+   "field": "rotate",
+   "was": 0,
+   "now": 324,
+   "why": "the polygon runs at 36 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-33",
+   "field": "rotate",
+   "was": 0,
+   "now": 34,
+   "why": "the polygon runs at 326 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-34",
+   "field": "rotate",
+   "was": 0,
+   "now": 34,
+   "why": "the polygon runs at 326 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX-35",
+   "field": "rotate",
+   "was": 0,
+   "now": 34,
+   "why": "the polygon runs at 326 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "IX",
+   "field": "reader_notes",
+   "was": "rotate is 0 for all lines: the first corner of each polygon is the top left of the writing and the second corner is the end of the line, so the direction can be taken from the polygon.",
+   "now": "The first corner of each polygon is the top left of the writing and the second corner is the end of the line; rotate is the clockwise turn in degrees that sets the line upright (270 for the three columns, 323 to 327 for the sloping list, 34 for the three closing lines; set from the polygons at the audit).",
+   "why": "the sentence no longer matched the rotate values"
+  },
+  {
+   "id": "V-20",
+   "field": "rotate",
+   "was": 0,
+   "now": 90,
+   "why": "the polygon runs at 270 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "V-21",
+   "field": "rotate",
+   "was": 0,
+   "now": 90,
+   "why": "the polygon runs at 270 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "V-22",
+   "field": "rotate",
+   "was": 0,
+   "now": 90,
+   "why": "the polygon runs at 270 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "V-23",
+   "field": "rotate",
+   "was": 0,
+   "now": 90,
+   "why": "the polygon runs at 270 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "V-24",
+   "field": "rotate",
+   "was": 0,
+   "now": 90,
+   "why": "the polygon runs at 270 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "VIa-18",
+   "field": "rotate",
+   "was": 90,
+   "now": 180,
+   "why": "the polygon runs at 187 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "VIa-19",
+   "field": "rotate",
+   "was": 90,
+   "now": 180,
+   "why": "the polygon runs at 184 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "VIb-17",
+   "field": "rotate",
+   "was": 90,
+   "now": 180,
+   "why": "the polygon runs at 180 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "VIb-18",
+   "field": "rotate",
+   "was": 90,
+   "now": 180,
+   "why": "the polygon runs at 180 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "VIb-19",
+   "field": "rotate",
+   "was": 90,
+   "now": 180,
+   "why": "the polygon runs at 180 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "XVIII-09",
+   "field": "rotate",
+   "was": 0,
+   "now": 27,
+   "why": "the polygon runs at 333 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "XVIII-10",
+   "field": "rotate",
+   "was": 0,
+   "now": 25,
+   "why": "the polygon runs at 335 degrees on the scan; the upright crop was looked at"
+  },
+  {
+   "id": "words/V.json",
+   "field": "rotate",
+   "was": "absent (file value 0)",
+   "now": 90,
+   "why": "13 margin words run up the page, like their lines V-20 to V-24"
+  }
+ ],
+ "lines": [
+  {
+   "id": "V-10",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "दफा ३५२ वो ३४१ पीनल कोड मवकुए",
+    "roman": "daphá 352 wo 341 pínal koḍ ; maw'kue"
+   },
+   "auditor_unsure": "no dot seen under the letter read as व in वो; taken by the word",
+   "stored": {
+    "written": "दफा ३५२ वो ३४१ पीनल कोड मवकुए",
+    "roman": "daphá 352 wo 341 pínal koḍ ; maw'kue"
+   },
+   "written": {
+    "different": 0,
+    "of": 23
+   },
+   "roman": {
+    "different": 0,
+    "of": 27
+   },
+   "final_after_audit": {
+    "written": "दफा ३५२ वो ३४१ पीनल कोड मवकुए",
+    "roman": "daphá 352 wo 341 pínal koḍ ; maw'kue"
+   }
+  },
+  {
+   "id": "V-23",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "जशटरट बहादुर के",
+    "roman": "jis'ṭareṭ bahádur ke"
+   },
+   "auditor_unsure": "first letter of बहादुर has an open top like प; no i sign seen on ज",
+   "stored": {
+    "written": "जीशटरेट बहादुर के",
+    "roman": "jis'ṭareṭ bahádur ke"
+   },
+   "written": {
+    "different": 2,
+    "of": 15
+   },
+   "roman": {
+    "different": 0,
+    "of": 17
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "written",
+    "why": "The long-i arch is joined to the ज, and the long bar over टर is the e of रे. The auditor missed both."
+   },
+   "final_after_audit": {
+    "written": "जीशटरेट बहादुर के",
+    "roman": "jis'ṭareṭ bahádur ke"
+   }
+  },
+  {
+   "id": "VIa-11",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "तहरीर रोजनामच हेदाएत नालीश हजुर का",
+    "roman": "tah'rír rojnám'che hedáet náliś hajúr ká"
+   },
+   "auditor_unsure": "one e stroke stands between च and ह; I gave it to ह",
+   "stored": {
+    "written": "तहरीर रोजनामचे हेदाएत नालीश हजुर का",
+    "roman": "tah'rír roj-nám'che hedáet náliś hajúr ká"
+   },
+   "written": {
+    "different": 1,
+    "of": 30
+   },
+   "roman": {
+    "different": 0,
+    "of": 33
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "written",
+    "why": "Three bars stand over चे हे दाए, one for each e; each starts over its own letter and ends on the next. The auditor gave the first to ह and missed one."
+   },
+   "final_after_audit": {
+    "written": "तहरीर रोजनामचे हेदाएत नालीश हजुर का",
+    "roman": "tah'rír roj-nám'che hedáet náliś hajúr ká"
+   }
+  },
+  {
+   "id": "VIa-12",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "दीआ",
+    "roman": "díá"
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "दीआ",
+    "roman": "díá"
+   },
+   "written": {
+    "different": 0,
+    "of": 3
+   },
+   "roman": {
+    "different": 0,
+    "of": 3
+   },
+   "final_after_audit": {
+    "written": "दीआ",
+    "roman": "díá"
+   }
+  },
+  {
+   "id": "VIb-06",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "शे वो कमर मे अंगवछा शे बांध कर ले जाना थाना प्र दफा",
+    "roman": "se, wo kamar me angav'chhá se báñdh kar le jáná tháná pr ; daphá"
+   },
+   "auditor_unsure": "aa after the second न of थाना is tight against प्र",
+   "stored": {
+    "written": "शे वो कमर मे अंगवछा शे बांध कर ले जाना थाना प्र दफा",
+    "roman": "se, wo kamar me angav'chhá se báñdh kar le jáná tháná pr ; daphá"
+   },
+   "written": {
+    "different": 0,
+    "of": 39
+   },
+   "roman": {
+    "different": 0,
+    "of": 48
+   },
+   "final_after_audit": {
+    "written": "शे वो कमर मे अंगवछा शे बांध कर ले जाना थाना प्र दफा",
+    "roman": "se, wo kamar me angav'chhá se báñdh kar le jáná tháná pr ; daphá"
+   }
+  },
+  {
+   "id": "VIb-13",
+   "part": "drawn",
+   "blind": false,
+   "auditor": {
+    "written": "गोबरधन गोआला शा: अइ",
+    "roman": "Gobar'dhan Goálá sá. Ai"
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "गोबरधन गोआला शा: अइ",
+    "roman": "Gobar'dhan Goálá sá. Ai"
+   },
+   "written": {
+    "different": 0,
+    "of": 15
+   },
+   "roman": {
+    "different": 0,
+    "of": 18
+   },
+   "final_after_audit": {
+    "written": "गोबरधन गोआला शा: अइ",
+    "roman": "Gobar'dhan Goálá sá. Ai"
+   }
+  },
+  {
+   "id": "VIb-14",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "जन",
+    "roman": "jan."
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "जन",
+    "roman": "jan."
+   },
+   "written": {
+    "different": 0,
+    "of": 2
+   },
+   "roman": {
+    "different": 0,
+    "of": 3
+   },
+   "final_after_audit": {
+    "written": "जन",
+    "roman": "jan."
+   }
+  },
+  {
+   "id": "VIIa-16",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "नाम गवाह",
+    "roman": "Nám gawáh."
+   },
+   "auditor_unsure": "a curved stroke under म, taken as a flourish and not as u",
+   "stored": {
+    "written": "नाम गवाह",
+    "roman": "Nám gawáh."
+   },
+   "written": {
+    "different": 0,
+    "of": 7
+   },
+   "roman": {
+    "different": 0,
+    "of": 8
+   },
+   "final_after_audit": {
+    "written": "नाम गवाह",
+    "roman": "Nám gawáh."
+   }
+  },
+  {
+   "id": "VIIb-05",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "जुरम पकर ले जाने आशनाए राह शे वो करने मार",
+    "roman": "Jurum pakar le jáne aśnáe ráh se, wo kar'ne már"
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "जुरम पकर ले जाने आशनाए राह शे वो करने मार",
+    "roman": "Jurum pakar le jáne aśnáe ráh se, wo kar'ne már"
+   },
+   "written": {
+    "different": 0,
+    "of": 32
+   },
+   "roman": {
+    "different": 0,
+    "of": 36
+   },
+   "final_after_audit": {
+    "written": "जुरम पकर ले जाने आशनाए राह शे वो करने मार",
+    "roman": "Jurum pakar le jáne aśnáe ráh se, wo kar'ne már"
+   }
+  },
+  {
+   "id": "VIIb-18",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "पफारड शाहेब टीपटी के कीआ जाए",
+    "roman": "Jifár'ḍ Sáheb ḍipoṭí ke kiá jáe."
+   },
+   "auditor_unsure": "no i sign seen on the first प; ब of शाहेब is open at the top; जा is faint",
+   "stored": {
+    "written": "पीफारड शाहेब टीपटी के कीआ जाए",
+    "roman": "Jifár'ḍ Sáheb ḍipoṭí ke kíá jáe."
+   },
+   "written": {
+    "different": 1,
+    "of": 24
+   },
+   "roman": {
+    "different": 1,
+    "of": 25
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "written and roman",
+    "why": "The first letter is an open bowl on a stem followed by the long-i arch: पी. The print has kíá, as stored."
+   },
+   "final_after_audit": {
+    "written": "पीफारड शाहेब टीपटी के कीआ जाए",
+    "roman": "Jifár'ḍ Sáheb ḍipoṭí ke kíá jáe."
+   }
+  },
+  {
+   "id": "VIII-08",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "दमी के शेंध मरी का दीआ हुआ पाएआ गेआ माली",
+    "roman": "d'mí ke sendh-marí ká díá huá páeá geá. Máli-"
+   },
+   "auditor_unsure": "last sign of the line read as long i on ल",
+   "stored": {
+    "written": "दमी के शेंधमरी का दीआ हुआ पाएआ गेआ माली",
+    "roman": "d'mí ke sendh-marí ká díá huá páeá geá. Máli-"
+   },
+   "written": {
+    "different": 0,
+    "of": 31
+   },
+   "roman": {
+    "different": 0,
+    "of": 33
+   },
+   "final_after_audit": {
+    "written": "दमी के शेंधमरी का दीआ हुआ पाएआ गेआ माली",
+    "roman": "d'mí ke sendh-marí ká díá huá páeá geá. Máli-"
+   }
+  },
+  {
+   "id": "VIII-10",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "हम जागे चोर भाग गेआ कोइ चाज चोरी नही ग",
+    "roman": "ham jáge, chor bhág geá, koí chíz chorí nahi ga-"
+   },
+   "auditor_unsure": "the vowel stroke of chíz is a plain short upright like aa, without the tail the long i has in चोरी and नही",
+   "stored": {
+    "written": "हम जागे चोर भाग गेआ कोइ चीज चोरी नही ग",
+    "roman": "ham jáge, chor bhág geá, koí chíz chorí nahi ga-"
+   },
+   "written": {
+    "different": 1,
+    "of": 29
+   },
+   "roman": {
+    "different": 0,
+    "of": 36
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "written",
+    "why": "The arch of ी is joined to the च at the top; it is not an aa stroke."
+   },
+   "final_after_audit": {
+    "written": "हम जागे चोर भाग गेआ कोइ चीज चोरी नही ग",
+    "roman": "ham jáge, chor bhág geá, koí chíz chorí nahi ga-"
+   }
+  },
+  {
+   "id": "IX-13",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "खुलाशा नालीश",
+    "roman": "Khulá-sá náliś."
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "खुलाशा नालीश",
+    "roman": "Khulá-sá náliś."
+   },
+   "written": {
+    "different": 0,
+    "of": 11
+   },
+   "roman": {
+    "different": 0,
+    "of": 12
+   },
+   "final_after_audit": {
+    "written": "खुलाशा नालीश",
+    "roman": "Khulá-sá náliś."
+   }
+  },
+  {
+   "id": "IX-14",
+   "part": "drawn",
+   "blind": false,
+   "auditor": {
+    "written": "राम परशाद राम शा: महमदपुर प्र: बाल थाने छपरा",
+    "roman": "Rám Par'śád Rám, Sá. Mahamad'púr, Pra. Bál, Tháne Chhap'rá."
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "राम परशाद राम शा: महमदपुर प्र: बाल थाने छपरा",
+    "roman": "Rám Par'śád Rám, Sá. Mahamad'púr, Pra. Bál, Tháne Chhap'rá."
+   },
+   "written": {
+    "different": 0,
+    "of": 34
+   },
+   "roman": {
+    "different": 0,
+    "of": 42
+   },
+   "final_after_audit": {
+    "written": "राम परशाद राम शा: महमदपुर प्र: बाल थाने छपरा",
+    "roman": "Rám Par'śád Rám, Sá. Mahamad'púr, Pra. Bál, Tháne Chhap'rá."
+   }
+  },
+  {
+   "id": "X-06",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "दारी घर मौजे गोशाइपुर प्रगना नानपुर एलाके रजस्टरेसन डीस्टीकट",
+    "roman": "dárí, ghar Mauje Gośáípur, Praganá Nán'pur, Eláke rajasṭaresan dísṭrikaṭ"
+   },
+   "auditor_unsure": "whether the joined letter of the last word holds an r (स्ट्री) or not (स्टी)",
+   "stored": {
+    "written": "दारी घर मौजे गोशाइपुर प्रगना नानपुर एलाके रजस्टरेसन दीस्ट्रीकट",
+    "roman": "dárí, ghar Mauje Gośáípur, Praganá Nán'pur, Eláke rajasṭaresan dísṭrikaṭ"
+   },
+   "written": {
+    "different": 3,
+    "of": 54
+   },
+   "roman": {
+    "different": 0,
+    "of": 60
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "written",
+    "why": "The first letter is the द of दारी, not ड. The slanting tail under स्ट is a joined r, as in the other दीस्ट्रीकट of this hand."
+   },
+   "final_after_audit": {
+    "written": "दारी घर मौजे गोशाइपुर प्रगना नानपुर एलाके रजस्टरेसन दीस्ट्रीकट",
+    "roman": "dárí, ghar Mauje Gośáípur, Praganá Nán'pur, Eláke rajasṭaresan dísṭrikaṭ"
+   }
+  },
+  {
+   "id": "XI-04",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "रुद होकर सरफराजी हासील कीआ दरबारे तामील करने मेड़बं",
+    "roman": "rud hokar sar'pharájí hásil kíá. Darbáre támil kar'ne meṛ'ban-"
+   },
+   "auditor_unsure": "the dot at the end stands between ड and the last letter: ड़ब or डव",
+   "stored": {
+    "written": "रुद होकर सरफराजी हासील कीआ दरबारे तामील करने मेडवं",
+    "roman": "rud hokar sar'pharájí hásil kíá. Darbáre támil kar'ne meṛ'ban-"
+   },
+   "written": {
+    "different": 2,
+    "of": 43
+   },
+   "roman": {
+    "different": 0,
+    "of": 49
+   },
+   "settled": {
+    "verdict": "not settled; stored reading kept as a doubt",
+    "layer": "written",
+    "why": "One dot stands between ड and the next letter. It can be the mark of व (stored, by the rule of this hand) or the dot of ड़ (auditor). Left as stored; a doubt was added.",
+    "open_characters": 2
+   },
+   "final_after_audit": {
+    "written": "रुद होकर सरफराजी हासील कीआ दरबारे तामील करने मेडवं",
+    "roman": "rud hokar sar'pharájí hásil kíá. Darbáre támil kar'ne meṛ'ban-"
+   }
+  },
+  {
+   "id": "XI-08",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "महाल हाजा मे फीदबी साएल नमबर ५ का मबाजी बारह गंडा ही",
+    "roman": "Mahál hájá me phid'wí sáel nam'bar 5 ká mawájí bárah ganḍa hi-"
+   },
+   "auditor_unsure": "no dot under the b/v letters, so ब is typed",
+   "stored": {
+    "written": "महाल हाजा मे फीदबी साएल नमबर ५ का मबाजी बारह गंडा ही",
+    "roman": "Mahál hájá me phid'wí sáel nam'bar 5 ká mawájí bárah gaṇḍa hi-"
+   },
+   "written": {
+    "different": 0,
+    "of": 41
+   },
+   "roman": {
+    "different": 1,
+    "of": 48
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "roman",
+    "why": "The print has a dot under the n: gaṇḍa."
+   },
+   "final_after_audit": {
+    "written": "महाल हाजा मे फीदबी साएल नमबर ५ का मबाजी बारह गंडा ही",
+    "roman": "Mahál hájá me phid'wí sáel nam'bar 5 ká mawájí bárah gaṇḍa hi-"
+   }
+  },
+  {
+   "id": "XII-01",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "बराबरदे की पैमाइश बो चाच कर के उपर चारो शीमाने के उढ़े",
+    "roman": "barábar'de kí paimáiś wo chách (jánch) kar ke upar cháro símáne ke uṛhe"
+   },
+   "auditor_unsure": "the letter of wo has an open bowl like प; last word is one dotted letter after उ",
+   "stored": {
+    "written": "बराबरदे की पैमाइश बो चाच कर के उपर चारो शीमाने के उढ़े",
+    "roman": "barábar'de kí paimáiś wo chách (jánch) kar ke upar cháro símáne ke uṛhe"
+   },
+   "written": {
+    "different": 0,
+    "of": 43
+   },
+   "roman": {
+    "different": 0,
+    "of": 56
+   },
+   "final_after_audit": {
+    "written": "बराबरदे की पैमाइश बो चाच कर के उपर चारो शीमाने के उढ़े",
+    "roman": "barábar'de kí paimáiś wo chách (jánch) kar ke upar cháro símáne ke uṛhe"
+   }
+  },
+  {
+   "id": "XIII-04",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "हता है वो बहुत रोज शे बदमाशी मे नाम उशका थाने मनेर के र",
+    "roman": "h'tá hai, wo bahut roj se bad'máśí me nám us'ká Tháne Maner ke ra-"
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "हता है वो बहुत रोज शे बदमाशी मे नाम उशका थाने मनेर के र",
+    "roman": "h'tá hai, wo bahut roj se bad'máśí me nám us'ká Tháne Maner ke ra-"
+   },
+   "written": {
+    "different": 0,
+    "of": 42
+   },
+   "roman": {
+    "different": 0,
+    "of": 48
+   },
+   "final_after_audit": {
+    "written": "हता है वो बहुत रोज शे बदमाशी मे नाम उशका थाने मनेर के र",
+    "roman": "h'tá hai, wo bahut roj se bad'máśí me nám us'ká Tháne Maner ke ra-"
+   }
+  },
+  {
+   "id": "XIV-05",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "रुपइआ पीगहा मालगुजारी देवे तब तुम खेत अपना जो",
+    "roman": "rupa-iá big'há mál'gujárí dewe, tab tum khet ap'ná jo-"
+   },
+   "auditor_unsure": "first letter of big'há has the प shape",
+   "stored": {
+    "written": "रुपइआ पीगहा मालगुजारी देवे तब तुम खेत अपना जो",
+    "roman": "rupa-iá big'há mál'gujárí dewe, tab tum khet ap'ná jo-"
+   },
+   "written": {
+    "different": 0,
+    "of": 37
+   },
+   "roman": {
+    "different": 0,
+    "of": 40
+   },
+   "final_after_audit": {
+    "written": "रुपइआ पीगहा मालगुजारी देवे तब तुम खेत अपना जो",
+    "roman": "rupa-iá big'há mál'gujárí dewe, tab tum khet ap'ná jo-"
+   }
+  },
+  {
+   "id": "XV-05",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "शको छोड दो नही तो बेहतर नही होगा ताबेदार फौजदारी",
+    "roman": "s'ko chhoṛ do, nahí to beh'tar nahí hogá.” Tábedár phauj'dárí"
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "शको छोड दो नही तो बेहतर नही होगा ताबेदार फौजदारी",
+    "roman": "s'ko chhoṛ do, nahí to beh'tar nahí hogá.” Tábedár phauj'dárí"
+   },
+   "written": {
+    "different": 0,
+    "of": 39
+   },
+   "roman": {
+    "different": 0,
+    "of": 46
+   },
+   "final_after_audit": {
+    "written": "शको छोड दो नही तो बेहतर नही होगा ताबेदार फौजदारी",
+    "roman": "s'ko chhoṛ do, nahí to beh'tar nahí hogá.” Tábedár phauj'dárí"
+   }
+  },
+  {
+   "id": "XVII-04",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "औअल",
+    "roman": "Aual."
+   },
+   "auditor_unsure": "second letter read as अ by its two humps",
+   "stored": {
+    "written": "औअल",
+    "roman": "Aual."
+   },
+   "written": {
+    "different": 0,
+    "of": 3
+   },
+   "roman": {
+    "different": 0,
+    "of": 4
+   },
+   "final_after_audit": {
+    "written": "औअल",
+    "roman": "Aual."
+   }
+  },
+  {
+   "id": "XVIII-04",
+   "part": "drawn",
+   "blind": false,
+   "auditor": {
+    "written": "वो मोशतेद लडाइ करने को हम शे होआ अगर दारोगा शाह वोहाः पर ना",
+    "roman": "wo mos'ted laṛáí kar'ne ko ham se hoá. Agar dárogá sáh woháḥ par ná"
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "वो मोशतेद लडाइ करने को हम शे होआ अगर दारोगा शाह वोहाः पर ना",
+    "roman": "wo mos'ted laṛáí kar'ne ko ham se hoá. Agar dárogá sáh woháḥ par ná"
+   },
+   "written": {
+    "different": 0,
+    "of": 46
+   },
+   "roman": {
+    "different": 0,
+    "of": 51
+   },
+   "final_after_audit": {
+    "written": "वो मोशतेद लडाइ करने को हम शे होआ अगर दारोगा शाह वोहाः पर ना",
+    "roman": "wo mos'ted laṛáí kar'ne ko ham se hoá. Agar dárogá sáh woháḥ par ná"
+   }
+  },
+  {
+   "id": "XVIII-09",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "अरजी फदबी गीरधारी",
+    "roman": "Ar'jí Phad'wí Gir'dhárí"
+   },
+   "auditor_unsure": "first letter is blotted",
+   "stored": {
+    "written": "अरजी फदबी गीरधारी",
+    "roman": "Ar'jí Phad'wí Gir'dhárí"
+   },
+   "written": {
+    "different": 0,
+    "of": 15
+   },
+   "roman": {
+    "different": 0,
+    "of": 18
+   },
+   "final_after_audit": {
+    "written": "अरजी फदबी गीरधारी",
+    "roman": "Ar'jí Phad'wí Gir'dhárí"
+   }
+  },
+  {
+   "id": "XX-04",
+   "part": "drawn",
+   "blind": false,
+   "auditor": {
+    "written": "दुर ब तारीख ६ नोअमर शं: १८८० इशबी को",
+    "roman": "dúr ba táríkh 6 Noamar sañ. 1880 Ísawí ko"
+   },
+   "auditor_unsure": "the run of joined letters in तारीख and इशबी cannot be told apart stroke by stroke",
+   "stored": {
+    "written": "दुर ब तारीख ६ नोअमर शं: १८८० इशबी को",
+    "roman": "dúr ba táríkh 6 Noamar sañ. 1880 Ísawí ko"
+   },
+   "written": {
+    "different": 0,
+    "of": 27
+   },
+   "roman": {
+    "different": 0,
+    "of": 32
+   },
+   "final_after_audit": {
+    "written": "दुर ब तारीख ६ नोअमर शं: १८८० इशबी को",
+    "roman": "dúr ba táríkh 6 Noamar sañ. 1880 Ísawí ko"
+   }
+  },
+  {
+   "id": "XX-05",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "पेश होगा इश लीए उमेदवार है के कोइ दुशरे",
+    "roman": "peś hogá, is líe umaid'wár hai ke koí dús're"
+   },
+   "auditor_unsure": "one stroke seen for certain over म of umaid; a second may be there",
+   "stored": {
+    "written": "पेश होगा इश लीए उमैदवार है के कोइ दुशरे",
+    "roman": "peś hogá, is líe umaid'wár hai ke koí dús're"
+   },
+   "written": {
+    "different": 1,
+    "of": 31
+   },
+   "roman": {
+    "different": 0,
+    "of": 33
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "written",
+    "why": "Two separate strokes stand over मद: ai."
+   },
+   "final_after_audit": {
+    "written": "पेश होगा इश लीए उमैदवार है के कोइ दुशरे",
+    "roman": "peś hogá, is líe umaid'wár hai ke koí dús're"
+   }
+  },
+  {
+   "id": "XX-11",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "मजबुर है इश लीए अरज परदाज है के कोइ दु",
+    "roman": "maj'búr hai. Is líe ar'j par'dáj hai ke koí dú-"
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "मजबुर है इश लीए अरज परदाज है के कोइ दु",
+    "roman": "maj'búr hai. Is líe ar'j par'dáj hai ke koí dú-"
+   },
+   "written": {
+    "different": 0,
+    "of": 29
+   },
+   "roman": {
+    "different": 0,
+    "of": 33
+   },
+   "final_after_audit": {
+    "written": "मजबुर है इश लीए अरज परदाज है के कोइ दु",
+    "roman": "maj'búr hai. Is líe ar'j par'dáj hai ke koí dú-"
+   }
+  },
+  {
+   "id": "XXII-07",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "बाला शरकार शे वापश मीले के दुशरे मोकदमा मे दा",
+    "roman": "bálá Sar'kár sé wápas mile, ke dús're mokadamá me dá-"
+   },
+   "auditor_unsure": "the small letters of शरकार and वापश were read with the print's help",
+   "stored": {
+    "written": "बाला शरकार शे वापश मीले के दुशरे मोकदमा मे दा",
+    "roman": "bálá Sar'kár sé wápas mile, ke dús're mokadamá me dá-"
+   },
+   "written": {
+    "different": 0,
+    "of": 36
+   },
+   "roman": {
+    "different": 0,
+    "of": 40
+   },
+   "final_after_audit": {
+    "written": "बाला शरकार शे वापश मीले के दुशरे मोकदमा मे दा",
+    "roman": "bálá Sar'kár sé wápas mile, ke dús're mokadamá me dá-"
+   }
+  },
+  {
+   "id": "XXIII-01",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "गरीब परवर शलामत",
+    "roman": "Garíb par'war salámat."
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "गरीब परवर शलामत",
+    "roman": "Garíb par'war salámat."
+   },
+   "written": {
+    "different": 0,
+    "of": 13
+   },
+   "roman": {
+    "different": 0,
+    "of": 18
+   },
+   "final_after_audit": {
+    "written": "गरीब परवर शलामत",
+    "roman": "Garíb par'war salámat."
+   }
+  },
+  {
+   "id": "XXIVa-01",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "गरीब परवर शलामत",
+    "roman": "Garíb par'war salámat."
+   },
+   "auditor_unsure": "short dashes stand between the words",
+   "stored": {
+    "written": "गरीब परवर शलामत",
+    "roman": "Garíb par'war salámat."
+   },
+   "written": {
+    "different": 0,
+    "of": 13
+   },
+   "roman": {
+    "different": 0,
+    "of": 18
+   },
+   "final_after_audit": {
+    "written": "गरीब परवर शलामत",
+    "roman": "Garíb par'war salámat."
+   }
+  },
+  {
+   "id": "XXIVb-02",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "गुरशरन लाल मुदइ बनाम फीदवी मुदालहे तलब हाना मीशी",
+    "roman": "Gur'śaran Lál muda-i banám phid'wí mudálahe talab honá misi-"
+   },
+   "auditor_unsure": "the dot beside the b/v letter of phidwi is taken as the mark of v",
+   "stored": {
+    "written": "गुरशरन लाल मुदइ बनाम फीदवी मुदालहे तलब हाना मीशी",
+    "roman": "Gur'śaran Lál muda-i banám phid'wí mudálahe talab honá misi-"
+   },
+   "written": {
+    "different": 0,
+    "of": 40
+   },
+   "roman": {
+    "different": 0,
+    "of": 48
+   },
+   "final_after_audit": {
+    "written": "गुरशरन लाल मुदइ बनाम फीदवी मुदालहे तलब हाना मीशी",
+    "roman": "Gur'śaran Lál muda-i banám phid'wí mudálahe talab honá misi-"
+   }
+  },
+  {
+   "id": "XXIVb-05",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "मीशील मजकुरे बाला के फरमाआ जाए के फदवी",
+    "roman": "misil maj'kúre bálá ke phar'máá jáe, ke phid'wí"
+   },
+   "auditor_unsure": "whether the second long i of misil is there; no long i seen on फ",
+   "stored": {
+    "written": "मीशील मजकुरे बाला के फरमाआ जाए के फीदवी",
+    "roman": "misil maj'kúre bálá ke phar'máá jáe, ke phid'wí"
+   },
+   "written": {
+    "different": 1,
+    "of": 32
+   },
+   "roman": {
+    "different": 0,
+    "of": 36
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "written",
+    "why": "The long-i arch is joined to फ."
+   },
+   "final_after_audit": {
+    "written": "मीशील मजकुरे बाला के फरमाआ जाए के फीदवी",
+    "roman": "misil maj'kúre bálá ke phar'máá jáe, ke phid'wí"
+   }
+  },
+  {
+   "id": "XXVIa-04",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "मजमुन शे उश के वाकीफ वो आगाह हुए चुनानचे बमोजीब हुकुम",
+    "roman": "Maj'mún se us ke wákiph wo ágáh hue. Chunán'che bamojib hukum"
+   },
+   "auditor_unsure": "the middle of the line (wákiph, ágáh) is crowded",
+   "stored": {
+    "written": "मजमुन शे उश के वाकीफ वो आगाह हुए चुनानचे बमोजीब हुकुम",
+    "roman": "Maj'mún se us ke wákiph wo ágáh hue. Chunán'che bamojib hukum"
+   },
+   "written": {
+    "different": 0,
+    "of": 43
+   },
+   "roman": {
+    "different": 0,
+    "of": 48
+   },
+   "final_after_audit": {
+    "written": "मजमुन शे उश के वाकीफ वो आगाह हुए चुनानचे बमोजीब हुकुम",
+    "roman": "Maj'mún se us ke wákiph wo ágáh hue. Chunán'che bamojib hukum"
+   }
+  },
+  {
+   "id": "XXVIb-03",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "लेकीन कलह के रोज शे ताबदार का तबीअत बहुत अलीन है के जीश",
+    "roman": "lekin kalh ke roj se tábedár ká tabíat bahut alíl hai, ke jis"
+   },
+   "auditor_unsure": "the curl under ल of kalh: ह hung below, or a u sign",
+   "stored": {
+    "written": "लेकीन कल्ह के रोज शे ताबदार का तबीअत बहुत अलीन है के जीश",
+    "roman": "lekin kalh ke roj se tábedár ká tabíat bahut alíl hai, ke jis"
+   },
+   "written": {
+    "different": 1,
+    "of": 44
+   },
+   "roman": {
+    "different": 0,
+    "of": 48
+   },
+   "settled": {
+    "verdict": "not settled; stored reading kept as a doubt",
+    "layer": "written",
+    "why": "A curl hangs from the foot of ल. It is joined to it, which speaks for ल्ह as stored; the word was already a doubt.",
+    "open_characters": 1
+   },
+   "final_after_audit": {
+    "written": "लेकीन कल्ह के रोज शे ताबदार का तबीअत बहुत अलीन है के जीश",
+    "roman": "lekin kalh ke roj se tábedár ká tabíat bahut alíl hai, ke jis"
+   }
+  },
+  {
+   "id": "XXVIb-04",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "वजह शे हाजरी शे अपने लाचरर है इश वाशते बजरीए अरजी हाजा",
+    "roman": "wajah se hájarí se ap'ne láchár hai. Is wás'te bajarie ar'jí hájá"
+   },
+   "auditor_unsure": "two hooked strokes follow च",
+   "stored": {
+    "written": "वजह शे हाजरी शे अपने लाचरर है इश वाशते बजरीए अरजी हाजा",
+    "roman": "wajah se hájarí se ap'ne láchár hai. Is wás'te bajarie ar'jí hájá"
+   },
+   "written": {
+    "different": 0,
+    "of": 43
+   },
+   "roman": {
+    "different": 0,
+    "of": 50
+   },
+   "final_after_audit": {
+    "written": "वजह शे हाजरी शे अपने लाचरर है इश वाशते बजरीए अरजी हाजा",
+    "roman": "wajah se hájarí se ap'ne láchár hai. Is wás'te bajarie ar'jí hájá"
+   }
+  },
+  {
+   "id": "XXVIII-05",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "तो पइबह जब उ आदमी मरी गएल तब ओकर सब",
+    "roman": "to pa-ibah. Jab ú ádimí marí ga-el, tab okar sab"
+   },
+   "auditor_unsure": "no i sign seen on द of ádimí",
+   "stored": {
+    "written": "तो पइबह जब उ आदीमी मरी गएल तब ओकर सब",
+    "roman": "to pa-ibah. Jab ú ádimí marí ga-el, tab okar sab"
+   },
+   "written": {
+    "different": 1,
+    "of": 27
+   },
+   "roman": {
+    "different": 0,
+    "of": 35
+   },
+   "settled": {
+    "verdict": "the stored reading stands",
+    "layer": "written",
+    "why": "The long-i arch with a tail follows द."
+   },
+   "final_after_audit": {
+    "written": "तो पइबह जब उ आदीमी मरी गएल तब ओकर सब",
+    "roman": "to pa-ibah. Jab ú ádimí marí ga-el, tab okar sab"
+   }
+  },
+  {
+   "id": "XXVIII-13",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "एही में हमरे लोगन कै कलेआन होइ इ लडीकन के सी",
+    "roman": "Ehí meñ hamare logan kai kaleán hoí. Í laṛikan ke sí-"
+   },
+   "auditor_unsure": "the first letter has a bar joined to its top; read as ए",
+   "stored": {
+    "written": "ऐही में हमरे लोगन कै कलेआन होइ इ लडीकन के शी",
+    "roman": "Ehí meñ hamare logan kai kaleán hoí. Í laṛikan ke sí-"
+   },
+   "written": {
+    "different": 2,
+    "of": 34
+   },
+   "roman": {
+    "different": 0,
+    "of": 41
+   },
+   "settled": {
+    "verdict": "not settled; stored reading kept as a doubt",
+    "layer": "written",
+    "why": "Two differences. The last letter is श, which drops its upright before long i: stored is right. The first letter is the letter e with one stroke; ए and ऐ are two ways of typing the same ink (see README, known problems), and it was already a doubt.",
+    "open_characters": 1
+   },
+   "final_after_audit": {
+    "written": "ऐही में हमरे लोगन कै कलेआन होइ इ लडीकन के शी",
+    "roman": "Ehí meñ hamare logan kai kaleán hoí. Í laṛikan ke sí-"
+   }
+  },
+  {
+   "id": "XXVIII-14",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "खै के बदे कहनी हौऐ",
+    "roman": "khai ke bade kahaní hauai."
+   },
+   "auditor_unsure": "the last letter has one loose stroke above; read as ऐ",
+   "stored": {
+    "written": "खै के बदे कहनी हौऐ",
+    "roman": "khai ke bade kahaní hauai."
+   },
+   "written": {
+    "different": 0,
+    "of": 14
+   },
+   "roman": {
+    "different": 0,
+    "of": 21
+   },
+   "final_after_audit": {
+    "written": "खै के बदे कहनी हौऐ",
+    "roman": "khai ke bade kahaní hauai."
+   }
+  },
+  {
+   "id": "XXIX-13",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "शाला बकश अपने राखब अहीं ला पठावोल",
+    "roman": "śálá bak's ap'ne rákhab, aháñ lá paṭháwol"
+   },
+   "auditor_unsure": "the sign after ह is a tall upright hooked to the letter, with a dot: long i with a nasal dot, not á",
+   "stored": {
+    "written": "शाला बकश अपने राखब अहीं ला पठावोल",
+    "roman": "śálá bak's ap'ne rákhab, aháñ lá paṭháwol"
+   },
+   "written": {
+    "different": 0,
+    "of": 27
+   },
+   "roman": {
+    "different": 0,
+    "of": 32
+   },
+   "final_after_audit": {
+    "written": "शाला बकश अपने राखब अहीं ला पठावोल",
+    "roman": "śálá bak's ap'ne rákhab, aháñ lá paṭháwol"
+   }
+  },
+  {
+   "id": "XXX-06",
+   "part": "drawn",
+   "blind": true,
+   "auditor": {
+    "written": "करै छीऐन हमरा बेटा जेहन छथ शे खुब",
+    "roman": "karai chhíain. Ham'rá beṭá jehan chhath, se khúb"
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "करै छीऐन हमरा बेटा जेहन छथ शे खुब",
+    "roman": "karai chhíain. Ham'rá beṭá jehan chhath, se khúb"
+   },
+   "written": {
+    "different": 0,
+    "of": 26
+   },
+   "roman": {
+    "different": 0,
+    "of": 38
+   },
+   "final_after_audit": {
+    "written": "करै छीऐन हमरा बेटा जेहन छथ शे खुब",
+    "roman": "karai chhíain. Ham'rá beṭá jehan chhath, se khúb"
+   }
+  },
+  {
+   "id": "VIb-12",
+   "part": "replacement for VIb-13",
+   "blind": true,
+   "auditor": {
+    "written": "राम लाल शाकीन मौजे करातापुर",
+    "roman": "Rám Lál, sákin moje Kar'tápur."
+   },
+   "auditor_unsure": "the extra long a after र was mentioned in the notes handed to the auditor; it is clear in the ink",
+   "stored": {
+    "written": "राम लाल शाकीन मौजे करातापुर",
+    "roman": "Rám Lál, sákin moje Kar'tápur."
+   },
+   "written": {
+    "different": 0,
+    "of": 23
+   },
+   "roman": {
+    "different": 0,
+    "of": 23
+   },
+   "final_after_audit": {
+    "written": "राम लाल शाकीन मौजे करातापुर",
+    "roman": "Rám Lál, sákin moje Kar'tápur."
+   }
+  },
+  {
+   "id": "IX-32",
+   "part": "replacement for IX-14",
+   "blind": true,
+   "auditor": {
+    "written": "तै है",
+    "roman": "te hai."
+   },
+   "auditor_unsure": "the marks over त and ह have the same shape; the notes handed to the auditor mentioned this line",
+   "stored": {
+    "written": "तै है",
+    "roman": "te hai ——."
+   },
+   "written": {
+    "different": 0,
+    "of": 4
+   },
+   "roman": {
+    "different": 0,
+    "of": 5
+   },
+   "final_after_audit": {
+    "written": "तै है",
+    "roman": "te hai ——."
+   }
+  },
+  {
+   "id": "XVIII-08",
+   "part": "replacement for XVIII-04",
+   "blind": true,
+   "auditor": {
+    "written": "रशी होवौ",
+    "roman": "rasí howau."
+   },
+   "auditor_unsure": "",
+   "stored": {
+    "written": "रशी होवौ",
+    "roman": "rasí howau."
+   },
+   "written": {
+    "different": 0,
+    "of": 7
+   },
+   "roman": {
+    "different": 0,
+    "of": 9
+   },
+   "final_after_audit": {
+    "written": "रशी होवौ",
+    "roman": "rasí howau."
+   }
+  },
+  {
+   "id": "XX-03",
+   "part": "replacement for XX-04",
+   "blind": true,
+   "auditor": {
+    "written": "मुदाले बइजलाश शाहेब जंनट मजीशटर बहा",
+    "roman": "Mudále ba-ij'lás Sáheb Jañn'ṭ Majis'ṭar bahá-"
+   },
+   "auditor_unsure": "ब of बइजलाश is open at the top",
+   "stored": {
+    "written": "मुदाले बइजलाश शाहेब जंनट मजीशटर बहा",
+    "roman": "Mudále ba-ij'lás Sáheb Jañn'ṭ Majis'ṭar bahá-"
+   },
+   "written": {
+    "different": 0,
+    "of": 30
+   },
+   "roman": {
+    "different": 0,
+    "of": 35
+   },
+   "final_after_audit": {
+    "written": "मुदाले बइजलाश शाहेब जंनट मजीशटर बहा",
+    "roman": "Mudále ba-ij'lás Sáheb Jañn'ṭ Majis'ṭar bahá-"
+   }
+  }
+ ]
+}

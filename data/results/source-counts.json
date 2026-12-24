@@ -1,0 +1,93 @@
+{
+ "done": true,
+ "date": "2026-12-25",
+ "counts": {
+  "hands": 25,
+  "plates": 21,
+  "lines": 377,
+  "words": 2948,
+  "letters": 10528,
+  "doubts": 230,
+  "lines_with_a_doubt": 157,
+  "placed_words": 678,
+  "placed_letters": 314,
+  "letter_images": 974,
+  "number_images": 71,
+  "dev_lines": 126,
+  "test_lines": 251,
+  "dev_hands": 7,
+  "test_hands": 18,
+  "scribes_at_most": 23,
+  "normal_lines_with_a_known_converter_fault": 76
+ },
+ "agreement": {
+  "what": "two readings of every line by the same language model (Claude Opus 5.6), before settling",
+  "roman": {
+   "agreement": 0.9919,
+   "different": 99,
+   "of": 12270,
+   "identical_lines": 334
+  },
+  "written": {
+   "agreement": 0.9896,
+   "different": 110,
+   "of": 10546,
+   "identical_lines": 284
+  },
+  "roman_one_notation": {
+   "agreement": 0.9976,
+   "different": 29,
+   "of": 12270,
+   "identical_lines": 355
+  },
+  "written_one_notation": {
+   "agreement": 0.9908,
+   "different": 97,
+   "of": 10534,
+   "identical_lines": 294
+  },
+  "lowest_written": [
+   "VIIb",
+   0.9703
+  ]
+ },
+ "audit": {
+  "lines": 40,
+  "seed": 1881,
+  "written": {
+   "different": 16,
+   "of": 1079,
+   "disagreement": 0.0148,
+   "identical_lines": 29
+  },
+  "roman": {
+   "different": 2,
+   "of": 1261,
+   "disagreement": 0.0016,
+   "identical_lines": 38
+  },
+  "as_drawn_4_not_blind": {
+   "lines": 40,
+   "written": {
+    "different": 16,
+    "of": 1137,
+    "disagreement": 0.0141,
+    "identical_lines": 29
+   },
+   "roman": {
+    "different": 2,
+    "of": 1332,
+    "disagreement": 0.0015,
+    "identical_lines": 38
+   }
+  },
+  "clear_mistakes_found_in_final": 0,
+  "characters_left_open": 4,
+  "corrections_to_readings": 0,
+  "doubts_added": 1,
+  "mechanical_fixes": 25
+ },
+ "readers": "both first readings and the settling: Claude Opus 5.6; audit readings: 36 blind lines by Claude Fable 5.2, 4 by Claude Opus 5.6",
+ "checked_by_a_person_who_reads_kaithi": false,
+ "validate": "result: all checks pass"
+}

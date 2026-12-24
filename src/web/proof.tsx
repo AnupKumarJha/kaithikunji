@@ -7,6 +7,7 @@ import tracingData from '../../data/results/tracing.json';
 import visionData from '../../data/results/vision.json';
 import { groups } from '../proof/checks.ts';
 import { type Result, runAll, type Summary, summarise } from '../proof/harness.ts';
+import { claims } from './proof-hi.ts';
 import './bahi.css';
 import { useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
@@ -55,7 +56,7 @@ function ProofApp() {
             </h1>
             <p class="body-copy">
               {lang === 'hi'
-                ? 'यही 80 जाँचें आपके ब्राउज़र में, कमांड लाइन पर और टेस्ट सूट में एक साथ चलती हैं। इनमें मूल उदाहरण, उनसे निकले हिसाब और हमारे नियमों की जाँच है। सामग्री 1881 की किताब (ग्रियर्सन), 1885 की बिहार पीज़ेंट लाइफ, 2007 के यूनिकोड प्रस्तावों (N3367, N3389), UnicodeData.txt या 2025 की बिहार राजस्व शब्दावली से लिया गया है।'
+                ? 'यही 80 जाँचें आपके ब्राउज़र में, कमांड लाइन पर और टेस्ट सूट में एक साथ चलती हैं। इनमें मूल उदाहरण, उनसे निकले हिसाब और हमारे नियमों की जाँच है। सामग्री 1881 की किताब (ग्रियर्सन), 1885 की बिहार पीज़ेंट लाइफ, 2007 के यूनिकोड प्रस्तावों (N3367, N3389), UnicodeData.txt या 2025 की बिहार राजस्व शब्दावली से ली गई है।'
                 : 'These exact 80 checks run live in your browser, in the CLI, and in the test suite. These include printed examples, derived calculations and software safeguards based on Grierson (1881, 1885), Pandey (N3367, N3389), UnicodeData.txt, or the Bihar Revenue Glossary (2025).'}
             </p>
 
@@ -63,17 +64,28 @@ function ProofApp() {
             {groups.map((g) => (
               <section key={g.id} class="rule-red" style={{ marginTop: '24px' }}>
                 <h2 class="section-heading" style={{ marginTop: 0 }}>
-                  {g.title}
+                  {lang === 'hi'
+                    ? (
+                        {
+                          numbers: 'अंक और नाप',
+                          units: 'क्षेत्रफल और तौल',
+                          spelling: 'कैथी से हिंदी की वर्तनी',
+                          'script-dates-pages': 'लिपि, तारीख़ और पन्ने',
+                        } as Record<string, string>
+                      )[g.id]
+                    : g.title}
                 </h2>
                 <p class="note-text" style={{ marginTop: 0 }}>
-                  {g.about}
+                  {lang === 'hi'
+                    ? 'हर मिसाल का स्रोत नीचे दिया है। एआई ने लिखावट पढ़ी है। किसी कैथी जानकार ने अभी जाँचा नहीं है।'
+                    : g.about}
                 </p>
                 <div class="table-scroll">
                   <table class="ledger-table">
                     <thead>
                       <tr>
                         <th>{lang === 'hi' ? 'दावा' : 'Claim'}</th>
-                        <th>{lang === 'hi' ? 'प्रकाशित मान' : 'Published'}</th>
+                        <th>{lang === 'hi' ? 'अपेक्षित मान' : 'Expected'}</th>
                         <th>{lang === 'hi' ? 'हमारा उत्तर' : 'Ours'}</th>
                         <th>{lang === 'hi' ? 'नतीजा' : 'Verdict'}</th>
                       </tr>
@@ -91,7 +103,7 @@ function ProofApp() {
                             }}
                           >
                             <td>
-                              <div>{c.claim}</div>
+                              <div>{lang === 'hi' ? claims[c.id] : c.claim}</div>
                               <div class="note-text" style={{ fontSize: '14px' }}>
                                 <a href={c.source.url} target="_blank" rel="noopener noreferrer">
                                   {c.source.title}
@@ -101,7 +113,11 @@ function ProofApp() {
                               </div>
                               {isDiff && c.knownDifference && (
                                 <div class="doubt-label" style={{ fontSize: '15px', marginTop: '4px' }}>
-                                  {c.knownDifference}
+                                  {lang === 'hi'
+                                    ? c.id === 'sp-r6b'
+                                      ? 'हमारा नियम छूटा हुआ य नहीं जोड़ता। जोग से योग मिलता है, योग्य नहीं।'
+                                      : 'गोले से पहले खड़ी लकीर की जगह S है। निशान से सेर नहीं निकलता, जबकि छपे मान में 10 सेर है। दोनों अर्थ दिखाए हैं।'
+                                    : c.knownDifference}
                                 </div>
                               )}
                             </td>
@@ -144,7 +160,7 @@ function ProofApp() {
               </h2>
               <p class="body-copy">
                 {lang === 'hi'
-                  ? 'इन संख्याओं का कोई बाहरी प्रकाशित उत्तर नहीं है, इसलिए इन्हें ऊपर की 80 जाँचों में नहीं गिना गया है। आँकड़े data/results में हैं। एआई ने अक्षर पढ़े हैं, किसी कैथी विशेषज्ञ ने अभी नहीं जाँची।'
+                  ? 'इन संख्याओं का कोई बाहरी प्रकाशित उत्तर नहीं है, इसलिए इन्हें ऊपर की 80 जाँचों में नहीं गिना गया है। आँकड़े data/results में हैं। एआई ने अक्षर पढ़े हैं, किसी कैथी विशेषज्ञ ने अभी नहीं जाँचा है।'
                   : 'These measurements have no outside published ground truth, so they are kept apart from the 80 proof checks above. See data/results for measurements and scripts. The written-letter input was drafted by AI readers.'}
               </p>
 
@@ -175,7 +191,11 @@ function ProofApp() {
                       <td class="num">{readingAidData.dev.noDictPct}%</td>
                     </tr>
                     <tr>
-                      <td>{lang === 'hi' ? 'अदेखे 4 हाथ (VIII, IX, XI, XII)' : 'Original 4 unseen hands'}</td>
+                      <td>
+                        {lang === 'hi'
+                          ? 'जाँच की 4 लिखावटें (VIII, IX, XI, XII)'
+                          : 'Four test labels (VIII, IX, XI, XII)'}
+                      </td>
                       <td class="num">{readingAidData.unseen4.words}</td>
                       <td class="num">{readingAidData.unseen4.oneToOnePct}%</td>
                       <td class="num">{readingAidData.unseen4.firstDictPct}%</td>
@@ -193,7 +213,7 @@ function ProofApp() {
                     <tr>
                       <td>
                         {lang === 'hi'
-                          ? 'ग्रियर्सन की 1881 वर्तनी पर (सभी 25 हाथ)'
+                          ? 'ग्रियर्सन की 1881 वर्तनी पर (सभी 25 लिखावटें)'
                           : "Against Grierson's own 1881 spelling (25 hands)"}
                       </td>
                       <td class="num">{readingAidData.all25.griersonTotal}</td>
@@ -297,14 +317,14 @@ function ProofApp() {
                       </td>
                       <td class="note-text">
                         {lang === 'hi'
-                          ? 'केवल “नाम?” स्विच का सुझाव देता है।'
-                          : 'Only proposes a name toggle the user can turn off.'}
+                          ? 'संकेत मिलने पर नाम का विकल्प चालू होता है। ज़्यादातर नाम नहीं पहचाने जाते।'
+                          : 'Cues switch on name mode. Most names are missed.'}
                       </td>
                     </tr>
                     <tr>
                       <td>
                         {lang === 'hi'
-                          ? 'परीक्षण सेट आधारभूत CER (18 अदेखे हाथ)'
+                          ? 'परीक्षण सेट आधारभूत CER (जाँच की 18 लिखावटें)'
                           : 'Test-set baseline CER (18 test hands)'}
                       </td>
                       <td class="tabular">
@@ -319,12 +339,11 @@ function ProofApp() {
                       </td>
                     </tr>
                     <tr>
-                      <td>
-                        {lang === 'hi' ? 'अंक गोल-चक्कर (लिखकर वापस पढ़ना)' : 'Number write-and-read round-trip'}
-                      </td>
+                      <td>{lang === 'hi' ? 'अंक लिखकर फिर पढ़ना' : 'Number write-and-read round-trip'}</td>
                       <td class="tabular">
-                        {metricsData.numberRoundTrips.landOk}/{metricsData.numberRoundTrips.landTotal} land ·{' '}
-                        {metricsData.numberRoundTrips.moneyOk}/{metricsData.numberRoundTrips.moneyTotal} money
+                        {metricsData.numberRoundTrips.landOk}/{metricsData.numberRoundTrips.landTotal}{' '}
+                        {lang === 'hi' ? 'ज़मीन' : 'land'} · {metricsData.numberRoundTrips.moneyOk}/
+                        {metricsData.numberRoundTrips.moneyTotal} {lang === 'hi' ? 'पैसा' : 'money'}
                       </td>
                       <td class="note-text">
                         {lang === 'hi'
@@ -338,10 +357,15 @@ function ProofApp() {
 
               <h3 class="section-heading">
                 {lang === 'hi'
-                  ? '3. दो स्वतंत्र AI पाठकों की सहमति (चेतावनी सहित)'
-                  : '3. Agreement between the two AI readers (with caution)'}
+                  ? '3. एक ही एआई ने दो बार पढ़ा। कितना मेल था?'
+                  : '3. Agreement between two readings by the same AI model'}
               </h3>
-              <p class="note-text">{metricsData.agreementNote}</p>
+              <p class="note-text">
+                {lang === 'hi'
+                  ? 'दोनों बार सामने छपा पाठ था। लिखे अक्षरों में 98.96% और रोमन पाठ में 99.19% मेल था। बाद में 40 पंक्तियाँ फिर पढ़ने पर 1,079 में 16 लिखे अक्षरों का फ़र्क मिला। एक ही ग़लती दो बार हो सकती है। ये आँकड़े सही होने की गारंटी नहीं हैं।'
+                  : metricsData.agreementNote +
+                    ' Agreement was 98.96% for written letters and 99.19% for Roman. A separate 40-line AI audit differed on 16 of 1,079 written characters.'}
+              </p>
               <div class="table-scroll">
                 <table class="ledger-table">
                   <thead>

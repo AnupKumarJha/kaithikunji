@@ -114,181 +114,188 @@ function FiveHandsApp() {
 
         {/* Five full-width ink strips */}
         <div style={{ marginTop: '10px' }}>
-          {HAND_ORDER.map((hand) => {
+          {HAND_ORDER.flatMap((hand) => {
             const handData = fiveHands.hands[hand];
             const occs = word.occurrences.filter((o) => o.hand === hand);
-            const first = occs[0];
-            const isExpanded = expandedHand === hand;
-            const lineInfo = first ? handData.lines.find((l) => l.id === first.line) : null;
+            // A word can cross a line break. Keep both images and both correction targets.
+            return (occs.length ? occs : [undefined]).map((first, part) => {
+              const isExpanded = expandedHand === hand;
+              const lineInfo = first ? handData.lines.find((l) => l.id === first.line) : null;
 
-            // Compute cropped ink view tightly bounded to the word box so neighbouring lines stay clean
-            const stripH = 100;
-            const boxH = Math.max(24, first ? first.box.h : 40);
-            const cropScale = first ? Math.min(1.65, (stripH - 12) / boxH) : 1;
-            const clipH = Math.min(stripH, Math.round(boxH * cropScale + 6));
-            const viewW = first ? Math.min(340, Math.max(84, Math.round(first.box.w * cropScale + 12))) : 0;
+              // Compute cropped ink view tightly bounded to the word box so neighbouring lines stay clean
+              const stripH = 100;
+              const boxH = Math.max(24, first ? first.box.h : 40);
+              const cropScale = first
+                ? Math.min(1.65, (stripH - 12) / boxH, 234 / Math.max(1, first.box.w))
+                : 1;
+              const clipH = Math.min(stripH, Math.round(boxH * cropScale + 6));
+              const viewW = first ? Math.min(340, Math.max(84, Math.round(first.box.w * cropScale + 12))) : 0;
 
-            return (
-              <div
-                key={hand}
-                style={{
-                  borderBottom: '1.5px solid var(--rule)',
-                  padding: '14px 0',
-                }}
-              >
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 24px', alignItems: 'center' }}>
-                  <div style={{ minWidth: '170px', flex: '0 0 185px' }}>
-                    <div style={{ fontWeight: 600, fontSize: '18px' }}>
-                      {HAND_LABELS[hand][lang]}{' '}
-                      <span class="note-text" style={{ fontWeight: 400 }}>
-                        ({lang === 'hi' ? `प्लेट ${hand}` : `Plate ${hand}`})
-                      </span>
+              return (
+                <div
+                  key={hand + (first?.line ?? 'missing')}
+                  style={{
+                    borderBottom: '1.5px solid var(--rule)',
+                    padding: '14px 0',
+                  }}
+                >
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 24px', alignItems: 'center' }}>
+                    <div style={{ minWidth: '170px', flex: '0 0 185px' }}>
+                      <div style={{ fontWeight: 600, fontSize: '18px' }}>
+                        {HAND_LABELS[hand][lang]}{' '}
+                        <span class="note-text" style={{ fontWeight: 400 }}>
+                          ({lang === 'hi' ? `प्लेट ${hand}` : `Plate ${hand}`})
+                        </span>
+                      </div>
+                      {first ? (
+                        <div class="note-text" style={{ marginTop: '2px' }}>
+                          {T.asWritten[lang]}:{' '}
+                          <strong
+                            style={{
+                              color: 'var(--ink)',
+                              fontFamily: 'var(--font-display)',
+                              fontSize: '20px',
+                              fontWeight: 400,
+                            }}
+                          >
+                            {first.written} {occs.length > 1 && `(${part + 1}/${occs.length})`}{' '}
+                            <Doubts items={first.doubts} lang={lang} />
+                          </strong>
+                        </div>
+                      ) : (
+                        <div class="doubt-label" style={{ fontSize: '16px', marginTop: '2px' }}>
+                          {lang === 'hi' ? 'इस हाथ ने यह शब्द नहीं लिखा।' : 'This scribe omitted this word.'}
+                        </div>
+                      )}
                     </div>
-                    {first ? (
-                      <div class="note-text" style={{ marginTop: '2px' }}>
-                        {T.asWritten[lang]}:{' '}
-                        <strong
-                          style={{
-                            color: 'var(--ink)',
-                            fontFamily: 'var(--font-display)',
-                            fontSize: '20px',
-                            fontWeight: 400,
-                          }}
-                        >
-                          {occs.map((o) => o.written).join('-')}{' '}
-                          <Doubts items={occs.flatMap((o) => o.doubts)} lang={lang} />
-                        </strong>
-                      </div>
-                    ) : (
-                      <div class="doubt-label" style={{ fontSize: '16px', marginTop: '2px' }}>
-                        {lang === 'hi' ? 'इस हाथ ने यह शब्द नहीं लिखा।' : 'This scribe omitted this word.'}
-                      </div>
-                    )}
-                  </div>
 
-                  {first && (
-                    <button
-                      type="button"
-                      onClick={() => setExpandedHand(isExpanded ? null : hand)}
-                      aria-expanded={isExpanded}
-                      style={{
-                        background: 'transparent',
-                        border: '1px solid transparent',
-                        padding: '4px',
-                        cursor: 'pointer',
-                        textAlign: 'left',
-                        flex: '1 1 220px',
-                        minHeight: `${stripH}px`,
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '16px',
-                      }}
-                    >
-                      <div
+                    {first && (
+                      <button
+                        type="button"
+                        onClick={() => setExpandedHand(isExpanded ? null : hand)}
+                        aria-expanded={isExpanded}
                         style={{
-                          position: 'relative',
-                          width: `${viewW}px`,
-                          maxWidth: '100%',
-                          height: `${clipH}px`,
-                          overflow: 'hidden',
+                          background: 'transparent',
+                          border: '1px solid transparent',
+                          padding: '4px',
+                          cursor: 'pointer',
+                          textAlign: 'left',
+                          flex: '1 1 220px',
+                          minHeight: `${stripH}px`,
+                          display: 'flex',
+                          alignItems: 'center',
+                          gap: '8px',
+                          flexWrap: 'wrap',
                         }}
                       >
                         <div
                           style={{
-                            position: 'absolute',
-                            left: `${Math.round(-first.box.x * cropScale + 6)}px`,
-                            top: `${Math.round(-first.box.y * cropScale + 3)}px`,
-                            width: `${Math.round(handData.width * cropScale)}px`,
-                            height: `${Math.round(handData.height * cropScale)}px`,
-                            background: 'var(--ink)',
-                            WebkitMask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
-                            mask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
+                            position: 'relative',
+                            width: `${viewW}px`,
+                            maxWidth: '100%',
+                            height: `${clipH}px`,
+                            overflow: 'hidden',
                           }}
-                        />
-                      </div>
-                      <span class="note-text" style={{ fontSize: '16px' }}>
-                        {isExpanded
-                          ? lang === 'hi'
-                            ? 'पंक्ति छुपाइए'
-                            : 'Hide line'
-                          : lang === 'hi'
-                            ? 'पंक्ति में देखिए'
-                            : 'See in line'}
-                      </span>
-                    </button>
-                  )}
-                </div>
-
-                {/* Expanded full line context */}
-                {isExpanded && first && lineInfo && (
-                  <div style={{ marginTop: '12px', paddingTop: '10px', borderTop: '1px dashed var(--rule)' }}>
-                    <div style={{ overflowX: 'auto', maxWidth: '100%', paddingBottom: '6px' }}>
-                      {(() => {
-                        const lh = 92;
-                        const ls = lh / Math.max(36, lineInfo.box.h);
-                        const lw = Math.round(lineInfo.box.w * ls + 24);
-                        return (
+                        >
                           <div
                             style={{
-                              position: 'relative',
-                              width: `${lw}px`,
-                              height: `${lh + 12}px`,
-                              overflow: 'hidden',
+                              position: 'absolute',
+                              left: `${Math.round(-first.box.x * cropScale + 6)}px`,
+                              top: `${Math.round(-first.box.y * cropScale + 3)}px`,
+                              width: `${Math.round(handData.width * cropScale)}px`,
+                              height: `${Math.round(handData.height * cropScale)}px`,
+                              background: 'var(--ink)',
+                              WebkitMask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
+                              mask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
                             }}
-                          >
-                            <div
-                              style={{
-                                position: 'absolute',
-                                left: `${Math.round(-lineInfo.box.x * ls + 12)}px`,
-                                top: `${Math.round(-lineInfo.box.y * ls + 6)}px`,
-                                width: `${Math.round(handData.width * ls)}px`,
-                                height: `${Math.round(handData.height * ls)}px`,
-                                background: 'var(--ink)',
-                                WebkitMask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
-                                mask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
-                              }}
-                            />
-                            <div
-                              style={{
-                                position: 'absolute',
-                                left: `${Math.round((first.box.x - lineInfo.box.x) * ls + 12)}px`,
-                                top: `${Math.round((first.box.y - lineInfo.box.y) * ls + 6)}px`,
-                                width: `${Math.round(first.box.w * ls)}px`,
-                                height: `${Math.round(first.box.h * ls)}px`,
-                                border: '2px solid var(--stamp)',
-                                pointerEvents: 'none',
-                              }}
-                            />
-                          </div>
-                        );
-                      })()}
-                    </div>
-                    <p style={{ margin: '6px 0 2px', fontFamily: 'var(--font-display)', fontSize: '20px' }}>
-                      {lineInfo.written} <Doubts items={lineInfo.doubts} lang={lang} />
-                    </p>
-                    <p class="note-text" style={{ margin: 0 }}>
-                      {lineInfo.id}{' '}
-                      {lineInfo.roman_source === 'assembled'
-                        ? lang === 'hi'
-                          ? '(छपे शब्दों से जोड़ा गया)'
-                          : '(assembled from print)'
-                        : ''}
-                      : {lineInfo.roman}{' '}
-                      <button
-                        type="button"
-                        class="btn-link"
-                        style={{ minHeight: 'auto', padding: '0 6px' }}
-                        onClick={() =>
-                          setWrongTarget({ lineId: lineInfo.id, text: `${first.written} (${word.normal})` })
-                        }
-                      >
-                        {T.wrong[lang]}
+                          />
+                        </div>
+                        <span class="note-text" style={{ fontSize: '16px' }}>
+                          {isExpanded
+                            ? lang === 'hi'
+                              ? 'पंक्ति छुपाइए'
+                              : 'Hide line'
+                            : lang === 'hi'
+                              ? 'पंक्ति में देखिए'
+                              : 'See in line'}
+                        </span>
                       </button>
-                    </p>
+                    )}
                   </div>
-                )}
-              </div>
-            );
+
+                  {/* Expanded full line context */}
+                  {isExpanded && first && lineInfo && (
+                    <div
+                      style={{ marginTop: '12px', paddingTop: '10px', borderTop: '1px dashed var(--rule)' }}
+                    >
+                      <div style={{ overflowX: 'auto', maxWidth: '100%', paddingBottom: '6px' }}>
+                        {(() => {
+                          const lh = 92;
+                          const ls = lh / Math.max(36, lineInfo.box.h);
+                          const lw = Math.round(lineInfo.box.w * ls + 24);
+                          return (
+                            <div
+                              style={{
+                                position: 'relative',
+                                width: `${lw}px`,
+                                height: `${lh + 12}px`,
+                                overflow: 'hidden',
+                              }}
+                            >
+                              <div
+                                style={{
+                                  position: 'absolute',
+                                  left: `${Math.round(-lineInfo.box.x * ls + 12)}px`,
+                                  top: `${Math.round(-lineInfo.box.y * ls + 6)}px`,
+                                  width: `${Math.round(handData.width * ls)}px`,
+                                  height: `${Math.round(handData.height * ls)}px`,
+                                  background: 'var(--ink)',
+                                  WebkitMask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
+                                  mask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
+                                }}
+                              />
+                              <div
+                                style={{
+                                  position: 'absolute',
+                                  left: `${Math.round((first.box.x - lineInfo.box.x) * ls + 12)}px`,
+                                  top: `${Math.round((first.box.y - lineInfo.box.y) * ls + 6)}px`,
+                                  width: `${Math.round(first.box.w * ls)}px`,
+                                  height: `${Math.round(first.box.h * ls)}px`,
+                                  border: '2px solid var(--stamp)',
+                                  pointerEvents: 'none',
+                                }}
+                              />
+                            </div>
+                          );
+                        })()}
+                      </div>
+                      <p style={{ margin: '6px 0 2px', fontFamily: 'var(--font-display)', fontSize: '20px' }}>
+                        {lineInfo.written} <Doubts items={lineInfo.doubts} lang={lang} />
+                      </p>
+                      <p class="note-text" style={{ margin: 0 }}>
+                        {lineInfo.id}{' '}
+                        {lineInfo.roman_source === 'assembled'
+                          ? lang === 'hi'
+                            ? '(छपे शब्दों से जोड़ा गया)'
+                            : '(assembled from print)'
+                          : ''}
+                        : {lineInfo.roman}{' '}
+                        <button
+                          type="button"
+                          class="btn-link"
+                          style={{ minHeight: '44px', padding: '0 6px' }}
+                          onClick={() =>
+                            setWrongTarget({ lineId: lineInfo.id, text: `${first.written} (${word.normal})` })
+                          }
+                        >
+                          {T.wrong[lang]}
+                        </button>
+                      </p>
+                    </div>
+                  )}
+                </div>
+              );
+            });
           })}
         </div>
 
