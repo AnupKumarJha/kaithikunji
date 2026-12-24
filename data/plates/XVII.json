@@ -1,0 +1,805 @@
+{
+  "hand": "XVII",
+  "plate": "XVII",
+  "page": "i46",
+  "text_page": "i47",
+  "title": "Interpleader objection",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "ता: २ अकतुबर शन १८८० इ: (2 October 1880)",
+  "lines": [
+    {
+      "id": "XVII-01",
+      "n": 1,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          462,
+          507
+        ],
+        [
+          2655,
+          480
+        ],
+        [
+          2655,
+          689
+        ],
+        [
+          462,
+          698
+        ]
+      ],
+      "roman": "Garíb prawar salámat. Bamokada'me Lále Dur'gá Praśád ḍi-",
+      "roman_source": "printed",
+      "written": "गरीब प्रवर शलामत बमोकदमे लाले दुरगा प्रशाद डी",
+      "doubts": [],
+      "notes": "Words are parted by a short dash or dot. A headline runs over the whole line and over the wide gap after शलामत. The r of प्र is a short stroke joined to the foot of प. v of प्रवर has a dot below; ब has none. The apostrophe of Bamokada'me is kept where the book prints it.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "गरीब प्रवर सलामत. बमोकदमे लाले दुरगा प्रशाद डि-"
+    },
+    {
+      "id": "XVII-02",
+      "n": 2,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          435,
+          707
+        ],
+        [
+          2719,
+          663
+        ],
+        [
+          2719,
+          884
+        ],
+        [
+          435,
+          884
+        ]
+      ],
+      "roman": "garídár banám Śekh Násir Alí Madíún, jo kuchh ujur",
+      "roman_source": "printed",
+      "written": "गरीदार बनाम शेख नाशीर अली मदीउन जो कुछ उजुर",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "छ",
+          "could_be": [
+            "छु"
+          ],
+          "why": "the tail of the letter curls back to the left like a u sign; छ of line 6 has the same tail, so it is taken as part of the letter"
+        }
+      ],
+      "notes": "In the print the acute of Śekh has slipped down to the foot of the line and looks like a comma.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "गरीदार बनाम शेख नासिर अली मदीऊन, जो कुछ उजुर"
+    },
+    {
+      "id": "XVII-03",
+      "n": 3,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          435,
+          870
+        ],
+        [
+          2356,
+          866
+        ],
+        [
+          2356,
+          1106
+        ],
+        [
+          435,
+          1106
+        ]
+      ],
+      "roman": "hai, has'b daphát jail gujáriś kar'tá hai.",
+      "roman_source": "printed",
+      "written": "है हशब दफात जैल गुजारीश करता है",
+      "doubts": [],
+      "notes": "A long flourish fills the end of the line. The last letter of has'b is broken in the print.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "है, हसब दफात जैल गुजारिश करता है."
+    },
+    {
+      "id": "XVII-04",
+      "n": 4,
+      "block": "heading",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          1323,
+          1042
+        ],
+        [
+          1704,
+          1042
+        ],
+        [
+          1704,
+          1169
+        ],
+        [
+          1323,
+          1174
+        ]
+      ],
+      "roman": "Aual.",
+      "roman_source": "printed",
+      "written": "औअल",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "औ",
+          "could_be": [
+            "ओ"
+          ],
+          "why": "two strokes, but the upper one leans over to the next letter; o in this hand is a stroke that ends in a loop"
+        }
+      ],
+      "notes": "Heading of the first point, in the middle of the page.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "औअल."
+    },
+    {
+      "id": "XVII-05",
+      "n": 5,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          444,
+          1149
+        ],
+        [
+          2719,
+          1109
+        ],
+        [
+          2719,
+          1323
+        ],
+        [
+          444,
+          1345
+        ]
+      ],
+      "roman": "Jis jáedád ko ḍigarídár ne bakarár jáedád madí-",
+      "roman_source": "printed",
+      "written": "जीश जाएदाद को डीगरीदार ने बकरार जाएदाद मदी",
+      "doubts": [],
+      "notes": "The printed line number 5 stands at the left. ए is a looped letter with a tail and one stroke on top.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "जिस जाएदाद को डिगरीदार ने बकरार जाएदाद मदी-"
+    },
+    {
+      "id": "XVII-06",
+      "n": 6,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          444,
+          1350
+        ],
+        [
+          2782,
+          1269
+        ],
+        [
+          2782,
+          1519
+        ],
+        [
+          444,
+          1522
+        ]
+      ],
+      "roman": "ún jab't wa kur'k karáeá hai, us se madíún ko kuchh",
+      "roman_source": "printed",
+      "written": "उन जपत व कुरक कराएआ है उश शे मदीउन को कुछ",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "प",
+          "could_be": [
+            "ब"
+          ],
+          "why": "the letter is narrow and open at the top left; this hand's ba has a closed curl. The word is jabt"
+        },
+        {
+          "word": 6,
+          "written": "है",
+          "could_be": [
+            "हे"
+          ],
+          "why": "one stroke stands free above; the second is a thick bar that lies on the top of ह. The lower stroke of बै in line 9 lies on its letter in the same way, and no other ह of this hand has such a bar"
+        },
+        {
+          "word": 11,
+          "written": "छ",
+          "could_be": [
+            "च्छ",
+            "छु"
+          ],
+          "why": "the large u curve round कु ends in a bar that runs down into छ and gives it a sharp step, which could be a joined च; the letter has as many steps as छ of line 2"
+        }
+      ],
+      "notes": "The u of कुरक and कुछ is a large curve round the left of क, as in the letter उ. व has a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9677
+      },
+      "normal": "ऊन जबत व कुरक कराएआ है, उस से मदीऊन को कुछ"
+    },
+    {
+      "id": "XVII-07",
+      "n": 7,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          444,
+          1495
+        ],
+        [
+          1631,
+          1459
+        ],
+        [
+          1631,
+          1676
+        ],
+        [
+          444,
+          1682
+        ]
+      ],
+      "roman": "iláká wo sarokár nahi hai.",
+      "roman_source": "printed",
+      "written": "इलाका वो शरोकार नही है",
+      "doubts": [],
+      "notes": "The first letter has a bar and a loop on top, the form Plate I gives for both i and í. The scribe writes ही with the usual long sign; the print has nahi. The tails of ह run down into line 8.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "इलाका वो सरोकार नहि है."
+    },
+    {
+      "id": "XVII-08",
+      "n": 8,
+      "block": "heading",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          1495,
+          1653
+        ],
+        [
+          1867,
+          1653
+        ],
+        [
+          1867,
+          1849
+        ],
+        [
+          1495,
+          1849
+        ]
+      ],
+      "roman": "Doem.",
+      "roman_source": "printed",
+      "written": "दोएम",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "एम",
+          "could_be": [
+            "एमे"
+          ],
+          "why": "the stroke on top runs from ए to म; it is taken as the stroke that ए always carries in this hand"
+        }
+      ],
+      "notes": "Heading of the second point, in the middle of the page.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "दोएम."
+    },
+    {
+      "id": "XVII-09",
+      "n": 9,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          444,
+          1812
+        ],
+        [
+          2628,
+          1791
+        ],
+        [
+          2628,
+          1994
+        ],
+        [
+          444,
+          2003
+        ]
+      ],
+      "roman": "Jáedád mak'rúke bamojib bai lákalámí mar'kúme 22",
+      "roman_source": "printed",
+      "written": "जाएदाद मकरुके बमोजीब बै लाकलामी मरकुमे २२",
+      "doubts": [],
+      "notes": "u in रु and कु is a curve below the letter. The lower stroke of बै lies on the letter. Date figures: २२.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "जाएदाद मकरूके बमोजिब बै लाकलामी मरकूमे 22"
+    },
+    {
+      "id": "XVII-10",
+      "n": 10,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          444,
+          2003
+        ],
+        [
+          2773,
+          1994
+        ],
+        [
+          2773,
+          2178
+        ],
+        [
+          444,
+          2189
+        ]
+      ],
+      "roman": "Sitambar s. 1876 I. madíún ne bagiraph't jar saman",
+      "roman_source": "printed",
+      "written": "शीतम्बर शन १८७६ इ: मदीउन ने बगीरफत जर शमन",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "म्ब",
+          "could_be": [
+            "मब"
+          ],
+          "why": "ब touches the right leg of म and is read as joined to it"
+        },
+        {
+          "word": 2,
+          "written": "शन",
+          "could_be": [
+            "श"
+          ],
+          "why": "the word san is a monogram: the first part of श without its upright, then a small looped letter, read as न, with a long tail to the right"
+        }
+      ],
+      "notes": "The printed line number 10 stands at the left. Year figures: १८७६; ७ is written like an open 6 and ८ like a small ट. इ: has a bar and loop on top and two dots; it stands for ísví.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "सितम्बर स. 1876 इ. मदीऊन ने बगिरफत जर समन"
+    },
+    {
+      "id": "XVII-11",
+      "n": 11,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          462,
+          2175
+        ],
+        [
+          2664,
+          2160
+        ],
+        [
+          2664,
+          2374
+        ],
+        [
+          462,
+          2378
+        ]
+      ],
+      "roman": "waájibí sáth phid'wí ke pharokh't kíá, ke",
+      "roman_source": "printed",
+      "written": "वआजीबी शाथ फीदबी के फरोखत कीआ के",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "no dot below, so it is written as ब; the word is phidwí. व of वआजीबी in the same line has its dot"
+        }
+      ],
+      "notes": "After the last के stands an angular mark that fills the end of the line; it is not transcribed.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "वआजिबी साथ फिदवी के फरोखत कीआ, के"
+    },
+    {
+      "id": "XVII-12",
+      "n": 12,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          462,
+          2365
+        ],
+        [
+          2746,
+          2323
+        ],
+        [
+          2746,
+          2574
+        ],
+        [
+          462,
+          2574
+        ]
+      ],
+      "roman": "phid'wí áj tak kábij wo dakhíl hai: umaid'wár, ke",
+      "roman_source": "printed",
+      "written": "फीदबी आज तक काबीज वो दखील है उमैदबार के",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "no dot below, so it is written as ब; the word is phidwí"
+        },
+        {
+          "word": 8,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "no dot below, so it is written as ब; the word is umaidwár"
+        }
+      ],
+      "notes": "The two strokes of ai stand over म and द. व of वो has a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "फिदवी आज तक काबिज वो दखील है: उमैदवार, के"
+    },
+    {
+      "id": "XVII-13",
+      "n": 13,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          444,
+          2523
+        ],
+        [
+          2673,
+          2519
+        ],
+        [
+          2673,
+          2740
+        ],
+        [
+          444,
+          2740
+        ]
+      ],
+      "roman": "bagiraph't sabút jab'tí se rahá kíá jáe, wa khar'-",
+      "roman_source": "printed",
+      "written": "बगीरफत शबुत जपती शे रहा कीआ जाए व खर",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "प",
+          "could_be": [
+            "ब"
+          ],
+          "why": "open at the top left with a small hook, as in जपत of line 6; the word is jabtí"
+        }
+      ],
+      "notes": "The stroke above कीआ is the tail of है from line 12. The e stroke of शे reaches as far as र. व has a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "बगिरफत सबूत जबती से रहा कीआ जाए, व खर-"
+    },
+    {
+      "id": "XVII-14",
+      "n": 14,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          462,
+          2719
+        ],
+        [
+          2737,
+          2709
+        ],
+        [
+          2737,
+          2932
+        ],
+        [
+          462,
+          2936
+        ]
+      ],
+      "roman": "chá ḍigarídár se dil'wá díá jáe. Bákí hálát",
+      "roman_source": "printed",
+      "written": "चा डीगरीदार शे दीलबा दीआ जाए बाकी हालात",
+      "doubts": [
+        {
+          "word": 4,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "no dot below, so it is written as ब; the word is dilwá"
+        }
+      ],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "चा डिगरीदार से दिलवा दीआ जाए. बाकी हालात"
+    },
+    {
+      "id": "XVII-15",
+      "n": 15,
+      "block": "body",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          426,
+          3018
+        ],
+        [
+          2247,
+          3018
+        ],
+        [
+          2247,
+          3235
+        ],
+        [
+          426,
+          3240
+        ]
+      ],
+      "roman": "jabání gujáriś karegá.",
+      "roman_source": "printed",
+      "written": "जबानी गुजारीश करेगा",
+      "doubts": [],
+      "notes": "The printed line number 15 stands at the left. A small mark far below जबानी seems to be a blot. The line ends with a long flourish.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "जबानी गुजारिश करेगा."
+    },
+    {
+      "id": "XVII-16",
+      "n": 16,
+      "block": "signature",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          979,
+          3277
+        ],
+        [
+          2782,
+          3269
+        ],
+        [
+          2782,
+          3480
+        ],
+        [
+          979,
+          3483
+        ]
+      ],
+      "roman": "Phid'wí Dund Bahádúr Lál Ujur'dár",
+      "roman_source": "printed",
+      "written": "फीदबी दुंद बहादुर लाल उजुरदार",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "no dot below, so it is written as ब; the word is phidwí"
+        },
+        {
+          "word": 2,
+          "written": "दुं",
+          "could_be": [
+            "दु"
+          ],
+          "why": "the nasal is a small ring that sits on the headline"
+        }
+      ],
+      "notes": "A headline runs from दुंद to उजुरदार. The u of दुंद is a large curve round the left of the letter, that of बहादुर a plain curve below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "फिदवी दुन्द बहादूर लाल उजुरदार"
+    },
+    {
+      "id": "XVII-17",
+      "n": 17,
+      "block": "signature",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          970,
+          3476
+        ],
+        [
+          2709,
+          3440
+        ],
+        [
+          2709,
+          3643
+        ],
+        [
+          970,
+          3661
+        ]
+      ],
+      "roman": "már'phat Mun'śí Nathu Lál wakíl tá: 2 A-",
+      "roman_source": "printed",
+      "written": "मारफत मुनशी नथु लाल वकील ता: २ अ",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "ता:",
+          "could_be": [
+            "तो:"
+          ],
+          "why": "over the upright stands a bar ending in a loop, the same sign as this hand's o. Read as a mark of abbreviation for táríkh, as printed: the same sign stands over ता. in Plate XI line 1, and over स: in Plate XII line 17, where there is no upright for an o. Both first readers wrote तो:"
+        }
+      ],
+      "notes": "The first म is thick, as if written over. व of वकील has a dot below. ता: is followed by two dots.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "मारफत मुनशी नथु लाल वकील ता: 2 अ-"
+    },
+    {
+      "id": "XVII-18",
+      "n": 18,
+      "block": "signature",
+      "page": "i46",
+      "rotate": 0,
+      "polygon": [
+        [
+          970,
+          3639
+        ],
+        [
+          2102,
+          3585
+        ],
+        [
+          2102,
+          3802
+        ],
+        [
+          970,
+          3773
+        ]
+      ],
+      "roman": "k'tubar, s. 1880 I.",
+      "roman_source": "printed",
+      "written": "कतुबर शन १८८० इ:",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "तु",
+          "could_be": [
+            "रु"
+          ],
+          "why": "the left leg of the hook is short, as in this hand's र; compare रु in मकरुके of line 9"
+        },
+        {
+          "word": 2,
+          "written": "शन",
+          "could_be": [
+            "श"
+          ],
+          "why": "the same monogram for san as in line 10, with a long straight tail to the right"
+        }
+      ],
+      "notes": "Year figures: १८८०. A bar joins the second ८ to the zero, which is a ring. इ: has a bar and loop on top and two dots.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "कतुबर, स. 1880 इ."
+    }
+  ],
+  "translation_en": "May it please your Worship,—In the case Lále Durgá Praśád decree-holder, v. Shaiḵẖ Náṣir 'Alí judgment-debtor, I beg to make my objections in the order mentioned below.\n(1.) The judgment-debtor has nothing whatever to do with the crops which the decree-holder has caused to be attached as his property.\n(2.) The judgment-debtor sold the attached property under a written deed of sale, dated 22nd September 1876 to me after receiving a proper amount of earnest money, so that I am up to the present day in possession. I therefore hope, that, on the receipt of proof the property may be released from attachment, and that the decree-holder be ordered to pay costs. The remaining circumstances of the case I shall lay before the Court by word of mouth.\nDund Bahádur Lal Objector,\nthrough Munshí Nathu Lál Wakíl.\nDated 2nd October 1880.",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. A careful hand with a thick pen. Headlines only in lines 1 and 16. The scribe parts most words with a short dash or a dot at mid height and begins many lines with a dot; these are not transcribed. v and b have the same shape, a left arm that curls over; v has a dot below (प्रवर, व, वो, वआजीबी, वकील) and b has none. In phidwí, umaidwár and dilwá the dot is missing each time, so ब is written. pa is narrow and open at the top left; jabt and jabtí are written with it. Only श is used for s. Every i is the long sign except the full letter इ, which has a bar and loop on top; one u sign, sometimes a large curve round the left of the letter. o is an upright with a bar that ends in a loop; the same bar and loop over ता: is read as a mark of abbreviation. The dot under व is not transcribed as a nukta. The English says 'crops' for jáedád (property) and 'earnest money' for jar saman (price); the Hindi follows the original. Roman: the book's curled apostrophe is given as '; its type has no letter for s with an acute, so the acute stands after the letter, and it is given here as ś, the letter the book uses in its own table. The accent of Śekh has slipped to the foot of the line in the print. Conversion to Devanagari (field normal): S. and I., the abbreviations for san and ísví, become स. and इ.; figures stay in Latin digits; hyphens and stops are carried through; Bamokada'me comes out right although its apostrophe is misplaced; Dund gives दुन्द where the scribe has a nasal ring.",
+  "translation_hi": "ग़रीब परवर सलामत। लाले दुर्गा प्रसाद डिक्रीदार बनाम शेख़ नासिर अली मदयून (जिस पर क़र्ज़ की डिक्री है) के मुक़दमे में मेरा जो कुछ उज़्र (आपत्ति) है, वह नीचे लिखी दफ़ाओं में पेश करता हूँ।\nअव्वल: जिस जायदाद को डिक्रीदार ने मदयून की जायदाद बताकर ज़ब्त और कुर्क कराया है, उससे मदयून का कुछ भी वास्ता या सरोकार नहीं है।\nदोयम: कुर्क की गई जायदाद को मदयून ने 22 सितंबर सन् 1876 ई. के लिखे बैनामे से, वाजिब क़ीमत लेकर, मेरे हाथ बेच दिया। मैं आज तक उस पर क़ाबिज़ और दाख़िल हूँ। उम्मीद है कि सबूत लेकर जायदाद को ज़ब्ती से छोड़ दिया जाए और ख़र्चा डिक्रीदार से दिलवाया जाए। बाक़ी हालात ज़बानी पेश करूँगा।\nफ़िदवी दुंद बहादुर लाल, उज़्रदार\nमारफ़त मुंशी नत्थू लाल वकील\nतारीख़ 2 अक्टूबर सन् 1880 ई.",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "split": "test"
+}

@@ -1,0 +1,585 @@
+{
+  "hand": "XXIX",
+  "plate": "XXIX",
+  "page": "i62",
+  "text_page": "i63",
+  "title": "Facsimile of a letter (Durmil Jhá to Śrí Champábatí)",
+  "place": "not stated",
+  "style": "Tirhutí Kayathí running hand and dialect",
+  "date": "not stated",
+  "translation_en": "A letter written by Durmil Jhá to Śrí Champábátí.\nMay it be well with you, my blessings to Śrí Champábatí. Moreover, from the month of Lakshmaṇ and from your letter, I have learned that it is well with you all ; and my heart has been rejoiced.\nŚrí Lakshmí has a little child. It is certainly necessary to make arrangements for its nurture. It has no mother, and I hope that you all will see to its nourishment (tel kuñr). A box is sent (herewith) ; it is for you, (and) you may keep it. In it there are six rupees, and various dainties ; you will give privately to Lakshmí Debí two rupees and half the dainties : two rupees, the (remaining) dainties, and the box you yourself will keep ; they are sent for you.",
+  "translation_hi": "दुरमिल झा का श्री चंपाबती को लिखा पत्र।\nस्वस्ति। श्री चंपाबती को आशीष। आगे, लछमन की ज़बानी और चिट्ठी से आप सबका कुशल-क्षेम मालूम हुआ, मन को आनंद हुआ।\nश्री लछमी का बच्चा छोटा है। उसकी परवरिश हो, इसका प्रबंध अवश्य करना चाहिए। उसकी माँ नहीं है। आप ही लोगों का भरोसा है कि उसके तेल-कूँड़ (खाने-पीने और देखभाल) पर निगाह रहेगी। एक बक्स भेजा है, वह आपके लिए है, आप रखिएगा। बक्स में छह रुपए हैं और तरह-तरह का मसाला है। बक्स खोलकर दो रुपए और सब मसाले का आधा-आधा लछमी देवी को आप चुपके से दे दीजिएगा। दो रुपए, बाक़ी मसाला और बक्स आप अपने पास रखिएगा, आप ही के लिए भेजा है।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. The two readers gave the same letters in every line; they differed only in a colon after श्री in line 2 (left out here, the lower mark is part of the letter) and in the capitals of the heading. Every word was looked at once more against the ink, since two machine readers can share a mistake. The letter continues on Plate XXX in the same hand. The heading counts as line 1, as in the marginal figures of the plate. A thick, quick hand with no headline and no word spaces; the lines climb to the right. b and v: the same curled cup on a stem; v has a dot or dash below (वो, प्रवोरश, पठावोल), sometimes run into the foot of the stem (lines 11 and 13), and b has none. The dot of v is not written as a nukta. s is always श, a 2-like sign with an upright, unless the sign in श्री, line 2, is a true स. श्री is made in three ways (lines 1, 2, 5). Every i is one tall arch joined to the letter, written ी. One u sign for both lengths. e is one stroke, ai two. The letter e is like a Roman e and always has one stroke above, which is the plain Tirhuti e of Plate II, so it is written ए (not ऐ as in Plate XXVIII, a Bhojpuri hand). भ has a small loop at the foot, ह hangs a hook below the line, झ has a low hook. Last letters often have a long tail. Roman text: the raised comma of the print is given as a straight '. The type sets the accent of s, S and A as a separate mark after the letter; these are given as ś, Ś, Á. A speck beside the first Ś of the heading is left out. Word numbers in the doubts count the words of 'written'. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: नीकट for nikat (the ink has the z-like ट; the print has no dot below the t), अहीं for aháñ (line 13; अहीं ला, 'for you yourself', is good Maithili), छेंम for chhem and रहैंन्ह for rahainh (an extra nasal dot before a nasal letter), तेल for ṭel, छैक for chaik, आधा २ for ádhá ádhá, and the dot of बक़श. Converter (normal): ñ, the nasal mark of the print, becomes the letter ञ (सोञ for सों, अहाञ for अहां); kuñrak and háñk even give the false conjuncts कुञ्रक and हाञ्क; (Rs. 6) comes out as (र्स. 6), which means nothing; nikat, printed without a dot, gives निकत.",
+  "agreement": {
+    "roman": {
+      "agreement": 0.9256,
+      "distance": 34,
+      "length": 457,
+      "identical_lines": 13
+    },
+    "written": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 365,
+      "identical_lines": 14
+    },
+    "roman_ignoring_case": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 457,
+      "identical_lines": 14
+    }
+  },
+  "lines": [
+    {
+      "id": "XXIX-01",
+      "n": 1,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          400,
+          489
+        ],
+        [
+          2756,
+          474
+        ],
+        [
+          2757,
+          680
+        ],
+        [
+          402,
+          694
+        ]
+      ],
+      "block": "heading",
+      "roman": "Śrí Champábatí nikat Dur'mil Jhá likhit patar.",
+      "roman_source": "printed",
+      "written": "श्री चमपाबती नीकट दुरमील झा लीखीत पतर",
+      "normal": "श्री चम्पाबती निकत दुरमिल झा लिखित पतर.",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "श्री",
+          "could_be": [
+            "भी",
+            "अी"
+          ],
+          "why": "a loop and an arch like अ joined to the long i arch, with one round dot below in place of r. No other श्री of this hand is made this way; read from the word"
+        },
+        {
+          "word": 2,
+          "written": "चमपाबती",
+          "could_be": [
+            "चभपाबती",
+            "चनपाबती"
+          ],
+          "why": "the second letter is a tall stroke with a thick foot and an arch springing from its middle, which is close to this hand's भ; the other म have a level bar between two uprights"
+        }
+      ],
+      "notes": "Printed in capitals and small capitals as a heading; given in ordinary upper and lower case. The print has nikat with no dot; the ink of नीकट has the z-like ट. No nasal dot on चमपाबती, unlike line 2.",
+      "agreement": {
+        "roman": 0.1053,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-02",
+      "n": 2,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          473,
+          667
+        ],
+        [
+          2757,
+          632
+        ],
+        [
+          2761,
+          883
+        ],
+        [
+          477,
+          917
+        ]
+      ],
+      "block": "body",
+      "roman": "Sos'ti Śrí Champábatí ke áśikh. Ágá Lachh'ma",
+      "roman_source": "printed",
+      "written": "शोशती श्री चंपाबती के आशीख आगा लछम",
+      "normal": "सोसति श्री चम्पाबती के आशिख. आगा लछम",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "श्री",
+          "could_be": [
+            "स्री",
+            "श्री:",
+            "श्रीं"
+          ],
+          "why": "a third form of the sign. Its left part is an angle like च or a Nagari स, not the 2-like श; a slanting r stroke crosses the foot and ends in a small hook at the right, with a dot above the hook. The hook is joined to the letter, so the two are not taken as a colon; the dot may be a nasal, half a colon or have no value"
+        },
+        {
+          "word": 5,
+          "written": "आशीख",
+          "could_be": [
+            "आशतख"
+          ],
+          "why": "the 2-shape is followed directly by one arch, with no separate upright; the arch does duty for the upright of श and the long i, and looks like त"
+        }
+      ],
+      "notes": "The nasal of चं is a clear dot. The upright of आ in आशीख is joined to the letter at the foot. The last word is split over the line end; the print has no hyphen.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-03",
+      "n": 3,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          482,
+          858
+        ],
+        [
+          2752,
+          829
+        ],
+        [
+          2755,
+          1062
+        ],
+        [
+          485,
+          1090
+        ]
+      ],
+      "block": "body",
+      "roman": "nak jabání wo chiṭhí soñ aháñ sabhak kuśal chhem",
+      "roman_source": "printed",
+      "written": "नक जबानी वो चीठी शों अहां शभक कुशल छेंम",
+      "normal": "नक जबानी वो चिठी सों अहां सभक कुशल छेम",
+      "doubts": [],
+      "notes": "First letters finish लछम-नक from line 2. ठी has a tall curl above the line; its last stroke is joined at the head, so it is the i arch. A clear dot stands over छें; the print has no nasal. v of वो has a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-04",
+      "n": 4,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          462,
+          1154
+        ],
+        [
+          2715,
+          1115
+        ],
+        [
+          2718,
+          1314
+        ],
+        [
+          465,
+          1353
+        ]
+      ],
+      "block": "body",
+      "roman": "bujhal, man ánand bhel.",
+      "roman_source": "printed",
+      "written": "बुझल मन आनंद भेल",
+      "normal": "बुझल, मन आनन्द भेल.",
+      "doubts": [],
+      "notes": "A long level line fills the rest of the line after भेल.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-05",
+      "n": 5,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          491,
+          1438
+        ],
+        [
+          2597,
+          1389
+        ],
+        [
+          2604,
+          1686
+        ],
+        [
+          498,
+          1735
+        ]
+      ],
+      "block": "body",
+      "roman": "Śrí Lachhumí ke nená chhoṭ chhain; jehi soñ wokar",
+      "roman_source": "printed",
+      "written": "श्री लछुमी के नेना छोट छैन जेही शों वोकर",
+      "normal": "श्री लछुमी के नेना छोट छैन; जेहि सों वोकर",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "श्री",
+          "could_be": [
+            "भु",
+            "श्रु"
+          ],
+          "why": "a cursive sign: a loop and an arch like अ or भ, with a separate hook below that looks like u and stands for r and i together. The letters cannot be told apart in it; read as श्री from the word and because the same sign stands for Śrí everywhere on Plates XXIX and XXX"
+        }
+      ],
+      "notes": "A thick dash below v of वोकर. Long tails on न, ही and र.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-06",
+      "n": 6,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          538,
+          1719
+        ],
+        [
+          2696,
+          1622
+        ],
+        [
+          2706,
+          1860
+        ],
+        [
+          549,
+          1958
+        ]
+      ],
+      "block": "body",
+      "roman": "praworaś hoik, se abaś kar'tab thik; huniká",
+      "roman_source": "printed",
+      "written": "प्रवोरश होइक शे अबश करतब थीक हुनीका",
+      "normal": "प्रवोरश होइक, से अबश करतब थिक; हुनिका",
+      "doubts": [],
+      "notes": "r in प्र is a slanting stroke through the foot of प, a true conjunct. A dot below v; none below b in अबश and करतब.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-07",
+      "n": 7,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          519,
+          1962
+        ],
+        [
+          2670,
+          1857
+        ],
+        [
+          2682,
+          2104
+        ],
+        [
+          531,
+          2209
+        ]
+      ],
+      "block": "body",
+      "roman": "mátá nahi, ahaiñ lokanik bharos ṭel kuñrak ni-",
+      "roman_source": "printed",
+      "written": "माता नही अहैं लोकनीक भरोश तेल कुंरक नी",
+      "normal": "माता नहि, अहैं लोकनिक भरोस टेल कुंरक नि-",
+      "doubts": [],
+      "notes": "The print has ṭel with a dot below; the ink has the plain arch of त, and the translation has tel. Two strokes and a dot over अहैं.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-08",
+      "n": 8,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          529,
+          2204
+        ],
+        [
+          2706,
+          2098
+        ],
+        [
+          2720,
+          2379
+        ],
+        [
+          543,
+          2486
+        ]
+      ],
+      "block": "body",
+      "roman": "gáh rahainh. Ek bak's paṭháwol achh, se añ",
+      "roman_source": "printed",
+      "written": "गाह रहैंन्ह । एक बकश पठावोल अछ शे अं",
+      "normal": "गाह रहैन्ह. एक बकस पठावोल अछ, से अं",
+      "doubts": [],
+      "notes": "First letters finish नी-गाह from line 7. न्ह is a true conjunct, ह hung below न. A clear dot stands beside the two strokes of हैं; the print has no nasal. An upright bar as full stop. A dash below v of पठावोल.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-09",
+      "n": 9,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          515,
+          2386
+        ],
+        [
+          2691,
+          2293
+        ],
+        [
+          2703,
+          2570
+        ],
+        [
+          527,
+          2662
+        ]
+      ],
+      "block": "body",
+      "roman": "háñk het, áñháñ rákhab. Bak's meñ chhau (Rs. 6) ṭá",
+      "roman_source": "printed",
+      "written": "हांक हेत आंहां राखब बक़श में छौ ६ टा",
+      "normal": "हांक हेत, आंहां राखब. बकस में छौ (रु॰ 6) टा",
+      "doubts": [
+        {
+          "word": 5,
+          "written": "बक़श",
+          "could_be": [
+            "बकश"
+          ],
+          "why": "a small wedge-shaped dot stands below क, as in तक़ाज़ा on Plate XXX; the same word has no dot in lines 8, 10 and 13, so it may be stray"
+        }
+      ],
+      "notes": "First letters finish अं-हांक from line 8. The figure ६ has a large curve sweeping down and back to the left under it, the rupee sign of Plate IV; the print gives it as (Rs. 6). A gap before टा.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-10",
+      "n": 10,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          508,
+          2678
+        ],
+        [
+          2755,
+          2480
+        ],
+        [
+          2777,
+          2739
+        ],
+        [
+          531,
+          2937
+        ]
+      ],
+      "block": "body",
+      "roman": "rupaiá chhaik wo maśálá sabh chaik; se bak's kho-",
+      "roman_source": "printed",
+      "written": "रुपैआ छैक वो मशाला शभ छैक शे बकश खो",
+      "normal": "रुपैआ छैक वो मशाला सभ चैक; से बकस खो-",
+      "doubts": [],
+      "notes": "The print has chhaik the first time and chaik the second; the ink has छैक both times. A thick dot below v of वो.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-11",
+      "n": 11,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          516,
+          2921
+        ],
+        [
+          2713,
+          2717
+        ],
+        [
+          2740,
+          3012
+        ],
+        [
+          543,
+          3216
+        ]
+      ],
+      "block": "body",
+      "roman": "li, dui ṭá rupaiá wo ádhá ádhá sabh maśálá",
+      "roman_source": "printed",
+      "written": "ली दुइ टा रुपैआ वो आधा २ शभ मशाला",
+      "normal": "लि, दुइ टा रुपैआ वो आधा आधा सभ मशाला",
+      "doubts": [],
+      "notes": "First letter finishes खो-ली from line 10. The second ádhá is not written out: the figure २ after the word means that it is said twice. The dot of वो has run into the foot of the stem, which curls to the left; the plain b has no such curl.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-12",
+      "n": 12,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          486,
+          3122
+        ],
+        [
+          2673,
+          2932
+        ],
+        [
+          2699,
+          3233
+        ],
+        [
+          513,
+          3424
+        ]
+      ],
+      "block": "body",
+      "roman": "Lachh'mí Dei keñ ap'ne chupe debain, dui ṭá rupaiá ma-",
+      "roman_source": "printed",
+      "written": "लछमी देइ कें अपने चुपे देबैन दुइ टा रुपैआ म",
+      "normal": "लछमी देइ कें अपने चुपे देबैन, दुइ टा रुपैआ म-",
+      "doubts": [],
+      "notes": "कें has a stroke and a dot. The upright of the last आ is joined to the letter at the foot, as in आशीख, line 2.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-13",
+      "n": 13,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          517,
+          3343
+        ],
+        [
+          2776,
+          3168
+        ],
+        [
+          2796,
+          3427
+        ],
+        [
+          537,
+          3602
+        ]
+      ],
+      "block": "body",
+      "roman": "śálá bak's ap'ne rákhab, aháñ lá paṭháwol",
+      "roman_source": "printed",
+      "written": "शाला बकश अपने राखब अहीं ला पठावोल",
+      "normal": "शाला बकस अपने राखब, अहां ला पठावोल",
+      "doubts": [],
+      "notes": "First letters finish म-शाला from line 12. The scribe wrote अहीं, with the i arch joined to ह; in अहां, line 3, the upright stands free. The print has aháñ. The dot of वो has run into the foot, as in line 11.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIX-14",
+      "n": 14,
+      "page": "i62",
+      "rotate": 0,
+      "polygon": [
+        [
+          544,
+          3589
+        ],
+        [
+          903,
+          3584
+        ],
+        [
+          905,
+          3754
+        ],
+        [
+          546,
+          3759
+        ]
+      ],
+      "block": "body",
+      "roman": "achh.",
+      "roman_source": "printed",
+      "written": "अछ ।",
+      "normal": "अछ.",
+      "doubts": [],
+      "notes": "An upright bar as full stop. 'Continued on next plate' is engraved beside it.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "test"
+}

@@ -1,0 +1,1353 @@
+{
+  "hand": "IX",
+  "plate": "IX",
+  "page": "i32",
+  "text_page": "i33",
+  "title": "A criminal petition",
+  "place": "Chhaprá",
+  "style": "Bhojpúrí writing, from Chhaprá",
+  "date": "18 May 1880 (written ता: १८ मइ शन १८८०); the offence is dated 16 May 1880",
+  "translation_en": "Rám Praśád Rám, of Muhammadpúr, Parganah Bál, District Chhaprá, v. Rám Sevak Ráy, Rám (An)ugrah Ráy, and Govind Ráy, of Jání (?) Chhaprá, Parganah Bál.\nCharge. Criminal Misappropriation and Assault, Secs 403 &. 352 I. P. C., on May 16th 1880.\nWitnesses. Rám Jívan Siñgh, of Bhagwánpúr, Parganah Bál. Rám Bharos Siñh, of Básí, Parganah Májhí.\nSubject Matter of Charge.—On the above mentioned date, some mangos in Complainant's orchard were blown down by a storm. Complainant went to bring them home, and saw the Accused picking them up. He stopped them and said “Why are you taking my mangos? I shall not let you go.” Thereupon the accused, being displeased, assaulted the complainant with blows and slaps, and took the mangos. He hence makes this petition.\nThe petition of Rám Praśád Rám. Dated, May 18, 1880.",
+  "translation_hi": "मुद्दई: राम परसाद राम, रहने वाला महमदपुर, परगना बाल, थाना छपरा (अंग्रेज़ी अनुवाद में ज़िला छपरा)।\nमुद्दालेह (जिन पर आरोप है): राम सेवक राय, राम उगर्ह राय (अनुवाद में अनुग्रह) और गोविंद राय, रहने वाले जानी (?) छपरा, परगना बाल। (गाँव का नाम छपी किताब में भी पक्का नहीं है।)\n\nजुर्म: माल पर बेजा क़ब्ज़ा और मार-पीट, दफ़ा 352 और 403, भारतीय दंड संहिता। तारीख़ 16 मई सन् 1880।\n\nगवाह: राम जीवन सिंह, रहने वाला भगवानपुर, परगना बाल। राम भरोस सिंह, रहने वाला बासी, परगना माझी।\n\nनालिश का ख़ुलासा: खाना नंबर 3 में लिखे दिन मुद्दई के बाग़ में आँधी से आम के फल गिरे थे। मुद्दई उन्हें लाने गया। उसने देखा कि मुद्दालेह आम उठा रहे थे। मुद्दई ने उन्हें रोका और कहा, \"हमारे आम क्यों लेते हो? नहीं जाने देंगे।\" इस पर मुद्दालेह ने नाराज़ होकर मुद्दई को घूँसों और तमाचों से मारा-पीटा और आम के फल ले लिए। इसलिए नालिश करते हैं।\n\nफ़िदवी राम परसाद राम, मुद्दई। तारीख़ 18 मई सन् 1880 ईसवी।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. The sheet is ruled in columns. Order of the lines: the five column heads from left to right (1 to 13), columns 1 to 3 written downwards (14 to 16), the witnesses sloping down across columns 4 and 5 (17 to 21), the statement (22 to 32), the signature sloping up (33 to 35). The first corner of each polygon is the top left of the writing and the second corner is the end of the line; rotate is the clockwise turn in degrees that sets the line upright (270 for the three columns, 323 to 327 for the sloping list, 34 for the three closing lines; set from the polygons at the audit). Eleven lines are 'assembled' because the scribe breaks the heads and the witness names in other places than the print; there the Roman carries no hyphen that is not printed. b and v: b has a curled or closed head; v has the open shape of p and a dot or short dash below on its left. The dot is missing twice, in गोबीन्द (15, where the shape is b) and in इशपी (35, where the shape is p). Dots below v are described in the notes, not typed. Only sha is used, never sa. Long i is the only i; ग and श lose their upright before it, so the arch looks like त. u is a hook to the left; twice it runs on to the right (शकू, वकू). e is one long slanting stroke that starts over its letter and runs to the next one; ai and au are one bent mark or two strokes. l has two forms, an angle with a hooked upright and, in the third head, the round form like 8. The figure 8 is like ट. No word spaces and no line-end hyphens. Signs of shortening (ता:, शा:, प्र:) are typed with a colon; reader A typed a visarga, which counts against the measured agreement (see written_same_notation in agreement/IX.json). Roman page: the acute of s, A and I is a separate piece of type after the letter; typed here as ś, Á, Í. Letter differences between ink and print that the spelling rules do not explain: sakú- for Saká- (2); long a in नाम (4), शा (21) and ता (34) where the print has short a; a u sign or tail in Illat (7); a final i stroke on Bál (15); no nasal in ádhí (23), which Grierson supplies in brackets; tai for te (32). Conversion to Devanagari ('normal', not edited): line 17 Sig'h becomes सिगह, because the printed apostrophe splits gh; it should be सिघ. Line 23 keeps the bracket, आ(न)धी. Hyphens inside words are kept (मुद-इ, खुला-सा).",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 591,
+      "identical_lines": 35
+    },
+    "written": {
+      "agreement": 0.9749,
+      "distance": 13,
+      "length": 517,
+      "identical_lines": 25
+    },
+    "written_same_notation": {
+      "agreement": 0.9921,
+      "distance": 4,
+      "length": 509,
+      "identical_lines": 31
+    }
+  },
+  "lines": [
+    {
+      "id": "IX-01",
+      "n": 1,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          110,
+          542
+        ],
+        [
+          458,
+          524
+        ],
+        [
+          465,
+          661
+        ],
+        [
+          117,
+          679
+        ]
+      ],
+      "block": "heading",
+      "roman": "Nám muda-i.",
+      "roman_source": "printed",
+      "written": "नाम मुदइ",
+      "normal": "नाम मुदइ.",
+      "doubts": [],
+      "notes": "Head of column 1.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-02",
+      "n": 2,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          99,
+          623
+        ],
+        [
+          457,
+          612
+        ],
+        [
+          463,
+          789
+        ],
+        [
+          105,
+          800
+        ]
+      ],
+      "block": "heading",
+      "roman": "bakaid Saká-",
+      "roman_source": "printed",
+      "written": "बकैद शकू",
+      "normal": "बकैद सका-",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "शकू",
+          "could_be": [
+            "शकु"
+          ],
+          "why": "The sign hooks left, ends in a thick bar and then runs down to the right, as long u does on Plate I. In lines 6 and 12 the same word has the plain hook of short u."
+        }
+      ],
+      "notes": "Grierson prints Saká- here but sakúnat in the other columns; the ink has u, not á. The mark for ai is one bent stroke like a small N above k.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.8571
+      }
+    },
+    {
+      "id": "IX-03",
+      "n": 3,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          123,
+          794
+        ],
+        [
+          415,
+          794
+        ],
+        [
+          415,
+          863
+        ],
+        [
+          123,
+          863
+        ]
+      ],
+      "block": "heading",
+      "roman": "nat.",
+      "roman_source": "printed",
+      "written": "नत",
+      "normal": "नत.",
+      "doubts": [],
+      "notes": "A line follows.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-04",
+      "n": 4,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          485,
+          543
+        ],
+        [
+          818,
+          543
+        ],
+        [
+          818,
+          655
+        ],
+        [
+          485,
+          655
+        ]
+      ],
+      "block": "heading",
+      "roman": "Nam muda-á",
+      "roman_source": "printed",
+      "written": "नाम मुदआ",
+      "normal": "नम मुदआ",
+      "doubts": [],
+      "notes": "Head of column 2. The last upright falls on the ruled line. The print has Nam without the accent.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-05",
+      "n": 5,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          472,
+          617
+        ],
+        [
+          793,
+          611
+        ],
+        [
+          796,
+          755
+        ],
+        [
+          474,
+          761
+        ]
+      ],
+      "block": "heading",
+      "roman": "lhe, bakaid sa-",
+      "roman_source": "printed",
+      "written": "ल्हे बकैद श",
+      "normal": "ल्हे, बकैद स-",
+      "doubts": [],
+      "notes": "l and h are joined. The mark for ai over k is tangled in the hook of मु in the line above, but both strokes can be followed.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-06",
+      "n": 6,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          473,
+          755
+        ],
+        [
+          781,
+          755
+        ],
+        [
+          781,
+          847
+        ],
+        [
+          473,
+          847
+        ]
+      ],
+      "block": "heading",
+      "roman": "kúnat.",
+      "roman_source": "printed",
+      "written": "कुनत",
+      "normal": "कूनत.",
+      "doubts": [],
+      "notes": "A line follows.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-07",
+      "n": 7,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          868,
+          526
+        ],
+        [
+          1131,
+          526
+        ],
+        [
+          1131,
+          677
+        ],
+        [
+          868,
+          677
+        ]
+      ],
+      "block": "heading",
+      "roman": "Illat wo",
+      "roman_source": "assembled",
+      "written": "इलुलत वो",
+      "normal": "इल्लत वो",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "इलुलत",
+          "could_be": [
+            "इल्लत",
+            "इललत"
+          ],
+          "why": "The first round l has a tail that turns left at the end, just like the u sign. It may only be the way this scribe shows a double l; Plate III draws ll as two rounds joined side by side, without a tail."
+        }
+      ],
+      "notes": "Head of column 3. v has the dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-08",
+      "n": 8,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          828,
+          667
+        ],
+        [
+          1094,
+          667
+        ],
+        [
+          1094,
+          748
+        ],
+        [
+          828,
+          748
+        ]
+      ],
+      "block": "heading",
+      "roman": "táríkh",
+      "roman_source": "assembled",
+      "written": "तारीख",
+      "normal": "तारीख",
+      "doubts": [],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-09",
+      "n": 9,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          826,
+          784
+        ],
+        [
+          973,
+          790
+        ],
+        [
+          967,
+          914
+        ],
+        [
+          821,
+          908
+        ]
+      ],
+      "block": "heading",
+      "roman": "waku.",
+      "roman_source": "printed",
+      "written": "वकू",
+      "normal": "वकु.",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "वकू",
+          "could_be": [
+            "वकु"
+          ],
+          "why": "The curve closes on the left and runs on to the right, as long u does on Plate I. The print has short u."
+        }
+      ],
+      "notes": "v has the dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.6667
+      }
+    },
+    {
+      "id": "IX-10",
+      "n": 10,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1152,
+          576
+        ],
+        [
+          1430,
+          585
+        ],
+        [
+          1427,
+          667
+        ],
+        [
+          1150,
+          658
+        ]
+      ],
+      "block": "heading",
+      "roman": "Nám gawá",
+      "roman_source": "assembled",
+      "written": "नाम गवा",
+      "normal": "नाम गवा",
+      "doubts": [],
+      "notes": "Head of column 4. v has the dot below. The last upright falls on the ruled line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-11",
+      "n": 11,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1145,
+          657
+        ],
+        [
+          1434,
+          669
+        ],
+        [
+          1429,
+          789
+        ],
+        [
+          1140,
+          777
+        ]
+      ],
+      "block": "heading",
+      "roman": "hán bakaid",
+      "roman_source": "assembled",
+      "written": "हान बकैद",
+      "normal": "हान बकैद",
+      "doubts": [],
+      "notes": "The upright of न stands a little apart from its loop. It is the letter's own stem, since न has no other here, so no long a is read. The mark for ai runs into the head of द, which lies across the ruled line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-12",
+      "n": 12,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1128,
+          793
+        ],
+        [
+          1422,
+          793
+        ],
+        [
+          1422,
+          876
+        ],
+        [
+          1128,
+          876
+        ]
+      ],
+      "block": "heading",
+      "roman": "sakúnat.",
+      "roman_source": "assembled",
+      "written": "शकुनत",
+      "normal": "सकूनत.",
+      "doubts": [],
+      "notes": "A short line follows.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-13",
+      "n": 13,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1502,
+          604
+        ],
+        [
+          2230,
+          610
+        ],
+        [
+          2230,
+          715
+        ],
+        [
+          1502,
+          709
+        ]
+      ],
+      "block": "heading",
+      "roman": "Khulá-sá náliś.",
+      "roman_source": "printed",
+      "written": "खुलाशा नालीश",
+      "normal": "खुला-सा नालिश.",
+      "doubts": [],
+      "notes": "Head of the last column, written across a ruled line. A line follows.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-14",
+      "n": 14,
+      "page": "i32",
+      "rotate": 270,
+      "polygon": [
+        [
+          497,
+          1039
+        ],
+        [
+          468,
+          3133
+        ],
+        [
+          309,
+          3131
+        ],
+        [
+          338,
+          1037
+        ]
+      ],
+      "block": "names",
+      "roman": "Rám Par'śád Rám, Sá. Mahamad'púr, Pra. Bál, Tháne Chhap'rá.",
+      "roman_source": "printed",
+      "written": "राम परशाद राम शा: महमदपुर प्र: बाल थाने छपरा",
+      "normal": "राम परशाद राम, सा. महमदपूर, प्र. बाल, थाने छपरा.",
+      "doubts": [],
+      "notes": "Column 1, written down the column, letters turned a quarter to the right. शा and प्र are followed by two dots, the sign of shortening (sákin, parganá). थ has the closed loop at the top that Plate II gives for th. The stroke of e starts over न and runs on to छ, as e often does in this hand (शेवक, line 15); छ is blotted. A line follows.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9444
+      }
+    },
+    {
+      "id": "IX-15",
+      "n": 15,
+      "page": "i32",
+      "rotate": 270,
+      "polygon": [
+        [
+          845,
+          1044
+        ],
+        [
+          798,
+          3663
+        ],
+        [
+          626,
+          3660
+        ],
+        [
+          673,
+          1041
+        ]
+      ],
+      "block": "names",
+      "roman": "Rám Sevak Ráe, Rám Ugarh Ráe, Govind Ráe. Sákinán Jání (?) Chhap'rá, Pra. Bál.",
+      "roman_source": "printed",
+      "written": "राम शेवक राए। राम उगर्ह राए। गोबीन्द राए शाकीनान जानी छपरा प्र: बाली",
+      "normal": "राम सेवक राए, राम उगर्ह राए, गोविन्द राए. साकिनान जानी (?) छपरा, प्र. बाल.",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "राए।",
+          "could_be": [
+            "राय।",
+            "राय"
+          ],
+          "why": "The letter after रा is a stem with a bent arm going up to the right, drawn a little differently in each of the three names. It is nearest to the Bhojpuri e of Plate II, and Grierson prints e; his translation has Ráy, and it could be a quickly written y. The upright after it is taken as a stop between the names; it could be the upright of a y."
+        },
+        {
+          "word": 5,
+          "written": "उगर्ह",
+          "could_be": [
+            "उगह",
+            "उगरह"
+          ],
+          "why": "One sign: a flat top like r with the tail of h under it. The h of महमद in line 14 has no such flat top, so r is read above h. Grierson prints Ugarh and translates (An)ugrah."
+        },
+        {
+          "word": 6,
+          "written": "राए।",
+          "could_be": [
+            "राय।",
+            "राय"
+          ],
+          "why": "The letter after रा is a stem with a bent arm going up to the right, drawn a little differently in each of the three names. It is nearest to the Bhojpuri e of Plate II, and Grierson prints e; his translation has Ráy, and it could be a quickly written y. The upright after it is taken as a stop."
+        },
+        {
+          "word": 8,
+          "written": "राए",
+          "could_be": [
+            "राय"
+          ],
+          "why": "The letter after रा is a stem with a bent arm going up to the right, drawn a little differently in each of the three names. It is nearest to the Bhojpuri e of Plate II, and Grierson prints e; his translation has Ráy, and it could be a quickly written y. No upright follows here."
+        },
+        {
+          "word": 13,
+          "written": "बाली",
+          "could_be": [
+            "बाल"
+          ],
+          "why": "The last stroke rises to a point and swings back to the left under the line, exactly like ली in लीआ (line 31). The l of बाल in lines 14 and 19 has no such stroke. The place is Bál, so it may be a flourish at the end of the line."
+        }
+      ],
+      "notes": "Column 2, written down the column, letters turned a quarter to the right. v in शेवक has the dot below. गोबीन्द has no dot and the curled head of b, so ब is written though the name has v. Grierson himself marks Jání with a query; the letters जानी are clear.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9623
+      }
+    },
+    {
+      "id": "IX-16",
+      "n": 16,
+      "page": "i32",
+      "rotate": 270,
+      "polygon": [
+        [
+          1123,
+          1046
+        ],
+        [
+          1115,
+          3529
+        ],
+        [
+          933,
+          3529
+        ],
+        [
+          942,
+          1046
+        ]
+      ],
+      "block": "body",
+      "roman": "Tasaruph bejá wo már píṭh has'b daphe 352 + 403. Tá. 16 Ma-i San 1880.",
+      "roman_source": "printed",
+      "written": "तशरुफ बेजा वो मार पीठ हशब दफे ३५२ + ४०३ ता: १६ मइ शन १८८०",
+      "normal": "तसरुफ बेजा वो मार पीठ हसब दफे 352 + 403. ता. 16 मइ सन 1880.",
+      "doubts": [],
+      "notes": "Column 3 (charge and date), written down the column, letters turned a quarter to the right. ru is one large hook like the figure 7. The plus sign between the two section numbers is in the ink. The figures are 352, 403, 16 and 1880; the 8s are of the open form like ट. v has the dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9762
+      }
+    },
+    {
+      "id": "IX-17",
+      "n": 17,
+      "page": "i32",
+      "rotate": 326,
+      "polygon": [
+        [
+          1221,
+          1037
+        ],
+        [
+          1682,
+          1350
+        ],
+        [
+          1616,
+          1447
+        ],
+        [
+          1155,
+          1134
+        ]
+      ],
+      "block": "names",
+      "roman": "Rám Jívan Sig'h,",
+      "roman_source": "assembled",
+      "written": "राम जीवन शीघ",
+      "normal": "राम जीवन सिगह,",
+      "doubts": [],
+      "notes": "Column 4, sloping down to the right across two ruled columns. v has the dot below. The arch after श in शीघ looks like त, but श loses its upright only before long i, so it is ी. Printed Sig'h, with an apostrophe inside the letter gh.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-18",
+      "n": 18,
+      "page": "i32",
+      "rotate": 323,
+      "polygon": [
+        [
+          1219,
+          1183
+        ],
+        [
+          1675,
+          1531
+        ],
+        [
+          1612,
+          1613
+        ],
+        [
+          1157,
+          1264
+        ]
+      ],
+      "block": "names",
+      "roman": "sá. Bhag'wán'púr,",
+      "roman_source": "assembled",
+      "written": "शा: भगवानपुर",
+      "normal": "सा. भगवानपूर,",
+      "doubts": [],
+      "notes": "Sloping. v has the dot below. The small printed 5 at the end is the line number of the body text, not writing.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9091
+      }
+    },
+    {
+      "id": "IX-19",
+      "n": 19,
+      "page": "i32",
+      "rotate": 327,
+      "polygon": [
+        [
+          1248,
+          1403
+        ],
+        [
+          1696,
+          1690
+        ],
+        [
+          1653,
+          1758
+        ],
+        [
+          1205,
+          1471
+        ]
+      ],
+      "block": "names",
+      "roman": "Pra. Bál.",
+      "roman_source": "assembled",
+      "written": "प्र: बाल",
+      "normal": "प्र. बाल.",
+      "doubts": [],
+      "notes": "Sloping. A long line follows.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.8571
+      }
+    },
+    {
+      "id": "IX-20",
+      "n": 20,
+      "page": "i32",
+      "rotate": 324,
+      "polygon": [
+        [
+          1237,
+          1627
+        ],
+        [
+          1698,
+          1963
+        ],
+        [
+          1620,
+          2071
+        ],
+        [
+          1159,
+          1735
+        ]
+      ],
+      "block": "names",
+      "roman": "Rám Bharos Sigh,",
+      "roman_source": "assembled",
+      "written": "राम भरोश शीघ",
+      "normal": "राम भरोस सिघ,",
+      "doubts": [],
+      "notes": "Sloping, second witness.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-21",
+      "n": 21,
+      "page": "i32",
+      "rotate": 324,
+      "polygon": [
+        [
+          1212,
+          1810
+        ],
+        [
+          1722,
+          2181
+        ],
+        [
+          1649,
+          2281
+        ],
+        [
+          1139,
+          1910
+        ]
+      ],
+      "block": "names",
+      "roman": "sa. Báśí Pra. Májhí",
+      "roman_source": "assembled",
+      "written": "शा: बाशी प्र: माझी",
+      "normal": "स. बाशी प्र. माझी",
+      "doubts": [],
+      "notes": "Sloping. jh is the form of Plate II, d with a round curl turned back to the left; it differs from the h of नही.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.8667
+      }
+    },
+    {
+      "id": "IX-22",
+      "n": 22,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1728,
+          967
+        ],
+        [
+          2971,
+          976
+        ],
+        [
+          2969,
+          1162
+        ],
+        [
+          1726,
+          1153
+        ]
+      ],
+      "block": "body",
+      "roman": "Ba roj mundar'je khánelambar 3 phal",
+      "roman_source": "printed",
+      "written": "ब रोज मुन्दरजे खानेलम्बर ३ फल",
+      "normal": "ब रोज मुन्दरजे खानेलम्बर 3 फल",
+      "doubts": [
+        {
+          "word": 4,
+          "written": "खानेलम्बर",
+          "could_be": [
+            "खानेलम्पर"
+          ],
+          "why": "The second half of the joined letter is open at the top like p. The curl that marks b would fall on the stem of म, so the shape does not decide; the word (nambar) has b."
+        }
+      ],
+      "notes": "न्द and म्ब are joined. The j of मुन्दरजे is a bowl joined by a bar to an upright, one of the two j forms Plate II gives for Bhojpuri; रोज has the other.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-23",
+      "n": 23,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1729,
+          1125
+        ],
+        [
+          2928,
+          1112
+        ],
+        [
+          2930,
+          1262
+        ],
+        [
+          1731,
+          1275
+        ]
+      ],
+      "block": "body",
+      "roman": "ám bág Muda-i ká á(n)dhí se girá",
+      "roman_source": "printed",
+      "written": "आम बाग मुदइ का आधी शे गीरा",
+      "normal": "आम बाग मुदइ का आ(न)धी से गिरा",
+      "doubts": [],
+      "notes": "No nasal is written in आधी; Grierson supplies it in brackets. In the print the first bracket is broken and only its foot shows.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-24",
+      "n": 24,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1744,
+          1235
+        ],
+        [
+          2975,
+          1243
+        ],
+        [
+          2974,
+          1401
+        ],
+        [
+          1743,
+          1393
+        ]
+      ],
+      "block": "body",
+      "roman": "thá. Muda-i wás'te láne us ke gaá,",
+      "roman_source": "printed",
+      "written": "था मुदइ वाशते लाने उश के गआ",
+      "normal": "था. मुदइ वासते लाने उस के गआ,",
+      "doubts": [],
+      "notes": "v has the dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-25",
+      "n": 25,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1732,
+          1366
+        ],
+        [
+          2947,
+          1391
+        ],
+        [
+          2943,
+          1571
+        ],
+        [
+          1728,
+          1545
+        ]
+      ],
+      "block": "body",
+      "roman": "dekhá ke mudá-álhe phal ám uṭhá-",
+      "roman_source": "printed",
+      "written": "देखा के मुदाआल्हे फल आम उठा",
+      "normal": "देखा के मुदाआल्हे फल आम उठा-",
+      "doubts": [],
+      "notes": "ṭh is the open Bhojpuri form of Plate II, a bowl running up into a high arch; पीठ below has the closed form. Here á is written after d; in line 7 of the text it is not, and the print follows both.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-26",
+      "n": 26,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1737,
+          1496
+        ],
+        [
+          2961,
+          1532
+        ],
+        [
+          2956,
+          1706
+        ],
+        [
+          1732,
+          1670
+        ]
+      ],
+      "block": "body",
+      "roman": "te the. Muda-i ne roká, aur kahá ke “Hamá-",
+      "roman_source": "printed",
+      "written": "ते थे मुदइ ने रोका और कहा के हमा",
+      "normal": "ते थे. मुदइ ने रोका, और कहा के “हमा-",
+      "doubts": [],
+      "notes": "The mark for au is one bent stroke, the same as ai in बकैद and है; the tail of फ from the line above runs into it. No quotation marks in the writing.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-27",
+      "n": 27,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1732,
+          1621
+        ],
+        [
+          2973,
+          1674
+        ],
+        [
+          2966,
+          1842
+        ],
+        [
+          1724,
+          1790
+        ]
+      ],
+      "block": "body",
+      "roman": "rá ám kew lete hau? Nahí jáne degai.”",
+      "roman_source": "printed",
+      "written": "रा आम केव लेते हौ नही जाने देगै",
+      "normal": "रा आम केव लेते हौ? नही जाने देगै.”",
+      "doubts": [],
+      "notes": "v in केव has the dot below. au in हौ and ai in देगै are two separate strokes, unlike the bent stroke elsewhere.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-28",
+      "n": 28,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1727,
+          1792
+        ],
+        [
+          2891,
+          1796
+        ],
+        [
+          2891,
+          1975
+        ],
+        [
+          1727,
+          1972
+        ]
+      ],
+      "block": "body",
+      "roman": "Is par muda-álhe náráj hokar,",
+      "roman_source": "printed",
+      "written": "इश पर मुदआल्हे नाराज होकर",
+      "normal": "इस पर मुदआल्हे नाराज होकर,",
+      "doubts": [],
+      "notes": "The i of is is a tall figure like 2, different from the i of muda-i.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-29",
+      "n": 29,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1729,
+          1925
+        ],
+        [
+          2902,
+          1942
+        ],
+        [
+          2899,
+          2115
+        ],
+        [
+          1726,
+          2097
+        ]
+      ],
+      "block": "body",
+      "roman": "Muda-i ko ghúse wo tamáche se már",
+      "roman_source": "printed",
+      "written": "मुदइ को घुशे वो तमाचे शे मार",
+      "normal": "मुदइ को घूसे वो तमाचे से मार",
+      "doubts": [],
+      "notes": "e in घुशे has a looped head, as in दफे above. v has the dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-30",
+      "n": 30,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1729,
+          2103
+        ],
+        [
+          2964,
+          2143
+        ],
+        [
+          2960,
+          2270
+        ],
+        [
+          1725,
+          2230
+        ]
+      ],
+      "block": "body",
+      "roman": "píṭh kíá, aw'r phal ám ká le",
+      "roman_source": "printed",
+      "written": "पीठ कीआ अवर फल आम का ले",
+      "normal": "पीठ कीआ, अवर फल आम का ले",
+      "doubts": [],
+      "notes": "i in कीआ is a detached curve like a closing bracket. The scribe spells aur as अवर here, with the dot below v, and और in line 5 of the text; the print shows both.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-31",
+      "n": 31,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1729,
+          2230
+        ],
+        [
+          2900,
+          2267
+        ],
+        [
+          2896,
+          2414
+        ],
+        [
+          1724,
+          2377
+        ]
+      ],
+      "block": "body",
+      "roman": "líá. Is wás'te náliś kar-",
+      "roman_source": "printed",
+      "written": "लीआ इश वाशते नालीश कर",
+      "normal": "लीआ. इस वासते नालिश कर-",
+      "doubts": [],
+      "notes": "v has the dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-32",
+      "n": 32,
+      "page": "i32",
+      "rotate": 0,
+      "polygon": [
+        [
+          1733,
+          2348
+        ],
+        [
+          2945,
+          2388
+        ],
+        [
+          2940,
+          2535
+        ],
+        [
+          1729,
+          2496
+        ]
+      ],
+      "block": "body",
+      "roman": "te hai ——.",
+      "roman_source": "printed",
+      "written": "तै है",
+      "normal": "ते है ——.",
+      "doubts": [],
+      "notes": "The mark over त is the same bent mark as over है, which is ai; every other e in the petition is one straight stroke. So the ink has तै where the word is te. A long line fills the rest of the line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-33",
+      "n": 33,
+      "page": "i32",
+      "rotate": 34,
+      "polygon": [
+        [
+          1654,
+          3175
+        ],
+        [
+          2501,
+          2598
+        ],
+        [
+          2588,
+          2727
+        ],
+        [
+          1742,
+          3304
+        ]
+      ],
+      "block": "signature",
+      "roman": "Phiduí Rám Par'śád Rám Mu-",
+      "roman_source": "printed",
+      "written": "फीदुइ राम परशाद राम मु",
+      "normal": "फिदुई राम परशाद राम मु-",
+      "doubts": [],
+      "notes": "The signature slopes up to the right. A thin head line is drawn over this line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "IX-34",
+      "n": 34,
+      "page": "i32",
+      "rotate": 34,
+      "polygon": [
+        [
+          1811,
+          3296
+        ],
+        [
+          2641,
+          2732
+        ],
+        [
+          2725,
+          2855
+        ],
+        [
+          1895,
+          3419
+        ]
+      ],
+      "block": "signature",
+      "roman": "da-i. Ta. 18 Ma-i, San 1880",
+      "roman_source": "printed",
+      "written": "दइ ता: १८ मइ शन १८८०",
+      "normal": "दइ. त. 18 मइ, सन 1880",
+      "doubts": [],
+      "notes": "The figures are 18 and 1880; the 8s are of the open form like ट.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9333
+      }
+    },
+    {
+      "id": "IX-35",
+      "n": 35,
+      "page": "i32",
+      "rotate": 34,
+      "polygon": [
+        [
+          1935,
+          3397
+        ],
+        [
+          2663,
+          2915
+        ],
+        [
+          2760,
+          3061
+        ],
+        [
+          2031,
+          3543
+        ]
+      ],
+      "block": "signature",
+      "roman": "Ís'wí.",
+      "roman_source": "printed",
+      "written": "इशपी",
+      "normal": "ईसवी.",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "इशपी",
+          "could_be": [
+            "इशवी"
+          ],
+          "why": "No dot under the last letter. In this hand v is the shape of p with a dot below, and every other v has the dot; without it the ink is p. The word is ísví."
+        }
+      ],
+      "notes": "A long line follows.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.75
+      }
+    }
+  ],
+  "split": "test"
+}

@@ -1,0 +1,1557 @@
+{
+  "about": "Chosen by eye from the cut-outs in this folder. A reading aid, never to be applied silently. Not yet checked by a practised Kaithi reader.",
+  "kaithi_vs_devanagari": [
+    {
+      "devanagari": "ख",
+      "kaithi": "𑂎",
+      "roman": "kh",
+      "looks_like": "ज",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti"
+      ],
+      "files": [
+        "kayathi/1108E.png",
+        "tirhuti/1108E.png"
+      ],
+      "reason": "A hook on the left, a short bar and an upright: the plan of ज without its headline."
+    },
+    {
+      "devanagari": "ष",
+      "kaithi": "𑂭",
+      "roman": "sh, kh",
+      "looks_like": "ज",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti",
+        "bhojpuri"
+      ],
+      "files": [
+        "kayathi/110AD.png",
+        "tirhuti/110AD.png",
+        "bhojpuri/110AD.png"
+      ],
+      "reason": "These hands write ष with the kh sign, which looks like ज without its headline."
+    },
+    {
+      "devanagari": "ल",
+      "kaithi": "𑂪",
+      "roman": "l",
+      "looks_like": "ज",
+      "looks_like_kind": "letter",
+      "hands": [
+        "bhojpuri"
+      ],
+      "files": [
+        "bhojpuri/110AA_v2.png"
+      ],
+      "reason": "The second Bhojpuri l has a hook, a bar and an upright, close to ज."
+    },
+    {
+      "devanagari": "च",
+      "kaithi": "𑂒",
+      "roman": "ch",
+      "looks_like": "य",
+      "looks_like_kind": "letter",
+      "hands": [
+        "bhojpuri",
+        "magahi",
+        "print"
+      ],
+      "files": [
+        "bhojpuri/11092.png",
+        "magahi/11092.png",
+        "print/11092.png"
+      ],
+      "reason": "An open bowl joined to an upright, with no headline and no closed left side, reads as य."
+    },
+    {
+      "devanagari": "ध",
+      "kaithi": "𑂡",
+      "roman": "dh",
+      "looks_like": "च",
+      "looks_like_kind": "letter",
+      "hands": [
+        "bhojpuri"
+      ],
+      "files": [
+        "bhojpuri/110A1.png"
+      ],
+      "reason": "The left arm starts as a flat stroke and curls into the upright, like च."
+    },
+    {
+      "devanagari": "ध",
+      "kaithi": "𑂡",
+      "roman": "dh",
+      "looks_like": "य",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti",
+        "magahi",
+        "print"
+      ],
+      "files": [
+        "kayathi/110A1.png",
+        "tirhuti/110A1.png",
+        "magahi/110A1.png",
+        "print/110A1.png"
+      ],
+      "reason": "The top of the left loop is open or reduced to a flag, so it reads as य."
+    },
+    {
+      "devanagari": "ब",
+      "kaithi": "𑂥",
+      "roman": "b",
+      "looks_like": "व",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti",
+        "magahi",
+        "print"
+      ],
+      "files": [
+        "kayathi/110A5.png",
+        "tirhuti/110A5.png",
+        "magahi/110A5.png",
+        "print/110A5.png"
+      ],
+      "reason": "There is no slanting line inside the loop, so b has the shape of Devanagari व."
+    },
+    {
+      "devanagari": "त",
+      "kaithi": "𑂞",
+      "roman": "t",
+      "looks_like": "न",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi"
+      ],
+      "files": [
+        "kayathi/1109E.png"
+      ],
+      "reason": "A solid knob hangs to the left of the upright, where a Devanagari reader expects न."
+    },
+    {
+      "devanagari": "ण",
+      "kaithi": "𑂝",
+      "roman": "ṇ",
+      "looks_like": "न",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti"
+      ],
+      "files": [
+        "kayathi/1109D.png",
+        "tirhuti/1109D.png"
+      ],
+      "reason": "The plate gives ṇ the same single knob and upright as n."
+    },
+    {
+      "devanagari": "र",
+      "kaithi": "𑂩",
+      "roman": "r",
+      "looks_like": "१",
+      "looks_like_kind": "digit",
+      "hands": [
+        "kayathi",
+        "tirhuti",
+        "magahi",
+        "print"
+      ],
+      "files": [
+        "kayathi/110A9.png",
+        "tirhuti/110A9.png",
+        "magahi/110A9.png",
+        "print/110A9.png"
+      ],
+      "reason": "A short flag on top of a plain upright looks like the figure 1."
+    },
+    {
+      "devanagari": "प",
+      "kaithi": "𑂣",
+      "roman": "p",
+      "looks_like": "न",
+      "looks_like_kind": "letter",
+      "hands": [
+        "magahi"
+      ],
+      "files": [
+        "magahi/110A3.png"
+      ],
+      "reason": "The bowl has shrunk to a short tick on the left of the upright, close to न."
+    },
+    {
+      "devanagari": "भ",
+      "kaithi": "𑂦",
+      "roman": "bh",
+      "looks_like": "न",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti"
+      ],
+      "files": [
+        "kayathi/110A6.png",
+        "tirhuti/110A6.png"
+      ],
+      "reason": "A short arm on the left meets a hooked upright; the loop and lower bar of भ are gone."
+    },
+    {
+      "devanagari": "ह",
+      "kaithi": "𑂯",
+      "roman": "h",
+      "looks_like": "इ",
+      "looks_like_kind": "letter",
+      "hands": [
+        "magahi"
+      ],
+      "files": [
+        "magahi/110AF.png"
+      ],
+      "reason": "Two stacked curves with a small tail read as इ without its headline."
+    },
+    {
+      "devanagari": "ह",
+      "kaithi": "𑂯",
+      "roman": "h",
+      "looks_like": "६",
+      "looks_like_kind": "digit",
+      "hands": [
+        "kayathi",
+        "tirhuti"
+      ],
+      "files": [
+        "kayathi/110AF.png",
+        "tirhuti/110AF.png"
+      ],
+      "reason": "Two open curves, one above the other, look like the figure 6."
+    },
+    {
+      "devanagari": "द",
+      "kaithi": "𑂠",
+      "roman": "d",
+      "looks_like": "६",
+      "looks_like_kind": "digit",
+      "hands": [
+        "kayathi",
+        "tirhuti",
+        "magahi"
+      ],
+      "files": [
+        "kayathi/110A0.png",
+        "tirhuti/110A0.png",
+        "magahi/110A0.png"
+      ],
+      "reason": "Two open curves, one above the other, look like the figure 6."
+    },
+    {
+      "devanagari": "ज",
+      "kaithi": "𑂔",
+      "roman": "j",
+      "looks_like": "ण",
+      "looks_like_kind": "letter",
+      "hands": [
+        "bhojpuri",
+        "magahi",
+        "print"
+      ],
+      "files": [
+        "bhojpuri/11094.png",
+        "magahi/11094.png",
+        "print/11094.png"
+      ],
+      "reason": "A round U on the left runs into an upright, close to ण without its headline."
+    },
+    {
+      "devanagari": "य",
+      "kaithi": "𑂨",
+      "roman": "y, j",
+      "looks_like": "ण",
+      "looks_like_kind": "letter",
+      "hands": [
+        "magahi"
+      ],
+      "files": [
+        "magahi/110A8.png"
+      ],
+      "reason": "This hand writes y with the j sign, a U running into an upright, close to ण."
+    },
+    {
+      "devanagari": "ड",
+      "kaithi": "𑂙",
+      "roman": "ḍ",
+      "looks_like": "उ",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti",
+        "bhojpuri",
+        "magahi"
+      ],
+      "files": [
+        "kayathi/11099.png",
+        "tirhuti/11099.png",
+        "bhojpuri/11099.png",
+        "magahi/11099.png"
+      ],
+      "reason": "A long left tail sweeping into a small hook reads as उ, or as the short u sign."
+    },
+    {
+      "devanagari": "क",
+      "kaithi": "𑂍",
+      "roman": "k",
+      "looks_like": "पु",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti"
+      ],
+      "files": [
+        "kayathi/1108D_v2.png",
+        "tirhuti/1108D_v2.png"
+      ],
+      "reason": "The second form of k is a small प with a curve under it, like पु."
+    },
+    {
+      "devanagari": "श",
+      "kaithi": "𑂬",
+      "roman": "ś",
+      "looks_like": "रा",
+      "looks_like_kind": "letter",
+      "hands": [
+        "kayathi",
+        "tirhuti",
+        "magahi"
+      ],
+      "files": [
+        "kayathi/110AC.png",
+        "tirhuti/110AC.png",
+        "magahi/110AC.png"
+      ],
+      "reason": "The curl and the upright do not touch, so one letter looks like two: रा."
+    },
+    {
+      "devanagari": "स",
+      "kaithi": "𑂮",
+      "roman": "s",
+      "looks_like": "श",
+      "looks_like_kind": "letter",
+      "hands": [
+        "bhojpuri",
+        "magahi"
+      ],
+      "files": [
+        "bhojpuri/110AE.png",
+        "magahi/110AE.png"
+      ],
+      "reason": "These two hands write s with the ś shape."
+    },
+    {
+      "devanagari": "श",
+      "kaithi": "𑂬",
+      "roman": "ś",
+      "looks_like": "स",
+      "looks_like_kind": "letter",
+      "hands": [
+        "bhojpuri"
+      ],
+      "files": [
+        "bhojpuri/110AC.png"
+      ],
+      "reason": "The Bhojpuri scribe has joined the curl to the upright, which gives स."
+    },
+    {
+      "devanagari": "ए",
+      "kaithi": "𑂉",
+      "roman": "e",
+      "looks_like": "ट",
+      "looks_like_kind": "letter",
+      "hands": [
+        "bhojpuri"
+      ],
+      "files": [
+        "bhojpuri/11089.png"
+      ],
+      "reason": "A short top arm and a wide open bowl look like ट."
+    },
+    {
+      "devanagari": "ग",
+      "kaithi": "𑂏",
+      "roman": "g",
+      "looks_like": "॥",
+      "looks_like_kind": "mark",
+      "hands": [
+        "print"
+      ],
+      "files": [
+        "print/1108F.png"
+      ],
+      "reason": "Both parts are plain uprights in this type, so g looks like the double line that ends a verse."
+    },
+    {
+      "devanagari": "य",
+      "kaithi": "𑂨",
+      "roman": "y",
+      "looks_like": "द",
+      "looks_like_kind": "letter",
+      "hands": [
+        "print"
+      ],
+      "files": [
+        "print/110A8.png"
+      ],
+      "reason": "An arch at the top, a bowl on the left and an upright below look like द without its headline."
+    },
+    {
+      "devanagari": "अ",
+      "kaithi": "𑂃",
+      "roman": "a",
+      "looks_like": "ल",
+      "looks_like_kind": "letter",
+      "hands": [
+        "print"
+      ],
+      "files": [
+        "print/11083.png"
+      ],
+      "reason": "A wavy line running into an upright, with no headline, looks more like ल than अ."
+    },
+    {
+      "devanagari": "इ",
+      "kaithi": "𑂅",
+      "roman": "i",
+      "looks_like": "३",
+      "looks_like_kind": "digit",
+      "hands": [
+        "magahi"
+      ],
+      "files": [
+        "magahi/11085.png"
+      ],
+      "reason": "Two right-hand curves and a tail look like the figure 3."
+    },
+    {
+      "devanagari": "क",
+      "kaithi": "𑂍",
+      "roman": "k",
+      "looks_like": "३",
+      "looks_like_kind": "digit",
+      "hands": [
+        "mahajani"
+      ],
+      "files": [
+        "mahajani/1108D.png"
+      ],
+      "reason": "Two right-hand curves with no upright look like the figure 3."
+    },
+    {
+      "devanagari": "र",
+      "kaithi": "𑂩",
+      "roman": "r",
+      "looks_like": "२",
+      "looks_like_kind": "digit",
+      "hands": [
+        "mahajani"
+      ],
+      "files": [
+        "mahajani/110A9.png"
+      ],
+      "reason": "One curve and a foot look like the figure 2."
+    }
+  ],
+  "within_one_hand": [
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "उ",
+        "kaithi": "𑂇",
+        "roman": "u",
+        "file": "kayathi/11087.png"
+      },
+      "b": {
+        "devanagari": "ङ",
+        "kaithi": "𑂑",
+        "roman": "ṅ",
+        "file": "kayathi/11091.png"
+      },
+      "reason": "Both are a large open curve around a small inner hook."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ण",
+        "kaithi": "𑂝",
+        "roman": "ṇ",
+        "file": "kayathi/1109D.png"
+      },
+      "b": {
+        "devanagari": "न",
+        "kaithi": "𑂢",
+        "roman": "n",
+        "file": "kayathi/110A2.png"
+      },
+      "reason": "The plate gives one shape for both."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ख",
+        "kaithi": "𑂎",
+        "roman": "kh",
+        "file": "kayathi/1108E.png"
+      },
+      "b": {
+        "devanagari": "ष",
+        "kaithi": "𑂭",
+        "roman": "sh, kh",
+        "file": "kayathi/110AD.png"
+      },
+      "reason": "The plate gives one shape for both."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "त",
+        "kaithi": "𑂞",
+        "roman": "t",
+        "file": "kayathi/1109E.png"
+      },
+      "b": {
+        "devanagari": "न",
+        "kaithi": "𑂢",
+        "roman": "n",
+        "file": "kayathi/110A2.png"
+      },
+      "reason": "Both have a knob left of an upright. In t the stroke rises over the top and comes down; in n the knob joins the side."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "न",
+        "kaithi": "𑂢",
+        "roman": "n",
+        "file": "kayathi/110A2.png"
+      },
+      "b": {
+        "devanagari": "म",
+        "kaithi": "𑂧",
+        "roman": "m",
+        "file": "kayathi/110A7.png"
+      },
+      "reason": "Both have a knob and an upright. m has an extra stroke rising at the left."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "न",
+        "kaithi": "𑂢",
+        "roman": "n",
+        "file": "kayathi/110A2.png"
+      },
+      "b": {
+        "devanagari": "च",
+        "kaithi": "𑂒",
+        "roman": "ch",
+        "file": "kayathi/11092.png"
+      },
+      "reason": "A solid knob in n, an open triangle in ch."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "घ",
+        "kaithi": "𑂐",
+        "roman": "gh",
+        "file": "kayathi/11090.png"
+      },
+      "b": {
+        "devanagari": "प",
+        "kaithi": "𑂣",
+        "roman": "p",
+        "file": "kayathi/110A3.png"
+      },
+      "reason": "gh has a notch in its left side; p is a plain open bowl."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "प",
+        "kaithi": "𑂣",
+        "roman": "p",
+        "file": "kayathi/110A3.png"
+      },
+      "b": {
+        "devanagari": "य",
+        "kaithi": "𑂨",
+        "roman": "y, j",
+        "file": "kayathi/110A8.png"
+      },
+      "reason": "p is a plain bowl; y has a small bend at the top left."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ध",
+        "kaithi": "𑂡",
+        "roman": "dh",
+        "file": "kayathi/110A1.png"
+      },
+      "b": {
+        "devanagari": "य",
+        "kaithi": "𑂨",
+        "roman": "y, j",
+        "file": "kayathi/110A8.png"
+      },
+      "reason": "dh curls inward at the top left; y does not."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ब",
+        "kaithi": "𑂥",
+        "roman": "b",
+        "file": "kayathi/110A5.png"
+      },
+      "b": {
+        "devanagari": "व",
+        "kaithi": "𑂫",
+        "roman": "v, b",
+        "file": "kayathi/110AB.png"
+      },
+      "reason": "Both are a loop on an upright. v leans and has a smaller, darker loop, which is not reliable."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "द",
+        "kaithi": "𑂠",
+        "roman": "d",
+        "file": "kayathi/110A0.png"
+      },
+      "b": {
+        "devanagari": "ह",
+        "kaithi": "𑂯",
+        "roman": "h",
+        "file": "kayathi/110AF.png"
+      },
+      "reason": "Both are two stacked curves. d is a rounded hook open to the right; h zigzags down to a heavy foot."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "अ",
+        "kaithi": "𑂃",
+        "roman": "a",
+        "file": "kayathi/11083.png"
+      },
+      "b": {
+        "devanagari": "फ",
+        "kaithi": "𑂤",
+        "roman": "ph",
+        "file": "kayathi/110A4.png"
+      },
+      "reason": "Same left half. ph ends in a curl where a ends in an upright."
+    },
+    {
+      "style": "kayathi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ज",
+        "kaithi": "𑂔",
+        "roman": "j",
+        "file": "kayathi/11094.png"
+      },
+      "b": {
+        "devanagari": "त",
+        "kaithi": "𑂞",
+        "roman": "t",
+        "file": "kayathi/1109E.png"
+      },
+      "reason": "j has a small loop with an arm before the upright; t has a solid knob."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "उ",
+        "kaithi": "𑂇",
+        "roman": "u",
+        "file": "tirhuti/11087.png"
+      },
+      "b": {
+        "devanagari": "ङ",
+        "kaithi": "𑂑",
+        "roman": "ṅ",
+        "file": "tirhuti/11091.png"
+      },
+      "reason": "Both are a large open curve around a small inner hook."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ब",
+        "kaithi": "𑂥",
+        "roman": "b",
+        "file": "tirhuti/110A5.png"
+      },
+      "b": {
+        "devanagari": "व",
+        "kaithi": "𑂫",
+        "roman": "v, b",
+        "file": "tirhuti/110AB.png"
+      },
+      "reason": "The same loop on a slanting upright."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ण",
+        "kaithi": "𑂝",
+        "roman": "ṇ",
+        "file": "tirhuti/1109D.png"
+      },
+      "b": {
+        "devanagari": "न",
+        "kaithi": "𑂢",
+        "roman": "n",
+        "file": "tirhuti/110A2.png"
+      },
+      "reason": "One shape, apart from a slightly wider arm in ṇ."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ख",
+        "kaithi": "𑂎",
+        "roman": "kh",
+        "file": "tirhuti/1108E.png"
+      },
+      "b": {
+        "devanagari": "ष",
+        "kaithi": "𑂭",
+        "roman": "kh",
+        "file": "tirhuti/110AD.png"
+      },
+      "reason": "The same sign."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "न",
+        "kaithi": "𑂢",
+        "roman": "n",
+        "file": "tirhuti/110A2.png"
+      },
+      "b": {
+        "devanagari": "र",
+        "kaithi": "𑂩",
+        "roman": "r",
+        "file": "tirhuti/110A9.png"
+      },
+      "reason": "n has a knob on its left arm; r has a plain arm."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ज",
+        "kaithi": "𑂔",
+        "roman": "j",
+        "file": "tirhuti/11094.png"
+      },
+      "b": {
+        "devanagari": "त",
+        "kaithi": "𑂞",
+        "roman": "t",
+        "file": "tirhuti/1109E.png"
+      },
+      "reason": "Both hook over the top into an upright. t ends in a knob, j in a small tick."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ट",
+        "kaithi": "𑂗",
+        "roman": "ṭ",
+        "file": "tirhuti/11097.png"
+      },
+      "b": {
+        "devanagari": "झ",
+        "kaithi": "𑂕",
+        "roman": "jh",
+        "file": "tirhuti/11095.png"
+      },
+      "reason": "Both are a short top stroke over an open bowl. jh has one more arm on the right."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "द",
+        "kaithi": "𑂠",
+        "roman": "d",
+        "file": "tirhuti/110A0.png"
+      },
+      "b": {
+        "devanagari": "ह",
+        "kaithi": "𑂯",
+        "roman": "h",
+        "file": "tirhuti/110AF.png"
+      },
+      "reason": "Two stacked curves in both."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ध",
+        "kaithi": "𑂡",
+        "roman": "dh",
+        "file": "tirhuti/110A1.png"
+      },
+      "b": {
+        "devanagari": "य",
+        "kaithi": "𑂨",
+        "roman": "y, j",
+        "file": "tirhuti/110A8.png"
+      },
+      "reason": "dh curls at the top left, y only bends."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "अ",
+        "kaithi": "𑂃",
+        "roman": "a",
+        "file": "tirhuti/11083.png"
+      },
+      "b": {
+        "devanagari": "फ",
+        "kaithi": "𑂤",
+        "roman": "ph",
+        "file": "tirhuti/110A4.png"
+      },
+      "reason": "Same left half. ph adds a curve below."
+    },
+    {
+      "style": "tirhuti",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ञ",
+        "kaithi": "𑂖",
+        "roman": "ń",
+        "file": "tirhuti/11096.png"
+      },
+      "b": {
+        "devanagari": "म",
+        "kaithi": "𑂧",
+        "roman": "m",
+        "file": "tirhuti/110A7.png"
+      },
+      "reason": "Both have two left strokes tied to an upright."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "श",
+        "kaithi": "𑂬",
+        "roman": "ś",
+        "file": "bhojpuri/110AC.png"
+      },
+      "b": {
+        "devanagari": "स",
+        "kaithi": "𑂮",
+        "roman": "s",
+        "file": "bhojpuri/110AE.png"
+      },
+      "reason": "The two rows are the reverse of the other hands, so the usual expectation gives the wrong letter."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "त",
+        "kaithi": "𑂞",
+        "roman": "t",
+        "file": "bhojpuri/1109E.png"
+      },
+      "b": {
+        "devanagari": "र",
+        "kaithi": "𑂩",
+        "roman": "r",
+        "file": "bhojpuri/110A9.png"
+      },
+      "reason": "r is a t with a shorter left arm."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ए",
+        "kaithi": "𑂉",
+        "roman": "e",
+        "file": "bhojpuri/11089.png"
+      },
+      "b": {
+        "devanagari": "ट",
+        "kaithi": "𑂗",
+        "roman": "ṭ",
+        "file": "bhojpuri/11097.png"
+      },
+      "reason": "Both are a short top arm over a wide bowl."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ख",
+        "kaithi": "𑂎",
+        "roman": "kh",
+        "file": "bhojpuri/1108E.png"
+      },
+      "b": {
+        "devanagari": "ष",
+        "kaithi": "𑂭",
+        "roman": "kh",
+        "file": "bhojpuri/110AD.png"
+      },
+      "reason": "Both have an open bowl, a small rise in the middle and an upright."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ब",
+        "kaithi": "𑂥",
+        "roman": "b",
+        "file": "bhojpuri/110A5.png"
+      },
+      "b": {
+        "devanagari": "व",
+        "kaithi": "𑂫",
+        "roman": "v, b",
+        "file": "bhojpuri/110AB.png"
+      },
+      "reason": "v closes its loop a little more and stands upright."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "इ",
+        "kaithi": "𑂅",
+        "roman": "i",
+        "file": "bhojpuri/11085.png"
+      },
+      "b": {
+        "devanagari": "ञ",
+        "kaithi": "𑂖",
+        "roman": "ń",
+        "file": "bhojpuri/11096.png"
+      },
+      "reason": "Two stacked curves with a tail. ñ is wider."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "उ",
+        "kaithi": "𑂇",
+        "roman": "u",
+        "file": "bhojpuri/11087.png"
+      },
+      "b": {
+        "devanagari": "ङ",
+        "kaithi": "𑂑",
+        "roman": "ṅ",
+        "file": "bhojpuri/11091.png"
+      },
+      "reason": "Both are a 3 inside a large open curve."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "फ",
+        "kaithi": "𑂤",
+        "roman": "ph",
+        "file": "bhojpuri/110A4.png"
+      },
+      "b": {
+        "devanagari": "भ",
+        "kaithi": "𑂦",
+        "roman": "bh",
+        "file": "bhojpuri/110A6.png"
+      },
+      "reason": "Both are a short cross stroke with no upright. ph runs up to the right."
+    },
+    {
+      "style": "bhojpuri",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ठ",
+        "kaithi": "𑂘",
+        "roman": "ṭh",
+        "file": "bhojpuri/11098_v2.png"
+      },
+      "b": {
+        "devanagari": "ढ",
+        "kaithi": "𑂛",
+        "roman": "ḍh",
+        "file": "bhojpuri/1109B.png"
+      },
+      "reason": "A closed loop with a stroke above. ṭh has a hooked top."
+    },
+    {
+      "style": "magahi",
+      "same_shape": true,
+      "a": {
+        "devanagari": "श",
+        "kaithi": "𑂬",
+        "roman": "ś",
+        "file": "magahi/110AC.png"
+      },
+      "b": {
+        "devanagari": "स",
+        "kaithi": "𑂮",
+        "roman": "s",
+        "file": "magahi/110AE.png"
+      },
+      "reason": "One shape for both."
+    },
+    {
+      "style": "magahi",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ज",
+        "kaithi": "𑂔",
+        "roman": "j",
+        "file": "magahi/11094.png"
+      },
+      "b": {
+        "devanagari": "य",
+        "kaithi": "𑂨",
+        "roman": "y, j",
+        "file": "magahi/110A8.png"
+      },
+      "reason": "The same sign: y is read as j."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ब",
+        "kaithi": "𑂥",
+        "roman": "b",
+        "file": "magahi/110A5.png"
+      },
+      "b": {
+        "devanagari": "व",
+        "kaithi": "𑂫",
+        "roman": "v, b",
+        "file": "magahi/110AB.png"
+      },
+      "reason": "Only the dot below marks v."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "प",
+        "kaithi": "𑂣",
+        "roman": "p",
+        "file": "magahi/110A3.png"
+      },
+      "b": {
+        "devanagari": "र",
+        "kaithi": "𑂩",
+        "roman": "r",
+        "file": "magahi/110A9.png"
+      },
+      "reason": "Both are an arm on an upright. p turns up at the left end, r does not."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "त",
+        "kaithi": "𑂞",
+        "roman": "t",
+        "file": "magahi/1109E.png"
+      },
+      "b": {
+        "devanagari": "र",
+        "kaithi": "𑂩",
+        "roman": "r",
+        "file": "magahi/110A9.png"
+      },
+      "reason": "In t the left arm drops lower."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "त",
+        "kaithi": "𑂞",
+        "roman": "t",
+        "file": "magahi/1109E.png"
+      },
+      "b": {
+        "devanagari": "न",
+        "kaithi": "𑂢",
+        "roman": "n",
+        "file": "magahi/110A2.png"
+      },
+      "reason": "n adds a closed loop on the left arm."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "इ",
+        "kaithi": "𑂅",
+        "roman": "i",
+        "file": "magahi/11085.png"
+      },
+      "b": {
+        "devanagari": "ञ",
+        "kaithi": "𑂖",
+        "roman": "ń",
+        "file": "magahi/11096.png"
+      },
+      "reason": "ñ has a dot above."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "इ",
+        "kaithi": "𑂅",
+        "roman": "i",
+        "file": "magahi/11085.png"
+      },
+      "b": {
+        "devanagari": "ह",
+        "kaithi": "𑂯",
+        "roman": "h",
+        "file": "magahi/110AF.png"
+      },
+      "reason": "Both are stacked curves. h ends in a short curl, i in a long tail."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "उ",
+        "kaithi": "𑂇",
+        "roman": "u",
+        "file": "magahi/11087.png"
+      },
+      "b": {
+        "devanagari": "ङ",
+        "kaithi": "𑂑",
+        "roman": "ṅ",
+        "file": "magahi/11091.png"
+      },
+      "reason": "Both are a 3 inside a large open curve."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ज",
+        "kaithi": "𑂔",
+        "roman": "j",
+        "file": "magahi/11094.png"
+      },
+      "b": {
+        "devanagari": "भ",
+        "kaithi": "𑂦",
+        "roman": "bh",
+        "file": "magahi/110A6.png"
+      },
+      "reason": "j starts with a U; bh with a short bar and knob."
+    },
+    {
+      "style": "magahi",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ख",
+        "kaithi": "𑂎",
+        "roman": "kh",
+        "file": "magahi/1108E.png"
+      },
+      "b": {
+        "devanagari": "ष",
+        "kaithi": "𑂭",
+        "roman": "kh",
+        "file": "magahi/110AD.png"
+      },
+      "reason": "Both have an open bowl, a small rise in the middle and an upright."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ब",
+        "kaithi": "𑂥",
+        "roman": "b",
+        "file": "print/110A5.png"
+      },
+      "b": {
+        "devanagari": "व",
+        "kaithi": "𑂫",
+        "roman": "v",
+        "file": "print/110AB.png"
+      },
+      "reason": "Only the dot below marks v."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ड",
+        "kaithi": "𑂙",
+        "roman": "ḍ",
+        "file": "print/11099.png"
+      },
+      "b": {
+        "devanagari": "ड़",
+        "kaithi": "𑂚",
+        "roman": "ṛ",
+        "file": "print/1109A.png"
+      },
+      "reason": "Only the dot below marks ṛ."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ढ",
+        "kaithi": "𑂛",
+        "roman": "ḍh",
+        "file": "print/1109B.png"
+      },
+      "b": {
+        "devanagari": "ढ़",
+        "kaithi": "𑂜",
+        "roman": "ṛh",
+        "file": "print/1109C.png"
+      },
+      "reason": "Only the dot below marks ṛh."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ज",
+        "kaithi": "𑂔",
+        "roman": "j",
+        "file": "print/11094.png"
+      },
+      "b": {
+        "devanagari": "ज़",
+        "kaithi": "𑂔𑂺",
+        "roman": "z",
+        "file": "print/11094-110BA.png"
+      },
+      "reason": "Only the dot below marks z."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "भ",
+        "kaithi": "𑂦",
+        "roman": "bh",
+        "file": "print/110A6.png"
+      },
+      "b": {
+        "devanagari": "म",
+        "kaithi": "𑂧",
+        "roman": "m",
+        "file": "print/110A7.png"
+      },
+      "reason": "bh has a flat bar at the top left; m is open there."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "म",
+        "kaithi": "𑂧",
+        "roman": "m",
+        "file": "print/110A7.png"
+      },
+      "b": {
+        "devanagari": "स",
+        "kaithi": "𑂮",
+        "roman": "s",
+        "file": "print/110AE.png"
+      },
+      "reason": "s has a small tail under its left stroke."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "घ",
+        "kaithi": "𑂐",
+        "roman": "gh",
+        "file": "print/11090.png"
+      },
+      "b": {
+        "devanagari": "च",
+        "kaithi": "𑂒",
+        "roman": "ch",
+        "file": "print/11092.png"
+      },
+      "reason": "gh has a notched bowl; ch has a flat arm."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "झ",
+        "kaithi": "𑂕",
+        "roman": "jh",
+        "file": "print/11095.png"
+      },
+      "b": {
+        "devanagari": "ह",
+        "kaithi": "𑂯",
+        "roman": "h",
+        "file": "print/110AF.png"
+      },
+      "reason": "jh has a second curve and a longer tail."
+    },
+    {
+      "style": "print",
+      "same_shape": false,
+      "a": {
+        "devanagari": "न",
+        "kaithi": "𑂢",
+        "roman": "n",
+        "file": "print/110A2.png"
+      },
+      "b": {
+        "devanagari": "र",
+        "kaithi": "𑂩",
+        "roman": "r",
+        "file": "print/110A9.png"
+      },
+      "reason": "n has a long bar to its knob; r has only a small flag."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ब",
+        "kaithi": "𑂥",
+        "roman": "b",
+        "file": "mahajani/110A5.png"
+      },
+      "b": {
+        "devanagari": "व",
+        "kaithi": "𑂫",
+        "roman": "v, b",
+        "file": "mahajani/110AB.png"
+      },
+      "reason": "One shape for both."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ख",
+        "kaithi": "𑂎",
+        "roman": "kh",
+        "file": "mahajani/1108E.png"
+      },
+      "b": {
+        "devanagari": "ष",
+        "kaithi": "𑂭",
+        "roman": "sh, kh",
+        "file": "mahajani/110AD.png"
+      },
+      "reason": "One shape for both."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ख",
+        "kaithi": "𑂎",
+        "roman": "kh",
+        "file": "mahajani/1108E.png"
+      },
+      "b": {
+        "devanagari": "ब",
+        "kaithi": "𑂥",
+        "roman": "b",
+        "file": "mahajani/110A5.png"
+      },
+      "reason": "kh has one more small rise."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": true,
+      "a": {
+        "devanagari": "इ",
+        "kaithi": "𑂅",
+        "roman": "i",
+        "file": "mahajani/11085.png"
+      },
+      "b": {
+        "devanagari": "ई",
+        "kaithi": "𑂆",
+        "roman": "í",
+        "file": "mahajani/11086.png"
+      },
+      "reason": "One shape for short and long."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": true,
+      "a": {
+        "devanagari": "उ",
+        "kaithi": "𑂇",
+        "roman": "u",
+        "file": "mahajani/11087.png"
+      },
+      "b": {
+        "devanagari": "ऊ",
+        "kaithi": "𑂈",
+        "roman": "ú",
+        "file": "mahajani/11088.png"
+      },
+      "reason": "One shape for short and long."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ए",
+        "kaithi": "𑂉",
+        "roman": "e",
+        "file": "mahajani/11089.png"
+      },
+      "b": {
+        "devanagari": "ऐ",
+        "kaithi": "𑂊",
+        "roman": "ai",
+        "file": "mahajani/1108A.png"
+      },
+      "reason": "One shape for both."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ओ",
+        "kaithi": "𑂋",
+        "roman": "o",
+        "file": "mahajani/1108B.png"
+      },
+      "b": {
+        "devanagari": "औ",
+        "kaithi": "𑂌",
+        "roman": "au",
+        "file": "mahajani/1108C.png"
+      },
+      "reason": "One shape for both."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": true,
+      "a": {
+        "devanagari": "ज",
+        "kaithi": "𑂔",
+        "roman": "j",
+        "file": "mahajani/11094.png"
+      },
+      "b": {
+        "devanagari": "य",
+        "kaithi": "𑂨",
+        "roman": "y, j",
+        "file": "mahajani/110A8.png"
+      },
+      "reason": "The same sign: y is read as j."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": true,
+      "a": {
+        "devanagari": "र",
+        "kaithi": "𑂩",
+        "roman": "r",
+        "file": "mahajani/110A9.png"
+      },
+      "b": {
+        "devanagari": "ऋ",
+        "kaithi": "𑂩𑂱",
+        "roman": "ṛi",
+        "file": "mahajani/110A9-110B1.png"
+      },
+      "reason": "One shape for both."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": false,
+      "a": {
+        "devanagari": "औ",
+        "kaithi": "𑂌",
+        "roman": "au",
+        "file": "mahajani/1108C.png"
+      },
+      "b": {
+        "devanagari": "ङ",
+        "kaithi": "𑂑",
+        "roman": "ṅ",
+        "file": "mahajani/11091.png"
+      },
+      "reason": "Both are the b shape with a stroke below."
+    },
+    {
+      "style": "mahajani",
+      "same_shape": false,
+      "a": {
+        "devanagari": "ल",
+        "kaithi": "𑂪",
+        "roman": "l",
+        "file": "mahajani/110AA.png"
+      },
+      "b": {
+        "devanagari": "स",
+        "kaithi": "𑂮",
+        "roman": "s",
+        "file": "mahajani/110AE.png"
+      },
+      "reason": "Both are a double wave. s starts with the r shape."
+    }
+  ]
+}

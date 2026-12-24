@@ -1,0 +1,417 @@
+{
+  "hand": "XXVIb",
+  "plate": "XXVI",
+  "page": "i58",
+  "text_page": "i59",
+  "title": "Miscellaneous petition",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "not dated",
+  "translation_en": "May it please your Worship,—My representation is that I have been named as a witness in the case Rám Náráyaṇ Siñh v. Śítal Praśád, but since yesterday I have become so ill that I am unable to attend the Court. I therefore, by this petition, hope that the case may be postponed so that I may be able to attend. More (would be superfluous).\nThe petition of Kunkun Siñh.",
+  "translation_hi": "ग़रीब-परवर, सलामत। अर्ज़ है कि ताबेदार मुक़दमा राम नारायण सिंह बनाम शीतल प्रसाद में गवाह क़रार दिया गया है, लेकिन कल से ताबेदार की तबीयत बहुत ख़राब है, जिस वजह से वह हाज़िर होने से लाचार है। इसलिए इस अर्ज़ी के ज़रिये उम्मीदवार है कि मुक़दमे की तारीख़ बढ़ा दी जाए, ताकि ताबेदार हाज़िर हो सके। ज़्यादा (क्या लिखूँ)।\nअर्ज़ी कुनकुन सिंह, उम्मीदवार।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. Lower of the two pieces on the plate, in another, thin and quick hand; the hardest of the five. Headline over line 1 only. b and v: व has no separate dot but a tick or small loop at the left of its foot (परवर, वाशते, उमीदवार, more doubtfully वजह); गबाह has nothing and is written with ब. The left arm of ब leans in, that of प leans out; one reader had taken the ब of line 1 as प. श is the only sibilant. i has one sign, written ी, with great sweeps to the left; u has one, written ु. ल has a slow form like an 8 and a quick one, a loop with an arch and a bar at the left, close to न. The translation leaves out Umíd'wár. Printed reading: the raised comma of the print is given as a straight '. The type has no single letter for s or for a capital A with an acute and sets the mark after the letter; these are given as ś, Ś, Á, as in the other plates. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: ताबदार for tábedár in line 3; अलीन for alíl; लाचरर for láchár; शीघे for Sigh in the signature, where the e stroke may be stray. Converter (normal): it also converts Grierson's bracketed correction, so (बढ़ा) stands in line 5 although the scribe did not write it; kalh gives the conjunct कल्ह, which is right here.",
+  "agreement": {
+    "roman": {
+      "agreement": 0.9965,
+      "distance": 1,
+      "length": 288,
+      "identical_lines": 7
+    },
+    "written": {
+      "agreement": 0.9798,
+      "distance": 5,
+      "length": 247,
+      "identical_lines": 5
+    }
+  },
+  "lines": [
+    {
+      "id": "XXVIb-01",
+      "n": 1,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          310,
+          2610
+        ],
+        [
+          2948,
+          2698
+        ],
+        [
+          2948,
+          2888
+        ],
+        [
+          310,
+          2835
+        ]
+      ],
+      "block": "body",
+      "roman": "Garíb par'war salámat,—Araj par'dáj hai ke tábedár bamokad'me",
+      "roman_source": "printed",
+      "written": "गरीब परवर शलामत अरज परदाज है के ताबेदार बमोकदमे",
+      "normal": "गरीब परवर सलामत,—अरज परदाज है के ताबेदार बमोकदमे",
+      "doubts": [],
+      "notes": "A headline runs over this line only, with a wide gap after शलामत. The foot of long i in गरीब runs round the first letters. A slanting stroke above the first ग has no clear value. The left arm of ब leans in, that of प in परवर and परदाज leans out. व of परवर has a tick at the left of its foot in place of a dot.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9231
+      }
+    },
+    {
+      "id": "XXVIb-02",
+      "n": 2,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          386,
+          2935
+        ],
+        [
+          2988,
+          2866
+        ],
+        [
+          2988,
+          3064
+        ],
+        [
+          386,
+          3122
+        ]
+      ],
+      "block": "body",
+      "roman": "Rám Naráen Sigh banám Sítal Par'śád ke gawáh karár díá geá hai,",
+      "roman_source": "printed",
+      "written": "राम नराएन शीघ बनाम शीतल परशाद के गबाह करार दीआ गेआ है",
+      "normal": "राम नराएन सिघ बनाम सीतल परशाद के गवाह करार दीआ गेआ है,",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "गबाह",
+          "could_be": [
+            "गवाह"
+          ],
+          "why": "the letter is the same as the ब of बनाम, with neither the tick nor the dot that marks व; the word needs va"
+        }
+      ],
+      "notes": "No nasal on शीघ, as in the print. The curve under it belongs to घ. The two strokes over है run together; the speck above them has no value.",
+      "agreement": {
+        "roman": 0.98,
+        "written": 0.9762
+      }
+    },
+    {
+      "id": "XXVIb-03",
+      "n": 3,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          348,
+          3140
+        ],
+        [
+          2904,
+          3044
+        ],
+        [
+          2904,
+          3217
+        ],
+        [
+          348,
+          3292
+        ]
+      ],
+      "block": "body",
+      "roman": "lekin kalh ke roj se tábedár ká tabíat bahut alíl hai, ke jis",
+      "roman_source": "printed",
+      "written": "लेकीन कल्ह के रोज शे ताबदार का तबीअत बहुत अलीन है के जीश",
+      "normal": "लेकिन कल्ह के रोज से ताबेदार का तबीअत बहुत अलील है, के जिस",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "कल्ह",
+          "could_be": [
+            "कलहु",
+            "कन्ह"
+          ],
+          "why": "the letter after क is a loop with an arch and a small bar at the left, the quick ल of अलीन; a small curve hangs from its foot and is taken as a joined ह, but could hold a u"
+        },
+        {
+          "word": 10,
+          "written": "अलीन",
+          "could_be": [
+            "अलील"
+          ],
+          "why": "the last letter is a loop with an arch and a foot, the न of लेकीन, without the bar of ल; the word is alíl"
+        }
+      ],
+      "notes": "No e stroke in ताबदार here, print tábedár; lines 1 and 6 have it.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIb-04",
+      "n": 4,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          324,
+          3305
+        ],
+        [
+          2929,
+          3259
+        ],
+        [
+          2929,
+          3434
+        ],
+        [
+          324,
+          3472
+        ]
+      ],
+      "block": "body",
+      "roman": "wajah se hájarí se ap'ne láchár hai. Is wás'te bajarie ar'jí hájá",
+      "roman_source": "printed",
+      "written": "वजह शे हाजरी शे अपने लाचरर है इश वाशते बजरीए अरजी हाजा",
+      "normal": "वजह से हाजरी से अपने लाचार है. इस वासते बजरिए अरजी हाजा",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "वजह",
+          "could_be": [
+            "बजह"
+          ],
+          "why": "no separate dot; the foot bends up to the left, which is taken as the tick of व"
+        },
+        {
+          "word": 6,
+          "written": "लाचरर",
+          "could_be": [
+            "लाचार"
+          ],
+          "why": "after च stand two equal signs, both with the hooked head of र; the first should be a plain upright for aa"
+        },
+        {
+          "word": 8,
+          "written": "इश",
+          "could_be": [
+            "हश"
+          ],
+          "why": "an overwritten letter with a closed loop at the top"
+        },
+        {
+          "word": 12,
+          "written": "हाजा",
+          "could_be": [
+            "हाजु"
+          ],
+          "why": "the last upright swings left at its foot like a u sign, but it starts at the top, apart from ज"
+        }
+      ],
+      "notes": "On the text page a blot stands after wajah. The mark of व in वाशते is a small loop at the foot. The long i of बजरीए sweeps far to the left.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9767
+      }
+    },
+    {
+      "id": "XXVIb-05",
+      "n": 5,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          338,
+          3473
+        ],
+        [
+          2970,
+          3435
+        ],
+        [
+          2970,
+          3573
+        ],
+        [
+          338,
+          3652
+        ]
+      ],
+      "block": "body",
+      "roman": "ke umíd'wár hai ke táríkh mokadamá ká baṭhá (baṛhá) díá jáe,",
+      "roman_source": "printed",
+      "written": "के उमीदवार है के तारीख मोकदमा का बठा दीआ जाए",
+      "normal": "के उमीदवार है के तारीख मोकदमा का बठा (बढ़ा) दीआ जाए,",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "बठा",
+          "could_be": [
+            "बढा"
+          ],
+          "why": "a bar with a loop below; the print reads ṭha and corrects it to ṛha"
+        }
+      ],
+      "notes": "(baṛhá) is Grierson's own correction, in italics in the print, and is not in the writing. The small 5 in the margin is a printed line number. A dash stands after है. The e of जाए is a large hook running into a long line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIb-06",
+      "n": 6,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          315,
+          3700
+        ],
+        [
+          2040,
+          3630
+        ],
+        [
+          2040,
+          3767
+        ],
+        [
+          315,
+          3847
+        ]
+      ],
+      "block": "body",
+      "roman": "ke tábedár hájir ho sake. Jáde.",
+      "roman_source": "printed",
+      "written": "के ताबेदार हाजीर हो शके जादे",
+      "normal": "के ताबेदार हाजिर हो सके. जादे.",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "जादे",
+          "could_be": [
+            "जाहे",
+            "जाए"
+          ],
+          "why": "the letter before e is a small crossed double loop, not the usual द of this hand; read with the help of the print"
+        }
+      ],
+      "notes": "Dashes after words 2 and 3. The e strokes of शके and जादे are large hooks running into a level line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIb-07",
+      "n": 7,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          2085,
+          3564
+        ],
+        [
+          2951,
+          3621
+        ],
+        [
+          2951,
+          3724
+        ],
+        [
+          2085,
+          3680
+        ]
+      ],
+      "block": "signature",
+      "roman": "Ar'jí.",
+      "roman_source": "printed",
+      "written": "अरजी",
+      "normal": "अरजी.",
+      "doubts": [],
+      "notes": "Written at the right, above the name. The long i is a large hook running into a long line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIb-08",
+      "n": 8,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          1962,
+          3680
+        ],
+        [
+          3097,
+          3652
+        ],
+        [
+          3097,
+          3823
+        ],
+        [
+          1962,
+          3857
+        ]
+      ],
+      "block": "signature",
+      "roman": "Kun'kun Sigh Umíd'wár.",
+      "roman_source": "printed",
+      "written": "कुनकुन शीघे उमीदवार",
+      "normal": "कुनकुन सिघ उमीदवार.",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "कुनकुन",
+          "could_be": [
+            "उनकुन"
+          ],
+          "why": "the tail of the first u runs round क and over its top, which gives exactly the letter उ of उमीदवार in line 5; the second कु has a plain tail"
+        },
+        {
+          "word": 2,
+          "written": "शीघे",
+          "could_be": [
+            "शीघ"
+          ],
+          "why": "a slanting stroke like e stands above घ; the print has none and it may be stray"
+        },
+        {
+          "word": 3,
+          "written": "उमीदवार",
+          "could_be": [
+            "उमदवार",
+            "उमीदवज"
+          ],
+          "why": "म and long i run together, and the last sign is a curve rising into a hook like ज, taken as aa and र joined"
+        }
+      ],
+      "notes": "Written at the lower right, level with line 6, down to the shadow of the binding. The foot of व has a tick.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "test"
+}

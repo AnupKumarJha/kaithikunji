@@ -1,0 +1,1110 @@
+[
+  {
+    "file": "digit-1.webp",
+    "kind": "digit",
+    "label": "1",
+    "value": {
+      "number": 1
+    },
+    "marks": "1",
+    "strokes": "loop at the top with a tail that hooks right at the foot",
+    "certain": true,
+    "note": "",
+    "width": 95,
+    "height": 160
+  },
+  {
+    "file": "digit-2.webp",
+    "kind": "digit",
+    "label": "2",
+    "value": {
+      "number": 2
+    },
+    "marks": "2",
+    "strokes": "hook at the top, small filled loop at the left, tail to the lower right",
+    "certain": true,
+    "note": "",
+    "width": 128,
+    "height": 160
+  },
+  {
+    "file": "digit-3.webp",
+    "kind": "digit",
+    "label": "3",
+    "value": {
+      "number": 3
+    },
+    "marks": "3",
+    "strokes": "two curves opening left, tail running down to the left",
+    "certain": true,
+    "note": "",
+    "width": 99,
+    "height": 160
+  },
+  {
+    "file": "digit-4.webp",
+    "kind": "digit",
+    "label": "4",
+    "value": {
+      "number": 4
+    },
+    "marks": "4",
+    "strokes": "open loop at the foot, short arm to the left, long arm rising to the right",
+    "certain": true,
+    "note": "",
+    "width": 156,
+    "height": 160
+  },
+  {
+    "file": "digit-5.webp",
+    "kind": "digit",
+    "label": "5",
+    "value": {
+      "number": 5
+    },
+    "marks": "5",
+    "strokes": "cup open at the top, joined to a long upright on its right",
+    "certain": true,
+    "note": "",
+    "width": 95,
+    "height": 160
+  },
+  {
+    "file": "digit-6.webp",
+    "kind": "digit",
+    "label": "6",
+    "value": {
+      "number": 6
+    },
+    "marks": "6",
+    "strokes": "two curves opening right, one above the other",
+    "certain": true,
+    "note": "",
+    "width": 141,
+    "height": 160
+  },
+  {
+    "file": "digit-7.webp",
+    "kind": "digit",
+    "label": "7",
+    "value": {
+      "number": 7
+    },
+    "marks": "7",
+    "strokes": "loop at the top right with a tail curling down to the left",
+    "certain": true,
+    "note": "",
+    "width": 98,
+    "height": 160
+  },
+  {
+    "file": "digit-8-form1.webp",
+    "kind": "digit",
+    "label": "8",
+    "value": {
+      "number": 8
+    },
+    "marks": "8",
+    "strokes": "angle like a less-than sign, then a separate short stroke falling to the right",
+    "certain": true,
+    "note": "First of the three forms printed for 8. This is the form used in the ser row.",
+    "width": 196,
+    "height": 160
+  },
+  {
+    "file": "digit-8-form2.webp",
+    "kind": "digit",
+    "label": "8",
+    "value": {
+      "number": 8
+    },
+    "marks": "8",
+    "strokes": "two separate short strokes, both falling to the right",
+    "certain": true,
+    "note": "Second of the three forms printed for 8. Easy to mistake for two quarter strokes; here the strokes lean the other way and have no hooks.",
+    "width": 259,
+    "height": 160
+  },
+  {
+    "file": "digit-8-form3.webp",
+    "kind": "digit",
+    "label": "8",
+    "value": {
+      "number": 8
+    },
+    "marks": "8",
+    "strokes": "short bar at the top joined to a curve opening right, like Devanagari 8 laid low",
+    "certain": true,
+    "note": "Third of the three forms printed for 8.",
+    "width": 226,
+    "height": 160
+  },
+  {
+    "file": "digit-9-form1.webp",
+    "kind": "digit",
+    "label": "9",
+    "value": {
+      "number": 9
+    },
+    "marks": "9",
+    "strokes": "cup at the left, then one line rising and arching over to the right",
+    "certain": true,
+    "note": "First of the three forms printed for 9. This is the form used in the ser row.",
+    "width": 235,
+    "height": 160
+  },
+  {
+    "file": "digit-9-form2.webp",
+    "kind": "digit",
+    "label": "9",
+    "value": {
+      "number": 9
+    },
+    "marks": "9",
+    "strokes": "separate left-hand curve like an opening bracket, then the cup and arch of form 1",
+    "certain": true,
+    "note": "Second of the three forms printed for 9.",
+    "width": 195,
+    "height": 160
+  },
+  {
+    "file": "digit-9-form3.webp",
+    "kind": "digit",
+    "label": "9",
+    "value": {
+      "number": 9
+    },
+    "marks": "9",
+    "strokes": "form 3 of the digit 8 with a long arm arching up and over to the right",
+    "certain": true,
+    "note": "Third of the three forms printed for 9.",
+    "width": 283,
+    "height": 160
+  },
+  {
+    "file": "digit-10.webp",
+    "kind": "digit",
+    "label": "10",
+    "value": {
+      "number": 10
+    },
+    "marks": "10",
+    "strokes": "digit 1, then a small circle",
+    "certain": true,
+    "note": "Plain place value: 1 then 0.",
+    "width": 186,
+    "height": 160
+  },
+  {
+    "file": "money-3-pie.webp",
+    "kind": "money",
+    "label": "3 pies (One pice)",
+    "value": {
+      "rupee": 0,
+      "anna": 0,
+      "pie": 3
+    },
+    "marks": ")|",
+    "strokes": "bowl-shaped line that runs underneath and rises on the right, then one upright stroke (the bowl is empty)",
+    "certain": true,
+    "note": "",
+    "width": 258,
+    "height": 160
+  },
+  {
+    "file": "money-6-pie.webp",
+    "kind": "money",
+    "label": "6 pies",
+    "value": {
+      "rupee": 0,
+      "anna": 0,
+      "pie": 6
+    },
+    "marks": ")||",
+    "strokes": "bowl-shaped line that runs underneath and rises on the right, then two upright strokes (the bowl is empty)",
+    "certain": false,
+    "note": "The right arm of the bowl curls over to the left at the top, close to the joined dash of 1 áná. Read strictly that would be 1 áná 6 pies; the label says 6 pies, so the curl is a flourish.",
+    "width": 342,
+    "height": 160
+  },
+  {
+    "file": "money-9-pie.webp",
+    "kind": "money",
+    "label": "9 pies",
+    "value": {
+      "rupee": 0,
+      "anna": 0,
+      "pie": 9
+    },
+    "marks": ")|||",
+    "strokes": "bowl-shaped line that runs underneath and rises on the right, then three upright strokes (the bowl is empty)",
+    "certain": true,
+    "note": "",
+    "width": 385,
+    "height": 160
+  },
+  {
+    "file": "money-1-anna.webp",
+    "kind": "money",
+    "label": "1 áná",
+    "value": {
+      "rupee": 0,
+      "anna": 1,
+      "pie": 0
+    },
+    "marks": "-)",
+    "strokes": "one short dash, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "Order given is left to right. The dash is joined to the right arm of the bowl.",
+    "width": 178,
+    "height": 160
+  },
+  {
+    "file": "money-2-anna.webp",
+    "kind": "money",
+    "label": "2 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 2,
+      "pie": 0
+    },
+    "marks": "--)",
+    "strokes": "two short dashes, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "Order given is left to right. The last dash is joined to the right arm of the bowl.",
+    "width": 195,
+    "height": 160
+  },
+  {
+    "file": "money-3-anna.webp",
+    "kind": "money",
+    "label": "3 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 3,
+      "pie": 0
+    },
+    "marks": "---)",
+    "strokes": "three short dashes, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "Order given is left to right. The last dash is joined to the right arm of the bowl.",
+    "width": 226,
+    "height": 160
+  },
+  {
+    "file": "money-4-anna.webp",
+    "kind": "money",
+    "label": "4 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 4,
+      "pie": 0
+    },
+    "marks": "|)",
+    "strokes": "one upright stroke, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "The stroke stands inside the bowl.",
+    "width": 174,
+    "height": 160
+  },
+  {
+    "file": "money-5-anna.webp",
+    "kind": "money",
+    "label": "5 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 5,
+      "pie": 0
+    },
+    "marks": "|-)",
+    "strokes": "one upright stroke, then one short dash, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "Order given is left to right. The dash is joined to the right arm of the bowl.",
+    "width": 176,
+    "height": 160
+  },
+  {
+    "file": "money-6-anna.webp",
+    "kind": "money",
+    "label": "6 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 6,
+      "pie": 0
+    },
+    "marks": "|--)",
+    "strokes": "one upright stroke, then two short dashes, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "Order given is left to right. The last dash is joined to the right arm of the bowl.",
+    "width": 235,
+    "height": 160
+  },
+  {
+    "file": "money-7-anna.webp",
+    "kind": "money",
+    "label": "7 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 7,
+      "pie": 0
+    },
+    "marks": "|---)",
+    "strokes": "one upright stroke, then three short dashes, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "Order given is left to right. The last dash is joined to the right arm of the bowl.",
+    "width": 249,
+    "height": 160
+  },
+  {
+    "file": "money-8-anna.webp",
+    "kind": "money",
+    "label": "8 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 8,
+      "pie": 0
+    },
+    "marks": "||)",
+    "strokes": "two upright strokes, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "The strokes stand inside the bowl.",
+    "width": 225,
+    "height": 160
+  },
+  {
+    "file": "money-9-anna.webp",
+    "kind": "money",
+    "label": "9 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 9,
+      "pie": 0
+    },
+    "marks": "||-)",
+    "strokes": "two upright strokes, then one short dash, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "Order given is left to right. The dash is joined to the right arm of the bowl.",
+    "width": 233,
+    "height": 160
+  },
+  {
+    "file": "money-12-anna.webp",
+    "kind": "money",
+    "label": "12 ánás",
+    "value": {
+      "rupee": 0,
+      "anna": 12,
+      "pie": 0
+    },
+    "marks": "|||)",
+    "strokes": "three upright strokes, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "The strokes stand inside the bowl.",
+    "width": 219,
+    "height": 160
+  },
+  {
+    "file": "money-1-rupee.webp",
+    "kind": "money",
+    "label": "R. 1.",
+    "value": {
+      "rupee": 1,
+      "anna": 0,
+      "pie": 0
+    },
+    "marks": "1)",
+    "strokes": "digit 1, then bowl-shaped line that runs underneath and rises on the right",
+    "certain": true,
+    "note": "",
+    "width": 152,
+    "height": 160
+  },
+  {
+    "file": "money-7-rupee-10-anna-4-pie.webp",
+    "kind": "money",
+    "label": "Rs. 7. 10. 4.",
+    "value": {
+      "rupee": 7,
+      "anna": 10,
+      "pie": 4
+    },
+    "marks": "7||--)|1",
+    "strokes": "digit 7, then two upright strokes, then two short dashes, then bowl-shaped line that runs underneath and rises on the right, then one upright stroke, then digit 1",
+    "certain": true,
+    "note": "The bowl starts at the tail of the 7 and its right arm carries the second dash. The foot of the last digit 1 touches the R of the printed label; the join was cut by hand.",
+    "width": 389,
+    "height": 160
+  },
+  {
+    "file": "weight-1-chhatank.webp",
+    "kind": "weight",
+    "label": "1",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 1
+    },
+    "marks": "S-",
+    "strokes": "S-shaped mark, then one short dash",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.'",
+    "width": 290,
+    "height": 160
+  },
+  {
+    "file": "weight-2-chhatank.webp",
+    "kind": "weight",
+    "label": "2",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 2
+    },
+    "marks": "S--",
+    "strokes": "S-shaped mark, then two short dashes",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.'",
+    "width": 261,
+    "height": 160
+  },
+  {
+    "file": "weight-3-chhatank.webp",
+    "kind": "weight",
+    "label": "3",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 3
+    },
+    "marks": "S---",
+    "strokes": "S-shaped mark, then three short dashes",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.'",
+    "width": 292,
+    "height": 160
+  },
+  {
+    "file": "weight-4-chhatank.webp",
+    "kind": "weight",
+    "label": "4",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 4
+    },
+    "marks": "S|o",
+    "strokes": "S-shaped mark, then one upright stroke, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.'",
+    "width": 219,
+    "height": 160
+  },
+  {
+    "file": "weight-6-chhatank.webp",
+    "kind": "weight",
+    "label": "6",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 6
+    },
+    "marks": "S|--",
+    "strokes": "S-shaped mark, then one upright stroke, then two short dashes",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.'",
+    "width": 336,
+    "height": 160
+  },
+  {
+    "file": "weight-7-chhatank.webp",
+    "kind": "weight",
+    "label": "7",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 7
+    },
+    "marks": "S|---",
+    "strokes": "S-shaped mark, then one upright stroke, then three short dashes",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.'",
+    "width": 366,
+    "height": 160
+  },
+  {
+    "file": "weight-8-chhatank.webp",
+    "kind": "weight",
+    "label": "8",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 8
+    },
+    "marks": "S||o",
+    "strokes": "S-shaped mark, then two upright strokes, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.'",
+    "width": 286,
+    "height": 160
+  },
+  {
+    "file": "weight-9-chhatank.webp",
+    "kind": "weight",
+    "label": "9",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 9
+    },
+    "marks": "S||-",
+    "strokes": "S-shaped mark, then two upright strokes, then one short dash",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.' The single dash is steep, with a small hook at its start, but is not an upright.",
+    "width": 251,
+    "height": 160
+  },
+  {
+    "file": "weight-12-chhatank.webp",
+    "kind": "weight",
+    "label": "12",
+    "value": {
+      "maund": 0,
+      "ser": 0,
+      "chhatank": 12
+    },
+    "marks": "S|||o",
+    "strokes": "S-shaped mark, then three upright strokes, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Chhaṭáñks.' The second and third strokes are joined at the foot.",
+    "width": 258,
+    "height": 160
+  },
+  {
+    "file": "weight-1-ser.webp",
+    "kind": "weight",
+    "label": "1",
+    "value": {
+      "maund": 0,
+      "ser": 1,
+      "chhatank": 0
+    },
+    "marks": "Z1",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 1",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.'",
+    "width": 149,
+    "height": 160
+  },
+  {
+    "file": "weight-2-ser.webp",
+    "kind": "weight",
+    "label": "2",
+    "value": {
+      "maund": 0,
+      "ser": 2,
+      "chhatank": 0
+    },
+    "marks": "Z2",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 2",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.'",
+    "width": 250,
+    "height": 160
+  },
+  {
+    "file": "weight-3-ser.webp",
+    "kind": "weight",
+    "label": "3",
+    "value": {
+      "maund": 0,
+      "ser": 3,
+      "chhatank": 0
+    },
+    "marks": "Z3",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 3",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.'",
+    "width": 155,
+    "height": 160
+  },
+  {
+    "file": "weight-4-ser.webp",
+    "kind": "weight",
+    "label": "4",
+    "value": {
+      "maund": 0,
+      "ser": 4,
+      "chhatank": 0
+    },
+    "marks": "Z4",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 4",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.'",
+    "width": 249,
+    "height": 160
+  },
+  {
+    "file": "weight-5-ser.webp",
+    "kind": "weight",
+    "label": "5",
+    "value": {
+      "maund": 0,
+      "ser": 5,
+      "chhatank": 0
+    },
+    "marks": "Z5",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 5",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.'",
+    "width": 186,
+    "height": 160
+  },
+  {
+    "file": "weight-6-ser.webp",
+    "kind": "weight",
+    "label": "6",
+    "value": {
+      "maund": 0,
+      "ser": 6,
+      "chhatank": 0
+    },
+    "marks": "Z6",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 6",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.'",
+    "width": 211,
+    "height": 160
+  },
+  {
+    "file": "weight-7-ser.webp",
+    "kind": "weight",
+    "label": "7",
+    "value": {
+      "maund": 0,
+      "ser": 7,
+      "chhatank": 0
+    },
+    "marks": "Z7",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 7",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.'",
+    "width": 154,
+    "height": 160
+  },
+  {
+    "file": "weight-8-ser.webp",
+    "kind": "weight",
+    "label": "8",
+    "value": {
+      "maund": 0,
+      "ser": 8,
+      "chhatank": 0
+    },
+    "marks": "Z8",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 8",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.' The 8 is form 1 of the three forms in the numerals row.",
+    "width": 202,
+    "height": 160
+  },
+  {
+    "file": "weight-9-ser.webp",
+    "kind": "weight",
+    "label": "9",
+    "value": {
+      "maund": 0,
+      "ser": 9,
+      "chhatank": 0
+    },
+    "marks": "Z9",
+    "strokes": "S-shaped mark with a long arc sweeping up over it, then digit 9",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.' The 9 is form 1 of the three forms in the numerals row.",
+    "width": 331,
+    "height": 160
+  },
+  {
+    "file": "weight-10-ser.webp",
+    "kind": "weight",
+    "label": "10",
+    "value": {
+      "maund": 0,
+      "ser": 10,
+      "chhatank": 0
+    },
+    "marks": "|o",
+    "strokes": "one upright stroke, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.' The same marks stand for 5 kaṭṭhás in the area table.",
+    "width": 155,
+    "height": 160
+  },
+  {
+    "file": "weight-11-ser.webp",
+    "kind": "weight",
+    "label": "11",
+    "value": {
+      "maund": 0,
+      "ser": 11,
+      "chhatank": 0
+    },
+    "marks": "|1",
+    "strokes": "one upright stroke, then digit 1",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.' The same marks stand for 6 kaṭṭhás in the area table.",
+    "width": 148,
+    "height": 160
+  },
+  {
+    "file": "weight-20-ser.webp",
+    "kind": "weight",
+    "label": "20",
+    "value": {
+      "maund": 0,
+      "ser": 20,
+      "chhatank": 0
+    },
+    "marks": "||",
+    "strokes": "two upright strokes",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.' No circle after the strokes, unlike 10.",
+    "width": 114,
+    "height": 160
+  },
+  {
+    "file": "weight-30-ser.webp",
+    "kind": "weight",
+    "label": "30",
+    "value": {
+      "maund": 0,
+      "ser": 30,
+      "chhatank": 0
+    },
+    "marks": "|||",
+    "strokes": "three upright strokes",
+    "certain": true,
+    "note": "Printed under the row heading 'Sers.' No circle after the strokes, unlike 10.",
+    "width": 164,
+    "height": 160
+  },
+  {
+    "file": "weight-1-maund-10-ser-10-chhatank.webp",
+    "kind": "weight",
+    "label": "1 Md. 10 Srs. 10 Chhṭks.",
+    "value": {
+      "maund": 1,
+      "ser": 10,
+      "chhatank": 10
+    },
+    "marks": "1So||--",
+    "strokes": "digit 1, then S-shaped mark, then small circle, then two upright strokes, then two short dashes",
+    "certain": false,
+    "note": "The mark between the 1 and the circle is drawn like the S-shaped mark (top turns right, foot turns left), not like the quarter stroke used for 10 ser in the row above. The value is the printed label; the marks alone do not give 10 ser.",
+    "width": 453,
+    "height": 160
+  },
+  {
+    "file": "area-1-dhur.webp",
+    "kind": "area",
+    "label": "1",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 1
+    },
+    "marks": "SS1",
+    "strokes": "two S-shaped marks, then digit 1",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 235,
+    "height": 160
+  },
+  {
+    "file": "area-2-dhur.webp",
+    "kind": "area",
+    "label": "2",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 2
+    },
+    "marks": "SS2",
+    "strokes": "two S-shaped marks, then digit 2",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 292,
+    "height": 160
+  },
+  {
+    "file": "area-3-dhur.webp",
+    "kind": "area",
+    "label": "3",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 3
+    },
+    "marks": "SS3",
+    "strokes": "two S-shaped marks, then digit 3",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 212,
+    "height": 160
+  },
+  {
+    "file": "area-4-dhur.webp",
+    "kind": "area",
+    "label": "4",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 4
+    },
+    "marks": "SS4",
+    "strokes": "two S-shaped marks, then digit 4",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 393,
+    "height": 160
+  },
+  {
+    "file": "area-5-dhur.webp",
+    "kind": "area",
+    "label": "5",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 5
+    },
+    "marks": "SS|o",
+    "strokes": "two S-shaped marks, then one upright stroke, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 289,
+    "height": 160
+  },
+  {
+    "file": "area-6-dhur.webp",
+    "kind": "area",
+    "label": "6",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 6
+    },
+    "marks": "SS|1",
+    "strokes": "two S-shaped marks, then one upright stroke, then digit 1",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 244,
+    "height": 160
+  },
+  {
+    "file": "area-7-dhur.webp",
+    "kind": "area",
+    "label": "7",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 7
+    },
+    "marks": "SS|2",
+    "strokes": "two S-shaped marks, then one upright stroke, then digit 2",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 322,
+    "height": 160
+  },
+  {
+    "file": "area-10-dhur.webp",
+    "kind": "area",
+    "label": "10",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 10
+    },
+    "marks": "SS||o",
+    "strokes": "two S-shaped marks, then two upright strokes, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 379,
+    "height": 160
+  },
+  {
+    "file": "area-11-dhur.webp",
+    "kind": "area",
+    "label": "11",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 11
+    },
+    "marks": "SS||1",
+    "strokes": "two S-shaped marks, then two upright strokes, then digit 1",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 297,
+    "height": 160
+  },
+  {
+    "file": "area-15-dhur.webp",
+    "kind": "area",
+    "label": "15",
+    "value": {
+      "bigha": 0,
+      "kattha": 0,
+      "dhur": 15
+    },
+    "marks": "SS|||o",
+    "strokes": "two S-shaped marks, then three upright strokes, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Dhurs.'",
+    "width": 412,
+    "height": 160
+  },
+  {
+    "file": "area-1-kattha.webp",
+    "kind": "area",
+    "label": "1",
+    "value": {
+      "bigha": 0,
+      "kattha": 1,
+      "dhur": 0
+    },
+    "marks": "S1",
+    "strokes": "S-shaped mark, then digit 1",
+    "certain": true,
+    "note": "Printed under the row heading 'Kaṭṭhás.'",
+    "width": 172,
+    "height": 160
+  },
+  {
+    "file": "area-2-kattha.webp",
+    "kind": "area",
+    "label": "2",
+    "value": {
+      "bigha": 0,
+      "kattha": 2,
+      "dhur": 0
+    },
+    "marks": "S2",
+    "strokes": "S-shaped mark, then digit 2",
+    "certain": true,
+    "note": "Printed under the row heading 'Kaṭṭhás.'",
+    "width": 247,
+    "height": 160
+  },
+  {
+    "file": "area-3-kattha.webp",
+    "kind": "area",
+    "label": "3",
+    "value": {
+      "bigha": 0,
+      "kattha": 3,
+      "dhur": 0
+    },
+    "marks": "S3",
+    "strokes": "S-shaped mark, then digit 3",
+    "certain": true,
+    "note": "Printed under the row heading 'Kaṭṭhás.'",
+    "width": 176,
+    "height": 160
+  },
+  {
+    "file": "area-4-kattha.webp",
+    "kind": "area",
+    "label": "4",
+    "value": {
+      "bigha": 0,
+      "kattha": 4,
+      "dhur": 0
+    },
+    "marks": "S4",
+    "strokes": "S-shaped mark, then digit 4",
+    "certain": true,
+    "note": "Printed under the row heading 'Kaṭṭhás.'",
+    "width": 335,
+    "height": 160
+  },
+  {
+    "file": "area-5-kattha.webp",
+    "kind": "area",
+    "label": "5",
+    "value": {
+      "bigha": 0,
+      "kattha": 5,
+      "dhur": 0
+    },
+    "marks": "|o",
+    "strokes": "one upright stroke, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Kaṭṭhás.' The same marks stand for 10 sers in the weight table.",
+    "width": 168,
+    "height": 160
+  },
+  {
+    "file": "area-6-kattha.webp",
+    "kind": "area",
+    "label": "6",
+    "value": {
+      "bigha": 0,
+      "kattha": 6,
+      "dhur": 0
+    },
+    "marks": "|1",
+    "strokes": "one upright stroke, then digit 1",
+    "certain": true,
+    "note": "Printed under the row heading 'Kaṭṭhás.' The same marks stand for 11 sers in the weight table.",
+    "width": 146,
+    "height": 160
+  },
+  {
+    "file": "area-10-kattha.webp",
+    "kind": "area",
+    "label": "10",
+    "value": {
+      "bigha": 0,
+      "kattha": 10,
+      "dhur": 0
+    },
+    "marks": "||o",
+    "strokes": "two upright strokes, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Kaṭṭhás.'",
+    "width": 199,
+    "height": 160
+  },
+  {
+    "file": "area-15-kattha.webp",
+    "kind": "area",
+    "label": "15",
+    "value": {
+      "bigha": 0,
+      "kattha": 15,
+      "dhur": 0
+    },
+    "marks": "|||o",
+    "strokes": "three upright strokes, then small circle",
+    "certain": true,
+    "note": "Printed under the row heading 'Kaṭṭhás.'",
+    "width": 269,
+    "height": 160
+  },
+  {
+    "file": "area-10-bigha-16-kattha-6-dhur.webp",
+    "kind": "area",
+    "label": "10 Bíghás. 16 Kṭs. 6 Dhurs.",
+    "value": {
+      "bigha": 10,
+      "kattha": 16,
+      "dhur": 6
+    },
+    "marks": "1o|||1|1",
+    "strokes": "digit 1, then small circle, then three upright strokes, then digit 1, then one upright stroke, then digit 1",
+    "certain": true,
+    "note": "The first of the three strokes stands apart; the other two are joined at the foot to the digit 1. No S-shaped mark is used.",
+    "width": 381,
+    "height": 160
+  }
+]

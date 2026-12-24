@@ -1,0 +1,16 @@
+{
+  "note": "Leave-one-style-out over thinned ink templates from Plates I and II (grouped equivalent signs). Simulated wobble is synthetic, not finger tracings.",
+  "templateCount": 259,
+  "clean": {
+    "n": 190,
+    "top1Pct": 67.9,
+    "top3Pct": 84.2,
+    "top5Pct": 88.9
+  },
+  "simulatedWobble": {
+    "n": 190,
+    "top1Pct": 60,
+    "top3Pct": 84.2,
+    "top5Pct": 87.9
+  }
+}

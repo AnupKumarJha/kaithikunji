@@ -1,6 +1,7 @@
 // Bundles the library and the command-line tool with esbuild and emits type declarations.
 import { execFileSync } from 'node:child_process';
-import { chmodSync, existsSync, mkdirSync } from 'node:fs';
+import { chmodSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
 
 const quiet = process.argv.includes('--quiet');
 let esbuild;
@@ -10,6 +11,22 @@ try {
   // Installed without dev dependencies: nothing to build, the published package already contains lib/ and bin/.
   process.exit(0);
 }
+
+/** Lets Vite-style `import x from './file?raw'` work identically in Node/esbuild bundles. */
+const rawQueryPlugin = {
+  name: 'raw-query',
+  setup(build) {
+    build.onResolve({ filter: /\?raw$/ }, (args) => ({
+      path: resolve(dirname(args.importer), args.path.replace(/\?raw$/, '')),
+      namespace: 'raw-text',
+    }));
+    build.onLoad({ filter: /.*/, namespace: 'raw-text' }, (args) => ({
+      contents: readFileSync(args.path, 'utf8'),
+      loader: 'text',
+    }));
+  },
+};
+
 mkdirSync('lib', { recursive: true });
 mkdirSync('bin', { recursive: true });
 const shared = {
@@ -18,7 +35,8 @@ const shared = {
   format: 'esm',
   target: 'node20',
   logLevel: quiet ? 'error' : 'info',
-  loader: { '.csv': 'text', '.txt': 'text' },
+  loader: { '.csv': 'text', '.txt': 'text', '.tsv': 'text' },
+  plugins: [rawQueryPlugin],
 };
 await esbuild.build({
   ...shared,

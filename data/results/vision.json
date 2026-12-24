@@ -1,0 +1,67 @@
+{
+  "xiiiTracing": {
+    "n": 205,
+    "top1Pct": 50.2,
+    "top3Pct": 69.8,
+    "top5Pct": 81,
+    "chartDefault": false
+  },
+  "spotting": {
+    "trials": 81,
+    "top1Pct": 44.4,
+    "top3Pct": 67.9,
+    "top5Pct": 72.8,
+    "mAP": 0.563,
+    "labelExperiment": false,
+    "byHand": {
+      "XIII": {
+        "trials": 6,
+        "linesDetected": 8,
+        "linesTruth": 9,
+        "top1Pct": 83.3,
+        "top3Pct": 100,
+        "top5Pct": 100
+      },
+      "V": {
+        "trials": 21,
+        "linesDetected": 19,
+        "linesTruth": 24,
+        "top1Pct": 42.9,
+        "top3Pct": 66.7,
+        "top5Pct": 81
+      },
+      "VIa": {
+        "trials": 14,
+        "linesDetected": 17,
+        "linesTruth": 19,
+        "top1Pct": 21.4,
+        "top3Pct": 50,
+        "top5Pct": 50
+      },
+      "VIb": {
+        "trials": 15,
+        "linesDetected": 14,
+        "linesTruth": 19,
+        "top1Pct": 66.7,
+        "top3Pct": 93.3,
+        "top5Pct": 93.3
+      },
+      "VIIa": {
+        "trials": 12,
+        "linesDetected": 19,
+        "linesTruth": 22,
+        "top1Pct": 16.7,
+        "top3Pct": 41.7,
+        "top5Pct": 41.7
+      },
+      "VIIb": {
+        "trials": 13,
+        "linesDetected": 14,
+        "linesTruth": 18,
+        "top1Pct": 53.8,
+        "top3Pct": 69.2,
+        "top5Pct": 76.9
+      }
+    }
+  }
+}

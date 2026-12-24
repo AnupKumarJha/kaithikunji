@@ -1,0 +1,429 @@
+{
+  "hand": "XVIII",
+  "plate": "XVIII",
+  "page": "i48",
+  "text_page": "i49",
+  "title": "Criminal petition",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "27 máh Ak'tubar (27 October, year not written): the day of the event. The petition itself has no date.",
+  "lines": [
+    {
+      "id": "XVIII-01",
+      "n": 1,
+      "block": "body",
+      "page": "i48",
+      "rotate": 0,
+      "polygon": [
+        [
+          315,
+          1455
+        ],
+        [
+          2790,
+          1365
+        ],
+        [
+          2790,
+          1660
+        ],
+        [
+          315,
+          1605
+        ]
+      ],
+      "roman": "Garíb par'wor salámat. Phad'wí araj rasá hotá hai ka",
+      "roman_source": "printed",
+      "written": "गरीब परवोर शलामत फदबी अरज रशा होता है क",
+      "doubts": [
+        {
+          "word": 4,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "No dot below, so written ब by this hand's own rule; the word needs व."
+        },
+        {
+          "word": 5,
+          "written": "अ",
+          "could_be": [
+            "ख"
+          ],
+          "why": "The first letter is blotted, written over something else. It opens with the loop of the full letter अ of line 7 and ends in the strokes that अ and ख share; the word needs अ."
+        }
+      ],
+      "notes": "A wide gap follows शलामत. The व of परवोर has a dot below. The last word is plain क with no vowel sign, as printed.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "गरीब परवोर सलामत. फदवी अरज रसा होता है क"
+    },
+    {
+      "id": "XVIII-02",
+      "n": 2,
+      "block": "body",
+      "page": "i48",
+      "rotate": 0,
+      "polygon": [
+        [
+          325,
+          1700
+        ],
+        [
+          2890,
+          1680
+        ],
+        [
+          2890,
+          2005
+        ],
+        [
+          325,
+          2010
+        ]
+      ],
+      "roman": "batáríkh 27 máh Ak'tubar ko ham wás't naháne ke taláv mo játe the : woháḥ",
+      "roman_source": "printed",
+      "written": "बतारीख २७ माह अकतुबर को हम वाशत नहाने के तलाब मो जाते थे वोहाः",
+      "doubts": [
+        {
+          "word": 10,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "No dot below, so written ब by this hand's own rule; the word needs व. (talab with b is also a common form.)"
+        },
+        {
+          "word": 14,
+          "written": "हाः",
+          "could_be": [
+            "हांः",
+            "हः"
+          ],
+          "why": "A tick or blob joins the upright of ा before the two dots; the same word in line 4 is without it, so it is taken as a slip of the pen."
+        }
+      ],
+      "notes": "The figure 7 and the u of अकतुबर have long tails sweeping left. The last word ends in two dots like a colon, printed ḥ and written here as visarga. The colon after 'the' in the print is not in the ink.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "बतारीख 27 माह अकतुबर को हम वासत नहाने के तलाव मो जाते थे : वोहाः"
+    },
+    {
+      "id": "XVIII-03",
+      "n": 3,
+      "block": "body",
+      "page": "i48",
+      "rotate": 0,
+      "polygon": [
+        [
+          330,
+          2010
+        ],
+        [
+          2830,
+          2030
+        ],
+        [
+          2830,
+          2310
+        ],
+        [
+          330,
+          2215
+        ]
+      ],
+      "roman": "par Śakh Mahad Alí wogarah ham so be wojah wás't naháne ke tak'rár kíá,",
+      "roman_source": "printed",
+      "written": "पर शख महद अली वोगरह हम शो बे वोजह वाशत नहाने के तकरार कीआ",
+      "doubts": [],
+      "notes": "The accent of Ś is printed as a separate mark after the S. A grey speck between ने and के is a stain, not an anusvara. The third श (वाशत) is filled with ink. Specks under the g of wogarah on the text page are not printed dots.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "पर शख महद अली वोगरह हम सो बे वोजह वासत नहाने के तकरार कीआ,"
+    },
+    {
+      "id": "XVIII-04",
+      "n": 4,
+      "block": "body",
+      "page": "i48",
+      "rotate": 0,
+      "polygon": [
+        [
+          320,
+          2240
+        ],
+        [
+          2810,
+          2310
+        ],
+        [
+          2810,
+          2600
+        ],
+        [
+          320,
+          2470
+        ]
+      ],
+      "roman": "wo mos'ted laṛáí kar'ne ko ham se hoá. Agar dárogá sáh woháḥ par ná",
+      "roman_source": "printed",
+      "written": "वो मोशतेद लडाइ करने को हम शे होआ अगर दारोगा शाह वोहाः पर ना",
+      "doubts": [],
+      "notes": "The ड of लडाइ has no dot and its last letter is the full letter इ with a long tail. शाह is short for sáhab, as Grierson explains. वोहाः ends in two dots, as in line 2.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "वो मोसतेद लड़ाई करने को हम से होआ. अगर दारोगा साह वोहाः पर ना"
+    },
+    {
+      "id": "XVIII-05",
+      "n": 5,
+      "block": "body",
+      "page": "i48",
+      "rotate": 0,
+      "polygon": [
+        [
+          330,
+          2480
+        ],
+        [
+          2800,
+          2560
+        ],
+        [
+          2800,
+          2770
+        ],
+        [
+          330,
+          2730
+        ]
+      ],
+      "roman": "hote, to bai śak hamárá ján játá. Is wás't dar'khás't hájá guj'rán",
+      "roman_source": "printed",
+      "written": "होते तो बै शक हमारा जान जाता इश वाशत दरखाशत हाजा गुजरान",
+      "doubts": [],
+      "notes": "The accent of ś is printed as a separate mark after the s. The upright of ग and the u of गुजरान are one stroke, a wide hook to the left. The 5 beside the line is the printer's.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "होते, तो बै शक हमारा जान जाता. इस वासत दरखासत हाजा गुजरान"
+    },
+    {
+      "id": "XVIII-06",
+      "n": 6,
+      "block": "body",
+      "page": "i48",
+      "rotate": 0,
+      "polygon": [
+        [
+          365,
+          2700
+        ],
+        [
+          2810,
+          2790
+        ],
+        [
+          2810,
+          3000
+        ],
+        [
+          365,
+          2975
+        ]
+      ],
+      "roman": "kar, umed'wár hai ke is bát ká tah'kíká mo. khás In's'pag'ṭar",
+      "roman_source": "printed",
+      "written": "कर उमेदवार है के इश बात का तहकीका मो: खाश इनशपगटर",
+      "doubts": [],
+      "notes": "The tail of द runs into the dot below व in उमेदवार. मो is followed by two dots, the mark of an abbreviation (Grierson: munásib). ट has the shape of the figure 2.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9744
+      },
+      "normal": "कर, उमेदवार है के इस बात का तहकीका मो. खास इनसपगटर"
+    },
+    {
+      "id": "XVIII-07",
+      "n": 7,
+      "block": "body",
+      "page": "i48",
+      "rotate": 0,
+      "polygon": [
+        [
+          355,
+          3010
+        ],
+        [
+          2870,
+          2985
+        ],
+        [
+          2870,
+          3300
+        ],
+        [
+          355,
+          3160
+        ]
+      ],
+      "roman": "Sáhab ká phar'mákar dád rasí hamárá phar'máá jawai, ke phad'wí ká hak",
+      "roman_source": "printed",
+      "written": "शहब क फरमाकर दाद रशी हमारा फरमाआ जावै के फदबी का हक",
+      "doubts": [
+        {
+          "word": 10,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "No dot below, so written ब by this hand's own rule; the word needs व. The व of जावै just before it has one."
+        }
+      ],
+      "notes": "Three differences from the print, each checked at high enlargement. शहब has one upright after the loop of श; that upright belongs to श itself, and शा has two (रशा line 1, शाह line 4). The next word is क with no upright, print ká. जावै has the upright of ा, print jawai. The ी of फदबी ends in a deep sweep to the left. The आ of फरमाआ is the looped form.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9756
+      },
+      "normal": "साहब का फरमाकर दाद रसी हमारा फरमाआ जवै, के फदवी का हक"
+    },
+    {
+      "id": "XVIII-08",
+      "n": 8,
+      "block": "body",
+      "page": "i48",
+      "rotate": 0,
+      "polygon": [
+        [
+          330,
+          3160
+        ],
+        [
+          1000,
+          3160
+        ],
+        [
+          1000,
+          3335
+        ],
+        [
+          330,
+          3335
+        ]
+      ],
+      "roman": "rasí howau.",
+      "roman_source": "printed",
+      "written": "रशी होवौ",
+      "doubts": [],
+      "notes": "The व has a dot below and two bars with an upright. Two long strokes fill the rest of the line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "रसी होवौ."
+    },
+    {
+      "id": "XVIII-09",
+      "n": 9,
+      "block": "signature",
+      "page": "i48",
+      "rotate": 27,
+      "polygon": [
+        [
+          680,
+          3682
+        ],
+        [
+          1606,
+          3207
+        ],
+        [
+          1678,
+          3343
+        ],
+        [
+          746,
+          3805
+        ]
+      ],
+      "roman": "Ar'jí Phad'wí Gir'dhárí",
+      "roman_source": "printed",
+      "written": "अरजी फदबी गीरधारी",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "No dot below, so written ब by this hand's own rule; the word needs व."
+        },
+        {
+          "word": 3,
+          "written": "धा",
+          "could_be": [
+            "मा"
+          ],
+          "why": "The letter is filled with ink and crossed by the headline, so its outline is close to म; the name is Girdhárí."
+        }
+      ],
+      "notes": "Written on a slope rising to the right, under a ruled headline; the body has no headline. A flourish joins अ to the headline at the left. The flag of फ ends in a small hook on the headline; it has no right-hand stem, so it is not the i sign.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "अरजी फदवी गिरधारी"
+    },
+    {
+      "id": "XVIII-10",
+      "n": 10,
+      "block": "signature",
+      "page": "i48",
+      "rotate": 25,
+      "polygon": [
+        [
+          956,
+          3702
+        ],
+        [
+          1462,
+          3461
+        ],
+        [
+          1491,
+          3517
+        ],
+        [
+          997,
+          3779
+        ]
+      ],
+      "roman": "Lál.",
+      "roman_source": "printed",
+      "written": "लाल",
+      "doubts": [],
+      "notes": "On the same slope as the line above. A long stroke fills the space after the word.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "लाल."
+    }
+  ],
+  "translation_en": "May it please your Worship,—My complaint is that on the 27th October I went into the tank to bathe. There Shaiḵẖ Mahad 'Alí and others without a cause quarrelled with me about bathing, and made ready to fight with me. If the Sub-Inspector Sáhab (sáh = sáhab) had not been there I should undoubtedly have been killed. For this reason I file this petition in the hope that the Inspector himself may be directed to hold a proper (mo = munásib) investigation, that redress be ordered, and justice done me.\n\nThe Petition of Girdhárí Lál.",
+  "footnotes": "",
+  "reader_notes": "A thick-penned Patna hand with separate letters, no headline except over the signature, no gaps between words and no hyphens at line ends. b and v: ब, प and व share one sign, open at the top left; व is marked by a heavy dot or short dash below at the left (परवोर, वाशत, वो, वोगरह, वोजह, उमेदवार, जावै, होवौ). Rule used: dot = व, no dot = ब. The dot is missing in फदबी all three times and in तलाब, and each of these is logged as a doubt. The ink does not tell ब from प; they are written by the word, and this is said once here, not at every word. अ and ख also share one sign, three joined strokes; it is read as ख in बतारीख, शख, दरखाशत and खाश and as अ in अकतुबर, अली, कीआ, होआ, अगर and अरजी, by the word. There is a second, looped form of अ (फरमाआ in line 7, probably अरज in line 1). Only श is used for every s: a loop on a stem and then a separate upright, so शा has two uprights. ए is one long bar that often reaches over the next letter, ऐ two bars, ओ a bar with an upright, औ two bars with an upright. Short and long i have one sign, written ी, also in गीरधारी; the full letter i has one form, written इ. u is always a sweep to the left. ह and इ have long tails below the line with no value. ल is a figure 8 with a bar. No nasal dot anywhere. Two dots mark the abbreviation मो: and also end वोहाः, where Grierson prints ḥ. Not explained by rules R1 to R12: लडाइ (undotted ड for ṛ), शहब and क (ा left out), जावै (ा where the print has none). The accent on S and s is a separate mark in the print and is given as Ś, ś. The space before a colon is kept as printed. In the English, the kh of Shaikh has a line under each letter and the opening words are in small capitals. Conversion to Devanagari (field normal) goes wrong in these places: ḥ is not converted (woháḥ gives वोहाḥ, lines 2 and 4); stops and commas are carried through; figures stay in Latin digits.",
+  "translation_hi": "ग़रीब-परवर, सलामत।\n\nमेरी अर्ज़ यह है कि 27 अक्टूबर को मैं नहाने के लिए तालाब में गया था। वहाँ शेख़ महद अली वग़ैरह ने बिना किसी वजह के नहाने की बात पर मुझसे झगड़ा किया और मुझसे लड़ने को तैयार हो गए। अगर दारोग़ा साहब वहाँ न होते तो बेशक मेरी जान चली जाती। इसलिए यह दरख़्वास्त देकर उम्मीद करता हूँ कि ख़ुद इंस्पेक्टर साहब को इस मामले की ठीक (मुनासिब) जाँच करने का हुक्म हो, मेरी फ़रियाद सुनी जाए और मुझे मेरा हक़ मिले।\n\nअर्ज़ी देने वाला: गिरधारी लाल।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "split": "test"
+}

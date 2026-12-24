@@ -1,0 +1,304 @@
+{
+  "hand": "XXVIa",
+  "plate": "XXVI",
+  "page": "i58",
+  "text_page": "i59",
+  "title": "Receipt on back of a summons",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "not dated",
+  "translation_en": "May it please your Worship,—I have been served by Niyámat ’Alí chaprasí of the Criminal Court of District Patna, with a notice calling upon me to give evidence in the case Bihárí Siñh v. Śiv Ṭahal Siñh, and have made myself acquainted with its import. I shall accordingly carry out the Court’s order and give evidence on the appointed date. For this reason I have given this receipt, in order that it may be of use when needful. The representation of Durgá Práśad.",
+  "translation_hi": "ग़रीब-परवर, सलाम। आगे यह कि फ़िदवी के नाम एक हुक्मनामा, मुक़दमा बिहारी सिंह मुद्दई बनाम शिव टहल सिंह में गवाही देने के लिए, ज़िला पटना की फ़ौजदारी अदालत के चपरासी नियामत अली के हाथ पहुँचा। उसके मज़मून से वाक़िफ़ और आगाह हुए। चुनाँचे सरकार के हुक्म के मुताबिक़ हुक्म की तामील करके मुक़र्रर तारीख़ पर गवाही देंगे। इसलिए यह रसीद लिख दी कि वक़्त पर काम आवे।\nअर्ज़ी दुर्गा प्रसाद।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. Upper of the two pieces on the plate. A square, upright hand; headline over line 1 only. b and v: व is the open प shape with a dot below at the left, missing only in the last word of line 6; ब has no dot and curls in at the top. श is the only sibilant. i has one sign, written ी; u has one, written ु. क is like the figure 3; before u the letter ह is cut down to the same shape, but its tail is a separate stroke at the lower left. ए is given as ए whether or not it has a stroke above. ल is a small 8. The translation prints Práśad, the reading Praśád. Printed reading: the raised comma of the print is given as a straight '. The type has no single letter for s or for a capital A with an acute and sets the mark after the letter; these are given as ś, Ś, Á, as in the other plates. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: माकररे for mokarare; वाशते where the print has was'te; आपे for áwe; the abbreviation मा: for má. Converter (normal): the hyphen of muda-i stays; Singh gives सिन्घ, with a conjunct for the nasal. The box of line 5 was widened a little after reading, so that vowel strokes and tails are whole; the files in boxes/ are unchanged.",
+  "agreement": {
+    "roman": {
+      "agreement": 0.9872,
+      "distance": 4,
+      "length": 313,
+      "identical_lines": 3
+    },
+    "written": {
+      "agreement": 0.9963,
+      "distance": 1,
+      "length": 269,
+      "identical_lines": 6
+    }
+  },
+  "lines": [
+    {
+      "id": "XXVIa-01",
+      "n": 1,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          348,
+          505
+        ],
+        [
+          2921,
+          515
+        ],
+        [
+          2921,
+          718
+        ],
+        [
+          348,
+          756
+        ]
+      ],
+      "block": "body",
+      "roman": "Garíb par'war salám. Áge ek kitá eh'kám banám phid'wí wás'te",
+      "roman_source": "printed",
+      "written": "गरीब परवर शलाम आगे एक कीता एहकाम बनाम फीदवी वाशते",
+      "normal": "गरीब परवर सलाम. आगे एक किता एहकाम बनाम फिदवी वासते",
+      "doubts": [],
+      "notes": "A headline runs over this line only, with a wide gap after शलाम. ए of एक and एहकाम has a stroke above, taken as part of the letter. All three व have a dot below. A speck under the h of phid'wí on the text page is dirt, not a printed dot.",
+      "agreement": {
+        "roman": 0.9783,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIa-02",
+      "n": 2,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          372,
+          790
+        ],
+        [
+          2942,
+          765
+        ],
+        [
+          2942,
+          997
+        ],
+        [
+          372,
+          1014
+        ]
+      ],
+      "block": "body",
+      "roman": "ádáe śahádat ba mokadame Bihárí Singh muda-i banám Siv Ṭahal Singh",
+      "roman_source": "printed",
+      "written": "आदाए शहादत ब मोकदमे बीहारी शींघ मुदइ बनाम शीव टहल शींघ",
+      "normal": "आदाए शहादत ब मोकदमे बिहारी सिन्घ मुदइ बनाम सिव टहल सिन्घ",
+      "doubts": [],
+      "notes": "A nasal mark stands high over each शींघ. The dot of व in शीव lies under the arch of i. ए of आदाए has no stroke above. The tail of इ in मुदइ touches the next ब.",
+      "agreement": {
+        "roman": 0.9818,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIa-03",
+      "n": 3,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          370,
+          1060
+        ],
+        [
+          2922,
+          1010
+        ],
+        [
+          2922,
+          1277
+        ],
+        [
+          370,
+          1279
+        ]
+      ],
+      "block": "body",
+      "roman": "má. Neámat Alí chap'rásí moh'kame phauj'dárí jile Paṭ'ná se pahuchá.",
+      "roman_source": "printed",
+      "written": "मा: नेआमत अली चपराशी मोहकमे फौजदारी जीले पटना शे पहुचा",
+      "normal": "मा. नेआमत अली चपरासी मोहकमे फौजदारी जिले पटना से पहुचा.",
+      "doubts": [],
+      "notes": "मा is an abbreviation (probably for márphat), marked by two pairs of dots. The au of फौ is one waved mark. The ह of पहुचा has only its upper part, like the figure 3, with the u as a separate tail at the lower left: the same हु as in हुए and हुकुम of line 4.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIa-04",
+      "n": 4,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          373,
+          1345
+        ],
+        [
+          2944,
+          1320
+        ],
+        [
+          2944,
+          1564
+        ],
+        [
+          373,
+          1614
+        ]
+      ],
+      "block": "body",
+      "roman": "Maj'mún se us ke wákiph wo ágáh hue. Chunán'che bamojib hukum",
+      "roman_source": "printed",
+      "written": "मजमुन शे उश के वाकीफ वो आगाह हुए चुनानचे बमोजीब हुकुम",
+      "normal": "मजमून से उस के वाकिफ वो आगाह हुए. चुनानचे बमोजिब हुकुम",
+      "doubts": [],
+      "notes": "हु in हुए and हुकुम is a sign like the figure 3 with a separate tail; कु in हुकुम is a 3 with the tail at its foot. The end of the line runs downhill and is crowded. Dot below व.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIa-05",
+      "n": 5,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          391,
+          1555
+        ],
+        [
+          2917,
+          1540
+        ],
+        [
+          2917,
+          1796
+        ],
+        [
+          391,
+          1808
+        ]
+      ],
+      "block": "body",
+      "roman": "sar'kár ke támil hukum ká kar ke ba táríkh mokarare ke ádáe śahádat",
+      "roman_source": "printed",
+      "written": "शरकार के तामील हुकुम का कर के ब तारीख माकररे के आदाए शहादत",
+      "normal": "सरकार के तामिल हुकुम का कर के ब तारीख मोकररे के आदाए शहादत",
+      "doubts": [],
+      "notes": "The small 5 in the margin is a printed line number. No e stroke stands over मा of word 10, only an upright after it; the print has mokarare. ए of आदाए has no stroke above.",
+      "agreement": {
+        "roman": 0.9815,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIa-06",
+      "n": 6,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          383,
+          1888
+        ],
+        [
+          2829,
+          1860
+        ],
+        [
+          2829,
+          2142
+        ],
+        [
+          383,
+          2082
+        ]
+      ],
+      "block": "body",
+      "roman": "karege. Is was'te ih rasíd likh díá ke wak't par kám áwe.",
+      "roman_source": "printed",
+      "written": "करेगे इश वाशते इह रशीद लीख दीआ के वकत पर काम आपे",
+      "normal": "करेगे. इस वसते इह रसीद लिख दीआ के वकत पर काम आवे.",
+      "doubts": [
+        {
+          "word": 12,
+          "written": "आपे",
+          "could_be": [
+            "आवे"
+          ],
+          "why": "the letter has the open shape of प and no dot below, while every other व in this hand has one; the word is áwe"
+        }
+      ],
+      "notes": "The print has was'te with a short a; the scribe wrote वाशते. The long i of लीख and दीआ have very long down-strokes. A rising dash closes the text.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIa-07",
+      "n": 7,
+      "page": "i58",
+      "rotate": 0,
+      "polygon": [
+        [
+          634,
+          2106
+        ],
+        [
+          1964,
+          2150
+        ],
+        [
+          1964,
+          2312
+        ],
+        [
+          634,
+          2302
+        ]
+      ],
+      "block": "signature",
+      "roman": "Ar'jí Dur'gá Praśád.",
+      "roman_source": "printed",
+      "written": "अरजी दुरगा प्रशाद",
+      "normal": "अरजी दुरगा प्रशाद.",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "अरजी",
+          "could_be": [
+            "अरज"
+          ],
+          "why": "a small scribble: अ is two bars and a stem, ज one arch, and the last stroke runs into the long line; in अरजी of Plate XXVIb the long i runs into a line in the same way"
+        },
+        {
+          "word": 3,
+          "written": "प्रशाद",
+          "could_be": [
+            "परशाद",
+            "पुशाद"
+          ],
+          "why": "a short rising dash under प is taken as the joined र; it is longer than the dot of व and stands in the middle"
+        }
+      ],
+      "notes": "A signature in smaller letters. A long line drawn from the first word runs over the whole, with two rules after the name. The u of दु runs round the letter and over its top.",
+      "agreement": {
+        "roman": 0.9333,
+        "written": 0.9333
+      }
+    }
+  ],
+  "split": "test"
+}

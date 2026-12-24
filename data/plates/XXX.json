@@ -1,0 +1,579 @@
+{
+  "hand": "XXX",
+  "plate": "XXX",
+  "page": "i64",
+  "text_page": "i65",
+  "title": "Tirhutí letter continued",
+  "place": "not stated",
+  "style": "Tirhutí Kayathí running hand and dialect (stated on the page of Plate XXIX)",
+  "date": "not stated",
+  "translation_en": "Do not trouble your mind about anything. Your goods and chattels which have got spoilt will arrive (here), and then I shall have no anxiety about them.\nGive my respects to your husband’s father. Moreover, it is a long time since you have dunned Bholá Sahu. You know what sort of person my son is ; so quickly collect the money, or we shall afterwards repent. He has sold all the paddy in the granary ; how long will it be before good sense comes to this fool. My blessing to Gobind Bábú.\n(Herewith are sent.) Rupees. Slabs of mango conserve.\nFor the Bridegroom of Rahiká, 2 2\nFor Lakshmí Debí, 2 2\nFor the little people, 2 2",
+  "translation_hi": "किसी बात का मन में अंदेशा मत रखिए। आपकी जो चीज़-वस्तु ख़राब हुई है, वह सब पहुँच जाएगी, तब मैं निश्चिंत होऊँगा।\nश्री समधी जी को प्रणाम। आगे, भोला साहु से आप लोगों को तक़ाज़ा किए बहुत दिन हो गए, आप तक़ाज़ा नहीं करते। मेरा बेटा जैसा है, सो आप ख़ूब जानते हैं। जल्दी रुपया वसूल कीजिए, नहीं तो पीछे पछताएँगे। उसने बखार का सारा धान बेच लिया। इस बेवक़ूफ़ को अच्छी अक़्ल कब तक आएगी? श्री बाबू गोबिंद को आशीष।\n(इसके साथ भेजे जाते हैं:) रुपए; अमावट की पट्टियाँ।\nरहिका के पाहुन (दूल्हे) के लिए: 2 रुपए, 2 पट्टियाँ।\nश्री लछमी दाई के लिए: 2 रुपए, 2 पट्टियाँ।\nश्री छोटी जनी के लिए: 2 रुपए, 2 पट्टियाँ।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. The two readers gave the same letters in every line. Every word was looked at once more against the ink, since two machine readers can share a mistake; one reading was changed, जंनी for जेनी in line 14, and is given as a doubt. The second half of the letter of Plate XXIX, in the same hand; see the notes there. b and v: the same curled cup on a stem; the only v is in वोशुल, line 7, with a dash below, and b never has a mark. The dot of v is not written as a nukta; the dots of तक़ाज़ा are. s is always श. Every i is one tall arch joined to the letter, written ी; one u sign for both lengths, written ु. ए is an e-shape with one stroke above, the plain Tirhuti e of Plate II; ऐ is अ with two strokes. ट is z-like, ध has a flag at the left. Doubled and joined consonants are written apart, except प्र and न्ह. Nasals are thick squarish dots. Roman text: the raised comma of the print is given as a straight '. The type sets the accent of s, S and A as a separate mark after the letter; these are given as ś, Ś, Á; ásíkh in line 10 is printed with a plain s. Word numbers in the doubts count the words of 'written'. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: अमौठ for Amauṭ, जंनी for Janí, and the long a and the dotted ज of तक़ाज़ा for taḳazá. The first two are open to a human reader. In the translation Grierson gives 'your husband’s father' for samadhí, which is usually the father of one's child's husband or wife. Converter (normal): ḳ is not known to it, so taḳazá in line 5 comes out as तḳअजा; ñ, the nasal mark of the print, becomes the letter ञ; añhák and beñch are built as conjuncts with ञ; printed figures stay in Latin digits.",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 396,
+      "identical_lines": 14
+    },
+    "written": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 325,
+      "identical_lines": 14
+    }
+  },
+  "lines": [
+    {
+      "id": "XXX-01",
+      "n": 1,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          429,
+          460
+        ],
+        [
+          2896,
+          402
+        ],
+        [
+          2902,
+          684
+        ],
+        [
+          435,
+          743
+        ]
+      ],
+      "block": "body",
+      "roman": "Kauno bátak man meñ andeśá matí rákhí, je chíj bas't",
+      "roman_source": "printed",
+      "written": "कौनो बातक मन में अंदेशा मती राखी जे चीज बशत",
+      "normal": "कौनो बातक मन में अन्देशा मती राखी, जे चीज बसत",
+      "doubts": [],
+      "notes": "में has a stroke and a short tick for the nasal.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-02",
+      "n": 2,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          462,
+          668
+        ],
+        [
+          2863,
+          631
+        ],
+        [
+          2867,
+          910
+        ],
+        [
+          467,
+          947
+        ]
+      ],
+      "block": "body",
+      "roman": "sabh añhák nok'sán bhel achh, se sabh pahuchat;",
+      "roman_source": "printed",
+      "written": "शभ अंहाक नोकशान भेल अछ शे शभ पहुचत",
+      "normal": "सभ अंहाक नोकसान भेल अछ, से सभ पहुचत;",
+      "doubts": [],
+      "notes": "The nasal dot of अंहाक stands between अ and ह and is given to अ, as in the print. No nasal on पहुचत. The o stroke of नो is bent like a cup.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-03",
+      "n": 3,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          449,
+          911
+        ],
+        [
+          2035,
+          854
+        ],
+        [
+          2043,
+          1078
+        ],
+        [
+          457,
+          1135
+        ]
+      ],
+      "block": "body",
+      "roman": "takhan ham niś'chint hoeb.",
+      "roman_source": "printed",
+      "written": "तखन हम नीशचींत होएब ॥",
+      "normal": "तखन हम निशचिन्त होएब.",
+      "doubts": [],
+      "notes": "The upright of श runs into च, which has lost its left point. The nasal of चीं is a clear dot. Two upright bars and a point close the paragraph.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-04",
+      "n": 4,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          457,
+          1197
+        ],
+        [
+          2753,
+          1137
+        ],
+        [
+          2761,
+          1426
+        ],
+        [
+          464,
+          1486
+        ]
+      ],
+      "block": "body",
+      "roman": "Śrí sam'dhí jí ke pranám. Ágá Bholá Sáhu ke",
+      "roman_source": "printed",
+      "written": "श्री शमधी जी के प्रनाम । आगा भोला शाहु के",
+      "normal": "श्री समधी जी के प्रनाम. आगा भोला साहु के",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "श्री",
+          "could_be": [
+            "भु",
+            "श्रु"
+          ],
+          "why": "a cursive sign: a loop and an arch like अ or भ, with a separate hook below that looks like u and stands for r and i together. The letters cannot be told apart in it; read as श्री from the word and because the same sign stands for Śrí everywhere on Plates XXIX and XXX"
+        }
+      ],
+      "notes": "r in प्र is a slanting stroke through the foot of प. The full stop is a wavy upright and a point.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-05",
+      "n": 5,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          453,
+          1443
+        ],
+        [
+          2663,
+          1351
+        ],
+        [
+          2676,
+          1664
+        ],
+        [
+          466,
+          1756
+        ]
+      ],
+      "block": "body",
+      "roman": "bahut din bhelain, añháñ lokani taḳazá nahiñ",
+      "roman_source": "printed",
+      "written": "बहुत दीन भेलैन अंहां लोकनी तक़ाज़ा नहीं",
+      "normal": "बहुत दिन भेलैन, अंहां लोकनि तकजा नहिं",
+      "doubts": [],
+      "notes": "Dots below क and ज of तक़ाज़ा for the Persian sounds; the print dots only the k and has a short a after it, the ink a long one. A round black spot below बहुत is not writing.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-06",
+      "n": 6,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          457,
+          1749
+        ],
+        [
+          2648,
+          1645
+        ],
+        [
+          2663,
+          1960
+        ],
+        [
+          472,
+          2064
+        ]
+      ],
+      "block": "body",
+      "roman": "karai chhíain. Ham'rá beṭá jehan chhath, se khúb",
+      "roman_source": "printed",
+      "written": "करै छीऐन हमरा बेटा जेहन छथ शे खुब",
+      "normal": "करै छीऐन. हमरा बेटा जेहन छथ, से खूब",
+      "doubts": [],
+      "notes": "ऐ is अ with two strokes above, the Tirhuti ai of Plate II. The point after chhíain is not in the ink.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-07",
+      "n": 7,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          473,
+          2001
+        ],
+        [
+          2642,
+          1885
+        ],
+        [
+          2658,
+          2184
+        ],
+        [
+          489,
+          2301
+        ]
+      ],
+      "block": "body",
+      "roman": "janai chhí; jal'dí rupaiá wośul karu, nahi to",
+      "roman_source": "printed",
+      "written": "जनै छी जलदी रुपैआ वोशुल करु नही तो",
+      "normal": "जनै छी; जलदी रुपैआ वोशुल करु, नहि तो",
+      "doubts": [],
+      "notes": "The tail of छी is closed into a small box; it is not a u sign. A dash below v of वोशुल.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-08",
+      "n": 8,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          465,
+          2287
+        ],
+        [
+          2679,
+          2186
+        ],
+        [
+          2691,
+          2466
+        ],
+        [
+          478,
+          2566
+        ]
+      ],
+      "block": "body",
+      "roman": "píchhu pachh'táeb. Bakhárík dhán sabh",
+      "roman_source": "printed",
+      "written": "पीछु पछताएब । बखारीक धान शभ",
+      "normal": "पीछु पछताएब. बखारीक धान सभ",
+      "doubts": [],
+      "notes": "The full stop is a wavy upright and a point. The long tail of the last भ ends just above ल of line 9.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-09",
+      "n": 9,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          468,
+          2527
+        ],
+        [
+          2716,
+          2436
+        ],
+        [
+          2727,
+          2689
+        ],
+        [
+          479,
+          2780
+        ]
+      ],
+      "block": "body",
+      "roman": "beñch lelanh, eh bekuph ke kaháñ tak ník akil",
+      "roman_source": "printed",
+      "written": "बेंच लेलन्ह एह बेकुफ के कहां तक नीक अकील",
+      "normal": "बेंच लेलन्ह, एह बेकुफ के कहां तक नीक अकिल",
+      "doubts": [],
+      "notes": "न्ह is a true conjunct, ह hung below न. फ is two joined loops with a hook below. The slanting stroke above the last ल is the tail of भ from line 8.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-10",
+      "n": 10,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          463,
+          2740
+        ],
+        [
+          2328,
+          2658
+        ],
+        [
+          2339,
+          2925
+        ],
+        [
+          475,
+          3007
+        ]
+      ],
+      "block": "body",
+      "roman": "hetaik. Śrí Bábú Gobind ke ásíkh.",
+      "roman_source": "printed",
+      "written": "हेतैक । श्री बाबु गोबींद के आशीख",
+      "normal": "हेतैक. श्री बाबू गोबिन्द के आसीख.",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "श्री",
+          "could_be": [
+            "भु",
+            "श्रु"
+          ],
+          "why": "a cursive sign: a loop and an arch like अ or भ, with a separate hook below that looks like u and stands for r and i together. The letters cannot be told apart in it; read as श्री from the word and because the same sign stands for Śrí everywhere on Plates XXIX and XXX"
+        },
+        {
+          "word": 7,
+          "written": "आशीख",
+          "could_be": [
+            "आबतख"
+          ],
+          "why": "the first part of शी is a small closed bowl like ब, and one arch does duty for the upright of श and the long i, so that it looks like त; the same joined form as in line 2 of Plate XXIX"
+        }
+      ],
+      "notes": "The full stop is an upright and a point. The nasal of बीं is a dot. The ink is thin at the end of the line; the point after ásíkh is not in the ink.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-11",
+      "n": 11,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          1612,
+          2952
+        ],
+        [
+          2830,
+          2923
+        ],
+        [
+          2836,
+          3189
+        ],
+        [
+          1618,
+          3219
+        ]
+      ],
+      "block": "heading",
+      "roman": "Rupaiá. Amauṭ dhárá.",
+      "roman_source": "printed",
+      "written": "रुपैआ अमौठ धारा",
+      "normal": "रुपैआ. अमौट धारा.",
+      "doubts": [],
+      "notes": "Heads of the two columns of figures, for the list below. The last letter of अमौठ is a stem ending in a closed loop, the Tirhuti ठ of Plate II, not the z-like ट of बेटा and छोटी; the print has Amauṭ.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-12",
+      "n": 12,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          498,
+          3228
+        ],
+        [
+          2360,
+          3216
+        ],
+        [
+          2361,
+          3431
+        ],
+        [
+          500,
+          3442
+        ]
+      ],
+      "block": "names",
+      "roman": "Rahikák pahuná, 2 2",
+      "roman_source": "printed",
+      "written": "रहीकाक पहुना २ २",
+      "normal": "रहिकाक पहुना, 2 2",
+      "doubts": [],
+      "notes": "Leader dots of the print are left out. The first २ has a large curve sweeping down and back to the left under it, the rupee sign of Plate IV; the second २, for the slabs of mango conserve, is plain.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-13",
+      "n": 13,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          505,
+          3442
+        ],
+        [
+          2332,
+          3421
+        ],
+        [
+          2335,
+          3675
+        ],
+        [
+          508,
+          3696
+        ]
+      ],
+      "block": "names",
+      "roman": "Śrí Lachh'mí Dái, 2 2",
+      "roman_source": "printed",
+      "written": "श्री लछमी दाइ २ २",
+      "normal": "श्री लछमी दाइ, 2 2",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "श्री",
+          "could_be": [
+            "भु",
+            "श्रु"
+          ],
+          "why": "a cursive sign: a loop and an arch like अ or भ, with a separate hook below that looks like u and stands for r and i together. The letters cannot be told apart in it; read as श्री from the word and because the same sign stands for Śrí everywhere on Plates XXIX and XXX"
+        }
+      ],
+      "notes": "Leader dots of the print are left out. The first २ has the rupee curve, the second is plain. The tail of इ runs down past line 14.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXX-14",
+      "n": 14,
+      "page": "i64",
+      "rotate": 0,
+      "polygon": [
+        [
+          512,
+          3621
+        ],
+        [
+          2301,
+          3600
+        ],
+        [
+          2303,
+          3801
+        ],
+        [
+          514,
+          3823
+        ]
+      ],
+      "block": "names",
+      "roman": "Śrí Chhoṭí Janí, 2 2",
+      "roman_source": "printed",
+      "written": "श्री छोटी जंनी २ २",
+      "normal": "श्री छोटी जनी, 2 2",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "श्री",
+          "could_be": [
+            "भु",
+            "श्रु"
+          ],
+          "why": "a cursive sign: a loop and an arch like अ or भ, with a separate hook below that looks like u and stands for r and i together. The letters cannot be told apart in it; read as श्री from the word and because the same sign stands for Śrí everywhere on Plates XXIX and XXX"
+        },
+        {
+          "word": 3,
+          "written": "जंनी",
+          "could_be": [
+            "जेनी",
+            "जनी"
+          ],
+          "why": "a short thick mark stands over the gap between ज and न. It measures about 42 by 16 pixels; the nasal dots of this plate are 20 to 31 pixels long and the e strokes 70 or more, so it is nearer a long dot than an e stroke. Both readers took it as e (जेनी); the print has Janí with neither"
+        }
+      ],
+      "notes": "Leader dots of the print are left out. The first २ is joined to the rupee curve, the second is plain.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "test"
+}

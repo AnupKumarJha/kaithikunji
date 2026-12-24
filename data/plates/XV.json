@@ -1,0 +1,419 @@
+{
+  "hand": "XV",
+  "plate": "XV",
+  "page": "i44",
+  "text_page": "i45",
+  "title": "Criminal petition",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "not stated",
+  "lines": [
+    {
+      "id": "XV-01",
+      "n": 1,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          326,
+          970
+        ],
+        [
+          2782,
+          946
+        ],
+        [
+          2782,
+          1178
+        ],
+        [
+          326,
+          1187
+        ]
+      ],
+      "roman": "Garíb par'war salámat, araj par'dáj hotá hai ke kalh ke roj,",
+      "roman_source": "printed",
+      "written": "गरीब परवर शलामत अरज परदाज होता है के कल्ह के रोज",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "ब",
+          "could_be": [
+            "प"
+          ],
+          "why": "the left arm is thick and only slightly curled; it hangs from the headline"
+        },
+        {
+          "word": 9,
+          "written": "ल्ह",
+          "could_be": [
+            "लह"
+          ],
+          "why": "only the left stroke of ल is written before ह, so the two are read as one joined sign"
+        }
+      ],
+      "notes": "One headline is drawn through the whole line; no other line has one. The v of परवर is the shape of प with a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "गरीब परवर सलामत, अरज परदाज होता है के कल्ह के रोज,"
+    },
+    {
+      "id": "XV-02",
+      "n": 2,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          326,
+          1142
+        ],
+        [
+          2882,
+          1133
+        ],
+        [
+          2882,
+          1359
+        ],
+        [
+          326,
+          1377
+        ]
+      ],
+      "roman": "ham ap'ná khet boneko, hal bail lie, ap'ne khet me ga-e: tab Go-",
+      "roman_source": "printed",
+      "written": "हम अपना खेत बोनेको हल बैल लीए अपने खेत मे गए तब गो",
+      "doubts": [],
+      "notes": "bone and ko are printed as one word. ए is like the figure 2 with one stroke on top, both times. The e stroke of खेत reaches as far as त.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "हम अपना खेत बोनेको, हल बैल लिए, अपने खेत मे गए: तब गो-"
+    },
+    {
+      "id": "XV-03",
+      "n": 3,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          326,
+          1356
+        ],
+        [
+          2882,
+          1345
+        ],
+        [
+          2882,
+          1577
+        ],
+        [
+          326,
+          1595
+        ]
+      ],
+      "roman": "pí Mhato, sá. Semariá Pra. Phul'wárí, chár ád'mí sáth lie",
+      "roman_source": "printed",
+      "written": "पी म्हतो शा: शेमरीआ प्र: फुलवारी चार आदमी शाथ लीए",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "म्ह",
+          "could_be": [
+            "मह"
+          ],
+          "why": "ह hangs from the right leg of म, so it is read as one joined sign, as printed"
+        }
+      ],
+      "notes": "शा: and प्र: are short forms (sákin, parganá), marked with two short strokes one above the other, given here as a colon. The u of फु is a separate wide cup below the letter. v has a dash below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "पी म्हतो, सा. सेमरिआ प्र. फुलवारी, चार आदमी साथ लिए"
+    },
+    {
+      "id": "XV-04",
+      "n": 4,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          245,
+          1577
+        ],
+        [
+          2882,
+          1573
+        ],
+        [
+          2882,
+          1798
+        ],
+        [
+          245,
+          1803
+        ]
+      ],
+      "roman": "hue áe, wo hal hamárá khol día, wo kahá ke “Khet hamárá hai, i-",
+      "roman_source": "printed",
+      "written": "हुए आए वो हल हमारा खोल दीआ वो कहा के खेत हमारा हे इ",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "वो",
+          "could_be": [
+            "पुो"
+          ],
+          "why": "the mark of व is joined to the foot of the stem and turns it into a hook, like a short u sign; the second वो has the same"
+        },
+        {
+          "word": 13,
+          "written": "हे",
+          "could_be": [
+            "है"
+          ],
+          "why": "only one stroke stands over ह; है in lines 1 and 8 has two"
+        }
+      ],
+      "notes": "The scribe writes दीआ with a long a; the print has día. A small dash stands under ल of हल, without meaning as far as can be seen.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "हुए आए, वो हल हमारा खोल दीअ, वो कहा के “खेत हमारा है, इ-"
+    },
+    {
+      "id": "XV-05",
+      "n": 5,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          326,
+          1780
+        ],
+        [
+          2882,
+          1754
+        ],
+        [
+          2882,
+          2015
+        ],
+        [
+          326,
+          2012
+        ]
+      ],
+      "roman": "s'ko chhoṛ do, nahí to beh'tar nahí hogá.” Tábedár phauj'dárí",
+      "roman_source": "printed",
+      "written": "शको छोड दो नही तो बेहतर नही होगा ताबेदार फौजदारी",
+      "doubts": [
+        {
+          "word": 9,
+          "written": "ब",
+          "could_be": [
+            "प"
+          ],
+          "why": "the left arm has no curl at its end; but it is long and leans to the right as in अब and बजरीए, while the arm of this hand's pa is short and upright"
+        }
+      ],
+      "notes": "The printed line number 5 stands at the left. ड has no dot. A small heavy mark stands below the first नही, half way to line 6 (see line 6).",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9744
+      },
+      "normal": "सको छोड़ दो, नही तो बेहतर नही होगा.” ताबेदार फौजदारी"
+    },
+    {
+      "id": "XV-06",
+      "n": 6,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          326,
+          1994
+        ],
+        [
+          2882,
+          1979
+        ],
+        [
+          2882,
+          2207
+        ],
+        [
+          326,
+          2202
+        ]
+      ],
+      "roman": "ke ḍar se khet ká boná chhoṛ kar, tháne me it'láe kar ke ap'ne",
+      "roman_source": "printed",
+      "written": "के डर शे खेत का बोना च्छोड कर थाने मे इतलाए कर के अपने",
+      "doubts": [
+        {
+          "word": 5,
+          "written": "का",
+          "could_be": [
+            "कां"
+          ],
+          "why": "a heavy mark stands high above the upright, half way to line 5. It is a dash like the one under हल in line 4, not a round dot, it stands well above the e strokes, and the word needs no nasal; taken as a stray mark"
+        },
+        {
+          "word": 7,
+          "written": "च्छ",
+          "could_be": [
+            "छ"
+          ],
+          "why": "one more step stands before छ and is joined to it; छोड in line 5 does not have it"
+        }
+      ],
+      "notes": "ड has no dot. ए has one stroke on top.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9268
+      },
+      "normal": "के डर से खेत का बोना छोड़ कर, थाने मे इतलाए कर के अपने"
+    },
+    {
+      "id": "XV-07",
+      "n": 7,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          326,
+          2215
+        ],
+        [
+          2827,
+          2211
+        ],
+        [
+          2827,
+          2438
+        ],
+        [
+          326,
+          2438
+        ]
+      ],
+      "roman": "ghar chalá geá; ab ar'jí hájá hajúr me guj'rán kar,",
+      "roman_source": "printed",
+      "written": "घर चलो गेआ अब अरजी हाजा हजुर मे गुजरान कर",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "लो",
+          "could_be": [
+            "ला"
+          ],
+          "why": "a short slanting stroke stands above the first stroke of ल, where this hand begins an e or o, but it is much shorter than the other e strokes and does not reach the upright. It may be a stray stroke; the print has chalá. चेला is less likely, since the stroke begins to the right of च"
+        },
+        {
+          "word": 5,
+          "written": "अ",
+          "could_be": [
+            "म"
+          ],
+          "why": "the first अ of अरजी is written without the left loop that अ of अब has"
+        }
+      ],
+      "notes": "The long tail of गु runs under मे.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9394
+      },
+      "normal": "घर चला गेआ; अब अरजी हाजा हजूर मे गुजरान कर,"
+    },
+    {
+      "id": "XV-08",
+      "n": 8,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          326,
+          2421
+        ],
+        [
+          2891,
+          2414
+        ],
+        [
+          2891,
+          2655
+        ],
+        [
+          326,
+          2655
+        ]
+      ],
+      "roman": "umaid'wár hai ke tah'kíkát khet ká phar'má kar bajarie pulí-",
+      "roman_source": "printed",
+      "written": "उमैदवार है के तहकीकात खेत का फरमा कर बजरीए पुली",
+      "doubts": [],
+      "notes": "The two strokes of ai stand over म and द. v has a dash below. ए has one stroke on top.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "उमैदवार है के तहकीकात खेत का फरमा कर बजरिए पुली-"
+    },
+    {
+      "id": "XV-09",
+      "n": 9,
+      "block": "body",
+      "page": "i44",
+      "rotate": 0,
+      "polygon": [
+        [
+          326,
+          2646
+        ],
+        [
+          2429,
+          2632
+        ],
+        [
+          2429,
+          2867
+        ],
+        [
+          326,
+          2867
+        ]
+      ],
+      "roman": "s ke khet bone ká hukum sádir phar'máá jáe.",
+      "roman_source": "printed",
+      "written": "श के खेत बोने का हुकुम शादीर फरमाआ जाए",
+      "doubts": [],
+      "notes": "The long tails of हु and कु meet below the line. ए has one stroke on top.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "स के खेत बोने का हुकुम सादिर फरमाआ जाए."
+    }
+  ],
+  "translation_en": "May it please your Worship,—My complaint is that yesterday I took my plough and bullocks to my field to sow it. Thereupon Gopí Mahtoñ of Semariá, Parganah Phulwárí, with four others came to the spot, and unyoked my plough, saying that the field was his, and that if I did not leave it alone, it would be the worse for me. Through fear of a criminal case I stopped sowing the field, and, after lodging an information at the police station, returned home. I now file this petition in the hope that an investigation concerning the field be directed, and that an order be issued to the police for my being allowed to sow my field.",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. A clear, upright hand with a thick pen. Only line 1 has a headline. No word spaces. v is the shape of प with a dot or dash below, sometimes joined to the stem. ba has a longer left arm that leans right and often curls over; pa has a short upright arm. Only श is used for s. Every i is the long sign except the full letter इ; one u sign, a long tail to the left. ल is a small angle and a hook. ए is like the figure 2 with one stroke on top. e is a thick stroke that starts over the letter and often reaches the next one; ai and au have two. ड has no dot where the print has ṛ. Two small dashes stand below the line (under हल in line 4 and under नही in line 5) and are read as stray marks. The dot under व is not transcribed as a nukta. The print has Mhato and día; the English has Mahtoñ. Roman: the book's curled apostrophe is given as '; its type has no letter for s with an acute, so the acute stands after the letter, and it is given here as ś, the letter the book uses in its own table. Conversion to Devanagari (field normal): día gives दीअ, as printed, where the scribe has दीआ; the abbreviations sá. and Pra. keep their stop; hyphens, stops and quotation marks are carried through (ग-ए).",
+  "translation_hi": "ग़रीब परवर सलामत। अर्ज़ है कि कल के दिन मैं अपना खेत बोने के लिए हल-बैल लेकर अपने खेत में गया। तब गोपी महतो, रहने वाला सेमरिया, परगना फुलवारी, चार आदमी साथ लेकर आया। उसने हमारा हल खोल दिया और कहा, “खेत हमारा है, इसको छोड़ दो, नहीं तो अच्छा नहीं होगा।” मैं फ़ौजदारी के डर से खेत बोना छोड़कर, थाने में ख़बर देकर, अपने घर चला गया। अब यह अर्ज़ी हुज़ूर में पेश करके उम्मीद करता हूँ कि खेत की जाँच कराई जाए और पुलिस के ज़रिए मुझे खेत बोने देने का हुक्म जारी किया जाए।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "split": "test"
+}

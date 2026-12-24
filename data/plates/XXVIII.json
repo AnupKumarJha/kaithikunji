@@ -1,0 +1,577 @@
+{
+  "hand": "XXVIII",
+  "plate": "XXVIII",
+  "page": "i60",
+  "text_page": "i61",
+  "title": "The Fable of the Treasure in the Field",
+  "place": "not stated",
+  "style": "In the Bhojpúrí dialect and style of writing",
+  "date": "not stated",
+  "translation_en": "A great man sowed a garden and a field of grapes. He had four sons, and when about to die he said to them, “My sons, I have buried all the wealth I possessed in the grape-field. Dig for it, and you will find it.” When the man died his sons united in digging the field in all four directions, but in spite of all their search they could not find the wealth. Nevertheless, the field was well dug, and the grape trees sent forth shoots luxuriantly, and much fruit was borne by them. Then all the sons united and sold it, and obtained much wealth thereby, and became very happy. From this we ought to learn, that we ought certainly to mind every word that a great man says, and never disregard it. In this way we may achieve prosperity. This fable is for the instruction of children.",
+  "translation_hi": "एक बड़े आदमी ने अंगूर की बाड़ी और खेत बोया। उसके चार बेटे थे। जब वह मरने लगा, तब उसने बेटों से कहा, “ऐ बेटो, मेरे पास जो धन था, उसे मैंने अंगूर के खेत में गाड़ दिया है। तुम लोग खोदोगे तो पा जाओगे।” जब वह आदमी मर गया, तब उसके सब बेटे मिलकर खेत को चारों ओर से खोदने लगे, लेकिन धन का कुछ पता न चला। फिर भी खेत अच्छी तरह खुद गया, और इससे अंगूर के पेड़ ख़ूब पनपे और अंगूर के फल ख़ूब लगे। तब सब बेटों ने मिलकर उन्हें बेचा और बहुत-सा धन पाया, और बहुत ख़ुश हुए। इससे हम लोगों को यह बात सीखनी चाहिए कि बड़े लोग जो बात कहें, उसे ज़रूर मानना चाहिए, टालना नहीं चाहिए। इसी में हम लोगों का कल्याण होगा। यह कहानी लड़कों के सीखने के लिए है।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. The two readers gave the same letters in every line, so every word was looked at once more against the ink; two machine readers can still share a mistake. The plate is headed 'The Fable of the Hidden Treasure (Bhojpúrí character and dialect)' and the text page says '(From Hoernle’s Grammar of the Gauḍian Languages.)'. A clean, spaced hand with no headline. b and v: the same open cup on a stem; v always has a dot below (वो, बेटवा, बेटवन, जवन, खेतवा) and b never has. s is श throughout, a 2-like or q-like sign with an upright, except one true स in line 5. Every i is one tall arch, written ी; इ is a 3-shape with a tail. One u sign for both lengths, a hook to the left, written ु; the letter ú of line 2 has no tail and is written उ. e is one slanting stroke, ai two. The letter e with one stroke above is written ऐ, following the Bhojpuri column of Plate II, because this hand also writes e bare; in lines 1, 11 and 13 the word needs e and this is given as a doubt. ड has no dot where the print has ṛ. No doubled or joined consonants. त is an open arch, न a closed loop, र a hook. क has a common form with two crossings and a rarer looped one. Roman text: the raised comma of the print is given as a straight '; the accent the type sets after a capital I is given as Í. Word numbers in the doubts count the words of 'written'. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: बडा for baṛa, मोरे for mor, बाटीं for báṭoñ, उपजलैं for upajalai, चाही for chahí (line 12), no n in अ-गुर over lines 3 and 4, ऐ for e in ऐक, ऐ and ऐही (see the doubts), and ड without its dot for ṛ (बडा, गाड, पेड, लडीकन). They are clear in the ink. बाटीं and मोरे are good Bhojpuri after मैं and before पास, so the print is more likely at fault than the scribe. Converter (normal): marailagal, joined in the print, stays one word (मरैलगल); aṇgúr with a printed dot gives अण्गुर and angúr gives अन्गुर, not अंगुर; an- at the line end stays अन-; the hyphens of pa-ibah, ga-el and bha-ilaiñ and the printed stops are carried through; ñ after a vowel, the nasal mark of the print, is turned into the letter ञ (मैञ for मैं).",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 567,
+      "identical_lines": 14
+    },
+    "written": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 443,
+      "identical_lines": 14
+    }
+  },
+  "lines": [
+    {
+      "id": "XXVIII-01",
+      "n": 1,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          397,
+          614
+        ],
+        [
+          2978,
+          605
+        ],
+        [
+          2978,
+          824
+        ],
+        [
+          398,
+          833
+        ]
+      ],
+      "block": "body",
+      "roman": "Ek baṛa ádimí aṇgúr kai bárí wo khet boalas o",
+      "roman_source": "printed",
+      "written": "ऐक बडा आदीमी अंगुर कै बारी वो खेत बोअलश ओ",
+      "normal": "एक बड़ आदिमी अण्गूर कै बारी वो खेत बोअलस ओ",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "ऐक",
+          "could_be": [
+            "एक"
+          ],
+          "why": "the letter e with one stroke above. Plate II gives this as ai in the Bhojpuri column and e without a stroke, and this hand also writes e without a stroke (एक, line 10; गएल, lines 5 and 8); but the word needs e, so the stroke may be only a flourish"
+        }
+      ],
+      "notes": "The print has baṛa with a short last a and a dot under the n of aṇgúr; the ink has a clear long a in बडा. ḍ has no dot below. v of वो has a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-02",
+      "n": 2,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          366,
+          819
+        ],
+        [
+          2935,
+          828
+        ],
+        [
+          2934,
+          1080
+        ],
+        [
+          365,
+          1071
+        ]
+      ],
+      "block": "body",
+      "roman": "ke chár beṭawá rahalai: jab ú marailagal, tab beṭawan se",
+      "roman_source": "printed",
+      "written": "के चार बेटवा रहलै जब उ मरैलगल तब बेटवन शे",
+      "normal": "के चार बेटवा रहलै: जब ऊ मरैलगल, तब बेटवन से",
+      "doubts": [],
+      "notes": "v has a dot below in बेटवा and बेटवन. The print joins marailagal; the scribe leaves a gap after मरै.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-03",
+      "n": 3,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          369,
+          1040
+        ],
+        [
+          2967,
+          1052
+        ],
+        [
+          2966,
+          1266
+        ],
+        [
+          369,
+          1254
+        ]
+      ],
+      "block": "body",
+      "roman": "kahalas, ai beṭá mor pás jaw'n dhan rahal, taune ke maiñ an-",
+      "roman_source": "printed",
+      "written": "कहलश ऐ बेटा मोरे पाश जवन धन रहल तौने के मैं अ",
+      "normal": "कहलस, ऐ बेटा मोर पास जवन धन रहल, तौने के मैं अन-",
+      "doubts": [],
+      "notes": "The scribe wrote मोरे, with one stroke over मो and one over र; the print has mor. v of जवन has a dot below. The last letter is a bare अ: the n of an- is not written here or at the start of line 4.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-04",
+      "n": 4,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          320,
+          1283
+        ],
+        [
+          2919,
+          1289
+        ],
+        [
+          2919,
+          1520
+        ],
+        [
+          320,
+          1514
+        ]
+      ],
+      "block": "body",
+      "roman": "gúr ke khet'wá me gáṛ dihale báṭoñ; se tú logan khanab,",
+      "roman_source": "printed",
+      "written": "गुर के खेतवा मे गाड दीहले बाटीं शे तु लोगन खनब",
+      "normal": "गूर के खेतवा मे गाड़ दिहले बाटों; से तू लोगन खनब,",
+      "doubts": [],
+      "notes": "The scribe wrote बाटीं, the arch of i on ṭ with a dot above and no e stroke; the print has báṭoñ. v of खेतवा has a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-05",
+      "n": 5,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          385,
+          1507
+        ],
+        [
+          2992,
+          1543
+        ],
+        [
+          2989,
+          1750
+        ],
+        [
+          383,
+          1713
+        ]
+      ],
+      "block": "body",
+      "roman": "to pa-ibah. Jab ú ádimí marí ga-el, tab okar sab",
+      "roman_source": "printed",
+      "written": "तो पइबह जब उ आदीमी मरी गएल तब ओकर सब",
+      "normal": "तो पइबह. जब ऊ आदिमी मरी गएल, तब ओकर सब",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "तब",
+          "could_be": [
+            "नब",
+            "मब"
+          ],
+          "why": "the first letter has a filled left foot and a flat bar to the stem, not the open arch of the other त"
+        },
+        {
+          "word": 10,
+          "written": "सब",
+          "could_be": [
+            "शब"
+          ],
+          "why": "a small cross, a bar and a stem ending in a closed loop. It is nothing like the श used everywhere else (शब, line 9) and is taken as the Nagari form of स, the only one in this hand"
+        }
+      ],
+      "notes": "ए of गएल has no stroke. The h of पइबह has a long tail. k of ओकर is the looped form.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-06",
+      "n": 6,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          381,
+          1683
+        ],
+        [
+          2990,
+          1698
+        ],
+        [
+          2988,
+          1918
+        ],
+        [
+          379,
+          1903
+        ]
+      ],
+      "block": "body",
+      "roman": "beṭauá mil ke khet ke cháro or se khane lagalan, le-",
+      "roman_source": "printed",
+      "written": "बेटौआ मील के खेत के चारो ओर शे खने लगलन ले",
+      "normal": "बेटौआ मिल के खेत के चारो ओर से खने लगलन, ले-",
+      "doubts": [
+        {
+          "word": 11,
+          "written": "ले",
+          "could_be": [
+            "एरे",
+            "रे"
+          ],
+          "why": "not the round l of the rest but an open angle followed by a hook; nearest to the second Bhojpuri l of Plate II, though there the two parts are joined"
+        }
+      ],
+      "notes": "Two strokes over टा: बेटौआ. The last word is split over the line end with no hyphen.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-07",
+      "n": 7,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          324,
+          1926
+        ],
+        [
+          3051,
+          1926
+        ],
+        [
+          3051,
+          2139
+        ],
+        [
+          324,
+          2139
+        ]
+      ],
+      "block": "body",
+      "roman": "kin dhan kai khoj na milal; bákí khet achhí tarah se kho-",
+      "roman_source": "printed",
+      "written": "कीन धन कै खोज न मीलल बाकी खेत अछी तरह शे खो",
+      "normal": "किन धन कै खोज न मिलल; बाकी खेत अछी तरह से खो-",
+      "doubts": [],
+      "notes": "First letters finish ले-कीन from line 6. i after k ends in a wide hook to the left, twice. chh of अछी is written single. न 'not' has a cross bar, unlike the looped न of धन.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-08",
+      "n": 8,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          398,
+          2125
+        ],
+        [
+          3004,
+          2149
+        ],
+        [
+          3002,
+          2424
+        ],
+        [
+          396,
+          2400
+        ]
+      ],
+      "block": "body",
+      "roman": "dal gael; o se angúr kai peṛ khúb pan'phalai aur khúb",
+      "roman_source": "printed",
+      "written": "दल गएल ओ शे अंगुर कै पेड खुब पनफलै और खुब",
+      "normal": "दल गएल; ओ से अन्गूर कै पेड़ खूब पनफलै और खूब",
+      "doubts": [],
+      "notes": "First letters finish खो-दल from line 7. The nasal over अंगुर is a short stroke. फ has a long tail that runs into line 9.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-09",
+      "n": 9,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          390,
+          2368
+        ],
+        [
+          2984,
+          2419
+        ],
+        [
+          2980,
+          2644
+        ],
+        [
+          385,
+          2593
+        ]
+      ],
+      "block": "body",
+      "roman": "angúr kai phal upajalai. Tab to sab beṭá mil ke o ke",
+      "roman_source": "printed",
+      "written": "अंगुर कै फल उपजलैं तब तो शब बेटा मील के ओ के",
+      "normal": "अन्गूर कै फल उपजलै. तब तो सब बेटा मिल के ओ के",
+      "doubts": [],
+      "notes": "उपजलैं has a clear dot beside the two strokes; the print has no nasal. The nasal over अंगुर is a short dash.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-10",
+      "n": 10,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          378,
+          2586
+        ],
+        [
+          2987,
+          2632
+        ],
+        [
+          2983,
+          2899
+        ],
+        [
+          374,
+          2853
+        ]
+      ],
+      "block": "body",
+      "roman": "bechalaiñ, aur bahut ek dhan paulaiñ, baṛá khush bha-ilaiñ.",
+      "roman_source": "printed",
+      "written": "बेचलैं और बहुत एक धन पौलैं बडा खुश भइलैं",
+      "normal": "बेचलैं, और बहुत एक धन पौलैं, बड़ा खुश भइलैं.",
+      "doubts": [],
+      "notes": "एक has no stroke here, unlike line 1.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-11",
+      "n": 11,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          353,
+          2866
+        ],
+        [
+          3018,
+          2866
+        ],
+        [
+          3018,
+          3076
+        ],
+        [
+          353,
+          3076
+        ]
+      ],
+      "block": "body",
+      "roman": "E se ham logan ke í bát síkhai ke cháhí kí baṛá log jau-",
+      "roman_source": "printed",
+      "written": "ऐ शे हम लोगन के इ बात शीखै के चाही की बडा लोग जौ",
+      "normal": "ए से हम लोगन के ई बात सीखै के चाही की बड़ा लोग जौ-",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "ऐ",
+          "could_be": [
+            "ए"
+          ],
+          "why": "the letter e with one stroke above. Plate II gives this as ai in the Bhojpuri column and e without a stroke, and this hand also writes e without a stroke (एक, line 10; गएल, lines 5 and 8); but the word needs e, so the stroke may be only a flourish"
+        }
+      ],
+      "notes": "A round dot stands low between के and इ; it belongs to no letter and is not transcribed. k of की is the looped form.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-12",
+      "n": 12,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          382,
+          3057
+        ],
+        [
+          2991,
+          3087
+        ],
+        [
+          2988,
+          3323
+        ],
+        [
+          380,
+          3293
+        ]
+      ],
+      "block": "body",
+      "roman": "n bát kahaiñ, taune ke jarúr mánai ke chahí, ṭárai ke na cháhí.",
+      "roman_source": "printed",
+      "written": "न बात कहैं तौने के जरुर मानै के चाही टारै के न चाही",
+      "normal": "न बात कहैं, तौने के जरूर मानै के चही, टारै के न चाही.",
+      "doubts": [],
+      "notes": "First letter finishes जौ-न from line 11. The print has chahí the first time and cháhí the second; the ink has चाही both times.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-13",
+      "n": 13,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          376,
+          3278
+        ],
+        [
+          2979,
+          3307
+        ],
+        [
+          2977,
+          3560
+        ],
+        [
+          373,
+          3530
+        ]
+      ],
+      "block": "body",
+      "roman": "Ehí meñ hamare logan kai kaleán hoí. Í laṛikan ke sí-",
+      "roman_source": "printed",
+      "written": "ऐही में हमरे लोगन कै कलेआन होइ इ लडीकन के शी",
+      "normal": "एही में हमरे लोगन कै कलेआन होई. ई लड़िकन के सी-",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "ऐही",
+          "could_be": [
+            "एही"
+          ],
+          "why": "the letter e with one stroke above. Plate II gives this as ai in the Bhojpuri column and e without a stroke, and this hand also writes e without a stroke (एक, line 10; गएल, lines 5 and 8); but the word needs e, so the stroke may be only a flourish"
+        }
+      ],
+      "notes": "The last letter of होइ is the full letter इ with a long tail, the same as the word इ that follows; the print has long í for both.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXVIII-14",
+      "n": 14,
+      "page": "i60",
+      "rotate": 0,
+      "polygon": [
+        [
+          390,
+          3491
+        ],
+        [
+          1496,
+          3491
+        ],
+        [
+          1496,
+          3706
+        ],
+        [
+          390,
+          3706
+        ]
+      ],
+      "block": "body",
+      "roman": "khai ke bade kahaní hauai.",
+      "roman_source": "printed",
+      "written": "खै के बदे कहनी हौऐ",
+      "normal": "खै के बदे कहनी हौऐ.",
+      "doubts": [],
+      "notes": "First letter finishes शी-खै from line 13. The last letter is e with one stroke above, which is ai on Plate II and in the print.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "test"
+}

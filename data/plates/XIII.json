@@ -1,0 +1,380 @@
+{
+  "hand": "XIII",
+  "plate": "XIII",
+  "page": "i40",
+  "text_page": "i41",
+  "title": "Criminal petition",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "1 November 1880 (written ता: १ नवम्र श १८८०)",
+  "translation_en": "My complaint to the Honourable Court is this,—That a professional thief named Raṇjit Siñh lives in village Mohanpur, Parganah Maner, District Patna, whose name has long been entered in the badmáshí register of Tháná Maner. To-day, about four ghaṛís before evening he used abusive language to me for no fault of mine, on account of his cutting (or “chilling”) grass in the field. I hence hope that after due investigation the Court will order the accused to be punished. Dated, 1st November 1880.",
+  "translation_hi": "हुज़ूर, जनाब आली, ख़ुदावंद नेमत, आपका इक़बाल बना रहे। अर्ज़ यह है कि मौज़ा मोहनपुर, परगना मनेर, ज़िला पटना में रंजीत सिंह नाम का एक बदमाश रहता है। बहुत दिनों से थाना मनेर के बदमाशी के रजिस्टर में उसका नाम लिखा हुआ है। आज के दिन, जब चार घड़ी दिन बाक़ी था, उसने खेत में घास गढ़ने की बात पर ताबेदार (मुझ) को बिना क़सूर गाली-गुफ़्ता किया। इसलिए उम्मीदवार हूँ कि तहक़ीक़ात के बाद मुद्दालेह को सज़ा दी जाए। तारीख़ 1 नवंबर सन् 1880।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. A running hand with long tails; only the first line has a headline. No word spaces and no line-end hyphens; words run over the line. The book does not state the style. b and v have the same curled shape, and v always has a dot below (खोदावंद, वो, वह, वखत, वाशते, उमैदवार, नवम्र); b never has. The dots are described in the notes, not typed. p is open at the top left and does not curl. Only sha is used, never sa; it loses its upright before long i. i has one sign, an arch after the letter, often with a long hook to the left, written ी; u has one sign, a hook swinging left. e is one stroke, ai two strokes, o an upright with one stroke; the letter e is a 2-like sign with a stroke above. ḍ and ḍh have no dot. Nasal dots are written only in lines 1 and 3. The petition has no names of parties at the head and no signature on the plate. Signs of shortening are typed with a colon; reader A typed a visarga. Roman page: the acute of s is a separate piece of type after the letter; typed here as ś. In the translation the book prints Raṇjit with a clear round dot, but Ran'jit in the transliteration. Letter differences between ink and print that the spelling rules do not explain: b for p in बरदाज (2), and san written as sha with a tick (9). Conversion to Devanagari ('normal', not edited): nothing wrong found; Navamr becomes नवम्र, with the joined r that the scribe wrote.",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 369,
+      "identical_lines": 9
+    },
+    "written": {
+      "agreement": 0.9968,
+      "distance": 1,
+      "length": 315,
+      "identical_lines": 8
+    },
+    "written_same_notation": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 314,
+      "identical_lines": 9
+    }
+  },
+  "lines": [
+    {
+      "id": "XIII-01",
+      "n": 1,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          521,
+          1077
+        ],
+        [
+          2725,
+          1104
+        ],
+        [
+          2723,
+          1283
+        ],
+        [
+          519,
+          1255
+        ]
+      ],
+      "block": "body",
+      "roman": "Bahajúr janáb bandegán álí motaálí khodáwand neáma-",
+      "roman_source": "printed",
+      "written": "बहजुर जनाब बंदेगान आली मोतआली खोदावंद नेआम",
+      "normal": "बहजूर जनाब बन्देगान आली मोतआली खोदावन्द नेआम-",
+      "doubts": [],
+      "notes": "A thin head line is drawn over the whole line. The nasal dots of words 3 and 6 stand over the upright of b and of v. v in word 6 has the dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XIII-02",
+      "n": 2,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          543,
+          1234
+        ],
+        [
+          2723,
+          1264
+        ],
+        [
+          2720,
+          1452
+        ],
+        [
+          540,
+          1422
+        ]
+      ],
+      "block": "body",
+      "roman": "t dám ek'bál'hú ke araj par'dáj hotá hai, ke moje Mohan-",
+      "roman_source": "printed",
+      "written": "त दाम एकबालहु के अरज बरदाज होता है के मोजे मोहन",
+      "normal": "त दाम एकबालहू के अरज परदाज होता है, के मोजे मोहन-",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "बरदाज",
+          "could_be": [
+            "परदाज"
+          ],
+          "why": "The left arm of the first letter turns in at the top as in this hand's b, but less than in बे (line 6). The p of पुर and परगना (line 3) has a straight arm. The word itself has p."
+        }
+      ],
+      "notes": "The print has par'dáj; the ink has b. A long dash stands after के, before अरज. The tail of u in हु swings far to the left. ए is a 2-like sign with one stroke above; the hand writes it so every time (lines 3, 7, 8), so the stroke is part of the letter.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XIII-03",
+      "n": 3,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          489,
+          1402
+        ],
+        [
+          2730,
+          1435
+        ],
+        [
+          2728,
+          1615
+        ],
+        [
+          486,
+          1582
+        ]
+      ],
+      "block": "body",
+      "roman": "pur Par'ganá Maner Jilá Paṭ'ná me Ran'jit Sigh ek bad'máś ra-",
+      "roman_source": "printed",
+      "written": "पुर परगना मनेर जीला पटना मे रंजीत शीघ एक बदमाश र",
+      "normal": "पुर परगना मनेर जिला पटना मे रनजित सिघ एक बदमाश र-",
+      "doubts": [],
+      "notes": "The mark under the n of Par'ganá on the text page is a faint angular speck, not the round dot used in Paṭ'ná, so it is not copied. No nasal is written in शीघ. The arch after श looks like त, but श keeps its upright before त (जीशतर, line 5) and loses it only before long i.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XIII-04",
+      "n": 4,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          518,
+          1589
+        ],
+        [
+          2711,
+          1613
+        ],
+        [
+          2709,
+          1832
+        ],
+        [
+          515,
+          1808
+        ]
+      ],
+      "block": "body",
+      "roman": "h'tá hai, wo bahut roj se bad'máśí me nám us'ká Tháne Maner ke ra-",
+      "roman_source": "printed",
+      "written": "हता है वो बहुत रोज शे बदमाशी मे नाम उशका थाने मनेर के र",
+      "normal": "हता है, वो बहुत रोज से बदमाशी मे नाम उसका थाने मनेर के र-",
+      "doubts": [],
+      "notes": "v in वो has the dot below. The upright of श in उशका ends in a short kick to the right; it is not taken as a sign.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XIII-05",
+      "n": 5,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          505,
+          1784
+        ],
+        [
+          2761,
+          1804
+        ],
+        [
+          2759,
+          2019
+        ],
+        [
+          503,
+          1998
+        ]
+      ],
+      "block": "body",
+      "roman": "jis'tar me likhá huá hai. Wah áj ke roj wakhat bákí rah'ne chá-",
+      "roman_source": "printed",
+      "written": "जीशतर मे लीखा हुआ है वह आज के रोज वखत बाकी रहने चा",
+      "normal": "जिसतर मे लिखा हुआ है. वह आज के रोज वखत बाकी रहने चा-",
+      "doubts": [],
+      "notes": "वह and वखत have the dot below v.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XIII-06",
+      "n": 6,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          540,
+          1980
+        ],
+        [
+          2725,
+          2005
+        ],
+        [
+          2723,
+          2180
+        ],
+        [
+          538,
+          2154
+        ]
+      ],
+      "block": "body",
+      "roman": "'r ghaṛí din ke tábe'dár se gálí guph'tá be kasúr khet me ghás ga-",
+      "roman_source": "printed",
+      "written": "र घडी दीन के ताबेदार शे गाली गुफता बे कशुर खेत मे घाश ग",
+      "normal": "र घड़ी दिन के ताबेदार से गाली गुफता बे कसूर खेत मे घास ग-",
+      "doubts": [],
+      "notes": "No dot is written under the second letter of घडी. The foot of ph in गुफता ends in an open loop; in फरमाआ (line 8) the same loop is filled with ink. It is part of the letter and not a u.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XIII-07",
+      "n": 7,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          540,
+          2143
+        ],
+        [
+          2724,
+          2181
+        ],
+        [
+          2720,
+          2408
+        ],
+        [
+          536,
+          2370
+        ]
+      ],
+      "block": "body",
+      "roman": "ṛh'ne ke wás'te kiá hai. Is wás'te umaid'wár hai ke sajáe mu-",
+      "roman_source": "printed",
+      "written": "ढने के वाशते कीआ है इश वाशते उमैदवार है के शजाए मु",
+      "normal": "ढ़ने के वासते किआ है. इस वासते उमैदवार है के सजाए मु-",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "उमैदवार",
+          "could_be": [
+            "उमदैवार"
+          ],
+          "why": "The two strokes of ai begin in the gap between म and द and end over द. In है and के the stroke begins over its own letter or just after it, never before it, so they are given to म."
+        }
+      ],
+      "notes": "No dot is written under the first letter; it is the form Plate II gives for ḍh. v has the dot below in वाशते (twice) and उमैदवार.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XIII-08",
+      "n": 8,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          538,
+          2331
+        ],
+        [
+          2735,
+          2377
+        ],
+        [
+          2731,
+          2566
+        ],
+        [
+          534,
+          2520
+        ]
+      ],
+      "block": "body",
+      "roman": "dáleh ká bajarie tah'kíkát ke phar'máá jáe. Tá. 1 Navamr,",
+      "roman_source": "printed",
+      "written": "दालेह का बजरीए तहकीकात के फरमाआ जाए ता: १ नवम्र",
+      "normal": "दालेह का बजरिए तहकीकात के फरमाआ जाए. ता. 1 नवम्र,",
+      "doubts": [],
+      "notes": "ता is followed by two short level strokes, one above the other, the sign of shortening for tárikh. The figure is 1. v in the last word has the dot below. The slanting stroke through the foot of m is joined r, as in mr on Plate III. The first letter of बजरीए has only a small curl, but p in this hand has none.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9737
+      }
+    },
+    {
+      "id": "XIII-09",
+      "n": 9,
+      "page": "i40",
+      "rotate": 0,
+      "polygon": [
+        [
+          544,
+          2560
+        ],
+        [
+          910,
+          2560
+        ],
+        [
+          910,
+          2695
+        ],
+        [
+          544,
+          2695
+        ]
+      ],
+      "block": "body",
+      "roman": "san 1880.",
+      "roman_source": "printed",
+      "written": "श १८८०",
+      "normal": "सन 1880.",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "श",
+          "could_be": [
+            "शन"
+          ],
+          "why": "After श comes a tick with a long arm rising over the figure 1. It is like no n of this hand; taken as the sign for the year (san), not as a letter."
+        }
+      ],
+      "notes": "The figures are 1880; the 8s are of the open form like Z.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "dev"
+}

@@ -1,0 +1,313 @@
+{
+  "hand": "XXIVb",
+  "plate": "XXIV",
+  "page": "i56",
+  "text_page": "i57",
+  "title": "Miscellaneous petition",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "not dated",
+  "translation_en": "May it please your Worship,—My petition is that in the case Gurśaraṇ Lál v. myself as accused—it is necessary to send for certain records from the Civil Court. I hence file this petition in the hope that justice may be done me by summoning the aforesaid records, so that I may attain my right, and may ever bless your honor’s prosperity.",
+  "translation_hi": "ग़रीब-परवर, सलामत। अर्ज़ है कि मुक़दमा गुरशरन लाल मुद्दई बनाम फ़िदवी मुद्दालेह में दीवानी अदालत से मिसिल का तलब होना ज़रूरी है। इसलिए यह दरख़्वास्त गुज़ारकर उम्मीदवार है कि ऊपर लिखी मिसिल तलब करके ताबेदार को उसका हक़ दिलाया जाए, ताकि फ़िदवी अपने हक़ को पहुँचकर हुज़ूर के इक़बाल और दौलत के लिए दुआ करने में लगा रहे।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. Lower of the two pieces on the plate, in another hand than the upper one: heavier pen, headline over line 1 only, long level e strokes that begin over their own letter and run on over the next. b and v: व has a dot or short dash below; ब has none and its left arm curls in, strongly in गरीब, ताबेदार and बाला, hardly at all in बमोकदमे, बनाम and the तलब of line 4; the arm of प stands upright or leans out. श is the only sibilant. i has one sign, written ी; u has one, written ु, a sweep far back to the left. No nasal dots. The figure 5 on the plate is the book's line number. Printed reading: the raised comma of the print is given as a straight '. The type has no single letter for s or for a capital A with an acute and sets the mark after the letter; these are given as ś, Ś, Á, as in the other plates. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: हाना for honá. Converter (normal): the hyphens of muda-i, misi- and ha- stay in the output. The boxes of lines 2, 6 were widened a little after reading, so that vowel strokes and tails are whole; the files in boxes/ are unchanged.",
+  "agreement": {
+    "roman": {
+      "agreement": 0.9963,
+      "distance": 1,
+      "length": 273,
+      "identical_lines": 6
+    },
+    "written": {
+      "agreement": 0.9912,
+      "distance": 2,
+      "length": 226,
+      "identical_lines": 5
+    }
+  },
+  "lines": [
+    {
+      "id": "XXIVb-01",
+      "n": 1,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          305,
+          2393
+        ],
+        [
+          2808,
+          2446
+        ],
+        [
+          2808,
+          2653
+        ],
+        [
+          305,
+          2583
+        ]
+      ],
+      "block": "body",
+      "roman": "Garíb par'war salámat, araj par'dáj hotá hai ke bamokadame",
+      "roman_source": "printed",
+      "written": "गरीब परवर शलामत अरज परदाज होता है के बमोकदमे",
+      "normal": "गरीब परवर सलामत, अरज परदाज होता है के बमोकदमे",
+      "doubts": [
+        {
+          "word": 9,
+          "written": "बमोकदमे",
+          "could_be": [
+            "पमोकदमे"
+          ],
+          "why": "the left arm leans in at the top but has hardly a curl, half way between the ब of गरीब and the प of परवर"
+        }
+      ],
+      "notes": "The only line with a headline. The foot of long i in गरीब swings left under the word. Dot below व.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9722
+      }
+    },
+    {
+      "id": "XXIVb-02",
+      "n": 2,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          253,
+          2637
+        ],
+        [
+          2741,
+          2635
+        ],
+        [
+          2741,
+          2908
+        ],
+        [
+          253,
+          2815
+        ]
+      ],
+      "block": "body",
+      "roman": "Gur'śaran Lál muda-i banám phid'wí mudálahe talab honá misi-",
+      "roman_source": "printed",
+      "written": "गुरशरन लाल मुदइ बनाम फीदवी मुदालहे तलब हाना मीशी",
+      "normal": "गुरशरन लाल मुदइ बनाम फिदवी मुदालहे तलब होना मिसि-",
+      "doubts": [
+        {
+          "word": 4,
+          "written": "बनाम",
+          "could_be": [
+            "पनाम"
+          ],
+          "why": "the left arm leans in at the top but has hardly a curl, as in बमोकदमे of line 1"
+        }
+      ],
+      "notes": "No stroke stands over हा of word 8, print honá. The word misil runs over the line end; the scribe has no hyphen. The i of शी is joined to the upright of श, as in मीशील of line 5, and the two together look like त. Dot below व.",
+      "agreement": {
+        "roman": 0.9792,
+        "written": 0.975
+      }
+    },
+    {
+      "id": "XXIVb-03",
+      "n": 3,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          304,
+          2760
+        ],
+        [
+          2773,
+          2860
+        ],
+        [
+          2773,
+          3042
+        ],
+        [
+          304,
+          2962
+        ]
+      ],
+      "block": "body",
+      "roman": "l mohak'me díwání se jarúr hai. Is wás'te dar'khás't hájá",
+      "roman_source": "printed",
+      "written": "ल मोहकमे दीवानी शे जरुर है इश वाशते दरखाशत हाजा",
+      "normal": "ल मोहकमे दीवानी से जरूर है. इस वासते दरखासत हाजा",
+      "doubts": [
+        {
+          "word": 7,
+          "written": "इश",
+          "could_be": [
+            "हश"
+          ],
+          "why": "a knotted, partly overwritten letter with a closed loop, not like the plain इ of lines 2 and 6"
+        }
+      ],
+      "notes": "The first ल ends the word misil of the line above. The u of जरुर is a long sweep back under ज. The first upright of हाजा is joined to ज. व has a dot or dash below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIVb-04",
+      "n": 4,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          190,
+          2945
+        ],
+        [
+          2710,
+          3037
+        ],
+        [
+          2710,
+          3252
+        ],
+        [
+          190,
+          3200
+        ]
+      ],
+      "block": "body",
+      "roman": "guj'rán'kar um'maid'wár hai ke hak rasí tábedár ba talab",
+      "roman_source": "printed",
+      "written": "गुजरानकर उममैदवार है के हक रशी ताबेदार ब तलब",
+      "normal": "गुजरानकर उममैदवार है के हक रसी ताबेदार ब तलब",
+      "doubts": [
+        {
+          "word": 9,
+          "written": "तलब",
+          "could_be": [
+            "तलप"
+          ],
+          "why": "the left arm is open and has no curl; both readers gave प. It leans in at the top like the first letters of बमोकदमे and बनाम, while every sure प of this hand (परवर, अपने, पहुच) has an arm that stands upright or leans out"
+        }
+      ],
+      "notes": "म is written twice in उममैदवार, each a full letter; the two strokes of ai begin over the second म and run on over द. The dot of व is joined to its foot. The u of गु swings far to the left.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIVb-05",
+      "n": 5,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          283,
+          3162
+        ],
+        [
+          2764,
+          3258
+        ],
+        [
+          2764,
+          3506
+        ],
+        [
+          283,
+          3376
+        ]
+      ],
+      "block": "body",
+      "roman": "misil maj'kúre bálá ke phar'máá jáe, ke phid'wí",
+      "roman_source": "printed",
+      "written": "मीशील मजकुरे बाला के फरमाआ जाए के फीदवी",
+      "normal": "मिसिल मजकूरे बाला के फरमाआ जाए, के फिदवी",
+      "doubts": [],
+      "notes": "The small 5 in the margin is a printed line number. ए is a letter like the figure 2 that always has a stroke above in this hand; the stroke is part of the letter. The mark of व is a short dash.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIVb-06",
+      "n": 6,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          268,
+          3391
+        ],
+        [
+          2804,
+          3480
+        ],
+        [
+          2804,
+          3723
+        ],
+        [
+          268,
+          3651
+        ]
+      ],
+      "block": "body",
+      "roman": "ap'ne hak ko pahuch kar ba doá goí ek'bál daulat ha-",
+      "roman_source": "printed",
+      "written": "अपने हक को पहुच कर ब दोआ गोइ एकबाल दौलत ह",
+      "normal": "अपने हक को पहुच कर ब दोआ गोई एकबाल दौलत ह-",
+      "doubts": [],
+      "notes": "The long tail of u starts between प and ह and touches the foot of ह. ए of एकबाल has its stroke above. The word hajúr runs over the line end; the scribe has no hyphen.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIVb-07",
+      "n": 7,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          236,
+          3632
+        ],
+        [
+          1141,
+          3650
+        ],
+        [
+          1141,
+          3860
+        ],
+        [
+          236,
+          3856
+        ]
+      ],
+      "block": "body",
+      "roman": "júr ke mas'rúph rahe.",
+      "roman_source": "printed",
+      "written": "जुर के मशरुफ रहे",
+      "normal": "जूर के मसरूफ रहे.",
+      "doubts": [],
+      "notes": "The u of जुर and of रुफ are long sweeps to the left; the second passes under श. फ has a heavy level foot.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "test"
+}

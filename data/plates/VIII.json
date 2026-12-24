@@ -1,0 +1,997 @@
+{
+  "hand": "VIII",
+  "plate": "VIII",
+  "page": "i30",
+  "text_page": "i31",
+  "title": "A Police Report",
+  "place": "not stated",
+  "style": "not stated",
+  "date": "ता: ४ जुन १८८० (4 June 1880)",
+  "translation_en": "Your Worship,—This affair occurred on the night of the 31st of May, 1880, and information was laid at the station by the prosecutor on the 1st of June, at mid-day. Immediately on receipt of the information, I started for the spot, in order to investigate the charge. On the 2nd of June I saw the mine. It turned out to be a mine situated in the north wall of the prosecutor’s east-facing house; was a cubit and a half long, by a cubit wide, passing right through the wall, and sufficiently large to allow passage for a man ; and was dug with an instrument called a Sendh-marí. The owner of the house states that the thief entered the house, and that he (the owner) being wakened by the noise, the thief absconded, without committing theft of any property. He did not recognize the thief, nor does he suspect any special person of being the criminal. The villagers also state that none of the prosecutor’s property was stolen. The village people state that the Chaukídár was going his rounds (all night), and that he wakened them according to custom. On inquiry it appeared that the professional thieves living in the villages of Narahiá, Ghoghariá, and Barhampur, were all at home on the day of the occurrence. The Village Chaukídár and other people state that a professional thief of the Nepál Taráí comes and commits (these) offences. As the result of the investigation it appears to be true, that the mine was dug, and for this reason I submit a C true form. As regards the Village Chaukídár, although from the statements of the people it appears that he was present at his post, there can be no doubt, that they say so in order to get him out of trouble. As a matter of fact, if he had been present at his post, the offence could not have been committed. In the beat of this Chaukídár, on the 20th April, 1879, a (former) house-breaking case took place, and, under your Worship’s order, he was fined one rupee. Dated 4th June, 1880.",
+  "footnotes": "",
+  "reader_notes": "A thin, quick hand with no headline and with small gaps between words. Long dashes fill many gaps; they are not transcribed. Only श is used, never स. Every i after a consonant is written ी, every u ु. ब is a small loop on a stem, with no mark; व has the shape of प with a tick below, so प and व are told apart only by the tick, which is missing or a mere speck in वाशते (lines 5 and 23). क is 3-shaped, once Nagari-like (इलाके, line 25). ल is like 8. है is written हे, with one bar, everywhere except हैं in line 21. au has two bars. ड़ is written र (चौरा, परना, परा). ता: is the short form of táríkh. The zero is a dot. The line breaks agree with the print; line n here is print line n minus 1, since the address is line 1. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: हे for hai (eight times) and हें for haiñ (line 12), all with one bar where ai has two; मोज for moje (line 21); लोगों for logo (line 21); एशा for aisá (line 23). शेध stands without its nasal mark in lines 6, 19 and 25 and with it in lines 5 and 8. Printed reading: the heading is in small capitals, given here in small letters. The type sets an acute after s and after a small capital a (is'ṭes´an, DHAR'MA´); it is given as ś and á. In gaś't the acute and the apostrophe stand side by side. A dot under the first letter of line 13 (í) is a speck and is left out. Conversion to Devanagari (field normal) goes wrong here: n before a consonant becomes a full conjunct (sendh सेन्ध, har'chand हरचन्द); wáste in line 5, printed without the apostrophe it has in line 23, gives वास्ते; utarwárí in line 6 gives उतर्वारी; haiñ gives हैञ; śakśubhá gives शक्शुभा; hyphens, stops, colons and quotation marks are carried through; figures stay in Latin digits. The boxes of lines 1, 5 and 26 were raised a little after reading, so that vowel bars and dots are whole and touch ink of the line above; the files in boxes/ are unchanged. Conventions for hands VIIa, VIIb and VIII: ब is the letter with no mark, व the letter with a mark below; the mark is not transcribed separately. The letter e is written ए whether or not it has one bar above (Plate I gives one bar for e and two for ai); the notes say where the bar stands. The two readers followed different rules for this letter, which accounts for 8 of their differences. No person who reads Kaithi has checked this reading.",
+  "translation_hi": "धर्मावतार,\nयह घटना 31 मई 1880 की रात को हुई, और इसकी इत्तला थाने (स्टेशन) पर 1 जून को दोपहर के समय मुद्दई ने दी। इत्तला मिलते ही ताबेदार जाँच के लिए मौक़े पर रवाना हुआ। 2 जून को मैंने सेंध देखी। मुद्दई के पूरब मुँह के घर की उत्तर वाली दीवार में एक सेंध पाई गई, डेढ़ हाथ लंबी और एक हाथ चौड़ी, आर-पार, आदमी के जाने लायक़, जो सेंधमारी (सेंध लगाने के औज़ार) से की गई थी।\nघर का मालिक कहता है कि \"चोर घर में घुसा, आहट से हम जागे, चोर भाग गया, कोई चीज़ चोरी नहीं गई। चोर को पहचाना नहीं, और किसी पर शक-शुबहा नहीं है।\" गाँव के लोग भी कहते हैं कि मुद्दई का कोई माल चोरी नहीं गया। गाँव के लोग कहते हैं कि \"चौकीदार गश्त में था, उसने हम लोगों को जगाया था।\"\nमौज़ा नरहिया, घोघरिया और बरहमपुर में जो बदमाश थे, उनके बारे में तहक़ीक़ात करने से मालूम हुआ कि उस रोज़ सब अपने-अपने घर पर हाज़िर थे। मौज़े का चौकीदार और दूसरे लोग कहते हैं कि नेपाल की तराई का बदमाश आकर वारदात करता है। तहक़ीक़ात से सेंध का पड़ना सच्चा मालूम होता है, इसलिए नक़्शा सी (C फ़ॉर्म) सच्चा देते हैं।\nलोगों के बयान से मौज़े के चौकीदार का हाज़िर रहना ज़ाहिर होता है, मगर बेशक लोगों ने चौकीदार को बचाने के लिए ऐसा बयान किया है। असल में अगर वह हाज़िर रहता तो वारदात नहीं होती। इस चौकीदार के इलाक़े में 20 अप्रैल 1879 को एक सेंध पड़ी थी, और हुज़ूर से उस पर एक रुपया जुर्माना हुआ था।\nता. 4 जून 1880.",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "lines": [
+    {
+      "id": "VIII-01",
+      "n": 1,
+      "block": "heading",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          1075,
+          318
+        ],
+        [
+          1560,
+          318
+        ],
+        [
+          1560,
+          425
+        ],
+        [
+          1075,
+          425
+        ]
+      ],
+      "roman": "Dhar'má Autár.",
+      "roman_source": "printed",
+      "written": "धरमा औतार",
+      "doubts": [],
+      "notes": "Printed in small capitals. A dash joins the two words.",
+      "agreement": {
+        "roman": 0.1818,
+        "written": 1
+      },
+      "normal": "धरमा औतार."
+    },
+    {
+      "id": "VIII-02",
+      "n": 2,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          455,
+          435
+        ],
+        [
+          2660,
+          450
+        ],
+        [
+          2660,
+          590
+        ],
+        [
+          455,
+          540
+        ]
+      ],
+      "roman": "Is mokadame ká waku Tá. 31 Ma-i 1880 ke rát ko huí, wo italáe",
+      "roman_source": "printed",
+      "written": "इश मोकदमे का वकु ता: ३१ मइ १८८० के रात को हुइ वो इतलाए",
+      "doubts": [],
+      "notes": "The e at the end has no bar above. The zero of १८८० is a dot. ता: is the short form of táríkh.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "इस मोकदमे का वकु ता. 31 मइ 1880 के रात को हुई, वो इतलाए"
+    },
+    {
+      "id": "VIII-03",
+      "n": 3,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          455,
+          592
+        ],
+        [
+          2757,
+          600
+        ],
+        [
+          2757,
+          728
+        ],
+        [
+          455,
+          690
+        ]
+      ],
+      "roman": "is'ṭeśan par do pahar din ko, Tá. 1 Jun me már'phat muda-i ke",
+      "roman_source": "printed",
+      "written": "इशटेशन पर दो पहर दीन को ता: १ जुन मे मारफत मुदइ के",
+      "doubts": [],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "इसटेशन पर दो पहर दिन को, ता. 1 जुन मे मारफत मुदइ के"
+    },
+    {
+      "id": "VIII-04",
+      "n": 4,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          405,
+          738
+        ],
+        [
+          2750,
+          725
+        ],
+        [
+          2750,
+          835
+        ],
+        [
+          405,
+          845
+        ]
+      ],
+      "roman": "huí. Tábedár italáe hone ke sáth rawáne sar jamín tah'-",
+      "roman_source": "printed",
+      "written": "हुइ ताबेदार इतलाए होने के शाथ रवाने शर जमीन तह",
+      "doubts": [],
+      "notes": "तहकीकात is split over lines 4 and 5. Two marks lie under वा: the tick of व and a dot that belongs to शेंध in the next line. The e of इतलाए has one bar above.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.973
+      },
+      "normal": "हुई. ताबेदार इतलाए होने के साथ रवाने सर जमीन तह-"
+    },
+    {
+      "id": "VIII-05",
+      "n": 5,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          430,
+          816
+        ],
+        [
+          2737,
+          812
+        ],
+        [
+          2737,
+          945
+        ],
+        [
+          430,
+          960
+        ]
+      ],
+      "roman": "kíkát ke wáste huá. 2 Jun ko sendh dekhá. Muda-i ke",
+      "roman_source": "printed",
+      "written": "कीकात के वाशते हुआ २ जुन को शेंध देखा मुदइ के",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "वाशते",
+          "could_be": [
+            "पाशते"
+          ],
+          "why": "No mark below the first letter; as drawn it is प."
+        },
+        {
+          "word": 8,
+          "written": "शेंध",
+          "could_be": [
+            "शेध"
+          ],
+          "why": "The nasal dot stands high, close to the mark under व in the line above, and may be stray."
+        }
+      ],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "कीकात के वास्ते हुआ. 2 जुन को सेन्ध देखा. मुदइ के"
+    },
+    {
+      "id": "VIII-06",
+      "n": 6,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          365,
+          980
+        ],
+        [
+          2620,
+          955
+        ],
+        [
+          2620,
+          1080
+        ],
+        [
+          365,
+          1088
+        ]
+      ],
+      "roman": "purab muh ke ghar me utarwárí pákhe me ek sendh ḍeṛh",
+      "roman_source": "printed",
+      "written": "पुरब मुह के घर मे उतरवारी पाखे मे एक शेध डेढ़",
+      "doubts": [],
+      "notes": "No nasal mark on शेध. A clear dot under the last letter of डेढ़. The e of एक has one bar above.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9714
+      },
+      "normal": "पुरब मुह के घर मे उतर्वारी पाखे मे एक सेन्ध डेढ़"
+    },
+    {
+      "id": "VIII-07",
+      "n": 7,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          415,
+          1112
+        ],
+        [
+          2765,
+          1076
+        ],
+        [
+          2765,
+          1215
+        ],
+        [
+          415,
+          1240
+        ]
+      ],
+      "roman": "háth lámá wo ek háth chaurá pár'wár kábil jáne á-",
+      "roman_source": "printed",
+      "written": "हाथ लामा वो एक हाथ चौरा पारवार काबील जाने आ",
+      "doubts": [],
+      "notes": "आदमी is split over lines 7 and 8. Plain र in चौरा, no dot. The dot above जाने belongs to डेढ़ in line 6. The e of एक has one bar above.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9706
+      },
+      "normal": "हाथ लामा वो एक हाथ चौरा पारवार काबिल जाने आ-"
+    },
+    {
+      "id": "VIII-08",
+      "n": 8,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          435,
+          1235
+        ],
+        [
+          2762,
+          1236
+        ],
+        [
+          2762,
+          1372
+        ],
+        [
+          435,
+          1390
+        ]
+      ],
+      "roman": "d'mí ke sendh-marí ká díá huá páeá geá. Máli-",
+      "roman_source": "printed",
+      "written": "दमी के शेंधमरी का दीआ हुआ पाएआ गेआ माली",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "शेंधमरी",
+          "could_be": [
+            "शैंधमरी"
+          ],
+          "why": "A second, much shorter stroke stands to the left of the e bar. The two bars of ai in this hand (चौरा, औतार) are nearly equal, so it is read as stray."
+        }
+      ],
+      "notes": "मालीक is split over lines 8 and 9. The e of पाएआ has no bar above.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9677
+      },
+      "normal": "दमी के सेन्ध-मरी का दीआ हुआ पाएआ गेआ. मालि-"
+    },
+    {
+      "id": "VIII-09",
+      "n": 9,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          435,
+          1428
+        ],
+        [
+          2747,
+          1371
+        ],
+        [
+          2747,
+          1480
+        ],
+        [
+          435,
+          1525
+        ]
+      ],
+      "roman": "k ghar jáhir kar'tá hai ke “Chor ghar me paiṭhá, áhaṭ se",
+      "roman_source": "printed",
+      "written": "क घर जाहीर करता हे के चोर घर मे पैठा आहट शे",
+      "doubts": [
+        {
+          "word": 5,
+          "written": "हे",
+          "could_be": [
+            "हें"
+          ],
+          "why": "A round dot stands high over the filler dash after the word, well clear of it."
+        }
+      ],
+      "notes": "है is written हे, with one bar.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "क घर जाहिर करता है के “चोर घर मे पैठा, आहट से"
+    },
+    {
+      "id": "VIII-10",
+      "n": 10,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          440,
+          1562
+        ],
+        [
+          2750,
+          1558
+        ],
+        [
+          2750,
+          1668
+        ],
+        [
+          440,
+          1682
+        ]
+      ],
+      "roman": "ham jáge, chor bhág geá, koí chíz chorí nahi ga-",
+      "roman_source": "printed",
+      "written": "हम जागे चोर भाग गेआ कोइ चीज चोरी नही ग",
+      "doubts": [],
+      "notes": "गइ is split over lines 10 and 11.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "हम जागे, चोर भाग गेआ, कोई चीज चोरी नहि ग-"
+    },
+    {
+      "id": "VIII-11",
+      "n": 11,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          440,
+          1693
+        ],
+        [
+          2745,
+          1685
+        ],
+        [
+          2745,
+          1800
+        ],
+        [
+          440,
+          1825
+        ]
+      ],
+      "roman": "í. Chor ko pah'chán nahi kíá, kisí par śakśubhá nahi",
+      "roman_source": "printed",
+      "written": "इ चोर को पहचान नही कीआ कीशी पर शकशुभा नही",
+      "doubts": [],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "ई. चोर को पहचान नहि कीआ, किसी पर शक्शुभा नहि"
+    },
+    {
+      "id": "VIII-12",
+      "n": 12,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          440,
+          1830
+        ],
+        [
+          2775,
+          1788
+        ],
+        [
+          2775,
+          1935
+        ],
+        [
+          440,
+          1962
+        ]
+      ],
+      "roman": "kar'tá hai.” Gáwo ke log bhí jáhir kar'te haiñ ke koí mál muda-",
+      "roman_source": "printed",
+      "written": "करता हे गावो के लोग भी जाहीर करते हें के कोइ माल मुद",
+      "doubts": [],
+      "notes": "The second हें has a clear dot above its one stroke. मुदइ is split over lines 12 and 13.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "करता है.” गावो के लोग भी जाहिर करते हैं के कोई माल मुद-"
+    },
+    {
+      "id": "VIII-13",
+      "n": 13,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          435,
+          1995
+        ],
+        [
+          2690,
+          1955
+        ],
+        [
+          2690,
+          2082
+        ],
+        [
+          435,
+          2130
+        ]
+      ],
+      "roman": "í ká chorí nahi geá. Gáwo ke log jáhir kar'te hai",
+      "roman_source": "printed",
+      "written": "इ का चोरी नही गेआ गावो के लोग जाहीर करते हे",
+      "doubts": [],
+      "notes": "The print shows a dot under the first í, probably a flaw.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "ई का चोरी नहि गेआ. गावो के लोग जाहिर करते है"
+    },
+    {
+      "id": "VIII-14",
+      "n": 14,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          440,
+          2170
+        ],
+        [
+          2730,
+          2140
+        ],
+        [
+          2730,
+          2245
+        ],
+        [
+          440,
+          2272
+        ]
+      ],
+      "roman": "ke “chokídár gaś't me thá, ham log ko jagáeá thá.” Moje",
+      "roman_source": "printed",
+      "written": "के चोकीदार गशत मे था हम लोग को जगाएआ था मोजे",
+      "doubts": [],
+      "notes": "The e of जगाएआ has one bar above.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9706
+      },
+      "normal": "के “चोकीदार गशत मे था, हम लोग को जगाएआ था.” मोजे"
+    },
+    {
+      "id": "VIII-15",
+      "n": 15,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          435,
+          2298
+        ],
+        [
+          2675,
+          2275
+        ],
+        [
+          2675,
+          2388
+        ],
+        [
+          435,
+          2428
+        ]
+      ],
+      "roman": "Narahiá wo Ghoghariá wo Bar'ham'púr me jo bad'másán",
+      "roman_source": "printed",
+      "written": "नरहीआ वो घोघरीआ वो बरहमपुर मे जो बदमाशान",
+      "doubts": [],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "नरहिआ वो घोघरिआ वो बरहमपूर मे जो बदमासान"
+    },
+    {
+      "id": "VIII-16",
+      "n": 16,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          425,
+          2435
+        ],
+        [
+          2697,
+          2405
+        ],
+        [
+          2697,
+          2522
+        ],
+        [
+          425,
+          2550
+        ]
+      ],
+      "roman": "the, tah'kíkát kar'ne se jáhir huá ke us roj sab",
+      "roman_source": "printed",
+      "written": "थे तहकीकात करने शे जाहीर हुआ के उश रोज शब",
+      "doubts": [],
+      "notes": "The two parts of शे are joined. A small mark stands inside शब.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "थे, तहकीकात करने से जाहिर हुआ के उस रोज सब"
+    },
+    {
+      "id": "VIII-17",
+      "n": 17,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          425,
+          2585
+        ],
+        [
+          2742,
+          2530
+        ],
+        [
+          2742,
+          2672
+        ],
+        [
+          425,
+          2680
+        ]
+      ],
+      "roman": "ap'ne ap'ne ghar par hájir thá. Chaukídár moje wo",
+      "roman_source": "printed",
+      "written": "अपने अपने घर पर हाजीर था चौकीदार मोजे वो",
+      "doubts": [],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "अपने अपने घर पर हाजिर था. चौकीदार मोजे वो"
+    },
+    {
+      "id": "VIII-18",
+      "n": 18,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          425,
+          2700
+        ],
+        [
+          2718,
+          2693
+        ],
+        [
+          2718,
+          2822
+        ],
+        [
+          425,
+          2828
+        ]
+      ],
+      "roman": "aur aur log jáhir kar'te hai, ke Tarái Nepál ká ba-",
+      "roman_source": "printed",
+      "written": "और और लोग जाहीर करते हे के तराइ नेपाल का ब",
+      "doubts": [],
+      "notes": "बदमाश is split over lines 18 and 19.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "और और लोग जाहिर करते है, के तराइ नेपाल का ब-"
+    },
+    {
+      "id": "VIII-19",
+      "n": 19,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          425,
+          2865
+        ],
+        [
+          2792,
+          2822
+        ],
+        [
+          2792,
+          2935
+        ],
+        [
+          425,
+          2968
+        ]
+      ],
+      "roman": "d'máś ákar waku kar'tá hai. Tah'kíkát se par'ná sen-",
+      "roman_source": "printed",
+      "written": "दमाश आकर वकु करता हे तहकीकात शे परना शे",
+      "doubts": [],
+      "notes": "The stroke through the last letter of तहकीकात is the tail of तराइ in line 18. शेध is split over lines 19 and 20, with no nasal mark.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "दमाश आकर वकु करता है. तहकीकात से परना सेन-"
+    },
+    {
+      "id": "VIII-20",
+      "n": 20,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          425,
+          2985
+        ],
+        [
+          2720,
+          2955
+        ],
+        [
+          2720,
+          3062
+        ],
+        [
+          425,
+          3085
+        ]
+      ],
+      "roman": "dh ká sachá málum hotá hai, is lie nak'sá sí",
+      "roman_source": "printed",
+      "written": "ध का शचा मालुम होता हे इश लीए नकशा शी",
+      "doubts": [],
+      "notes": "शी is the English letter C (C form). The e of लीए has one bar above.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9643
+      },
+      "normal": "ध का सचा मालुम होता है, इस लिए नकसा सी"
+    },
+    {
+      "id": "VIII-21",
+      "n": 21,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          368,
+          3080
+        ],
+        [
+          2787,
+          3051
+        ],
+        [
+          2787,
+          3190
+        ],
+        [
+          368,
+          3205
+        ]
+      ],
+      "roman": "sachá dete haiñ, wo chaukídár moje ká har'chand logo ke",
+      "roman_source": "printed",
+      "written": "शचा देते हैं वो चौकीदार मोज का हरचंद लोगों के",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "मोज",
+          "could_be": [
+            "मोजे"
+          ],
+          "why": "Only one bar above the word, and it belongs to मो."
+        },
+        {
+          "word": 9,
+          "written": "लोगों",
+          "could_be": [
+            "लोगो"
+          ],
+          "why": "A small black dot stands above गो, just left of its e bar, about where the nasal dot of हें stands in line 12, but smaller. The print has logo."
+        }
+      ],
+      "notes": "हैं has two bars and a short tick above, read as the nasal mark. हरचंद has a short stroke for the nasal.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9722
+      },
+      "normal": "सचा देते हैं, वो चौकीदार मोजे का हरचन्द लोगो के"
+    },
+    {
+      "id": "VIII-22",
+      "n": 22,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          425,
+          3250
+        ],
+        [
+          2782,
+          3215
+        ],
+        [
+          2782,
+          3318
+        ],
+        [
+          425,
+          3342
+        ]
+      ],
+      "roman": "beán se hájir rah'ná jáhir hotá hai, magar beśak",
+      "roman_source": "printed",
+      "written": "बेआन शे हाजीर रहना जाहीर होता हे मगर बेशक",
+      "doubts": [],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "बेआन से हाजिर रहना जाहिर होता है, मगर बेशक"
+    },
+    {
+      "id": "VIII-23",
+      "n": 23,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          425,
+          3360
+        ],
+        [
+          2677,
+          3322
+        ],
+        [
+          2677,
+          3467
+        ],
+        [
+          425,
+          3482
+        ]
+      ],
+      "roman": "log sab chokídár ke bacháne wás'te aisá beán",
+      "roman_source": "printed",
+      "written": "लोग शब चोकीदार के बचाने वाशते एशा बेआन",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "वाशते",
+          "could_be": [
+            "पाशते"
+          ],
+          "why": "Only a tiny speck below the first letter, not the usual tick of व."
+        },
+        {
+          "word": 7,
+          "written": "एशा",
+          "could_be": [
+            "ऐशा"
+          ],
+          "why": "One bar above the letter, as in every other ए of this hand; a small cross stroke on its head could be meant as the second bar of ai. The print has aisá."
+        }
+      ],
+      "notes": "The last न is filled in.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9677
+      },
+      "normal": "लोग सब चोकीदार के बचाने वासते ऐसा बेआन"
+    },
+    {
+      "id": "VIII-24",
+      "n": 24,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          430,
+          3508
+        ],
+        [
+          2792,
+          3483
+        ],
+        [
+          2792,
+          3625
+        ],
+        [
+          430,
+          3625
+        ]
+      ],
+      "roman": "kíá hai : As'l me, agar hájir rah'tá waku nahi hotá. Is",
+      "roman_source": "printed",
+      "written": "कीआ हे अशल मे अगर हाजीर रहता वकु नही होता इश",
+      "doubts": [],
+      "notes": "The two parts of the श of अशल are joined, as in शे of line 16.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "कीआ है : असल मे, अगर हाजिर रहता वकु नहि होता. इस"
+    },
+    {
+      "id": "VIII-25",
+      "n": 25,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          430,
+          3643
+        ],
+        [
+          2747,
+          3638
+        ],
+        [
+          2747,
+          3785
+        ],
+        [
+          430,
+          3755
+        ]
+      ],
+      "roman": "chaukídár ke iláke 20 Ap'rel 1879 ko ek sendh pará thá, ek rupa-",
+      "roman_source": "printed",
+      "written": "चौकीदार के इलाके २० अपरेल १८७९ को एक शेध परा था एक रुप",
+      "doubts": [],
+      "notes": "The zero of २० is a dot. The bar below अपरेल belongs to शे in line 26. The e of एक has one bar above, twice. रुपआ is split over lines 25 and 26.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9524
+      },
+      "normal": "चौकीदार के इलाके 20 अपरेल 1879 को एक सेन्ध परा था, एक रुप-"
+    },
+    {
+      "id": "VIII-26",
+      "n": 26,
+      "block": "body",
+      "page": "i30",
+      "rotate": 0,
+      "polygon": [
+        [
+          430,
+          3716
+        ],
+        [
+          2597,
+          3738
+        ],
+        [
+          2597,
+          3877
+        ],
+        [
+          430,
+          3848
+        ]
+      ],
+      "roman": "á jur'báná hajur se huá thá. Tá. 4 Jun. 1880.",
+      "roman_source": "printed",
+      "written": "आ जुरबाना हजुर शे हुआ था ता: ४ जुन १८८०",
+      "doubts": [],
+      "notes": "A stray dot under ४. The zero is a dot.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "आ जुरबाना हजुर से हुआ था. ता. 4 जुन. 1880."
+    }
+  ],
+  "split": "test"
+}

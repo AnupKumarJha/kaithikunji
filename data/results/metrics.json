@@ -1,0 +1,230 @@
+{
+  "breaks": {
+    "dev": {
+      "tp": 614,
+      "fp": 228,
+      "fn": 122,
+      "precision": 0.729,
+      "recall": 0.834,
+      "f1": 0.778
+    },
+    "test": {
+      "tp": 1478,
+      "fp": 501,
+      "fn": 364,
+      "precision": 0.747,
+      "recall": 0.802,
+      "f1": 0.774
+    }
+  },
+  "nameCues": {
+    "dev": {
+      "trueNames": 147,
+      "caughtNames": 41,
+      "recallPct": 27.9,
+      "nonNames": 441,
+      "falseCaught": 16,
+      "falsePositivePct": 3.6
+    },
+    "test": {
+      "trueNames": 142,
+      "caughtNames": 28,
+      "recallPct": 19.7,
+      "nonNames": 1486,
+      "falseCaught": 11,
+      "falsePositivePct": 0.7
+    },
+    "all": {
+      "trueNames": 289,
+      "caughtNames": 69,
+      "recallPct": 23.9,
+      "nonNames": 1927,
+      "falseCaught": 27,
+      "falsePositivePct": 1.4
+    }
+  },
+  "numberRoundTrips": {
+    "landTotal": 1199,
+    "landOk": 1199,
+    "moneyTotal": 575,
+    "moneyOk": 575
+  },
+  "agreementNote": "Both independent readers were the same family of AI vision-language model, so agreement overstates accuracy against a human Kaithi expert.",
+  "agreement": [
+    {
+      "hand": "IX",
+      "split": "test",
+      "lines": 35,
+      "roman": 1,
+      "written": 0.9749
+    },
+    {
+      "hand": "V",
+      "split": "dev",
+      "lines": 24,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "VIII",
+      "split": "test",
+      "lines": 26,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "VIIa",
+      "split": "dev",
+      "lines": 22,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "VIIb",
+      "split": "dev",
+      "lines": 18,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "VIa",
+      "split": "dev",
+      "lines": 19,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "VIb",
+      "split": "dev",
+      "lines": 19,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "X",
+      "split": "dev",
+      "lines": 15,
+      "roman": 1,
+      "written": 0.9971
+    },
+    {
+      "hand": "XI",
+      "split": "test",
+      "lines": 23,
+      "roman": 0.9919,
+      "written": 0.9894
+    },
+    {
+      "hand": "XII",
+      "split": "test",
+      "lines": 20,
+      "roman": 0.9905,
+      "written": 0.9959
+    },
+    {
+      "hand": "XIII",
+      "split": "dev",
+      "lines": 9,
+      "roman": 1,
+      "written": 0.9968
+    },
+    {
+      "hand": "XIV",
+      "split": "test",
+      "lines": 9,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "XV",
+      "split": "test",
+      "lines": 9,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "XVII",
+      "split": "test",
+      "lines": 18,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "XVIII",
+      "split": "test",
+      "lines": 10,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "XX",
+      "split": "test",
+      "lines": 13,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "XXII",
+      "split": "test",
+      "lines": 8,
+      "roman": null,
+      "written": null
+    },
+    {
+      "hand": "XXIII",
+      "split": "test",
+      "lines": 9,
+      "roman": 0.997,
+      "written": 0.9831
+    },
+    {
+      "hand": "XXIVa",
+      "split": "test",
+      "lines": 7,
+      "roman": 1,
+      "written": 0.989
+    },
+    {
+      "hand": "XXIVb",
+      "split": "test",
+      "lines": 7,
+      "roman": 0.9963,
+      "written": 0.9912
+    },
+    {
+      "hand": "XXIX",
+      "split": "test",
+      "lines": 14,
+      "roman": 0.9256,
+      "written": 1
+    },
+    {
+      "hand": "XXVIII",
+      "split": "test",
+      "lines": 14,
+      "roman": 1,
+      "written": 1
+    },
+    {
+      "hand": "XXVIa",
+      "split": "test",
+      "lines": 7,
+      "roman": 0.9872,
+      "written": 0.9963
+    },
+    {
+      "hand": "XXVIb",
+      "split": "test",
+      "lines": 8,
+      "roman": 0.9965,
+      "written": 0.9798
+    },
+    {
+      "hand": "XXX",
+      "split": "test",
+      "lines": 14,
+      "roman": 1,
+      "written": 1
+    }
+  ]
+}

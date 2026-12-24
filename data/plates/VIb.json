@@ -1,0 +1,791 @@
+{
+  "hand": "VIb",
+  "plate": "VI",
+  "page": "i27",
+  "text_page": "i29",
+  "title": "Criminal petition",
+  "place": "Patna",
+  "style": "Magah (\"As written by five different Magah Scribes.\")",
+  "date": "22 Jun 1880, roj mangal (Tuesday, 22 June 1880; the date of the occurrence complained of)",
+  "lines": [
+    {
+      "id": "VIb-01",
+      "n": 1,
+      "block": "heading",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          355,
+          1881
+        ],
+        [
+          290,
+          226
+        ],
+        [
+          440,
+          226
+        ],
+        [
+          480,
+          1881
+        ]
+      ],
+      "roman": "San'gam Sigh baráhil molájim Mun'śi Biśeśar Lál Muda-i.",
+      "roman_source": "assembled",
+      "written": "शंगम शींघ बराहील मोलाजीम मुनशी बीशेशर लाल मुदइ",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "शींघ",
+          "could_be": [
+            "शीघ"
+          ],
+          "why": "A small cup-shaped mark stands over the long i, larger than the dot of शंगम; read as a nasal mark. The print has Sigh."
+        }
+      ],
+      "notes": "Printed lines 1 and 2 on one line, with a headline ruled through the letters. The first श of बीशेशर is reduced to a thin hooked stroke and an upright. The tail of the last letter runs down to line 3.",
+      "agreement": {
+        "roman": 0.9318,
+        "written": 1
+      },
+      "normal": "सनगम सिघ बराहिल मोलाजिम मुनशि बिशेशर लाल मुदइ."
+    },
+    {
+      "id": "VIb-02",
+      "n": 2,
+      "block": "heading",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          485,
+          1301
+        ],
+        [
+          485,
+          1131
+        ],
+        [
+          560,
+          1131
+        ],
+        [
+          560,
+          1301
+        ]
+      ],
+      "roman": "banám",
+      "roman_source": "printed",
+      "written": "बनाम",
+      "doubts": [],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "बनाम"
+    },
+    {
+      "id": "VIb-03",
+      "n": 3,
+      "block": "heading",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          540,
+          1926
+        ],
+        [
+          472,
+          216
+        ],
+        [
+          640,
+          216
+        ],
+        [
+          725,
+          1926
+        ]
+      ],
+      "roman": "Bulákí wo Bihárí wo Jhoṭí Mah'to wo Dáhu Dhánukh, sákinán mo",
+      "roman_source": "assembled",
+      "written": "बुलाकी वो बीहारी वो झोटी महंतो वो दाहु धानुख शाकीनान मौ",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "महंतो",
+          "could_be": [
+            "महतो",
+            "मंहतो"
+          ],
+          "why": "A clear dot stands above ह, but it is also level with बनाम and could be a stop after that word. The print has no nasal."
+        }
+      ],
+      "notes": "मौ has two slanting strokes above (print o). मौजे is split over the line end with no mark. The second वो is filled with ink.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "बुलाकी वो बिहारी वो झोटी महतो वो दाहु धानुख, साकिनान मो"
+    },
+    {
+      "id": "VIb-04",
+      "n": 4,
+      "block": "heading",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          720,
+          1856
+        ],
+        [
+          670,
+          221
+        ],
+        [
+          855,
+          221
+        ],
+        [
+          830,
+          1856
+        ]
+      ],
+      "roman": "je Kar'tápur, Tháná Álam'ganj Mudála i.",
+      "roman_source": "assembled",
+      "written": "जे करतापुर थाने आलमगंज मुदालेह",
+      "doubts": [],
+      "notes": "The scribe leaves out the printed iláke. Written थाने, print Tháná. मुदालेह (print Mudála i) ends in the open ह of बीहारी, not the flat-headed इ of मुदइ in line 1.",
+      "agreement": {
+        "roman": 0.9667,
+        "written": 1
+      },
+      "normal": "जे करतापुर, थाना आलमगन्ज मुदाल इ."
+    },
+    {
+      "id": "VIb-05",
+      "n": 5,
+      "block": "body",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          880,
+          1791
+        ],
+        [
+          825,
+          296
+        ],
+        [
+          1000,
+          296
+        ],
+        [
+          1035,
+          1791
+        ]
+      ],
+      "roman": "Jurum pakar le jáne aśnáe ráh se, wo kar'ne már píṭ lát muká",
+      "roman_source": "assembled",
+      "written": "जुरम पकर ले जाने अशनाए राह शे वो करने मार पीठ लात मुंके",
+      "doubts": [
+        {
+          "word": 11,
+          "written": "पीठ",
+          "could_be": [
+            "पीट",
+            "पीढ"
+          ],
+          "why": "The last letter is a short neck on a closed ring with a clear opening in it, the ठ of Plate II; ट in झोटी (line 3) is open. Both readers had पीढ, but ढ on Plate II is a 2 with a curl inside. The word needs ट, whose base may have been closed by ink."
+        },
+        {
+          "word": 13,
+          "written": "मुंके",
+          "could_be": [
+            "मुके"
+          ],
+          "why": "A short thick dash over मु, the same as the nasal mark over मंगल in line 8; then the e bar over क. The print has muká."
+        }
+      ],
+      "notes": "No u stroke under र in जुरम; the large hook belongs to ज. The ल of ले and the व of वो are blotted.",
+      "agreement": {
+        "roman": 0.9783,
+        "written": 1
+      },
+      "normal": "जुरुम पकर ले जाने अश्नाए राह से, वो करने मार पीट लात मुका"
+    },
+    {
+      "id": "VIb-06",
+      "n": 6,
+      "block": "body",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          985,
+          1731
+        ],
+        [
+          945,
+          351
+        ],
+        [
+          1100,
+          351
+        ],
+        [
+          1110,
+          1731
+        ]
+      ],
+      "roman": "se, wo kamar me angav'chhá se báñdh kar le jáná tháná pr ; daphá",
+      "roman_source": "assembled",
+      "written": "शे वो कमर मे अंगवछा शे बांध कर ले जाना थाना प्र दफा",
+      "doubts": [
+        {
+          "word": 12,
+          "written": "प्र",
+          "could_be": [
+            "प"
+          ],
+          "why": "A stroke crosses the foot of प and runs on under दफा: the joined ra, as in the print, or a flourish."
+        }
+      ],
+      "notes": "फ is प with an extra arm on the right.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "से, वो कमर मे अन्गवछा से बांध कर ले जाना थाना प्र ; दफा"
+    },
+    {
+      "id": "VIb-07",
+      "n": 7,
+      "block": "body",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1108,
+          1746
+        ],
+        [
+          1068,
+          331
+        ],
+        [
+          1195,
+          331
+        ],
+        [
+          1240,
+          1746
+        ]
+      ],
+      "roman": "352 wo 341 pínal koḍ ; maw'kue 22 Jun s ... 1880, roj",
+      "roman_source": "assembled",
+      "written": "३५२ वो ३४१ पीनल कोड मौकुए २२ जुन श १८८० रोज",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "मौकुए",
+          "could_be": [
+            "मौकुऐ"
+          ],
+          "why": "One stroke stands over the letter e. Plate II gives e with one stroke and ai with two, so it is read ए; but ए has no stroke in lines 5, 8 and 19."
+        }
+      ],
+      "notes": "No व is written in मौकुए (print maw'kue). After श a check-shaped stroke sweeps up over the first figures: the abbreviation sign for san (year), three dots in the print. The 5 is thick and joined to the 2.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9697
+      },
+      "normal": "352 वो 341 पीनल कोड ; मवकुए 22 जुन स ... 1880, रोज"
+    },
+    {
+      "id": "VIb-08",
+      "n": 8,
+      "block": "body",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1207,
+          1711
+        ],
+        [
+          1161,
+          306
+        ],
+        [
+          1330,
+          306
+        ],
+        [
+          1345,
+          1711
+        ]
+      ],
+      "roman": "mangal wak't sát baje subah ke. It'láe uská tháne me",
+      "roman_source": "assembled",
+      "written": "मंगल वोखत शात बजे शुबेह के इतलाए इशका थाने मे",
+      "doubts": [
+        {
+          "word": 5,
+          "written": "शुबेह",
+          "could_be": [
+            "शुबह"
+          ],
+          "why": "A bar stands over ब. The hook of कु from line 7 ends on it, but the tip of that hook can be seen as a separate point, so the bar is read as an e sign."
+        }
+      ],
+      "notes": "Written वोखत with the ख of शेख, print wak't. इशका begins with the same इ as इतलाए; the print has uská. The nasal mark of मंगल is a short thick stroke rather than a dot. The श of शात is angular, unlike the others.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9722
+      },
+      "normal": "मन्गल वकत सात बजे सुबह के. इतलाए उस्का थाने मे"
+    },
+    {
+      "id": "VIb-09",
+      "n": 9,
+      "block": "body",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1330,
+          1701
+        ],
+        [
+          1295,
+          296
+        ],
+        [
+          1415,
+          296
+        ],
+        [
+          1480,
+          1701
+        ]
+      ],
+      "roman": "díá, pulís ne bád tah'rír roj-nám'che hedáet náli",
+      "roman_source": "assembled",
+      "written": "दीआ पुलीश ने बाद तहरीर रोजनामचे हेदाएत नाली",
+      "doubts": [
+        {
+          "word": 7,
+          "written": "हेदाएत",
+          "could_be": [
+            "हेदाऐत"
+          ],
+          "why": "One short stroke stands above the letter e, as in line 7."
+        }
+      ],
+      "notes": "नालीश is split over the line end with no mark. The print divides roj-/nám'che at a line end.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9722
+      },
+      "normal": "दीआ, पुलीस ने बाद तहरीर रोज-नामचे हेदाएत नालि"
+    },
+    {
+      "id": "VIb-10",
+      "n": 10,
+      "block": "body",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1475,
+          1701
+        ],
+        [
+          1450,
+          1231
+        ],
+        [
+          1570,
+          1231
+        ],
+        [
+          1605,
+          1701
+        ]
+      ],
+      "roman": "ś hajúr ká díá",
+      "roman_source": "assembled",
+      "written": "श हजुर का दीआ",
+      "doubts": [],
+      "notes": "A long double rule fills the rest of the line (not in the box).",
+      "agreement": {
+        "roman": 0.9091,
+        "written": 1
+      },
+      "normal": "श हजूर का दीआ"
+    },
+    {
+      "id": "VIb-11",
+      "n": 11,
+      "block": "names",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1565,
+          1276
+        ],
+        [
+          1545,
+          946
+        ],
+        [
+          1685,
+          946
+        ],
+        [
+          1645,
+          1276
+        ]
+      ],
+      "roman": "Nám gawáh.",
+      "roman_source": "printed",
+      "written": "नाम गवाह",
+      "doubts": [],
+      "notes": "",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "नाम गवाह."
+    },
+    {
+      "id": "VIb-12",
+      "n": 12,
+      "block": "names",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1710,
+          1841
+        ],
+        [
+          1640,
+          971
+        ],
+        [
+          1815,
+          971
+        ],
+        [
+          1810,
+          1841
+        ]
+      ],
+      "roman": "Rám Lál, sákin moje Kar'tápur.",
+      "roman_source": "printed",
+      "written": "राम लाल शाकीन मौजे करातापुर",
+      "doubts": [],
+      "notes": "करातापुर: a clear extra upright stands between र and त. Two strokes over मौ (print o). A thin headline is drawn over the line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "राम लाल, साकिन मोजे करतापुर."
+    },
+    {
+      "id": "VIb-13",
+      "n": 13,
+      "block": "names",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1815,
+          1831
+        ],
+        [
+          1785,
+          1006
+        ],
+        [
+          1945,
+          1006
+        ],
+        [
+          1920,
+          1831
+        ]
+      ],
+      "roman": "Gobar'dhan Goálá sá. Ai",
+      "roman_source": "assembled",
+      "written": "गोबरधन गोआला शा: अइ",
+      "doubts": [],
+      "notes": "शा is followed by two dots, the abbreviation sign. अइजन is written with separate a and i and is split over the line end; the tail of इ joins the rule of the next line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "गोबरधन गोआला सा. ऐ"
+    },
+    {
+      "id": "VIb-14",
+      "n": 14,
+      "block": "names",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1935,
+          1826
+        ],
+        [
+          1920,
+          1006
+        ],
+        [
+          1950,
+          1006
+        ],
+        [
+          2005,
+          1826
+        ]
+      ],
+      "roman": "jan.",
+      "roman_source": "assembled",
+      "written": "जन",
+      "doubts": [],
+      "notes": "A long rule fills the rest of the line.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "जन."
+    },
+    {
+      "id": "VIb-15",
+      "n": 15,
+      "block": "names",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          1990,
+          1846
+        ],
+        [
+          1960,
+          1026
+        ],
+        [
+          2070,
+          1026
+        ],
+        [
+          2095,
+          1846
+        ]
+      ],
+      "roman": "Śekh Husen Bak'ś sá. Kum'rár.",
+      "roman_source": "printed",
+      "written": "शेख हुशेन बखश शा: कुमरार",
+      "doubts": [],
+      "notes": "बखश with the ख of शेख; the print has Bak'ś. शा is followed by two dots, the abbreviation sign.",
+      "agreement": {
+        "roman": 0.9048,
+        "written": 1
+      },
+      "normal": "शेख हुसेन बकश सा. कुमरार."
+    },
+    {
+      "id": "VIb-16",
+      "n": 16,
+      "block": "names",
+      "page": "i27",
+      "rotate": 90,
+      "polygon": [
+        [
+          2090,
+          1841
+        ],
+        [
+          2050,
+          1026
+        ],
+        [
+          2195,
+          1026
+        ],
+        [
+          2230,
+          1841
+        ]
+      ],
+      "roman": "Śekh Il'táf Husen sá. Kum'rár.",
+      "roman_source": "printed",
+      "written": "शेख इलताफ हुशेन शा: कुमरार",
+      "doubts": [],
+      "notes": "इ is squeezed between ख and ल, its head joined to both. शा is followed by two dots, the abbreviation sign.",
+      "agreement": {
+        "roman": 0.9545,
+        "written": 1
+      },
+      "normal": "शेख इलताफ हुसेन सा. कुमरार."
+    },
+    {
+      "id": "VIb-17",
+      "n": 17,
+      "block": "margin",
+      "page": "i27",
+      "rotate": 180,
+      "polygon": [
+        [
+          2450,
+          956
+        ],
+        [
+          1880,
+          956
+        ],
+        [
+          1880,
+          826
+        ],
+        [
+          2450,
+          826
+        ]
+      ],
+      "roman": "Hukum húá ke",
+      "roman_source": "printed",
+      "written": "हुकुम हुआ के",
+      "doubts": [],
+      "notes": "Marginal order written upward along the right side; turn the text 90 degrees clockwise from the upright petition to read.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "हुकुम हूआ के"
+    },
+    {
+      "id": "VIb-18",
+      "n": 18,
+      "block": "margin",
+      "page": "i27",
+      "rotate": 180,
+      "polygon": [
+        [
+          2655,
+          826
+        ],
+        [
+          1570,
+          826
+        ],
+        [
+          1570,
+          656
+        ],
+        [
+          2655,
+          656
+        ]
+      ],
+      "roman": "sapur'd Jifár'ḍ Sáheb ḍipoṭí ke kíá",
+      "roman_source": "assembled",
+      "written": "शपुरद पीफाड शाहेब डीपटी के कीआ",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "शपुरद",
+          "could_be": [
+            "शपुरट"
+          ],
+          "why": "The last letter has a closed top and looks more like a 2 than the open द of this hand."
+        },
+        {
+          "word": 2,
+          "written": "पीफाड",
+          "could_be": [
+            "जीफाड",
+            "जीफारड"
+          ],
+          "why": "The first letter is an angular bowl whose stem runs below it, the pa of पीट and पीनल in this hand, not the rounded ja of मोलाजीम; the print reads Ji- and Grierson queries the name himself."
+        },
+        {
+          "word": 2,
+          "written": "पीफाड",
+          "could_be": [
+            "पीफ्राड"
+          ],
+          "why": "A separate slanting stroke lies under फ: the joined ra, or a stray stroke."
+        },
+        {
+          "word": 2,
+          "written": "पीफाड",
+          "could_be": [
+            "पीफारड",
+            "पीफाछ"
+          ],
+          "why": "After the aa stroke stands one large sign, a slanting stroke joined to a loop with a tail. It is not the S-shaped ड of डीपटी. It may be र and ड run together."
+        }
+      ],
+      "notes": "The officer's name is the least certain word in this hand. The scribe does not write the printed words ma-jis'ṭareṭ bahádur, nor the o of ḍipoṭí.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9231
+      },
+      "normal": "सपुरद जिफारड साहेब डिपोटी के कीआ"
+    },
+    {
+      "id": "VIb-19",
+      "n": 19,
+      "block": "margin",
+      "page": "i27",
+      "rotate": 180,
+      "polygon": [
+        [
+          2640,
+          636
+        ],
+        [
+          2460,
+          636
+        ],
+        [
+          2460,
+          551
+        ],
+        [
+          2640,
+          551
+        ]
+      ],
+      "roman": "jáe.",
+      "roman_source": "assembled",
+      "written": "जाए",
+      "doubts": [],
+      "notes": "A long double rule follows (not in the box).",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "जाए."
+    }
+  ],
+  "translation_en": "Sangam Siñh baráhil, servant of Munshí Biśeśar Lál, ... ... ... Complainant.\nversus\nBulákí, Bihárí and Jhoṭí Mahto, and Dáhu Dhánukh, of Village Kartápur, Tháná Álamganj, ... ... ... ... ... ... Accused.\n\nCharge, seizing and carrying off from the public road, assaulting with kicks and blows, tying (Complainant round) the waist with a body cloth, and taking him to the police station. Secs. 352 and 341 I. P. C. Date of occurrence, Tuesday, 22nd June, at 7 A. M. Information concerning this was laid at the police station, and the police, after entering it in writing in the diary, directed a complaint to be laid before your Worship.\n\nNames of the Witnesses.\nRám Lál, of village Kartápur.\nGobardhan Gowálá, of ditto.\nShaikh Husain Bakhsh, of Kumrár.\nShaikh Iltáf Husain, of ditto.\n\nOrdered that,—\n\nThe case be made over to Mr. Giffard (?), Deputy Magistrate.",
+  "footnotes": "",
+  "reader_notes": "Right petition of Plate VI when the plate is turned upright. Lines 1, 3, 5 and 12 have a headline ruled through the tops of the letters. Only श is used, in several forms: a looped 2, an angular 2, and in the names a filled shape like ध. Every i is written ी, every u ु. ब has no mark; व has a dot or short stroke under the bowl, usually touching it. The nasal mark is a dot or a short thick dash; the e bar is longer. In this hand the bar starts over the left part of its letter. au is two slanting strokes. ख is written where the print has k in वोखत and बखश. Line breaks differ from the print, so most Roman lines are put together. The word iláke and the words ma-jis'ṭareṭ bahádur are not written. Printed reading (scan 29): the book gives one reading for five hands. Its type has no letter for s or capital A with an acute, so the acute stands after the letter (Mun's´i, Bis´es´ar, A´lam'ganj); it is a different mark from the curled apostrophe and is given here as ś, Ś, Á, the letters the book uses in its own table and translation. The apostrophe in San'gam is broken in the print and looks like a raised dot. 'Mudála i.' has a gap where a hyphen seems to have dropped out. Conversion to Devanagari (field normal) goes wrong in these places: n or ñ before a consonant becomes a full न्/ञ् conjunct instead of a nasal dot (báñdh gives बाञ्ध, angav'chhá अन्गवछा, mangal मन्गल, Álam'ganj आलमगन्ज); hyphens and stops are carried through (मुद-इ., मुदाल इ.); figures stay in Latin digits while the scribe's are Kaithi. The boxes of lines 8, 13 and 16 were widened a little upward after reading, so that vowel bars and dots are whole; the files in boxes/ are unchanged.",
+  "translation_hi": "संगम सिंह बराहिल, मुंशी बिशेशर लाल का मुलाज़िम ... मुद्दई (शिकायत करने वाला)।\nबनाम\nबुलाकी, बिहारी और झोटी महतो, और दाहू धानुक; रहने वाले मौजा करतापुर, थाना आलमगंज ... मुद्दालेह (जिन पर आरोप है)।\n\nजुर्म: आम रास्ते से पकड़कर ले जाना, लात-मुक्कों से मारना-पीटना, और कमर में अंगोछा बाँधकर थाने ले जाना। दफ़ा 352 और 341, भारतीय दंड संहिता। घटना 22 जून सन् 1880, मंगलवार, सुबह सात बजे की है। इसकी ख़बर थाने में दी गई। पुलिस ने इसे रोज़नामचे में लिखने के बाद हुज़ूर के सामने नालिश करने की हिदायत दी।\n\nगवाहों के नाम\nराम लाल, रहने वाला मौजा करतापुर।\nगोबरधन ग्वाला, रहने वाला वहीं का।\nशेख़ हुसैन बख़्श, रहने वाला कुम्हरार।\nशेख़ इल्ताफ़ हुसैन, रहने वाला कुम्हरार।\n\nहुक्म हुआ कि मुक़दमा जिफ़र्ड (?) साहब, डिप्टी (मजिस्ट्रेट), के सुपुर्द किया जाए। (साहब का नाम पक्का नहीं पढ़ा गया।)",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "split": "dev"
+}

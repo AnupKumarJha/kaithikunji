@@ -1,0 +1,591 @@
+{
+  "hand": "X",
+  "plate": "X",
+  "page": "i34",
+  "text_page": "i35",
+  "title": "A bond",
+  "place": "Madhubaní (from the writer's note in line 15; the book's heading gives no place)",
+  "style": "Tirhutiá writing",
+  "date": "12 May 1880 (written ता: १२ मइ सन १८८० इसवी)",
+  "translation_en": "I, Sheikh Rahman ’Alí, son of the late Shaikh Azímuddí, by tribe Shaikh, and by profession a cultivator, reside in village Parsauní, Parganá Jarail, in the Registration district of Darbhangá, and sub-district of Madhubaní, Police Station Benípaṭí. Now, I have borrowed at interest at the rate of 1 per cent. per month, Rs. 35, (the half of which is Rs. 17-8) from Shaikh Mazhar ’Alí son of Shaikh Muázam ’Alí, by caste a Shaikh, and profession a zamíndár, residing in village Gośáiñpur, Parganá Nánpúr, in the Registration district of Muzaffarpúr, and Sub-district and Police station of Sítámaṛhí, and have brought it into my own expenditure. I admit this, and write this bond to the effect that I shall pay back the whole sum in cash on the full moon of Áśvin 1288 F. S., and shall then receive back this bond. In this I shall make no evasion or excuse, and till the repayment of the sum lent, I shall pay interest at the afore-mentioned rate. For this reason I have written these lines after the fashion of a bond, that, when necessary, they may be of use.\nDated 12th May 1880 A. D.\nWritten by Shaikh Muhammad Manír, of Madhubaní, Parganá Háṭí.",
+  "translation_hi": "मैं शेख़ रहमान अली, स्वर्गीय शेख़ अज़ीमुद्दी का बेटा, क़ौम शेख़, पेशा खेती; घर मौज़ा परसौनी, परगना जरैल, रजिस्ट्रेशन ज़िला दरभंगा, सब-डिस्ट्रिक्ट मधुबनी, थाना बेनीपट्टी। आगे यह कि मैंने पैंतीस रुपये (35 रुपये), जिसका आधा सत्रह रुपये आठ आने (17 रुपये 8 आने) होता है, शेख़ मज़हर अली से सूद पर क़र्ज़ लिए। वे शेख़ मुअज़्ज़म अली के बेटे हैं, जाति शेख़, पेशा ज़मींदारी; घर मौज़ा गोसाईंपुर, परगना नानपुर, रजिस्ट्रेशन ज़िला मुज़फ़्फ़रपुर, सब-डिस्ट्रिक्ट और थाना सीतामढ़ी। सूद की दर एक रुपया सैकड़ा माहवारी है। यह रक़म लेकर मैं अपने क़ब्ज़े और ख़र्च में लाया।\n\nइसका मैं इक़रार करता हूँ और यह तमस्सुक (क़र्ज़ का काग़ज़) लिख देता हूँ कि असल और सूद का रुपया आश्विन महीने की पूर्णिमा, सन् 1288 साल (फ़सली) को एक मुश्त नक़द अदा करके यह तमस्सुक वापस ले लूँगा। इसमें कोई हीला या उज़्र नहीं करूँगा। जब तक क़र्ज़ का रुपया अदा न हो, ऊपर लिखी दर से सूद चलता रहेगा। इसलिए ये कुछ बातें तमस्सुक के तौर पर लिख दीं कि ज़रूरत के वक़्त काम आएँ।\nतारीख़ 12 मई सन् 1880 ईसवी।\n\nइस तमस्सुक को लिखने वाला: शेख़ मोहम्मद मनीर, मुक़ाम मधुबनी, परगना हाटी।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. A neat, upright Tirhuti hand with no word spaces, no headline and no line-end hyphens. b and v are one letter with no dot anywhere; ब or व follows the word, so that choice rests on the reading and not on the ink. Real sa is the usual letter (a small angle and a barred upright). Sha, a 2-like sign with an upright, comes only in पेशा (1), गोशाइपुर (6) and पुर्नमाशी (10). i has one sign, the tall arch after the letter, written ी; u one sign, the hook. k has two forms used side by side, the ordinary one and one like a cup with a second curve below. n in the middle of a word is a blob joined by a bar to a pointed upright; at the end of a word it is an arch with a small loop, very close to t. l is the round form like θ. e is a stroke with a round head, ai and au two such strokes. o in वो, and the letter i, carry a looped flourish. Joined letters are really joined: स्त, स्ट, स्ट्र, प्र, ज्म, न्द, and r above in पुर्नमाशी. The figures 5, 10 and 15 in the left margin are the editor's line numbers. Signs of shortening are typed with a colon; reader A typed a visarga. Roman page: the acute of s, A and I is a separate piece of type after the letter; typed here as ś, Á, Í. Letter differences between ink and print that the spelling rules do not explain: the full letter u in अजीमउदी (1); long a in बेटा (1, 5), पेसा (5) and ता (14) where the print has short a; j for p in रुजैआ (9), a slip of the pen; एह for e (13), where the h is clear. Conversion to Devanagari ('normal', not edited): line 4 turns the English Rs. into र्स. twice; line 8 bphí becomes ब्फी, a false joined letter, because b is the end of bahisáb in line 7; line 3 A'ge is right only because it is typed Áge.",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 819,
+      "identical_lines": 15
+    },
+    "written": {
+      "agreement": 0.9971,
+      "distance": 2,
+      "length": 700,
+      "identical_lines": 13
+    },
+    "written_same_notation": {
+      "agreement": 0.9986,
+      "distance": 1,
+      "length": 699,
+      "identical_lines": 14
+    }
+  },
+  "lines": [
+    {
+      "id": "X-01",
+      "n": 1,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          282,
+          370
+        ],
+        [
+          2854,
+          370
+        ],
+        [
+          2854,
+          548
+        ],
+        [
+          282,
+          548
+        ]
+      ],
+      "block": "body",
+      "roman": "Mai Sekh Rah'man Alí, beṭa Sekh Ajímudí matauphá, kaum Sekh, peśá kást",
+      "roman_source": "printed",
+      "written": "मै सेख रहमन अली बेटा सेख अजीमउदी मतौफा कौम सेख पेशा कास्त",
+      "normal": "मै सेख रहमन अली, बेट सेख अजीमुदी मतौफा, कौम सेख, पेशा कास्त",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "रहमन",
+          "could_be": [
+            "रहमत"
+          ],
+          "why": "The last letter is an arch with a filled blob on the left. त has that shape in ताआदाए (line 12); न at the end of a word has a longer tail and a tiny loop (सन, line 14; रजस्टरेसन, lines 2 and 6), but the loop may be filled with ink here."
+        }
+      ],
+      "notes": "In अजीमउदी the full letter u is written after m, not the vowel sign. स्त in the last word is a joined letter. beṭa is printed without an accent; the scribe has a long a.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-02",
+      "n": 2,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          277,
+          600
+        ],
+        [
+          2886,
+          623
+        ],
+        [
+          2884,
+          830
+        ],
+        [
+          275,
+          808
+        ]
+      ],
+      "block": "body",
+      "roman": "kárí, Ghar mauje Par'sauní, Praganá Jarail, eláke rajasṭaresan Dísṭrikaṭ Dar'bhangá,",
+      "roman_source": "printed",
+      "written": "कारी घर मौजे परसौनी प्रगना जरैल एलाके रजस्टरेसन दीस्ट्रीकट दरभंगा",
+      "normal": "कारी, घर मौजे परसौनी, प्रगना जरैल, एलाके रजस्टरेसन दीस्ट्रिकट दरभन्गा,",
+      "doubts": [],
+      "notes": "The print is squeezed on this line; spaces are given as elsewhere. स्ट and स्ट्र are joined letters, r hanging below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-03",
+      "n": 3,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          275,
+          864
+        ],
+        [
+          2858,
+          862
+        ],
+        [
+          2858,
+          1058
+        ],
+        [
+          275,
+          1059
+        ]
+      ],
+      "block": "body",
+      "roman": "wo Sib Dísṭríkaṭ Madhubaní, Tháná Benípaṭí ke hai. Áge, ham mob'lig paití-",
+      "roman_source": "printed",
+      "written": "वो सीब दीस्ट्रीकट मधुबनी थाना बेनीपटी के है आगे हम मोबलीग पैती",
+      "normal": "वो सिब दीस्ट्रीकट मधुबनी, थाना बेनीपटी के है. आगे, हम मोबलिग पैती-",
+      "doubts": [],
+      "notes": "o in वो is written with a looped flourish over the upright, not with the plain stroke; so in every वो of this bond.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-04",
+      "n": 4,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          278,
+          1098
+        ],
+        [
+          2863,
+          1107
+        ],
+        [
+          2862,
+          1314
+        ],
+        [
+          278,
+          1305
+        ]
+      ],
+      "block": "body",
+      "roman": "s rupaiá Rs. 35, ke ádhá us ká satarah rupaiá áṭh áná Rs. 17-8 hotá",
+      "roman_source": "printed",
+      "written": "स रुपैआ ३५ के आधा उस का सतरह रुपैआ आठ आना १७॥ होता",
+      "normal": "स रुपैआ रु॰ 35, के आधा उस का सतरह रुपैआ आठ आना रु॰ 17-8 होता",
+      "doubts": [],
+      "notes": "Money: after the figures ३५ a large bracket curves down and back under them, the rupee sign (print: Rs. 35); it is described here and not typed. After १७ come two upright strokes, two quarters of a rupee or 8 annas, typed ॥ (print: Rs. 17-8), and then a dot. The figure 5 has the shape of the letter p; the sum in words, paitís, settles it. The hair line above the last word is a fibre in the paper.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-05",
+      "n": 5,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          276,
+          1329
+        ],
+        [
+          2877,
+          1382
+        ],
+        [
+          2873,
+          1581
+        ],
+        [
+          272,
+          1528
+        ]
+      ],
+      "block": "body",
+      "roman": "hai, Mosamá Sekh Maj'har Alí beṭa, Sekh Moajam Alí, ját Sekh, peśa jmí-",
+      "roman_source": "printed",
+      "written": "है मोसमा सेख मजहर अली बेटा सेख मोअजम अली जात सेख पेसा ज्मी",
+      "normal": "है, मोसमा सेख मजहर अली बेट, सेख मोअजम अली, जात सेख, पेश ज्मी-",
+      "doubts": [],
+      "notes": "पेसा is written here with sa, in line 1 with sha. j and m are joined as in jm on Plate III, and as Grierson prints it; the word (zamíndárí) runs on in line 6 without its n. beṭa and peśa are printed with a short last a; the scribe has a long a in both.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-06",
+      "n": 6,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          282,
+          1572
+        ],
+        [
+          2876,
+          1634
+        ],
+        [
+          2871,
+          1823
+        ],
+        [
+          277,
+          1762
+        ]
+      ],
+      "block": "body",
+      "roman": "dárí, ghar Mauje Gośáípur, Praganá Nán'pur, Eláke rajasṭaresan dísṭrikaṭ",
+      "roman_source": "printed",
+      "written": "दारी घर मौजे गोशाइपुर प्रगना नानपुर एलाके रजस्टरेसन दीस्ट्रीकट",
+      "normal": "दारी, घर मौजे गोशाईपुर, प्रगना नानपुर, एलाके रजस्टरेसन दीस्ट्रिकट",
+      "doubts": [],
+      "notes": "The letter i in गोशाइपुर has a looped flourish above; it is part of the letter (so also in इस, मइ, इसवी).",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-07",
+      "n": 7,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          280,
+          1847
+        ],
+        [
+          2861,
+          1889
+        ],
+        [
+          2858,
+          2086
+        ],
+        [
+          276,
+          2044
+        ]
+      ],
+      "block": "body",
+      "roman": "Majaphar'pur, wo Sib Dísṭríkaṭ wo Tháná Sítámaṛhí, se kar'j sudí bahisá-",
+      "roman_source": "printed",
+      "written": "मजफरपुर वो सीब दीस्ट्रीकट वो थाना सीतामढ़ी से करज सुदी बहीसा",
+      "normal": "मजफरपुर, वो सिब दीस्ट्रीकट वो थाना सीतामढ़ी, से करज सुदी बहिसा-",
+      "doubts": [],
+      "notes": "The dot under ढ़ is written.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-08",
+      "n": 8,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          276,
+          2069
+        ],
+        [
+          2914,
+          2113
+        ],
+        [
+          2911,
+          2297
+        ],
+        [
+          273,
+          2253
+        ]
+      ],
+      "block": "body",
+      "roman": "bphí sau ek rupaiá máh'várí lekar kab'j wo tasaruph me ap'ne dar láe.",
+      "roman_source": "printed",
+      "written": "बफी सौ एक रुपैआ माहवारी लेकर कबज वो तसरुफ मे अपने दर लाए",
+      "normal": "ब्फी सौ एक रुपैआ माहवारी लेकर कबज वो तसरुफ मे अपने दर लाए.",
+      "doubts": [],
+      "notes": "The first word is the end of the last word of line 7 (bahisáb) and phí run together.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-09",
+      "n": 9,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          288,
+          2307
+        ],
+        [
+          2906,
+          2351
+        ],
+        [
+          2903,
+          2546
+        ],
+        [
+          285,
+          2503
+        ]
+      ],
+      "block": "body",
+      "roman": "Tis ká karár kar'te hai, wo tamasuk hájá likh dete hai, ke rupaiá asal mai su-",
+      "roman_source": "printed",
+      "written": "तीस का करार करते है वो तमसुक हाजा लीख देते है के रुजैआ असल मै सु",
+      "normal": "तिस का करार करते है, वो तमसुक हाजा लिख देते है, के रुपैआ असल मै सु-",
+      "doubts": [
+        {
+          "word": 13,
+          "written": "रुजैआ",
+          "could_be": [
+            "रुपैआ"
+          ],
+          "why": "The second letter ends in a rounded arch, the same as the j of हाजा in this line and of जात in line 5. In रुपैआ in lines 4, 8 and 12 the p has a pointed upright. A slip of the pen: the word is rupaiá."
+        }
+      ],
+      "notes": "The first letter of तीस is a filled blob running into an arch, the same as ती in पैती (line 3).",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9796
+      }
+    },
+    {
+      "id": "X-10",
+      "n": 10,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          284,
+          2583
+        ],
+        [
+          2932,
+          2621
+        ],
+        [
+          2930,
+          2799
+        ],
+        [
+          282,
+          2762
+        ]
+      ],
+      "block": "body",
+      "roman": "d purnamásí máh Ásin san 1288 sál ko nak'd ek must ádáe",
+      "roman_source": "printed",
+      "written": "द पुर्नमाशी माह आसीन सन १२८८ साल को नकद एक मुस्त आदाए",
+      "normal": "द पुर्नमासी माह आसिन सन 1288 साल को नकद एक मुस्त आदाए",
+      "doubts": [],
+      "notes": "r in the second word is the stroke above the n. Sha is written in it, sa everywhere else in the line. The year is 1288 Fasli.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-11",
+      "n": 11,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          290,
+          2805
+        ],
+        [
+          2919,
+          2863
+        ],
+        [
+          2915,
+          3030
+        ],
+        [
+          286,
+          2972
+        ]
+      ],
+      "block": "body",
+      "roman": "kar'ke tamasuk hájá woápas kar lege, is me kuchh hílá wo ujur nahí kare-",
+      "roman_source": "printed",
+      "written": "करके तमसुक हाजा वोआपस कर लेगे इस मे कुछ हीला वो उजुर नही करे",
+      "normal": "करके तमसुक हाजा वोआपस कर लेगे, इस मे कुछ हीला वो उजुर नही करे-",
+      "doubts": [],
+      "notes": "chh is written single. The last word runs on in line 12.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-12",
+      "n": 12,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          302,
+          3010
+        ],
+        [
+          2890,
+          3078
+        ],
+        [
+          2885,
+          3283
+        ],
+        [
+          297,
+          3215
+        ]
+      ],
+      "block": "body",
+      "roman": "ge, wo táádáe rupaiá jar kar'já ke sud bahisáb maj'kúre sad'r bahá-",
+      "roman_source": "printed",
+      "written": "गे वो ताआदाए रुपैआ जर करजा के सुद बहीसाब मजकुरे सदर बहा",
+      "normal": "गे, वो ताआदाए रुपैआ जर करजा के सुद बहिसाब मजकूरे सदर बहा-",
+      "doubts": [],
+      "notes": "The t of ताआदाए is an arch with a filled blob, as in तीस (line 9).",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-13",
+      "n": 13,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          299,
+          3293
+        ],
+        [
+          2913,
+          3330
+        ],
+        [
+          2910,
+          3517
+        ],
+        [
+          297,
+          3481
+        ]
+      ],
+      "block": "body",
+      "roman": "l wo bar'karár rahegá. Is wáste e chand kalamá bat'rík tamasuk ke likh dí-",
+      "roman_source": "printed",
+      "written": "ल वो बरकरार रहेगा इस वास्ते एह चन्द कलमा बतरीक तमसुक के लीख दी",
+      "normal": "ल वो बरकरार रहेगा. इस वास्ते ए चन्द कलमा बतरीक तमसुक के लिख दी-",
+      "doubts": [],
+      "notes": "The scribe writes एह; the h is clear. Grierson prints only e. The small dot after the t of बतरीक is a speck.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "X-14",
+      "n": 14,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          299,
+          3522
+        ],
+        [
+          2875,
+          3552
+        ],
+        [
+          2873,
+          3716
+        ],
+        [
+          297,
+          3686
+        ]
+      ],
+      "block": "body",
+      "roman": "á ke wok't jarúrat ko kám áwe. Ta. 12 Ma'i san 1880 Ísawi.—",
+      "roman_source": "printed",
+      "written": "आ के वोकत जरुरत को काम आवे ता: १२ मइ सन १८८० इसवी",
+      "normal": "आ के वोकत जरूरत को काम आवे. त. 12 मइ सन 1880 ईसवि.—",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "ता:",
+          "could_be": [
+            "तो:",
+            "तौ:"
+          ],
+          "why": "Over the word stand a short stroke and a looped flourish like the one over वो. Taken with the two dots as the sign of shortening for táríkh, not as a vowel."
+        }
+      ],
+      "notes": "Over ता stand a short stroke and a looped flourish, and two dots follow: the sign of shortening for tárikh. A double line closes the text.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.973
+      }
+    },
+    {
+      "id": "X-15",
+      "n": 15,
+      "page": "i34",
+      "rotate": 0,
+      "polygon": [
+        [
+          291,
+          3668
+        ],
+        [
+          2882,
+          3702
+        ],
+        [
+          2880,
+          3869
+        ],
+        [
+          288,
+          3834
+        ]
+      ],
+      "block": "signature",
+      "roman": "Kátib tamasuk hájá Sekh Mohamad Manír, Mokámí Madhubaní, Praganá Háṭí.",
+      "roman_source": "printed",
+      "written": "कातीब तमसुक हाजा सेख मोहमद मनीर मोकामी मधुबनी प्रगना हाटी",
+      "normal": "कातिब तमसुक हाजा सेख मोहमद मनीर, मोकामी मधुबनी, प्रगना हाटी.",
+      "doubts": [],
+      "notes": "The writer's own line, set close under line 14. स in the second word is blotted. The last consonant has no stem at the right, so it is ट and not च. A short line follows the last word.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "dev"
+}

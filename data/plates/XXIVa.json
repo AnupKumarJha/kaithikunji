@@ -1,0 +1,313 @@
+{
+  "hand": "XXIVa",
+  "plate": "XXIV",
+  "page": "i56",
+  "text_page": "i57",
+  "title": "Miscellaneous petition",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "not dated",
+  "translation_en": "May it please your Worship,—The fact of the case is that I have already filed two or three petitions praying for a lock to be opened, but, up to this time the police have not opened it, and my business is suffering injury. I therefore file this petition in the hope that the police will quickly go and have the lock opened.",
+  "translation_hi": "ग़रीब-परवर, सलामत। सूरत यह है कि ताबेदार ने ताला खुलवा देने के लिए दो-तीन दरख़्वास्तें हुज़ूर में दी हैं, लेकिन अब तक पुलिस ने ताला नहीं खोला है और काम में हर्ज होता है। इसलिए यह दरख़्वास्त गुज़ारकर उम्मीदवार है कि पुलिस जल्दी जाकर ताला खुलवा दे।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. Upper of the two pieces on the plate. No headline; the hand is very like that of Plate XXIII. The scribe puts short dashes between many words or groups of words, unusual in this book; they are in the notes, not in the written line. b and v: व has a dot or short dash below at the left, never left out; ब has none and its head is closed or curled in. The प of पुलीश curls in as well, so shape alone does not always part ब from प. श is the only sibilant. i has one sign, written ी; u is written ु, but शूरत has the long sign with a second tail. The figure 5 on the plate is the book's line number. Printed reading: the raised comma of the print is given as a straight '. The type has no single letter for s or for a capital A with an acute and sets the mark after the letter; these are given as ś, Ś, Á, as in the other plates. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: इशा for aisá; जेकीन for lekin, where the ल is joined up into a ज; ह for hai in line 5; मे for meñ. Converter (normal): the hyphen of dar- stays in the output; meñ gives मेञ, where ñ stands for a nasal, so में is meant. The boxes of lines 3, 4, 5, 6, 7 were widened a little after reading, so that vowel strokes and tails are whole; the files in boxes/ are unchanged.",
+  "agreement": {
+    "roman": {
+      "agreement": 1,
+      "distance": 0,
+      "length": 210,
+      "identical_lines": 7
+    },
+    "written": {
+      "agreement": 0.989,
+      "distance": 2,
+      "length": 182,
+      "identical_lines": 5
+    }
+  },
+  "lines": [
+    {
+      "id": "XXIVa-01",
+      "n": 1,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          236,
+          616
+        ],
+        [
+          1392,
+          630
+        ],
+        [
+          1392,
+          756
+        ],
+        [
+          236,
+          784
+        ]
+      ],
+      "block": "heading",
+      "roman": "Garíb par'war salámat.",
+      "roman_source": "printed",
+      "written": "गरीब परवर शलामत",
+      "normal": "गरीब परवर सलामत.",
+      "doubts": [],
+      "notes": "Short dashes stand after words 1 and 2 and a slanting one after word 3; they are the scribe's dividers, not letters. Closed ब, dotted व.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIVa-02",
+      "n": 2,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          1350,
+          722
+        ],
+        [
+          3012,
+          770
+        ],
+        [
+          3012,
+          982
+        ],
+        [
+          1350,
+          942
+        ]
+      ],
+      "block": "body",
+      "roman": "Súrat aisá hai, ke táb'dár ne do tín",
+      "roman_source": "printed",
+      "written": "शूरत इशा है के ताबदार ने दो तीन",
+      "normal": "सूरत ऐसा है, के ताबदार ने दो तीन",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "शूरत",
+          "could_be": [
+            "शुरत"
+          ],
+          "why": "the u sign has a second tail to the lower right, the long u of Plate I, which the u of गुजरान (line 6) and हजुर (line 3) lacks; it is the only long u in this piece"
+        },
+        {
+          "word": 2,
+          "written": "इशा",
+          "could_be": [
+            "एशा",
+            "ऐशा"
+          ],
+          "why": "a small hook, a knot and a tail to the lower right with no stroke of its own above, the shape of the इ of इश in Plate XXIII; the इ of line 5 here has one more turn. The print has ai"
+        }
+      ],
+      "notes": "Both strokes of है stand over ह. Dashes after words 1, 3, 4 and 6.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9583
+      }
+    },
+    {
+      "id": "XXIVa-03",
+      "n": 3,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          194,
+          925
+        ],
+        [
+          3018,
+          910
+        ],
+        [
+          3018,
+          1174
+        ],
+        [
+          194,
+          1088
+        ]
+      ],
+      "block": "body",
+      "roman": "kitá dar'khását wás'te khul'wá dene tálá hajúr me",
+      "roman_source": "printed",
+      "written": "कीता दरखाशात वाशते खुलवा देने ताला हजुर मे",
+      "normal": "किता दरखासात वासते खुलवा देने ताला हजूर मे",
+      "doubts": [],
+      "notes": "An upright is written after श in दरखाशात, as printed; lines 5 and 6 have दरखाशत. Dashes after words 1 to 6. व has a short dash below in वाशते and खुलवा; the व of खुलवा has a closed head like ब.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIVa-04",
+      "n": 4,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          205,
+          1075
+        ],
+        [
+          2942,
+          1194
+        ],
+        [
+          2942,
+          1431
+        ],
+        [
+          205,
+          1323
+        ]
+      ],
+      "block": "body",
+      "roman": "díá hai, lekin ab tak pulís ne tálá nahí",
+      "roman_source": "printed",
+      "written": "दीआ है जेकीन अब तक पुलीश ने ताला नही",
+      "normal": "दीआ है, लेकिन अब तक पुलीस ने ताला नही",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "जेकीन",
+          "could_be": [
+            "लेकीन"
+          ],
+          "why": "the first letter is written in one run, a curve rising into an arch, exactly like the ज of जलदी (line 6) and हजुर (line 3); ल elsewhere in this hand is two separate strokes. The word is lekin, so the scribe may only have joined the two strokes"
+        }
+      ],
+      "notes": "Dashes after है, जेकीन, तक, ने and ताला. The प of पुलीश here and in line 6 leans in at the top like a ब; it is read as प from the word.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9643
+      }
+    },
+    {
+      "id": "XXIVa-05",
+      "n": 5,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          180,
+          1280
+        ],
+        [
+          2928,
+          1376
+        ],
+        [
+          2928,
+          1696
+        ],
+        [
+          180,
+          1563
+        ]
+      ],
+      "block": "body",
+      "roman": "khulá díá hai, wo kám meñ har'j hotá hai; is líe dar-",
+      "roman_source": "printed",
+      "written": "खुला दीआ है वो काम मे हरज होता ह इश लीए दर",
+      "normal": "खुला दीआ है, वो काम में हरज होता है; इस लीए दर-",
+      "doubts": [],
+      "notes": "The small 5 in the margin is a printed line number. The second hai is written ह with no stroke above. No nasal on मे, print meñ. The stroke of वो is a level bar. Dashes after words 3, 6 and 9 and, with a dot above it, after लीए; a point after दर. The word दरखाशत runs over the line end; the scribe has no hyphen.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIVa-06",
+      "n": 6,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          197,
+          1555
+        ],
+        [
+          2951,
+          1639
+        ],
+        [
+          2951,
+          1894
+        ],
+        [
+          197,
+          1811
+        ]
+      ],
+      "block": "body",
+      "roman": "khás't guj'rán kar, umíd'wár hai ke pulís jal'dí",
+      "roman_source": "printed",
+      "written": "खाशत गुजरान कर उमीदवार है के पुलीश जलदी",
+      "normal": "खासत गुजरान कर, उमीदवार है के पुलीस जलदी",
+      "doubts": [
+        {
+          "word": 7,
+          "written": "पुलीश",
+          "could_be": [
+            "पुलीश्श"
+          ],
+          "why": "the down-stroke of i ends in a loop like the head of a second श, so two heads stand side by side before one upright; taken as a slip"
+        }
+      ],
+      "notes": "ख is a wide open form. Dashes after words 1, 3 and 5. The aa of वार is curved like a bracket.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIVa-07",
+      "n": 7,
+      "page": "i56",
+      "rotate": 0,
+      "polygon": [
+        [
+          194,
+          1871
+        ],
+        [
+          1910,
+          1830
+        ],
+        [
+          1910,
+          2100
+        ],
+        [
+          194,
+          2076
+        ]
+      ],
+      "block": "body",
+      "roman": "jákar tálá ko khol'wá dewe.",
+      "roman_source": "printed",
+      "written": "जाकर ताला को खोलवा देवे",
+      "normal": "जाकर ताला को खोलवा देवे.",
+      "doubts": [],
+      "notes": "Dash after जाकर. Dot below both व.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "test"
+}

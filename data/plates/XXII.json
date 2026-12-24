@@ -1,0 +1,307 @@
+{
+  "hand": "XXII",
+  "plate": "XXII",
+  "page": "i52",
+  "text_page": "i53",
+  "title": "Application for return of copies",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "not dated",
+  "lines": [
+    {
+      "id": "XXII-01",
+      "n": 1,
+      "block": "heading",
+      "page": "i52",
+      "rotate": 0,
+      "polygon": [
+        [
+          295,
+          1045
+        ],
+        [
+          1365,
+          1055
+        ],
+        [
+          1365,
+          1240
+        ],
+        [
+          295,
+          1205
+        ]
+      ],
+      "roman": "Garíb par'war salámat,",
+      "roman_source": "printed",
+      "written": "गरीब परवर शलामत",
+      "doubts": [],
+      "notes": "The व has a dot below, with a second fainter speck beside it. The last त is two strokes with a long tail.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "गरीब परवर सलामत,"
+    },
+    {
+      "id": "XXII-02",
+      "n": 2,
+      "block": "body",
+      "page": "i52",
+      "rotate": 0,
+      "polygon": [
+        [
+          1300,
+          1170
+        ],
+        [
+          2885,
+          1175
+        ],
+        [
+          2885,
+          1425
+        ],
+        [
+          1300,
+          1440
+        ]
+      ],
+      "roman": "Phid'wí ne ba mokadame Kalu Muda-i",
+      "roman_source": "printed",
+      "written": "फीदवी ने ब मोकदमे कलु मुदइ",
+      "doubts": [],
+      "notes": "The line begins in the middle of the page. A short dash stands between ने and ब. The e stroke of मे stands over the next letter; this hand sets every e stroke to the right of its own letter, so it is not the e of क. The इ ends in a long tail.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "फिदवी ने ब मोकदमे कलु मुदइ"
+    },
+    {
+      "id": "XXII-03",
+      "n": 3,
+      "block": "body",
+      "page": "i52",
+      "rotate": 0,
+      "polygon": [
+        [
+          195,
+          1430
+        ],
+        [
+          2915,
+          1405
+        ],
+        [
+          2915,
+          1620
+        ],
+        [
+          195,
+          1645
+        ]
+      ],
+      "roman": "banám Gopí Nud mudálah juram mar'píṭ ke mokadame me",
+      "roman_source": "printed",
+      "written": "बनाम गोपी नद मुदालह जुरम मारपीट के मोकदमे मे",
+      "doubts": [],
+      "notes": "Two differences from the print, each checked at high enlargement. नद has no u sign, print Nud; the stem of न is long but has no hook, and the न of गुजरान in line 6 is just as long. मारपीट has the upright of ा, print mar'píṭ. The stroke over मुदालह जुरम is the tail of फ from line 2, not a vowel sign.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "बनाम गोपी नुद मुदालह जुरम मरपीट के मोकदमे मे"
+    },
+    {
+      "id": "XXII-04",
+      "n": 4,
+      "block": "body",
+      "page": "i52",
+      "rotate": 0,
+      "polygon": [
+        [
+          215,
+          1670
+        ],
+        [
+          2992,
+          1635
+        ],
+        [
+          2992,
+          1885
+        ],
+        [
+          215,
+          1920
+        ]
+      ],
+      "roman": "pách chhaw kitá nakal bájab'te wás'te sabút ke dákhil",
+      "roman_source": "printed",
+      "written": "पाच छव कीता नकल बाजबते वाशते शबुत के दाखील",
+      "doubts": [],
+      "notes": "No nasal sign in पाच, as in the print. The व of छव has a dot below, that of वाशते a dash. त is two separate strokes, an upright and an arch.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "पाच छव किता नकल बाजबते वासते सबूत के दाखिल"
+    },
+    {
+      "id": "XXII-05",
+      "n": 5,
+      "block": "body",
+      "page": "i52",
+      "rotate": 0,
+      "polygon": [
+        [
+          210,
+          1935
+        ],
+        [
+          2992,
+          1895
+        ],
+        [
+          2992,
+          2150
+        ],
+        [
+          210,
+          2170
+        ]
+      ],
+      "roman": "kí thá. Us ko wápas lená jarúr hai ; is líe dar'khás'",
+      "roman_source": "printed",
+      "written": "की था उश को वापश लेना जरुर है इश लीए दरखाश",
+      "doubts": [
+        {
+          "word": 10,
+          "written": "ए",
+          "could_be": [
+            "इ"
+          ],
+          "why": "A 2-like sign with a long tail and no bar above, the same shape as the इ of मुदइ and इश. ए occurs nowhere else on this plate; the similar ए of Plate XX has a bar above. Read by the word."
+        }
+      ],
+      "notes": "The word दरखाशत is broken before its last letter, which opens line 6. The व has a dot below. The two strokes of है stand upright. रु is one sign like the figure 3. The 5 beside the line is the printer's.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9688
+      },
+      "normal": "की था. उस को वापस लेना जरूर है ; इस लीए दरखास"
+    },
+    {
+      "id": "XXII-06",
+      "n": 6,
+      "block": "body",
+      "page": "i52",
+      "rotate": 0,
+      "polygon": [
+        [
+          210,
+          2150
+        ],
+        [
+          2992,
+          2135
+        ],
+        [
+          2992,
+          2395
+        ],
+        [
+          210,
+          2420
+        ]
+      ],
+      "roman": "t hájá guj'rán kar ke, umíd'wár hai ke kág'ját maj'kúre",
+      "roman_source": "printed",
+      "written": "त हाजा गुजरान कर के उमीदवार है के कागजात मजकुरे",
+      "doubts": [],
+      "notes": "The first letter ends the word begun in line 5. The upright of ग and the hook of u in गुजरान form one 3-like stroke. The व has a dash below. A short dash stands between है and के. The stroke before the त of कागजात is the tail of ए from line 5.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "त हाजा गुजरान कर के, उमीदवार है के कागजात मजकूरे"
+    },
+    {
+      "id": "XXII-07",
+      "n": 7,
+      "block": "body",
+      "page": "i52",
+      "rotate": 0,
+      "polygon": [
+        [
+          210,
+          2430
+        ],
+        [
+          2960,
+          2385
+        ],
+        [
+          2960,
+          2640
+        ],
+        [
+          210,
+          2670
+        ]
+      ],
+      "roman": "bálá Sar'kár sé wápas mile, ke dús're mokadamá me dá-",
+      "roman_source": "printed",
+      "written": "बाला शरकार शे वापश मीले के दुशरे मोकदमा मे दा",
+      "doubts": [],
+      "notes": "The व has a dot below. A short dash joins मीले and के. sé is printed with an accent. On the text page a small mark under the b of bálá and a thin scratch under the last letters of wápas are taken as dirt, not printed dots. No hyphen in the writing.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "बाला सरकार से वापस मिले, के दूसरे मोकदमा मे दा-"
+    },
+    {
+      "id": "XXII-08",
+      "n": 8,
+      "block": "body",
+      "page": "i52",
+      "rotate": 0,
+      "polygon": [
+        [
+          220,
+          2675
+        ],
+        [
+          760,
+          2675
+        ],
+        [
+          760,
+          2905
+        ],
+        [
+          220,
+          2905
+        ]
+      ],
+      "roman": "khil kare.",
+      "roman_source": "printed",
+      "written": "खील करे",
+      "doubts": [],
+      "notes": "This line ends the word begun in line 7.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "खिल करे."
+    }
+  ],
+  "translation_en": "May it please your Worship,—In the assault case Kalu v. Gopí Nud I filed in proof five or six certified copies. I now find it necessary to take them back again, and therefore file this petition in the hope that the papers aforesaid may be returned to me from the care of the Court, in order that I may file them in another case.",
+  "footnotes": "",
+  "reader_notes": "A bold, steep, quick Patna hand without a headline; letters stand apart, with no regular gaps between words and no hyphens at line ends. b and v: ब, प and व share one open sign; व always carries a dot or dash below at the left (परवर, फीदवी, छव, वाशते, वापश twice, उमीदवार), without exception. Rule used: dot = व, no dot = ब. The ink does not surely tell ब from प (बनाम begins with the open form, पाच with the curled one); they are written by the word, and this is said once here. च (only in पाच) is close to the same sign. Only श is used for every s: a 2-like sign with a loop or knot, then a hook. ए is a slanting stroke above and to the right of its letter, often over the next one; ऐ is two short strokes; ओ is the same stroke with an upright. Short and long i have one sign, written ी; the full letter i is a 2-like sign with a long tail, written इ, and the ए of लीए has the same shape. u is always a hook to the left; रु is one sign like the figure 3. ल is a slanting stroke followed by a hook. त is an arch or two separate strokes. Short dashes between words (lines 2, 6, 7) have no value. Not explained by rules R1 to R12: नद (print Nud) and मारपीट (print mar'píṭ). The space before a semicolon is kept as printed. The opening words of the English are in small capitals. Conversion to Devanagari (field normal) goes wrong in these places: none of the letters; only the hyphens and stops are carried through (मुद-इ, दा-), and the broken word दरखास | त is left in two parts, as printed.",
+  "translation_hi": "ग़रीब-परवर, सलामत।\n\nकलु मुद्दई बनाम गोपी नुद मुद्दालेह के मारपीट वाले मुक़दमे में मैंने सबूत के तौर पर पाँच-छह बाज़ाब्ता (प्रमाणित) नक़लें दाख़िल की थीं। अब उन्हें वापस लेना ज़रूरी है। इसलिए यह दरख़्वास्त देकर उम्मीद करता हूँ कि ऊपर बताए गए काग़ज़ सरकार से मुझे वापस मिल जाएँ, ताकि मैं उन्हें दूसरे मुक़दमे में दाख़िल कर सकूँ।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "split": "test"
+}

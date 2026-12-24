@@ -1,0 +1,400 @@
+{
+  "hand": "XXIII",
+  "plate": "XXIII",
+  "page": "i54",
+  "text_page": "i55",
+  "title": "Criminal petition",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "not dated",
+  "translation_en": "May it please your Worship,—Yesterday I was going to Márúfganj to buy chick-pease, when I met Shaiḵẖ Manú of Hájíganj. I asked him to repay me the money he owed me; thereupon we began to abuse each other, and finally (tuv for to) the accused got up(?)* and knocked me down, and assaulted me with kicks and blows. Gondar and Nanhku are witnesses of this affair. Let them be summoned and their evidence be taken, and let the conduct of the accused be inquired into. The above is true as I have stated it.",
+  "translation_hi": "ग़रीब-परवर, सलामत। फ़िदवी कल के दिन चने (बूट) लाने के लिए मारूफ़गंज जा रहा था कि हाजीगंज में शेख़ मनू से मुलाक़ात हुई। उससे मैंने कहा कि जो रुपया तुम्हारे ज़िम्मे बाक़ी है, वह दे दो। इस पर दोनों आदमियों में गाली-गलौज हुई; तब मुद्दालेह ने मुझे उठाकर पटक दिया और लात-मुक्के से मारपीट की। इस बात के गवाह गोदर और नन्हकू हैं। उन लोगों को बुलवाकर उनका बयान लिया जाए और मुद्दालेह की हरकत की तहक़ीक़ात की जाए। वाजिब था, इसलिए अर्ज़ किया।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "footnotes": "* If “úṭh kar” is a slip of the pen for “uṭhá kar,” as it probably is, the original should be translated “the accused lifted me up and threw me down.”",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. A clear, quick Patna hand without a headline and without spaces; it is very like the hand of Plate XXIVa. b and v: व is the open प shape with a dot below at the left, and has the dot everywhere except in तुब (line 5); ब has no dot and its left arm curls or leans in at the top, while the arm of प leans out. This settles गरीब, बुट, तलब and बंदी, which one reader had given with प. श is the only sibilant. i has one sign, written ी; u has one sign, written ु, a tail to the left or, in हु, a loop round the letter. ग is a hook with its own upright, so an aa after it needs a second upright. e is one slanting stroke, often standing to the right of its letter; ai is two, seen only in line 6. The English translation says 'Shaikh Manú of Hájíganj' and 'Gondar'; the text and the scribe have 'Shaikh Manú, in Hájíganj' and Godar. Printed reading: the raised comma of the print is given as a straight '. The type has no single letter for s or for a capital A with an acute and sets the mark after the letter; these are given as ś, Ś, Á, as in the other plates. Letter differences from the print that rules R1 to R12 do not explain, each looked at again: हे for hai (lines 4 and 7, one stroke instead of two); मुंका for muká, with a nasal the print does not show; जाए in line 8, print jae; जाइ for jáe in line 9. Converter (normal): the hyphen of rupa-iá and the quotation marks stay in the output; -ganj, printed with no apostrophe, gives the conjunct गन्ज, and jubán'bandí gives बन्दी. The box of line 8 was widened a little after reading, so that vowel strokes and tails are whole; the files in boxes/ are unchanged.",
+  "agreement": {
+    "roman": {
+      "agreement": 0.997,
+      "distance": 1,
+      "length": 336,
+      "identical_lines": 8
+    },
+    "written": {
+      "agreement": 0.9831,
+      "distance": 5,
+      "length": 295,
+      "identical_lines": 4
+    }
+  },
+  "lines": [
+    {
+      "id": "XXIII-01",
+      "n": 1,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          95,
+          970
+        ],
+        [
+          936,
+          968
+        ],
+        [
+          936,
+          1100
+        ],
+        [
+          95,
+          1105
+        ]
+      ],
+      "block": "heading",
+      "roman": "Garíb par'war salámat.",
+      "roman_source": "printed",
+      "written": "गरीब परवर शलामत",
+      "normal": "गरीब परवर सलामत.",
+      "doubts": [],
+      "notes": "Thinner pen, at the top left; the body starts below it, set far to the right. The top of ब curls in, the arm of प in परवर leans out. Dot below व.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9231
+      }
+    },
+    {
+      "id": "XXIII-02",
+      "n": 2,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          915,
+          1085
+        ],
+        [
+          3062,
+          1020
+        ],
+        [
+          3062,
+          1262
+        ],
+        [
+          915,
+          1300
+        ]
+      ],
+      "block": "body",
+      "roman": "Phid'wí kal ke roj Máruph'ganj wás'te láne búṭ",
+      "roman_source": "printed",
+      "written": "फीदवी कल के रोज मारुफगंज वाशते लाने बुट",
+      "normal": "फिदवी कल के रोज मारुफगन्ज वासते लाने बूट",
+      "doubts": [],
+      "notes": "A nasal dot stands over ग of गंज; the print shows n there too. The arm of ब in बुट curls in slightly. The u of बुट is the plain tail to the left. A speck under न of लाने is not a sign. Dot below व in फीदवी and वाशते.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9688
+      }
+    },
+    {
+      "id": "XXIII-03",
+      "n": 3,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          80,
+          1268
+        ],
+        [
+          3062,
+          1268
+        ],
+        [
+          3062,
+          1535
+        ],
+        [
+          80,
+          1520
+        ]
+      ],
+      "block": "body",
+      "roman": "ke chalá játá thá, ke Śekh Manú se Hájíganj me mulákát huá",
+      "roman_source": "printed",
+      "written": "के चला जाता था के शेख मनु शे हाजीगंज मे मुलाकात हुआ",
+      "normal": "के चला जाता था, के शेख मनू से हाजीगन्ज मे मुलाकात हुआ",
+      "doubts": [],
+      "notes": "The u of मनु is a long tail swinging left; the u of हुआ runs round the letter and over its top. The stroke of मे touches the head of मु. A nasal dot over ग of गंज.",
+      "agreement": {
+        "roman": 0.9783,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIII-04",
+      "n": 4,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          85,
+          1480
+        ],
+        [
+          3062,
+          1472
+        ],
+        [
+          3062,
+          1752
+        ],
+        [
+          85,
+          1722
+        ]
+      ],
+      "block": "body",
+      "roman": "un sa ham ne kahá ke “jo rupa-iá tum'háre jime bákí hai us ko dev.”",
+      "roman_source": "printed",
+      "written": "उन श हम ने कहा के जो रुपइआ तुमहारे जीमे बाकी हे उश को देव",
+      "normal": "उन स हम ने कहा के “जो रुपइआ तुमहारे जिमे बाकी है उस को देव.”",
+      "doubts": [],
+      "notes": "हे has one slanting stroke only, where the print has hai; line 6 has two. ब of बाकी is a closed loop. व of देव has its dot below and stands against the margin. No quotation marks in the writing.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIII-05",
+      "n": 5,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          95,
+          1698
+        ],
+        [
+          2992,
+          1705
+        ],
+        [
+          2992,
+          1936
+        ],
+        [
+          95,
+          1957
+        ]
+      ],
+      "block": "body",
+      "roman": "Is par dono ád'mí sa gárí guph'tá huá; tuv mudálahe ne",
+      "roman_source": "printed",
+      "written": "इश पर दोनो आदमी श गारी गुफता हुआ तुब मुदालहे ने",
+      "normal": "इस पर दोनो आदमी स गारी गुफता हुआ; तुव मुदालहे ने",
+      "doubts": [
+        {
+          "word": 6,
+          "written": "गारी",
+          "could_be": [
+            "गली"
+          ],
+          "why": "ga in this hand is a hook and an upright of its own; after it stand only a slanting stroke with a foot, ra and long i. The slanting stroke is either aa, as Grierson reads, or the first half of la. गाली would need one more upright"
+        },
+        {
+          "word": 9,
+          "written": "तुब",
+          "could_be": [
+            "तुव"
+          ],
+          "why": "the head curls in as in ब and no dot is seen below; the print has v"
+        }
+      ],
+      "notes": "The small 5 in the margin is a printed line number. The u of हुआ is a loop round the letter.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.973
+      }
+    },
+    {
+      "id": "XXIII-06",
+      "n": 6,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          92,
+          1912
+        ],
+        [
+          3062,
+          1912
+        ],
+        [
+          3062,
+          2173
+        ],
+        [
+          92,
+          2173
+        ]
+      ],
+      "block": "body",
+      "roman": "ham ko úṭh kar paṭak díá, wo lát muká se már'piṭ kíá hai",
+      "roman_source": "printed",
+      "written": "हम को उठ कर पटक दीआ वो लात मुंका शे मारपीट कीआ है",
+      "normal": "हम को ऊठ कर पटक दीआ, वो लात मुका से मारपिट कीआ है",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "उठ",
+          "could_be": [
+            "उछ"
+          ],
+          "why": "the second letter is a stroke, a loop and a tail, close to छ and not the round ṭha of Plate I"
+        }
+      ],
+      "notes": "A clear nasal dot stands between मु and का; the print has muká. है has two strokes, set in the margin above the letter. No aa after ठ, as Grierson's footnote remarks. Dot below व of वो.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    },
+    {
+      "id": "XXIII-07",
+      "n": 7,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          98,
+          2138
+        ],
+        [
+          3054,
+          2138
+        ],
+        [
+          3054,
+          2362
+        ],
+        [
+          98,
+          2402
+        ]
+      ],
+      "block": "body",
+      "roman": "Is bát ke wás'te Godar wo Nan'h'kú gawá hai, talab kar'ke un log",
+      "roman_source": "printed",
+      "written": "इश बात के वाशते गोदर वो ननहकु गवा हे तलब करके उन लोग",
+      "normal": "इस बात के वासते गोदर वो ननहकू गवा है, तलब करके उन लोग",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "बात",
+          "could_be": [
+            "खात"
+          ],
+          "why": "ब and aa are joined into one sign with two legs, which comes near the ख of शेख in line 3; ख has one leg"
+        }
+      ],
+      "notes": "हे has one stroke only, where the print has hai. The first न of ननहकु has a small bar across its loop. The arm of ब in तलब curls in slightly at the top. The u of कु swings left under ह. Dot below व in वाशते, वो and गवा.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.975
+      }
+    },
+    {
+      "id": "XXIII-08",
+      "n": 8,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          112,
+          2380
+        ],
+        [
+          3032,
+          2300
+        ],
+        [
+          3032,
+          2634
+        ],
+        [
+          112,
+          2724
+        ]
+      ],
+      "block": "body",
+      "roman": "ká jubán'bandí líá jae wo tadáruk mudálahe ká kíá",
+      "roman_source": "printed",
+      "written": "का जुबानबंदी लीआ जाए वो तदारुक मुदालहे का कीआ",
+      "normal": "का जुबानबन्दी लीआ जए वो तदारुक मुदालहे का कीआ",
+      "doubts": [
+        {
+          "word": 4,
+          "written": "जाए",
+          "could_be": [
+            "जए"
+          ],
+          "why": "an upright joined at its foot to ए stands after ज; it is taken as aa, but the print has jae, so Grierson may have taken it as part of e"
+        }
+      ],
+      "notes": "A nasal dot stands over ब of बंदी. The tail of ए runs down through कीआ of the next line. The last upright of कीआ ends in a long tail.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.973
+      }
+    },
+    {
+      "id": "XXIII-09",
+      "n": 9,
+      "page": "i54",
+      "rotate": 0,
+      "polygon": [
+        [
+          120,
+          2645
+        ],
+        [
+          1737,
+          2640
+        ],
+        [
+          1737,
+          2890
+        ],
+        [
+          120,
+          2985
+        ]
+      ],
+      "block": "body",
+      "roman": "jáe. Wájib thá araj kíá.",
+      "roman_source": "printed",
+      "written": "जाइ वाजीब था अरज कीआ",
+      "normal": "जाए. वाजिब था अरज कीआ.",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "जाइ",
+          "could_be": [
+            "जाए"
+          ],
+          "why": "a small hook, a knot and a long tail to the right, the same as the इ of इश in lines 5 and 7; the ए of line 8 has its stem at the left. The print has e"
+        }
+      ],
+      "notes": "The long line through की is the tail of ए from line 8. Closed ब and dotted व in वाजीब.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      }
+    }
+  ],
+  "split": "test"
+}

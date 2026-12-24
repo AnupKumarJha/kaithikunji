@@ -1,0 +1,32 @@
+{
+  "rule": "Splits are by scribe, never by line. Multi-plate texts (V-VII, XI-XII, XXIX-XXX) stay together.",
+  "dev": [
+    "V",
+    "VIa",
+    "VIb",
+    "VIIa",
+    "VIIb",
+    "X",
+    "XIII"
+  ],
+  "test": [
+    "VIII",
+    "IX",
+    "XI",
+    "XII",
+    "XIV",
+    "XV",
+    "XVII",
+    "XVIII",
+    "XX",
+    "XXII",
+    "XXIII",
+    "XXIVa",
+    "XXIVb",
+    "XXVIa",
+    "XXVIb",
+    "XXVIII",
+    "XXIX",
+    "XXX"
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "hand": "XIV",
+  "plate": "XIV",
+  "page": "i42",
+  "text_page": "i43",
+  "title": "Criminal petition",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "not stated",
+  "lines": [
+    {
+      "id": "XIV-01",
+      "n": 1,
+      "block": "heading",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          196,
+          1187
+        ],
+        [
+          1319,
+          1187
+        ],
+        [
+          1319,
+          1405
+        ],
+        [
+          196,
+          1414
+        ]
+      ],
+      "roman": "Garíb Par'war salámát,—",
+      "roman_source": "printed",
+      "written": "गरीब परवर शलामत",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "मत",
+          "could_be": [
+            "मात"
+          ],
+          "why": "one upright and a hook follow म. This hand makes ta with just these two strokes (compare शात in line 2, where a further upright stands for the long a), so they are read as त; the print has a long á"
+        }
+      ],
+      "notes": "The address, on a line of its own, without a dash or comma. The v of परवर is the shape of प with a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "गरीब परवर सलामात,—"
+    },
+    {
+      "id": "XIV-02",
+      "n": 2,
+      "block": "body",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          970,
+          1459
+        ],
+        [
+          2993,
+          1296
+        ],
+        [
+          2993,
+          1631
+        ],
+        [
+          970,
+          1749
+        ]
+      ],
+      "roman": "Phid'wí sát big'há khetí kar'tá hai. Das bárah",
+      "roman_source": "printed",
+      "written": "फीदवी शात बीगहा खेती करता है दश पारह",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "हा",
+          "could_be": [
+            "घा",
+            "घ"
+          ],
+          "why": "the tail of ह runs up into the upright without a break, which looks like घ; in lines 5 and 6 the same word has ह and a separate upright"
+        },
+        {
+          "word": 8,
+          "written": "प",
+          "could_be": [
+            "ब"
+          ],
+          "why": "the left arm of the letter is straight, as in पर and अपना, not curled as in the ba of गरीब; the word needs ba"
+        }
+      ],
+      "notes": "Begins far to the right, below the end of line 1. The last letter touches the cut edge of the scan. v of फीदवी has a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9655
+      },
+      "normal": "फिदवी सात बिगहा खेती करता है. दस बारह"
+    },
+    {
+      "id": "XIV-03",
+      "n": 3,
+      "block": "body",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          196,
+          1667
+        ],
+        [
+          2993,
+          1577
+        ],
+        [
+          2993,
+          1840
+        ],
+        [
+          196,
+          1903
+        ]
+      ],
+      "roman": "baras se hámárá jot chalá átá hai. Im'sál par Naurangí Lá-",
+      "roman_source": "printed",
+      "written": "परश शे हामारा जोत चला आता है इमशाल पर नोंरंगी ला",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "प",
+          "could_be": [
+            "ब"
+          ],
+          "why": "the left arm of the letter is straight, as in पर and अपना, not curled as in the ba of गरीब; the word needs ba"
+        },
+        {
+          "word": 5,
+          "written": "च",
+          "could_be": [
+            "म"
+          ],
+          "why": "the letter is close to this hand's म; it differs from the च of चले in line 7, which has a plain slanting first stroke"
+        },
+        {
+          "word": 10,
+          "written": "नों",
+          "could_be": [
+            "नौ",
+            "नो"
+          ],
+          "why": "one slanting stroke and one round dot stand over the upright; ai in this hand is two equal strokes, so the dot is read as a nasal, but it may stand for the second stroke of au"
+        },
+        {
+          "word": 11,
+          "written": "ला",
+          "could_be": [
+            "ल"
+          ],
+          "why": "only a sliver of ink is left at the edge of the scan after ल"
+        }
+      ],
+      "notes": "The tail of फ from line 2 touches the stroke of जो. A second nasal dot stands over रं.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9737
+      },
+      "normal": "बरस से हामारा जोत चला आता है. इमसाल पर नौरन्गी ला-"
+    },
+    {
+      "id": "XIV-04",
+      "n": 4,
+      "block": "body",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          196,
+          1894
+        ],
+        [
+          2993,
+          1812
+        ],
+        [
+          2993,
+          2084
+        ],
+        [
+          196,
+          2117
+        ]
+      ],
+      "roman": "l ne gañw ko ṭhíká líá hai; so wah jabar'das'tí kar'te hai ke “Pách",
+      "roman_source": "printed",
+      "written": "ल ने गंव को ठीका लीआ है शो वह जबरदशती करते है के पाच",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "गं",
+          "could_be": [
+            "गां"
+          ],
+          "why": "only one upright follows the hook of ग, and ग needs that upright itself"
+        },
+        {
+          "word": 5,
+          "written": "ठ",
+          "could_be": [
+            "छ"
+          ],
+          "why": "a slanting left stroke, a loop and a tail to the lower left. It is the same sign as the ठ of उठ in Plate XXIII line 6; छ in Plates XV and XXII has a stepped left side. The tail makes it look like the छ of Plate I"
+        },
+        {
+          "word": 6,
+          "written": "आ",
+          "could_be": [
+            "अर"
+          ],
+          "why": "the last stroke of लीआ has a hook at the top and a foot, like र"
+        },
+        {
+          "word": 10,
+          "written": "ब",
+          "could_be": [
+            "प"
+          ],
+          "why": "the left arm is only slightly curled; ba and pa run into each other in this hand"
+        },
+        {
+          "word": 14,
+          "written": "प",
+          "could_be": [
+            "ब"
+          ],
+          "why": "the left arm curls a little at the top, as much as in the ba of जबरदशती in this line"
+        },
+        {
+          "word": 14,
+          "written": "च",
+          "could_be": [
+            "प"
+          ],
+          "why": "the right half of the letter is cut off by the edge of the scan"
+        }
+      ],
+      "notes": "The nasal of गंव is one dot. No nasal on पाच. v of गंव and वह has a dot below.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9744
+      },
+      "normal": "ल ने गंव को ठीका लीआ है; सो वह जबरदसती करते है के “पाच"
+    },
+    {
+      "id": "XIV-05",
+      "n": 5,
+      "block": "body",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          196,
+          2111
+        ],
+        [
+          2993,
+          2048
+        ],
+        [
+          2993,
+          2293
+        ],
+        [
+          196,
+          2374
+        ]
+      ],
+      "roman": "rupa-iá big'há mál'gujárí dewe, tab tum khet ap'ná jo-",
+      "roman_source": "printed",
+      "written": "रुपइआ पीगहा मालगुजारी देवे तब तुम खेत अपना जो",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "रु",
+          "could_be": [
+            "उ"
+          ],
+          "why": "ra and its u sign are joined and look like a full उ; line 6 has the same form"
+        },
+        {
+          "word": 2,
+          "written": "प",
+          "could_be": [
+            "ब"
+          ],
+          "why": "the left arm of the letter is straight, as in पर and अपना, not curled as in the ba of गरीब; the word needs ba"
+        },
+        {
+          "word": 2,
+          "written": "ह",
+          "could_be": [
+            "द",
+            "घ"
+          ],
+          "why": "narrower than the other ह"
+        },
+        {
+          "word": 5,
+          "written": "ब",
+          "could_be": [
+            "प"
+          ],
+          "why": "the left arm is only slightly curled; ba and pa run into each other in this hand"
+        }
+      ],
+      "notes": "The printed line number 5 stands at the left. The e of वे is a small roof, not one stroke. The stroke of जो is partly cut by the edge of the scan.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.973
+      },
+      "normal": "रुपइआ बिगहा मालगुजारी देवे, तब तुम खेत अपना जो-"
+    },
+    {
+      "id": "XIV-06",
+      "n": 6,
+      "block": "body",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          208,
+          2338
+        ],
+        [
+          2993,
+          2280
+        ],
+        [
+          2993,
+          2541
+        ],
+        [
+          208,
+          2583
+        ]
+      ],
+      "roman": "to.” Wo phid'wí har'sál tín rupa-iá big'há mal'gujá-",
+      "roman_source": "printed",
+      "written": "तो वो फीदवी हरशाल तीन रुपइआ बीगहा मालगुज",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "वो",
+          "could_be": [
+            "वों"
+          ],
+          "why": "a clear dot stands above and to the left of व, besides the dot below it. The nasal dots of this hand stand over the right-hand stroke of the letter (गं, मं), and the print closes a sentence here, so it is taken as a stop"
+        },
+        {
+          "word": 6,
+          "written": "रु",
+          "could_be": [
+            "उ"
+          ],
+          "why": "same joined sign as in line 5"
+        },
+        {
+          "word": 7,
+          "written": "ब",
+          "could_be": [
+            "प"
+          ],
+          "why": "the left arm is only slightly curled; ba and pa run into each other in this hand"
+        },
+        {
+          "word": 8,
+          "written": "ज",
+          "could_be": [
+            "जा",
+            "प"
+          ],
+          "why": "the letter touches the cut edge of the scan, so an upright for the long a would be lost; its left stroke has no curl"
+        }
+      ],
+      "notes": "The scribe writes माल with a long a where the print has mal'gujá-. The stroke over न of तीन is the tail of री from line 5. v has a dot below in both words.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9706
+      },
+      "normal": "तो.” वो फिदवी हरसाल तीन रुपइआ बिगहा मलगुजा-"
+    },
+    {
+      "id": "XIV-07",
+      "n": 7,
+      "block": "body",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          190,
+          2564
+        ],
+        [
+          2993,
+          2519
+        ],
+        [
+          2993,
+          2824
+        ],
+        [
+          190,
+          2813
+        ]
+      ],
+      "roman": "rí dete chale áte hai; jabar'das'tí se khet hamár káṭ",
+      "roman_source": "printed",
+      "written": "री देते चले आते है जबरदशती शे खेत हमार काट",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "दे",
+          "could_be": [
+            "हे"
+          ],
+          "why": "the first letter has an extra tail below and is close to ह"
+        },
+        {
+          "word": 3,
+          "written": "च",
+          "could_be": [
+            "म",
+            "प"
+          ],
+          "why": "a plain N shape"
+        },
+        {
+          "word": 6,
+          "written": "ब",
+          "could_be": [
+            "प"
+          ],
+          "why": "the left arm is only slightly curled; ba and pa run into each other in this hand"
+        },
+        {
+          "word": 10,
+          "written": "ट",
+          "could_be": [
+            "र"
+          ],
+          "why": "a hook with a large curl below; its end is cut by the edge of the scan"
+        }
+      ],
+      "notes": "The र of हमार is thick, with a foot. The tail of ट runs off the scan.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "री देते चले आते है; जबरदसती से खेत हमार काट"
+    },
+    {
+      "id": "XIV-08",
+      "n": 8,
+      "block": "body",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          245,
+          2800
+        ],
+        [
+          2993,
+          2773
+        ],
+        [
+          2993,
+          3063
+        ],
+        [
+          245,
+          3066
+        ]
+      ],
+      "roman": "kar líe játe hai. Wo tháne mañ gai, na suná, pulís ne ká,",
+      "roman_source": "printed",
+      "written": "कर लीए जाते है वो थाने मं गै न शुना पुलीश ने का",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "ए",
+          "could_be": [
+            "इ"
+          ],
+          "why": "one hook, a knot and a straight tail, like the figure 2, the form Plate II gives for e; इ in lines 3, 5 and 6 has a closed blob or steps at the top. This hand has no second ए to compare"
+        },
+        {
+          "word": 8,
+          "written": "गै",
+          "could_be": [
+            "गौ"
+          ],
+          "why": "two strokes stand above the upright of ग; the print has gai"
+        },
+        {
+          "word": 13,
+          "written": "का",
+          "could_be": [
+            "क"
+          ],
+          "why": "only a sliver of ink is left at the edge of the scan after क"
+        }
+      ],
+      "notes": "ए has no stroke on top. The nasal of मं is one dot, and there is no e stroke. The stroke under ली belongs to मे of line 9. का stands for kahá, as the English says.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9714
+      },
+      "normal": "कर लीए जाते है. वो थाने मं गै, न सुना, पुलीस ने का,"
+    },
+    {
+      "id": "XIV-09",
+      "n": 9,
+      "block": "body",
+      "page": "i42",
+      "rotate": 0,
+      "polygon": [
+        [
+          281,
+          3048
+        ],
+        [
+          1997,
+          3030
+        ],
+        [
+          1997,
+          3284
+        ],
+        [
+          281,
+          3289
+        ]
+      ],
+      "roman": "“Hajúr me jákar náliś karo.”",
+      "roman_source": "printed",
+      "written": "हजुर मे जाकर नालीश करो",
+      "doubts": [
+        {
+          "word": 1,
+          "written": "ज",
+          "could_be": [
+            "प"
+          ],
+          "why": "the left stroke is straight, without the curl of the other ज letters"
+        }
+      ],
+      "notes": "The stroke of the last o is drawn out in a long sweep to the right. No quotation marks on the paper.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "“हजूर मे जाकर नालिश करो.”"
+    }
+  ],
+  "translation_en": "May it please your Worship,—\nI cultivate seven bighás of land, and have done so for the past ten or twelve years. This year Naurangí Lál has taken the village in farm, and is acting tyrannically, saying that I must pay rent at the rate of five rupees a bigha, before he will allow me to plough my field. But I have always paid at the rate of three rupees, and he is cutting my crop by force and carrying it away. I went to the police station, but the police did not hear my complaint, and told (ká for kahá) me to complain to Your Worship.",
+  "footnotes": "",
+  "reader_notes": "Settled from two independent readings (read/A and read/B) by looking again at the enlarged page; no person who reads Kaithi has checked it yet. A quick, loose hand with a thin pen, no headline and no word spaces. The scan cuts the right edge of the plate, so lines 2 to 8 lose part of a letter. b, p and v: v is always the shape of प with a dot below. ba has a curled left arm and pa a straight one, but the scribe is careless about it: पारह, परश and पीगहा are written with a plain pa shape and are given so; where the arm is slightly curled the letter the word needs is given and the other is a doubt. Only श is used for s. Every i is the long sign except the full letter इ; one u sign. त is an upright and a tall hook, often not joined, easily taken for ा plus र. e is one stroke, ai two, o an upright with one stroke. The dot under व is not transcribed as a nukta. The two readers disagreed on the first letter of ṭhíká; the same sign in उठ of Plate XXIII line 6 settles it as ठ. Roman: the book's curled apostrophe is given as '; its type has no letter for s with an acute, so the acute stands after the letter, and it is given here as ś, the letter the book uses in its own table. Conversion to Devanagari (field normal): ñ, which here only marks a nasal vowel, is taken as the letter ञ (gañw gives गञ्व, mañ gives मञ; the scribe has गंव, मं); n before g becomes a full conjunct (Naurangí gives नौरन्गी); hyphens, stops and quotation marks are carried through (रुप-इआ).",
+  "translation_hi": "ग़रीब परवर सलामत,\nमैं सात बीघा ज़मीन में खेती करता हूँ। दस-बारह बरस से यह हमारी जोत में चली आ रही है। इस साल नौरंगी लाल ने गाँव का ठेका लिया है। वह ज़बरदस्ती करता है और कहता है, “पाँच रुपये बीघा लगान दो, तब अपना खेत जोतो।” मैं हर साल तीन रुपये बीघा लगान देता आया हूँ। वह ज़बरदस्ती हमारा खेत काटकर ले जा रहा है। मैं थाने में गया, पर पुलिस ने बात नहीं सुनी और कहा, “हुज़ूर के पास जाकर नालिश करो।”",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "split": "test"
+}

@@ -1,0 +1,537 @@
+{
+  "hand": "XX",
+  "plate": "XX",
+  "page": "i50",
+  "text_page": "i51",
+  "title": "Application for postponement",
+  "place": "Patna",
+  "style": "not stated",
+  "date": "Tá. 2 dús'rí Noamar 1880 I. (2 November 1880); the hearing is on 6 November 1880",
+  "lines": [
+    {
+      "id": "XX-01",
+      "n": 1,
+      "block": "heading",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          400,
+          1250
+        ],
+        [
+          2710,
+          1180
+        ],
+        [
+          2710,
+          1335
+        ],
+        [
+          400,
+          1385
+        ]
+      ],
+      "roman": "Garíb par'war salámat,—",
+      "roman_source": "printed",
+      "written": "गरीब परबर शलामत",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "No dot below, so written ब by this hand's own rule; the word needs व."
+        },
+        {
+          "word": 3,
+          "written": "त",
+          "could_be": [
+            "र"
+          ],
+          "why": "A small 2-like sign drawn out into the long closing line, without the left leg that त usually has."
+        }
+      ],
+      "notes": "A thin headline runs over the whole line and on to the right margin, where it hooks upward; the last letter is drawn out into a second long line below it.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "गरीब परवर सलामत,—"
+    },
+    {
+      "id": "XX-02",
+      "n": 2,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          385,
+          1415
+        ],
+        [
+          2790,
+          1390
+        ],
+        [
+          2790,
+          1600
+        ],
+        [
+          385,
+          1585
+        ]
+      ],
+      "roman": "Chuñ. mokadamá Jív Lál Muda-i banám Sirí Kusun",
+      "roman_source": "printed",
+      "written": "चुं मोकदमा जीव लाल मुदइ बनाम शीरी कुशुन",
+      "doubts": [],
+      "notes": "The first letter has a spur below the join, as च has in Plate II, and no loop at the foot, which म has in the next word; so च is sure. The nasal is a clear dot above. The व of जीव has a short curved mark below. The tails of इ, म and न run into line 3. The stop after Chuñ is not in the ink.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "चुं. मोकदमा जीव लाल मुदइ बनाम सिरी कुसुन"
+    },
+    {
+      "id": "XX-03",
+      "n": 3,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          385,
+          1590
+        ],
+        [
+          2870,
+          1590
+        ],
+        [
+          2870,
+          1775
+        ],
+        [
+          385,
+          1775
+        ]
+      ],
+      "roman": "Mudále ba-ij'lás Sáheb Jañn'ṭ Majis'ṭar bahá-",
+      "roman_source": "printed",
+      "written": "मुदाले बइजलाश शाहेब जंनट मजीशटर बहा",
+      "doubts": [
+        {
+          "word": 4,
+          "written": "ट",
+          "could_be": [
+            "टु",
+            "ड"
+          ],
+          "why": "The tail turns back to the left in a hook like the u sign, which the ट of मजीशटर does not have; the same hook is in line 10. Taken as an end flourish."
+        }
+      ],
+      "notes": "An anusvara dot stands over ज and a full न follows it; line 10 has no dot, and the print makes the same difference. The long e bar of ले comes down on the ब of the next word. The stroke before ट is the tail of मुदइ in line 2. No hyphen in the writing.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "मुदाले बइजलास साहेब जंनट मजिसटर बहा-"
+    },
+    {
+      "id": "XX-04",
+      "n": 4,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          395,
+          1800
+        ],
+        [
+          2720,
+          1770
+        ],
+        [
+          2720,
+          1945
+        ],
+        [
+          395,
+          1985
+        ]
+      ],
+      "roman": "dúr ba táríkh 6 Noamar sañ. 1880 Ísawí ko",
+      "roman_source": "printed",
+      "written": "दुर ब तारीख ६ नोअमर शं: १८८० इशबी को",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "No dot below, so written ब by this hand's own rule; the word needs व."
+        }
+      ],
+      "notes": "शं has the dot above, then two short dashes one above the other, the mark of an abbreviation. The figure 6 has the shape of द. The figures 8 are open, like ट. The tail of साहेब from line 3 cuts through श. The accent of Í is printed as a separate mark after the I.",
+      "agreement": {
+        "roman": 1,
+        "written": 0.9643
+      },
+      "normal": "दूर ब तारीख 6 नोअमर सं. 1880 ईसवी को"
+    },
+    {
+      "id": "XX-05",
+      "n": 5,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          395,
+          1985
+        ],
+        [
+          2945,
+          1940
+        ],
+        [
+          2945,
+          2130
+        ],
+        [
+          395,
+          2135
+        ]
+      ],
+      "roman": "peś hogá, is líe umaid'wár hai ke koí dús're",
+      "roman_source": "printed",
+      "written": "पेश होगा इश लीए उमैदवार है के कोइ दुशरे",
+      "doubts": [],
+      "notes": "The व of उमैदवार has a dot below; its two e bars are crossed by the tail of र from line 4. ए has a bar above, here and in lines 11 and 12; ऐ in line 8 has two. The long stroke at the end of the line is the e of दुशरे. The accent of ś is printed as a separate mark after the s, here and in line 6. The 5 beside the line is the printer's.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "पेश होगा, इस लीए उमैदवार है के कोई दूसरे"
+    },
+    {
+      "id": "XX-06",
+      "n": 6,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          395,
+          2140
+        ],
+        [
+          2720,
+          2140
+        ],
+        [
+          2720,
+          2310
+        ],
+        [
+          395,
+          2310
+        ]
+      ],
+      "roman": "táríkh ko peś ho, kis wás'te ke phid'wí ko",
+      "roman_source": "printed",
+      "written": "तारीख को पेश हो कीश वाशते के फीदबी को",
+      "doubts": [
+        {
+          "word": 8,
+          "written": "ब",
+          "could_be": [
+            "व"
+          ],
+          "why": "No dot below, so written ब by this hand's own rule; the word needs व. The same word in line 9 has the dot."
+        }
+      ],
+      "notes": "The व of वाशते has a short dash below.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "तारीख को पेश हो, किस वासते के फिदवी को"
+    },
+    {
+      "id": "XX-07",
+      "n": 7,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          395,
+          2318
+        ],
+        [
+          2790,
+          2310
+        ],
+        [
+          2790,
+          2465
+        ],
+        [
+          395,
+          2475
+        ]
+      ],
+      "roman": "hájir honá Aurangábád Jile Gaá me táríkh",
+      "roman_source": "printed",
+      "written": "हाजीर होना औरगाबाद जीले गआ मे तारीख",
+      "doubts": [],
+      "notes": "No nasal sign of any kind in औरगाबाद; the print has Aurangábád. The o of होना is a bar and a bent upright, crossed by the tail of ख from line 6. The ख of the last word has a long tail through line 8.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "हाजिर होना औरन्गाबाद जिले गआ मे तारीख"
+    },
+    {
+      "id": "XX-08",
+      "n": 8,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          380,
+          2485
+        ],
+        [
+          2790,
+          2455
+        ],
+        [
+          2790,
+          2640
+        ],
+        [
+          380,
+          2645
+        ]
+      ],
+      "roman": "maj'kúr ko hájir honá jarúr hai : pas aise há-",
+      "roman_source": "printed",
+      "written": "मजकुर को हाजीर होना जरुर है पश ऐशे हा",
+      "doubts": [],
+      "notes": "The second stroke of है is long and comes down on प, as in line 11. The o of को is one stroke with a kink at its left end, not two bars. रु is a hook curling to the left with no separate u sign. The tail of द from line 7 comes down over ना. No hyphen in the writing.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "मजकूर को हाजिर होना जरूर है : पस ऐसे हा-"
+    },
+    {
+      "id": "XX-09",
+      "n": 9,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          420,
+          2648
+        ],
+        [
+          2680,
+          2655
+        ],
+        [
+          2680,
+          2815
+        ],
+        [
+          420,
+          2805
+        ]
+      ],
+      "roman": "lat me phid'wí táríkh mua-ine ko hájir",
+      "roman_source": "printed",
+      "written": "लत मे फीदवी तारीख मुअइने को हाजीर",
+      "doubts": [],
+      "notes": "The व of फीदवी has a dot below in this line, unlike line 6.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "लत मे फिदवी तारीख मुअइने को हाजिर"
+    },
+    {
+      "id": "XX-10",
+      "n": 10,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          400,
+          2815
+        ],
+        [
+          2950,
+          2800
+        ],
+        [
+          2950,
+          2985
+        ],
+        [
+          400,
+          2990
+        ]
+      ],
+      "roman": "Sáheb Jan'ṭ Majis'ṭar bahádúr ke ihá hone se",
+      "roman_source": "printed",
+      "written": "शाहेब जनट मजीशटर बहादुर के इहा होने शे",
+      "doubts": [
+        {
+          "word": 2,
+          "written": "ट",
+          "could_be": [
+            "टु",
+            "ड"
+          ],
+          "why": "The tail turns back to the left in a hook like the u sign, as in line 3."
+        }
+      ],
+      "notes": "No anusvara dot over ज, unlike line 3; the print makes the same difference. The two long strokes at the end are the e of ने and the e of शे.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "साहेब जनट मजिसटर बहादूर के इहा होने से"
+    },
+    {
+      "id": "XX-11",
+      "n": 11,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          365,
+          3000
+        ],
+        [
+          2720,
+          2985
+        ],
+        [
+          2720,
+          3180
+        ],
+        [
+          365,
+          3180
+        ]
+      ],
+      "roman": "maj'búr hai. Is líe ar'j par'dáj hai ke koí dú-",
+      "roman_source": "printed",
+      "written": "मजबुर है इश लीए अरज परदाज है के कोइ दु",
+      "doubts": [],
+      "notes": "The second stroke of है comes down on the next letter both times. A speck between koí and dú- on the text page is not a printed mark. No hyphen in the writing.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "मजबूर है. इस लीए अरज परदाज है के कोई दू-"
+    },
+    {
+      "id": "XX-12",
+      "n": 12,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          390,
+          3190
+        ],
+        [
+          2770,
+          3170
+        ],
+        [
+          2770,
+          3430
+        ],
+        [
+          390,
+          3360
+        ]
+      ],
+      "roman": "s'rá táríkh mokarar kíá jáe. Tá. 2 dús'rí",
+      "roman_source": "printed",
+      "written": "शरा तारीख मोकरर कीआ जाए ता २ दुशरी",
+      "doubts": [],
+      "notes": "No abbreviation mark after ता. The figure 2 has a long tail that crosses the u of दुशरी.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "सरा तारीख मोकरर कीआ जाए. ता. 2 दूसरी"
+    },
+    {
+      "id": "XX-13",
+      "n": 13,
+      "block": "body",
+      "page": "i50",
+      "rotate": 0,
+      "polygon": [
+        [
+          400,
+          3365
+        ],
+        [
+          2050,
+          3390
+        ],
+        [
+          2050,
+          3540
+        ],
+        [
+          400,
+          3540
+        ]
+      ],
+      "roman": "Noamar 1880 I.",
+      "roman_source": "printed",
+      "written": "नोअमर १८८० इ",
+      "doubts": [
+        {
+          "word": 3,
+          "written": "इ",
+          "could_be": [
+            "अ"
+          ],
+          "why": "The foot runs through a second arch into the long closing line, so the sign is close to अ. It has the raised tick at the top left that this hand gives to इ."
+        }
+      ],
+      "notes": "The figures 8 end in a small loop, unlike the open ones in line 4. इ is short for Ísawí. A long line fills the space after it.",
+      "agreement": {
+        "roman": 1,
+        "written": 1
+      },
+      "normal": "नोअमर 1880 इ."
+    }
+  ],
+  "translation_en": "May it please your Worship,—Inasmuch as the case Jív Lál v. Sirí Kusun will come forward for trial in the Joint-Magistrate's Court on the 6th November 1880 A. D., I beg that some other day may be chosen,for I have also to be present at Aurangábád in District Gayá on that date. Under these circumstances it will be impossible for me to appear before the Joint-Magistrate on the appointed day, and therefore pray that some other date be fixed. Dated 2nd November 1880.",
+  "footnotes": "",
+  "reader_notes": "A thin-penned, quick, rounded Patna hand; last letters often have long tails that run into the next line and have no value. Only line 1 has a headline. Some gaps, not regularly between words; no hyphens at line ends. b and v: ब, प and व share one sign, open at the top (ब often curls in at the top left); व is marked by a dot or short curved dash below in जीव, उमैदवार, वाशते and the फीदवी of line 9. Rule used: dot = व, no dot = ब. The mark is missing in परबर, इशबी and the फीदबी of line 6, and each is logged as a doubt. The ink does not surely tell ब from प; they are written by the word, and this is said once here. च (only in चुं) has a spur below the join. Only one s is used, given as श: a 2-like sign followed by a hook like र, close to the barred form that Plate II shows for ś in the Bhojpuri column. ल is an open c followed by the same hook. म has a small loop at the foot. अ is a hook followed by two arches. ए is one stroke, ऐ two, ओ one stroke joined to the upright. The full letter ए has one bar above, ऐ two; इ has a raised tick at the top left. Short and long i have one sign, written ी; the full letter i has one form, written इ. u is always a hook to the left, written ु, also where the print has ú. ट is open like the figure 8 of line 4. Not explained by rules R1 to R12: औरगाबाद (no nasal at all). Two dashes after शं mark the abbreviation and are written as a colon. The accent on s and I is a separate mark in the print and is given as ś, Í. The space before a colon is kept as printed. 'chosen,for' in the English has no space in the print; its opening words are in small capitals. Conversion to Devanagari (field normal) goes wrong in these places: ñ gives ञ, not a nasal dot (Chuñ चुञ, sañ सञ, Jañn'ṭ जञ्नट); n before g becomes a conjunct (Aurangábád औरन्गाबाद); hyphens and stops are carried through (मुद-इ, ब-इजलास, मुअ-इने, बहा-); figures stay in Latin digits.",
+  "translation_hi": "ग़रीब-परवर, सलामत।\n\nजीव लाल मुद्दई बनाम सिरी कुसुन मुद्दालेह का मुक़दमा 6 नवंबर सन् 1880 ईसवी को जॉइंट मजिस्ट्रेट साहब बहादुर के इजलास में पेश होगा। इसलिए उम्मीद करता हूँ कि इसे किसी दूसरी तारीख़ को रखा जाए, क्योंकि उसी तारीख़ को मुझे ज़िला गया के औरंगाबाद में भी हाज़िर होना ज़रूरी है। ऐसी हालत में मैं तय तारीख़ को जॉइंट मजिस्ट्रेट साहब बहादुर के यहाँ हाज़िर नहीं हो सकता। इसलिए अर्ज़ है कि कोई दूसरी तारीख़ तय की जाए। तारीख़ 2 नवंबर 1880 ईसवी।",
+  "translation_hi_status": "machine draft, not checked by a person",
+  "split": "test"
+}

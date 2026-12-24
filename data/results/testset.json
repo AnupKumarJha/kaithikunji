@@ -1,0 +1,650 @@
+{
+  "note": "These rows start from letters a model read off the page. No row here is a photo-to-text tool yet.",
+  "totalLines": 377,
+  "devLines": 126,
+  "testLines": 251,
+  "baselines": {
+    "one-to-one": {
+      "dev": {
+        "hands": [
+          {
+            "hand": "V",
+            "lines": 24,
+            "letters": 455,
+            "edits": 62,
+            "rate": 0.13626373626373625,
+            "missing": 0
+          },
+          {
+            "hand": "VIIa",
+            "lines": 22,
+            "letters": 435,
+            "edits": 65,
+            "rate": 0.14942528735632185,
+            "missing": 0
+          },
+          {
+            "hand": "VIIb",
+            "lines": 18,
+            "letters": 440,
+            "edits": 80,
+            "rate": 0.18181818181818182,
+            "missing": 0
+          },
+          {
+            "hand": "VIa",
+            "lines": 19,
+            "letters": 441,
+            "edits": 72,
+            "rate": 0.16326530612244897,
+            "missing": 0
+          },
+          {
+            "hand": "VIb",
+            "lines": 19,
+            "letters": 436,
+            "edits": 76,
+            "rate": 0.1743119266055046,
+            "missing": 0
+          },
+          {
+            "hand": "X",
+            "lines": 15,
+            "letters": 700,
+            "edits": 48,
+            "rate": 0.06857142857142857,
+            "missing": 0
+          },
+          {
+            "hand": "XIII",
+            "lines": 9,
+            "letters": 317,
+            "edits": 35,
+            "rate": 0.11041009463722397,
+            "missing": 0
+          }
+        ],
+        "average": 0.140580851624978,
+        "pooled": 0.1358560794044665
+      },
+      "test": {
+        "hands": [
+          {
+            "hand": "IX",
+            "lines": 35,
+            "letters": 507,
+            "edits": 72,
+            "rate": 0.14201183431952663,
+            "missing": 0
+          },
+          {
+            "hand": "VIII",
+            "lines": 26,
+            "letters": 860,
+            "edits": 102,
+            "rate": 0.1186046511627907,
+            "missing": 0
+          },
+          {
+            "hand": "XI",
+            "lines": 23,
+            "letters": 938,
+            "edits": 139,
+            "rate": 0.14818763326226012,
+            "missing": 0
+          },
+          {
+            "hand": "XII",
+            "lines": 20,
+            "letters": 746,
+            "edits": 124,
+            "rate": 0.16621983914209115,
+            "missing": 0
+          },
+          {
+            "hand": "XIV",
+            "lines": 9,
+            "letters": 276,
+            "edits": 30,
+            "rate": 0.10869565217391304,
+            "missing": 0
+          },
+          {
+            "hand": "XV",
+            "lines": 9,
+            "letters": 330,
+            "edits": 19,
+            "rate": 0.05757575757575758,
+            "missing": 0
+          },
+          {
+            "hand": "XVII",
+            "lines": 18,
+            "letters": 450,
+            "edits": 63,
+            "rate": 0.14,
+            "missing": 0
+          },
+          {
+            "hand": "XVIII",
+            "lines": 10,
+            "letters": 318,
+            "edits": 28,
+            "rate": 0.0880503144654088,
+            "missing": 0
+          },
+          {
+            "hand": "XX",
+            "lines": 13,
+            "letters": 346,
+            "edits": 56,
+            "rate": 0.16184971098265896,
+            "missing": 0
+          },
+          {
+            "hand": "XXII",
+            "lines": 8,
+            "letters": 216,
+            "edits": 22,
+            "rate": 0.10185185185185185,
+            "missing": 0
+          },
+          {
+            "hand": "XXIII",
+            "lines": 9,
+            "letters": 296,
+            "edits": 30,
+            "rate": 0.10135135135135136,
+            "missing": 0
+          },
+          {
+            "hand": "XXIVa",
+            "lines": 7,
+            "letters": 184,
+            "edits": 16,
+            "rate": 0.08695652173913043,
+            "missing": 0
+          },
+          {
+            "hand": "XXIVb",
+            "lines": 7,
+            "letters": 226,
+            "edits": 21,
+            "rate": 0.09292035398230089,
+            "missing": 0
+          },
+          {
+            "hand": "XXIX",
+            "lines": 14,
+            "letters": 369,
+            "edits": 46,
+            "rate": 0.12466124661246612,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIII",
+            "lines": 14,
+            "letters": 443,
+            "edits": 48,
+            "rate": 0.10835214446952596,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIa",
+            "lines": 7,
+            "letters": 270,
+            "edits": 32,
+            "rate": 0.11851851851851852,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIb",
+            "lines": 8,
+            "letters": 250,
+            "edits": 25,
+            "rate": 0.1,
+            "missing": 0
+          },
+          {
+            "hand": "XXX",
+            "lines": 14,
+            "letters": 324,
+            "edits": 36,
+            "rate": 0.1111111111111111,
+            "missing": 0
+          }
+        ],
+        "average": 0.11538436070670349,
+        "pooled": 0.12369029799972786
+      }
+    },
+    "kunji-first": {
+      "dev": {
+        "hands": [
+          {
+            "hand": "V",
+            "lines": 24,
+            "letters": 455,
+            "edits": 68,
+            "rate": 0.14945054945054945,
+            "missing": 0
+          },
+          {
+            "hand": "VIIa",
+            "lines": 22,
+            "letters": 435,
+            "edits": 69,
+            "rate": 0.15862068965517243,
+            "missing": 0
+          },
+          {
+            "hand": "VIIb",
+            "lines": 18,
+            "letters": 440,
+            "edits": 82,
+            "rate": 0.18636363636363637,
+            "missing": 0
+          },
+          {
+            "hand": "VIa",
+            "lines": 19,
+            "letters": 441,
+            "edits": 74,
+            "rate": 0.16780045351473924,
+            "missing": 0
+          },
+          {
+            "hand": "VIb",
+            "lines": 19,
+            "letters": 436,
+            "edits": 79,
+            "rate": 0.1811926605504587,
+            "missing": 0
+          },
+          {
+            "hand": "X",
+            "lines": 15,
+            "letters": 700,
+            "edits": 88,
+            "rate": 0.12571428571428572,
+            "missing": 0
+          },
+          {
+            "hand": "XIII",
+            "lines": 9,
+            "letters": 317,
+            "edits": 35,
+            "rate": 0.11041009463722397,
+            "missing": 0
+          }
+        ],
+        "average": 0.15422176712658084,
+        "pooled": 0.15353598014888337
+      },
+      "test": {
+        "hands": [
+          {
+            "hand": "IX",
+            "lines": 35,
+            "letters": 507,
+            "edits": 92,
+            "rate": 0.1814595660749507,
+            "missing": 0
+          },
+          {
+            "hand": "VIII",
+            "lines": 26,
+            "letters": 860,
+            "edits": 113,
+            "rate": 0.1313953488372093,
+            "missing": 0
+          },
+          {
+            "hand": "XI",
+            "lines": 23,
+            "letters": 938,
+            "edits": 130,
+            "rate": 0.13859275053304904,
+            "missing": 0
+          },
+          {
+            "hand": "XII",
+            "lines": 20,
+            "letters": 746,
+            "edits": 114,
+            "rate": 0.15281501340482573,
+            "missing": 0
+          },
+          {
+            "hand": "XIV",
+            "lines": 9,
+            "letters": 276,
+            "edits": 25,
+            "rate": 0.09057971014492754,
+            "missing": 0
+          },
+          {
+            "hand": "XV",
+            "lines": 9,
+            "letters": 330,
+            "edits": 17,
+            "rate": 0.051515151515151514,
+            "missing": 0
+          },
+          {
+            "hand": "XVII",
+            "lines": 18,
+            "letters": 450,
+            "edits": 60,
+            "rate": 0.13333333333333333,
+            "missing": 0
+          },
+          {
+            "hand": "XVIII",
+            "lines": 10,
+            "letters": 318,
+            "edits": 28,
+            "rate": 0.0880503144654088,
+            "missing": 0
+          },
+          {
+            "hand": "XX",
+            "lines": 13,
+            "letters": 346,
+            "edits": 44,
+            "rate": 0.12716763005780346,
+            "missing": 0
+          },
+          {
+            "hand": "XXII",
+            "lines": 8,
+            "letters": 216,
+            "edits": 19,
+            "rate": 0.08796296296296297,
+            "missing": 0
+          },
+          {
+            "hand": "XXIII",
+            "lines": 9,
+            "letters": 296,
+            "edits": 40,
+            "rate": 0.13513513513513514,
+            "missing": 0
+          },
+          {
+            "hand": "XXIVa",
+            "lines": 7,
+            "letters": 184,
+            "edits": 23,
+            "rate": 0.125,
+            "missing": 0
+          },
+          {
+            "hand": "XXIVb",
+            "lines": 7,
+            "letters": 226,
+            "edits": 20,
+            "rate": 0.08849557522123894,
+            "missing": 0
+          },
+          {
+            "hand": "XXIX",
+            "lines": 14,
+            "letters": 369,
+            "edits": 56,
+            "rate": 0.15176151761517614,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIII",
+            "lines": 14,
+            "letters": 443,
+            "edits": 42,
+            "rate": 0.09480812641083522,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIa",
+            "lines": 7,
+            "letters": 270,
+            "edits": 31,
+            "rate": 0.11481481481481481,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIb",
+            "lines": 8,
+            "letters": 250,
+            "edits": 26,
+            "rate": 0.104,
+            "missing": 0
+          },
+          {
+            "hand": "XXX",
+            "lines": 14,
+            "letters": 324,
+            "edits": 43,
+            "rate": 0.13271604938271606,
+            "missing": 0
+          }
+        ],
+        "average": 0.11831127777275213,
+        "pooled": 0.1255953190910328
+      }
+    },
+    "empty": {
+      "dev": {
+        "hands": [
+          {
+            "hand": "V",
+            "lines": 24,
+            "letters": 455,
+            "edits": 455,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "VIIa",
+            "lines": 22,
+            "letters": 435,
+            "edits": 435,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "VIIb",
+            "lines": 18,
+            "letters": 440,
+            "edits": 440,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "VIa",
+            "lines": 19,
+            "letters": 441,
+            "edits": 441,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "VIb",
+            "lines": 19,
+            "letters": 436,
+            "edits": 436,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "X",
+            "lines": 15,
+            "letters": 700,
+            "edits": 700,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XIII",
+            "lines": 9,
+            "letters": 317,
+            "edits": 317,
+            "rate": 1,
+            "missing": 0
+          }
+        ],
+        "average": 1,
+        "pooled": 1
+      },
+      "test": {
+        "hands": [
+          {
+            "hand": "IX",
+            "lines": 35,
+            "letters": 507,
+            "edits": 507,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "VIII",
+            "lines": 26,
+            "letters": 860,
+            "edits": 860,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XI",
+            "lines": 23,
+            "letters": 938,
+            "edits": 938,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XII",
+            "lines": 20,
+            "letters": 746,
+            "edits": 746,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XIV",
+            "lines": 9,
+            "letters": 276,
+            "edits": 276,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XV",
+            "lines": 9,
+            "letters": 330,
+            "edits": 330,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XVII",
+            "lines": 18,
+            "letters": 450,
+            "edits": 450,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XVIII",
+            "lines": 10,
+            "letters": 318,
+            "edits": 318,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XX",
+            "lines": 13,
+            "letters": 346,
+            "edits": 346,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXII",
+            "lines": 8,
+            "letters": 216,
+            "edits": 216,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXIII",
+            "lines": 9,
+            "letters": 296,
+            "edits": 296,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXIVa",
+            "lines": 7,
+            "letters": 184,
+            "edits": 184,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXIVb",
+            "lines": 7,
+            "letters": 226,
+            "edits": 226,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXIX",
+            "lines": 14,
+            "letters": 369,
+            "edits": 369,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIII",
+            "lines": 14,
+            "letters": 443,
+            "edits": 443,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIa",
+            "lines": 7,
+            "letters": 270,
+            "edits": 270,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXVIb",
+            "lines": 8,
+            "letters": 250,
+            "edits": 250,
+            "rate": 1,
+            "missing": 0
+          },
+          {
+            "hand": "XXX",
+            "lines": 14,
+            "letters": 324,
+            "edits": 324,
+            "rate": 1,
+            "missing": 0
+          }
+        ],
+        "average": 1,
+        "pooled": 1
+      }
+    }
+  }
+}
