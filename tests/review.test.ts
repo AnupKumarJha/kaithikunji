@@ -80,3 +80,56 @@ it('preserves every settled target and evidence flag alongside the scoring conve
       .map((l) => ({ id: l.id, roman: l.roman, prev: l.settled_normal, next: l.normal })),
   ).toEqual(changes);
 });
+
+import {
+  countDoubts,
+  editWritten,
+  parseTranscript,
+  type Transcript,
+  transcriptToText,
+  type WordChoice,
+} from '../src/core/index.ts';
+
+const number: WordChoice = {
+  written: 'S1',
+  mode: 'number',
+  quantity: 'land',
+  marks: 'S1',
+  chosen: '1 kattha',
+  unsure: false,
+};
+const paper: Transcript = {
+  version: 1,
+  block: { x: 0, y: 0, width: 400, height: 300 },
+  tilt: 0,
+  title: 'Test',
+  lines: [{ top: 20, bottom: 50, done: false, words: [number] }],
+};
+it('preserves both readings even after an ambiguous quantity is selected, and clears stale choices on edit', () => {
+  expect(countDoubts(paper)).toBe(1);
+  expect(transcriptToText(paper, 'hi')).toContain('S1 → 1 कट्ठा / 1 धुर');
+  expect(editWritten(number, 'SS1')).toMatchObject({ marks: 'SS1', chosen: null });
+  expect(editWritten({ mode: 'name', written: 'नाम', chosen: 'नाम', unsure: false }, 'नम')).toMatchObject({
+    chosen: null,
+  });
+});
+it('rejects a damaged saved crop or impossible laggi', () => {
+  for (const patch of [
+    { lines: [{ ...paper.lines[0], bottom: 400 }] },
+    { lines: [{ ...paper.lines[0], top: 80 }] },
+    { laggi: { unit: 'ft', length: 100 } },
+  ])
+    expect(parseTranscript(JSON.stringify({ ...paper, ...patch }))).toHaveProperty('problem');
+});
+it('checks the arithmetic of the money explanation as well as the decoded total', () => {
+  expect(readMoney('7||--)|1').readings[0]?.parts.map((p) => p.amount)).toEqual([7, 10, 4]);
+});
+
+it('never presents a small plot as zero acres and declares the assumed hath length', () => {
+  const result = landArea({ bigha: 0, kattha: 0, dhur: 1 }, { length: 6, unit: 'hath' });
+  expect(result).toMatchObject({
+    area: {
+      assumption: { en: expect.stringContaining('<0.01 acres'), hi: expect.stringContaining('18 इंच') },
+    },
+  });
+});

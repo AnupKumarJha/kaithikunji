@@ -9,10 +9,10 @@ import {
   CERTIFIED_HI,
   countDoubts,
   describePage,
+  doubtText,
+  editWritten,
   findAgain,
   findInk,
-  findLines,
-  findTilt,
   flatten,
   type Lexicon,
   type MatchResult,
@@ -20,24 +20,25 @@ import {
   marksToUnicode,
   matchLetter,
   nameCue,
+  numberChoices,
   type Point,
   parseTranscript,
   type Quantity,
   RULES,
   type RuleId,
-  readLand,
-  readMoney,
-  readWeight,
   readWord,
   suggestBreaks,
   type Template,
   type Transcript,
   type TranscriptLine,
   transcriptToText,
+  uncertain,
   WARNING_BOTH,
   type WordChoice,
 } from '../core/index.ts';
 import { loadLexicon } from '../data/lexicon.ts';
+import { Draft } from './Evidence.tsx';
+import { autoTilt, bandsFor, checkedPhoto, straighten, whole } from './photo.ts';
 import './bahi.css';
 import { type Lang, T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
@@ -145,8 +146,14 @@ async function idbSet(key: string, value: unknown): Promise<void> {
   return new Promise((resolve, reject) => {
     const tx = db.transaction(STORE, 'readwrite');
     tx.objectStore(STORE).put(value, key);
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
+    tx.oncomplete = () => {
+      db.close();
+      resolve();
+    };
+    tx.onabort = () => {
+      db.close();
+      reject(tx.error);
+    };
   });
 }
 
@@ -155,7 +162,10 @@ async function idbGet<T>(key: string): Promise<T | null> {
   return new Promise((resolve, reject) => {
     const tx = db.transaction(STORE, 'readonly');
     const req = tx.objectStore(STORE).get(key);
-    req.onsuccess = () => resolve((req.result as T | undefined) ?? null);
+    req.onsuccess = () => {
+      db.close();
+      resolve((req.result as T | undefined) ?? null);
+    };
     req.onerror = () => reject(req.error);
   });
 }
@@ -165,8 +175,14 @@ async function idbClear(): Promise<void> {
   return new Promise((resolve, reject) => {
     const tx = db.transaction(STORE, 'readwrite');
     tx.objectStore(STORE).clear();
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
+    tx.oncomplete = () => {
+      db.close();
+      resolve();
+    };
+    tx.onabort = () => {
+      db.close();
+      reject(tx.error);
+    };
   });
 }
 
@@ -198,7 +214,13 @@ function makeSampleTranscript(): Transcript {
           { written: 'पर', mode: 'word', chosen: 'पर', unsure: false },
           { written: 'दो', mode: 'word', chosen: 'दो', unsure: false },
           { written: 'पहर', mode: 'word', chosen: 'पहर', unsure: false },
-          { written: 'दीन', mode: 'word', chosen: 'दिन', unsure: true, note: 'दीन लिखा है, 1881 में दिन छपा' },
+          {
+            written: 'दीन',
+            mode: 'word',
+            chosen: 'दिन',
+            unsure: true,
+            note: 'एआई ने दीन पढ़ा। किताब में रोमन लिपि में din है।',
+          },
           { written: 'को', mode: 'word', chosen: 'को', unsure: false },
           { written: 'ता:', mode: 'word', chosen: 'तारीख़', unsure: false },
         ],
@@ -208,7 +230,8 @@ function makeSampleTranscript(): Transcript {
   });
   return {
     version: 1,
-    title: '1880 की पुलिस रिपोर्ट (नमूना — प्लेट VIII)',
+    title: '1880 की पुलिस रिपोर्ट (एआई का नमूना — प्लेट VIII)',
+    aiDraft: true,
     tilt: 0,
     block: { x: 0, y: 0, width: w, height: h },
     lines,
@@ -244,19 +267,25 @@ function BenchApp() {
     w: practiceBundle.viiiSample.width,
     h: practiceBundle.viiiSample.height,
   });
+  const [edges, setEdges] = useState(whole);
+  const [preview, setPreview] = useState('');
+  const [drawOnPhoto, setDrawOnPhoto] = useState(false);
+  const [lineWidth, setLineWidth] = useState(260);
+  const [zoom, setZoom] = useState(110);
   const [quarterTurn, setQuarterTurn] = useState(0); // 0, 90, 180, 270
   const [fineTilt, setFineTilt] = useState(0);
   const [contrast, setContrast] = useState(1);
   const [bwMode, setBwMode] = useState(false);
   const [transcript, setTranscript] = useState<Transcript>(makeSampleTranscript);
-  const [prevLines, setPrevLines] = useState<TranscriptLine[] | null>(null);
+  const [previous, setPrevious] = useState<{ paper: Transcript; url: string } | null>(null);
+  const remember = () => setPrevious({ paper: transcript, url: imageUrl });
   const [activeLineIdx, setActiveLineIdx] = useState(2);
   const [activeWordIdx, setActiveWordIdx] = useState(4); // दीन → दिन
   const [readMode, setReadMode] = useState<'trace' | 'chart'>('trace');
   const [lexicon, setLexicon] = useState<Lexicon | null>(null);
   const [showMoreReadings, setShowMoreReadings] = useState(false);
   const [photoError, setPhotoError] = useState<string | null>(null);
-  const [saveStatus, setSaveStatus] = useState<'saved' | 'error' | 'sample'>('sample');
+  const [saveStatus, setSaveStatus] = useState<'saved' | 'saving' | 'error' | 'sample'>('sample');
   const [tieOpen, setTieOpen] = useState(false);
   const [confirmErase, setConfirmErase] = useState(false);
 
@@ -267,12 +296,26 @@ function BenchApp() {
   const [traceMatches, setTraceMatches] = useState<MatchResult[]>([]);
   const [traceHint, setTraceHint] = useState<string | null>(null);
 
-  // Number inline pad state for a word in number mode
-  const [numQty, setNumQty] = useState<Quantity>('land');
-  const [numMarks, setNumMarks] = useState('10|||1|1');
+  const resetView = () => {
+    setActiveLineIdx(0);
+    setActiveWordIdx(0);
+    setSpotHits(null);
+    setQuarterTurn(0);
+    setFineTilt(0);
+    setContrast(1);
+    setBwMode(false);
+    setEdges(whole);
+    setPreview('');
+    setDrawOnPhoto(false);
+    setZoom(110);
+    setConfirmErase(false);
+    setPhotoError(null);
+    clearTrace();
+  };
 
   // "और कहाँ?" spot hits on current page
   const [spotHits, setSpotHits] = useState<{ box: Box; likeness: number }[] | null>(null);
+  const [region, setRegion] = useState({ start: 0, end: 25 });
   const [spotting, setSpotting] = useState(false);
 
   // Line image canvas cache
@@ -283,12 +326,19 @@ function BenchApp() {
     loadLexicon().then(setLexicon);
   }, []);
 
+  const sourceChanged = useRef(false);
+  const saveQueue = useRef(Promise.resolve());
   // Load saved work from IndexedDB if user previously saved their own paper
   useEffect(() => {
     idbGet<{ transcript: Transcript; imageDataUrl?: string }>('current')
-      .then((saved) => {
+      .then(async (saved) => {
         if (saved?.transcript) {
+          if (!saved.imageDataUrl || sourceChanged.current) return;
+          await checkedPhoto(saved.imageDataUrl, saved.transcript);
+          if (sourceChanged.current) return;
+          resetView();
           setTranscript(saved.transcript);
+          setStep(saved.transcript.lines.length ? 'read' : 'straighten');
           if (saved.imageDataUrl) {
             setImageUrl(saved.imageDataUrl);
             setIsSample(false);
@@ -296,15 +346,25 @@ function BenchApp() {
           setSaveStatus('saved');
         }
       })
-      .catch(() => {});
+      .catch(() => setSaveStatus('error'));
   }, []);
 
   // Auto-save to IndexedDB whenever transcript changes (for user papers)
   useEffect(() => {
     if (isSample) return;
-    idbSet('current', { transcript, imageDataUrl: imageUrl.startsWith('data:') ? imageUrl : undefined })
-      .then(() => setSaveStatus('saved'))
-      .catch(() => setSaveStatus('error'));
+    let current = true;
+    setSaveStatus('saving');
+    saveQueue.current = saveQueue.current
+      .then(() => idbSet('current', { transcript, imageDataUrl: imageUrl }))
+      .then(() => {
+        if (current) setSaveStatus('saved');
+      })
+      .catch(() => {
+        if (current) setSaveStatus('error');
+      });
+    return () => {
+      current = false;
+    };
   }, [transcript, imageUrl, isSample]);
 
   // Keep loaded HTMLImageElement in sync with imageUrl
@@ -314,10 +374,27 @@ function BenchApp() {
       sourceImgRef.current = img;
       setImageDims({ w: img.naturalWidth, h: img.naturalHeight });
     };
+    sourceImgRef.current = null;
     img.src = imageUrl;
+    return () => {
+      img.onload = null;
+    };
   }, [imageUrl]);
 
-  const activeLine = transcript.lines[activeLineIdx] ?? transcript.lines[0];
+  useEffect(() => {
+    const img = sourceImgRef.current;
+    if (step !== 'straighten' || !img) return;
+    const timer = setTimeout(
+      () =>
+        setPreview(
+          straighten(img, quarterTurn + fineTilt, edges, contrast, bwMode, 800).toDataURL('image/jpeg', 0.91),
+        ),
+      70,
+    );
+    return () => clearTimeout(timer);
+  }, [step, imageDims, quarterTurn, fineTilt, edges, contrast, bwMode]);
+
+  const activeLine = transcript.lines[activeLineIdx];
   const activeWord = activeLine?.words[activeWordIdx] ?? null;
 
   // Render active line crop on the line canvas
@@ -325,10 +402,11 @@ function BenchApp() {
     const canvas = lineCanvasRef.current;
     const img = sourceImgRef.current;
     if (!canvas || !img || !activeLine) return;
-    const cropH = Math.max(24, activeLine.bottom - activeLine.top);
-    const displayH = 110;
+    const cropH = activeLine.bottom - activeLine.top;
+    const displayH = zoom;
     const scale = displayH / cropH;
-    const displayW = Math.max(260, Math.round(img.naturalWidth * scale));
+    const displayW = Math.min(12000, Math.max(1, Math.round(img.naturalWidth * scale)));
+    setLineWidth(displayW);
     canvas.width = displayW;
     canvas.height = displayH;
     const ctx = canvas.getContext('2d');
@@ -340,12 +418,13 @@ function BenchApp() {
       : `grayscale(1) contrast(${contrast.toFixed(2)})`;
     ctx.drawImage(img, 0, activeLine.top, img.naturalWidth, cropH, 0, 0, displayW, displayH);
     ctx.filter = 'none';
-  }, [activeLine, imageDims, contrast, bwMode, step]);
+  }, [activeLine, imageDims, contrast, bwMode, step, zoom]);
 
   // Handle user's own photo upload (100% local, never uploaded!)
   const onPhotoUpload = async (e: Event) => {
     const file = (e.target as HTMLInputElement).files?.[0];
     if (!file) return;
+    (e.target as HTMLInputElement).value = '';
     setPhotoError(null);
     if (file.size > MAX_UPLOAD_BYTES) {
       setPhotoError(
@@ -366,6 +445,12 @@ function BenchApp() {
       c.height = nh;
       const ctx = c.getContext('2d');
       if (!ctx) throw new Error('no canvas');
+      if (nw < 24 || nh < 24) {
+        bmp.close();
+        throw new Error('Too small');
+      }
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(0, 0, nw, nh);
       ctx.drawImage(bmp, 0, 0, nw, nh);
       bmp.close();
 
@@ -385,14 +470,17 @@ function BenchApp() {
             ? 'फोटो बहुत अँधेरी है। दिन की रोशनी में फिर खींचिए।'
             : 'This photo is very dark. Take it again in daylight.',
         );
+        return;
       }
-
+      if (!canReplace()) return;
+      sourceChanged.current = true;
+      resetView();
+      setPrevious(null);
       const dataUrl = c.toDataURL('image/jpeg', 0.88);
       setImageUrl(dataUrl);
       setIsSample(false);
       setImageDims({ w: nw, h: nh });
-      setQuarterTurn(0);
-      setFineTilt(0);
+      setFineTilt(autoTilt(c));
       setTranscript({
         version: 1,
         title: file.name.replace(/\.[^.]+$/, ''),
@@ -410,41 +498,43 @@ function BenchApp() {
     }
   };
 
-  // Run pure-TS flatten + findInk + findTilt + findLines on current image
+  const canReplace = () =>
+    isSample ||
+    window.confirm(
+      lang === 'hi'
+        ? 'मौजूदा फ़ोटो और पढ़ाई की जगह नई फ़ाइल रखें?'
+        : 'Replace the current photo and reading? Download a copy first if needed.',
+    );
   const detectLinesNow = () => {
     const img = sourceImgRef.current;
     if (!img) return;
-    const scale = Math.min(1, 900 / img.naturalWidth);
-    const w = Math.round(img.naturalWidth * scale);
-    const h = Math.round(img.naturalHeight * scale);
-    const c = document.createElement('canvas');
-    c.width = w;
-    c.height = h;
-    const ctx = c.getContext('2d');
-    if (!ctx) return;
-    ctx.drawImage(img, 0, 0, w, h);
-    const id = ctx.getImageData(0, 0, w, h);
-    const grey = new Uint8Array(w * h);
-    for (let i = 0; i < w * h; i++) {
-      grey[i] = Math.round(
-        0.299 * (id.data[i * 4] ?? 0) + 0.587 * (id.data[i * 4 + 1] ?? 0) + 0.114 * (id.data[i * 4 + 2] ?? 0),
-      );
+    if (
+      !isSample &&
+      transcript.lines.some((l) => l.words.length) &&
+      !window.confirm(
+        lang === 'hi'
+          ? 'फिर से लाइनें खोजने पर लिखे शब्द हट जाएँगे। आगे बढ़ें?'
+          : 'Finding lines again clears your words. Continue?',
+      )
+    )
+      return;
+    const raster = straighten(img, quarterTurn + fineTilt, edges, contrast, bwMode);
+    if (raster.width < 24 || raster.height < 24) {
+      setPhotoError(lang === 'hi' ? 'कटी तस्वीर बहुत छोटी है।' : 'The crop is too small.');
+      return;
     }
-    const flat = flatten({ width: w, height: h, data: grey }, 61);
-    const mask = findInk(flat, { window: 31, k: 0.2, minSpeck: 9 });
-    const tilt = findTilt(mask);
-    const bands = findLines(mask);
-    setFineTilt(tilt);
-    setPrevLines(transcript.lines);
-    const nextLines: TranscriptLine[] = bands.map((b) => ({
-      top: Math.round(b.top / scale),
-      bottom: Math.round(b.bottom / scale),
-      done: false,
-      words: [],
-    }));
-    setTranscript((t) => ({ ...t, tilt, lines: nextLines }));
-    setActiveLineIdx(0);
-    setActiveWordIdx(0);
+    const lines = bandsFor(raster);
+    remember();
+    resetView();
+    setImageUrl(raster.toDataURL('image/jpeg', 0.95));
+    setImageDims({ w: raster.width, h: raster.height });
+    setTranscript({
+      ...transcript,
+      tilt: transcript.tilt + quarterTurn + fineTilt,
+      block: { x: 0, y: 0, width: raster.width, height: raster.height },
+      lines,
+    });
+    setStep('lines');
   };
 
   // Tracing canvas handlers
@@ -462,7 +552,7 @@ function BenchApp() {
     const ctx = c?.getContext('2d');
     if (!c || !ctx) return;
     ctx.clearRect(0, 0, c.width, c.height);
-    ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--ink') || '#15110F';
+    ctx.strokeStyle = '#174acc';
     ctx.lineWidth = 4;
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
@@ -535,18 +625,32 @@ function BenchApp() {
         return [{ written: ch, mode: 'word', chosen: null, unsure: false }];
       }
       const idx = Math.min(activeWordIdx, words.length - 1);
-      return words.map((w, i) => (i === idx ? { ...w, written: w.written + ch } : w));
+      return words.map((w, i) => (i === idx && w.written.length < 128 ? editWritten(w, w.written + ch) : w));
     });
   };
 
   const startNewWord = () => {
     updateWords((words) => {
-      const next = [...words, { written: '', mode: 'word' as const, chosen: null, unsure: false }];
+      const mode = nameCue(
+        words.map((w) => w.written),
+        words.length,
+      )
+        ? ('name' as const)
+        : ('word' as const);
+      const next = [...words, { written: '', mode, chosen: null, unsure: false }];
       setActiveWordIdx(next.length - 1);
       return next;
     });
   };
 
+  const updateMark = (patch: Partial<WordChoice>) =>
+    updateWords((words) => words.map((w, i) => (i === activeWordIdx ? { ...w, ...patch, chosen: null } : w)));
+  const numQty = activeWord?.quantity;
+  const numMarks = activeWord?.marks ?? '';
+  const setNumQty = (quantity: Quantity) => updateMark({ quantity });
+  const setNumMarks = (marks: string) => {
+    if (marks.length <= 128) updateMark({ marks, written: marks });
+  };
   const wordResult = useMemo(() => {
     if (!activeWord || !activeWord.written || !lexicon || activeWord.mode === 'number') return null;
     return readWord(activeWord.written, lexicon, { mode: activeWord.mode, limit: 6 });
@@ -590,10 +694,9 @@ function BenchApp() {
       });
       const lh = Math.max(24, (activeLine.bottom - activeLine.top) * scale);
       const page = describePage(mask, lh);
-      // Query box estimated from active word index across the active line
-      const nWords = Math.max(1, activeLine.words.length);
-      const ww = Math.max(36, Math.round(w / Math.max(3, nWords)));
-      const wx = Math.min(w - ww, Math.round((activeWordIdx / nWords) * w));
+      // A word's position cannot be inferred from its index in an unfinished line.
+      const wx = Math.floor((w * region.start) / 100);
+      const ww = Math.max(1, Math.round((w * (region.end - region.start)) / 100));
       const qBox: Box = { x: wx, y: activeLine.top * scale, width: ww, height: lh };
       const bands = transcript.lines.map((l) => ({ top: l.top * scale, bottom: l.bottom * scale }));
       const found = findAgain(page, qBox, 6, bands)
@@ -625,18 +728,54 @@ function BenchApp() {
   const onImportJson = async (e: Event) => {
     const file = (e.target as HTMLInputElement).files?.[0];
     if (!file) return;
-    const parsed = parseTranscript(await file.text());
+    (e.target as HTMLInputElement).value = '';
+    if (file.size > MAX_UPLOAD_BYTES) {
+      setPhotoError(lang === 'hi' ? 'फ़ाइल बहुत बड़ी है।' : 'File too large.');
+      return;
+    }
+    const raw = (await file.text()).replace(/^\ufeff/, '');
+    const parsed = parseTranscript(raw);
     if ('problem' in parsed) {
       setPhotoError(parsed.problem.message[lang]);
       return;
     }
-    setTranscript(parsed.transcript);
-    setIsSample(false);
-    setStep('read');
+    try {
+      const url = await checkedPhoto(JSON.parse(raw).imageDataUrl, parsed.transcript);
+      if (!canReplace()) return;
+      sourceChanged.current = true;
+      resetView();
+      setPrevious(null);
+      setImageUrl(url);
+      setTranscript(parsed.transcript);
+      setIsSample(false);
+      setStep(parsed.transcript.lines.length ? 'read' : 'straighten');
+    } catch {
+      setPhotoError(
+        lang === 'hi'
+          ? 'फ़ाइल में सही फ़ोटो नहीं है। मौजूदा काम नहीं बदला।'
+          : 'Missing or damaged photo. Current work was kept.',
+      );
+    }
   };
 
   const eraseAll = async () => {
-    await idbClear().catch(() => {});
+    sourceChanged.current = true;
+    try {
+      await saveQueue.current;
+      await idbClear();
+    } catch {
+      setPhotoError(
+        lang === 'hi'
+          ? 'मिटा नहीं सके। इस साइट का डेटा ब्राउज़र से हटाइए।'
+          : 'Could not erase. Clear this site’s data in your browser.',
+      );
+      return;
+    }
+    resetView();
+    setPrevious(null);
+    setStep('read');
+    setActiveLineIdx(2);
+    setActiveWordIdx(4);
     setTranscript(makeSampleTranscript());
     setImageUrl('./media/ink/VIII-sample.webp');
     setIsSample(true);
@@ -651,49 +790,88 @@ function BenchApp() {
     <Layout page="bench" lang={lang} onToggleLang={toggleLang}>
       {/* PRINT-ONLY A4 DOCUMENT (spec §9.6: warning repeats top & bottom of every page, doubts never hidden) */}
       <article class="print-only" aria-hidden="true">
-        <div class="print-running-header">{WARNING_BOTH}</div>
-        <div class="print-running-footer">{WARNING_BOTH}</div>
-        <div style={{ paddingTop: '14pt', paddingBottom: '18pt' }}>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: '20pt', margin: '0 0 6pt' }}>
-            {transcript.title || (lang === 'hi' ? 'कैथी काग़ज़ की पढ़ाई' : 'Kaithi paper reading')}
-          </h1>
-          <p style={{ margin: '0 0 6pt', fontWeight: 600 }}>{WARNING_BOTH}</p>
-          <p style={{ margin: '0 0 12pt' }}>
-            {lang === 'hi'
-              ? `इस पढ़ाई में ${doubtsCount} शक हैं।`
-              : `This reading contains ${doubtsCount} doubt${doubtsCount === 1 ? '' : 's'}.`}
-          </p>
-          {transcript.lines
-            .filter((ln) => ln.words.length > 0)
-            .map((ln, idx) => (
-              <div key={idx} class="print-line-block">
-                <div style={{ fontWeight: 600 }}>
-                  {T.line[lang]} {idx + 1}
-                </div>
-                <div>
-                  <strong>{T.asWritten[lang]}:</strong> {ln.words.map((w) => w.written).join(' ')}
-                </div>
-                <div style={{ fontFamily: 'var(--font-display)', fontSize: '14pt' }}>
-                  <strong>{lang === 'hi' ? 'पढ़ाई' : 'Reading'}:</strong>{' '}
-                  {ln.words.map((w) => w.chosen ?? `[? ${w.written}]`).join(' ')}
-                </div>
-                {ln.words.some((w) => w.unsure || w.chosen === null) && (
-                  <div style={{ marginTop: '3pt' }}>
-                    <strong>{lang === 'hi' ? 'शक' : 'Doubts'}:</strong>{' '}
-                    {ln.words
-                      .map((w, wi) =>
-                        w.unsure || w.chosen === null
-                          ? `${lang === 'hi' ? 'शब्द' : 'Word'} ${wi + 1}: ${w.chosen ? `${w.chosen} या ${w.written}` : `${w.written} (${lang === 'hi' ? 'चुना नहीं गया' : 'unchosen'})`}${w.note ? ` — ${w.note}` : ''}`
-                          : null,
-                      )
-                      .filter(Boolean)
-                      .join('; ')}
+        <table>
+          <thead>
+            <tr>
+              <th>{WARNING_BOTH}</th>
+            </tr>
+          </thead>
+          <tfoot>
+            <tr>
+              <td>{WARNING_BOTH}</td>
+            </tr>
+          </tfoot>
+          <tbody>
+            <tr>
+              <td>
+                <h1 style={{ fontFamily: 'var(--font-display)', fontSize: '20pt', margin: '0 0 6pt' }}>
+                  {transcript.title || (lang === 'hi' ? 'कैथी काग़ज़ की पढ़ाई' : 'Kaithi paper reading')}
+                </h1>
+
+                <p style={{ margin: '0 0 12pt' }}>
+                  {lang === 'hi'
+                    ? `इस पढ़ाई में ${doubtsCount} शक हैं।`
+                    : `This reading contains ${doubtsCount} doubt${doubtsCount === 1 ? '' : 's'}.`}
+                </p>
+                <p>
+                  {new Date().toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN')}{' '}
+                  {transcript.aiDraft && <Draft lang={lang} />}
+                </p>
+              </td>
+            </tr>
+            {transcript.lines.map((ln, idx) => (
+              <tr key={idx}>
+                <td>
+                  <div class="print-line-block">
+                    <div style={{ fontWeight: 600 }}>
+                      {T.line[lang]} {idx + 1}
+                    </div>
+                    <svg
+                      class="print-crop"
+                      role="img"
+                      aria-label={T.line[lang] + ' ' + (idx + 1)}
+                      viewBox={`0 ${ln.top} ${transcript.block.width} ${ln.bottom - ln.top}`}
+                    >
+                      <image
+                        href={imageUrl}
+                        width={transcript.block.width}
+                        height={transcript.block.height}
+                      />
+                    </svg>
+                    {!ln.words.length && <div>{lang === 'hi' ? 'अभी पढ़ना बाक़ी है' : 'Unread'}</div>}
+                    <div>
+                      <strong>{T.asWritten[lang]}:</strong> {ln.words.map((w) => w.written).join(' ')}
+                    </div>
+                    <div style={{ fontFamily: 'var(--font-display)', fontSize: '14pt' }}>
+                      <strong>{lang === 'hi' ? 'पढ़ाई' : 'Reading'}:</strong>{' '}
+                      {ln.words.map((w) => w.chosen ?? `[? ${w.written}]`).join(' ')}
+                    </div>
+                    {ln.words.some((w) => uncertain(w)) && (
+                      <div style={{ marginTop: '3pt' }}>
+                        <strong>{lang === 'hi' ? 'शक' : 'Doubts'}:</strong>{' '}
+                        {ln.words
+                          .map((w, wi) =>
+                            uncertain(w)
+                              ? `${lang === 'hi' ? 'शब्द' : 'Word'} ${wi + 1}: ${doubtText(w, lang)}`
+                              : null,
+                          )
+                          .filter(Boolean)
+                          .join('; ')}
+                      </div>
+                    )}
                   </div>
-                )}
-              </div>
+                </td>
+              </tr>
             ))}
-          <p style={{ marginTop: '14pt', fontSize: '10pt' }}>{lang === 'hi' ? CERTIFIED_HI : CERTIFIED_EN}</p>
-        </div>
+            <tr>
+              <td>
+                <p style={{ marginTop: '14pt', fontSize: '10pt' }}>
+                  {lang === 'hi' ? CERTIFIED_HI : CERTIFIED_EN}
+                </p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </article>
 
       {/* SCREEN INTERFACE */}
@@ -712,23 +890,34 @@ function BenchApp() {
             >
               <label class="btn" style={{ cursor: 'pointer' }}>
                 {lang === 'hi' ? 'अपनी फोटो खोलिए' : 'Open your own photo'}
-                <input type="file" accept="image/*" style={{ display: 'none' }} onChange={onPhotoUpload} />
+                <input type="file" accept="image/*" class="file-control" onChange={onPhotoUpload} />
               </label>
               <span class="note-text">
                 {isSample
                   ? lang === 'hi'
                     ? 'यह नमूना है: 1880 की पुलिस रिपोर्ट (प्लेट VIII)।'
                     : 'Sample loaded: 1880 police report (Plate VIII).'
-                  : saveStatus === 'error'
+                  : saveStatus === 'saving'
                     ? lang === 'hi'
-                      ? 'यहाँ सहेजा नहीं जा सका। नीचे से फ़ाइल उतार लीजिए।'
-                      : 'Could not save in browser storage. Download the file below.'
-                    : lang === 'hi'
-                      ? 'इसी फ़ोन में सहेजा है। कहीं भेजी नहीं जाती।'
-                      : 'Saved on this device only. Nothing is uploaded.'}
+                      ? 'इसी फ़ोन पर सहेज रहे हैं…'
+                      : 'Saving on this device…'
+                    : saveStatus === 'error'
+                      ? lang === 'hi'
+                        ? 'यहाँ सहेजा नहीं जा सका। नीचे से फ़ाइल उतार लीजिए।'
+                        : 'Could not save in browser storage. Download the file below.'
+                      : lang === 'hi'
+                        ? 'इसी फ़ोन में सहेजा है। कहीं भेजी नहीं जाती।'
+                        : 'Saved on this device only. Nothing is uploaded.'}
               </span>
             </div>
 
+            {transcript.aiDraft && <Draft lang={lang} />}
+            <div class="note-text">
+              {T.warning[lang]}{' '}
+              {lang === 'hi'
+                ? 'साझा फ़ोन पर काम के बाद फ़ोटो मिटा दीजिए।'
+                : 'Erase your photo after use on a shared device.'}
+            </div>
             {photoError && <div class="doubt-box">{photoError}</div>}
 
             {/* 4-step bar */}
@@ -747,7 +936,10 @@ function BenchApp() {
                   role="tab"
                   class="tab-btn"
                   aria-selected={step === k}
-                  onClick={() => setStep(k)}
+                  onClick={() => {
+                    if (k === 'lines' && step === 'straighten') detectLinesNow();
+                    else setStep(k);
+                  }}
                 >
                   {lang === 'hi' ? hi : en}
                 </button>
@@ -765,16 +957,11 @@ function BenchApp() {
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '16px' }}>
                   <label class="btn" style={{ cursor: 'pointer' }}>
                     {lang === 'hi' ? 'फोटो चुनिए या खींचिए' : 'Choose or take photo'}
-                    <input
-                      type="file"
-                      accept="image/*"
-                      style={{ display: 'none' }}
-                      onChange={onPhotoUpload}
-                    />
+                    <input type="file" accept="image/*" class="file-control" onChange={onPhotoUpload} />
                   </label>
                   <label class="btn btn-secondary" style={{ cursor: 'pointer' }}>
                     {lang === 'hi' ? 'सहेजी हुई फ़ाइल खोलिए (.json)' : 'Re-open saved file (.json)'}
-                    <input type="file" accept=".json" style={{ display: 'none' }} onChange={onImportJson} />
+                    <input type="file" accept=".json" class="file-control" onChange={onImportJson} />
                   </label>
                 </div>
                 <label
@@ -786,6 +973,7 @@ function BenchApp() {
                 </label>
                 <input
                   id="paper-title"
+                  maxLength={512}
                   class="field-input"
                   style={{ width: '100%', maxWidth: '460px' }}
                   value={transcript.title}
@@ -835,14 +1023,7 @@ function BenchApp() {
                   >
                     {lang === 'hi' ? 'काला-सफ़ेद' : 'Black & white'}
                   </button>
-                  <button
-                    type="button"
-                    class="btn"
-                    onClick={() => {
-                      detectLinesNow();
-                      setStep('lines');
-                    }}
-                  >
+                  <button type="button" class="btn" onClick={detectLinesNow}>
                     {lang === 'hi' ? 'लाइनें खोजिए →' : 'Find lines →'}
                   </button>
                 </div>
@@ -876,21 +1057,26 @@ function BenchApp() {
                   </label>
                 </div>
 
-                <div style={{ overflow: 'hidden', borderTop: '1.5px solid var(--rule)', paddingTop: '12px' }}>
-                  <img
-                    src={imageUrl}
-                    alt={lang === 'hi' ? 'काग़ज़ की तस्वीर' : 'Document photograph'}
-                    style={{
-                      maxWidth: '100%',
-                      maxHeight: '520px',
-                      display: 'block',
-                      transform: `rotate(${quarterTurn + fineTilt}deg)`,
-                      filter: bwMode
-                        ? `grayscale(1) contrast(${(contrast * 1.9).toFixed(2)})`
-                        : `grayscale(1) contrast(${contrast.toFixed(2)})`,
-                    }}
-                  />
-                </div>
+                <details>
+                  <summary>{lang === 'hi' ? 'किनारे काटिए' : 'Crop edges'}</summary>
+                  {(Object.keys(edges) as (keyof typeof edges)[]).map((side, i) => (
+                    <label key={side} style={{ display: 'block' }}>
+                      {lang === 'hi' ? ['बायाँ', 'दायाँ', 'ऊपर', 'नीचे'][i] : side} {edges[side]}%
+                      <input
+                        type="range"
+                        min="0"
+                        max="45"
+                        value={edges[side]}
+                        onInput={(e) => setEdges({ ...edges, [side]: Number(e.currentTarget.value) })}
+                      />
+                    </label>
+                  ))}
+                </details>
+                <img
+                  src={preview || imageUrl}
+                  alt={lang === 'hi' ? 'सीधी की हुई तस्वीर' : 'Straightened preview'}
+                  style={{ maxWidth: '100%', maxHeight: '520px' }}
+                />
               </section>
             )}
 
@@ -913,9 +1099,11 @@ function BenchApp() {
                     type="button"
                     class="btn-plain"
                     onClick={() => {
-                      setPrevLines(transcript.lines);
-                      const lastBottom = transcript.lines.at(-1)?.bottom ?? 20;
-                      const h = Math.max(40, Math.round(imageDims.h / 12));
+                      remember();
+                      const lastBottom = transcript.lines.at(-1)?.bottom ?? 0;
+                      setActiveLineIdx(transcript.lines.length);
+                      setActiveWordIdx(0);
+                      const h = Math.min(imageDims.h, Math.max(40, Math.round(imageDims.h / 12)));
                       setTranscript((t) => ({
                         ...t,
                         lines: [
@@ -932,13 +1120,15 @@ function BenchApp() {
                   >
                     {lang === 'hi' ? '+ लाइन जोड़िए' : '+ Add line'}
                   </button>
-                  {prevLines && (
+                  {previous && (
                     <button
                       type="button"
                       class="btn-plain"
                       onClick={() => {
-                        setTranscript((t) => ({ ...t, lines: prevLines }));
-                        setPrevLines(null);
+                        resetView();
+                        setImageUrl(previous.url);
+                        setTranscript(previous.paper);
+                        setPrevious(null);
                       }}
                     >
                       {lang === 'hi' ? 'वापस कीजिए (Undo)' : 'Undo'}
@@ -977,7 +1167,10 @@ function BenchApp() {
                       <button
                         key={idx}
                         type="button"
-                        onClick={() => setActiveLineIdx(idx)}
+                        onClick={() => {
+                          setActiveLineIdx(idx);
+                          setActiveWordIdx(0);
+                        }}
                         style={{
                           position: 'absolute',
                           left: 0,
@@ -1035,6 +1228,24 @@ function BenchApp() {
                       marginTop: '12px',
                     }}
                   >
+                    {(['top', 'bottom'] as const).map((edge) => (
+                      <label key={edge}>
+                        {lang === 'hi' ? (edge === 'top' ? 'ऊपरी किनारा' : 'निचला किनारा') : edge}
+                        <input
+                          type="range"
+                          min={edge === 'top' ? 0 : activeLine.top + 1}
+                          max={edge === 'top' ? activeLine.bottom - 1 : imageDims.h}
+                          value={activeLine[edge]}
+                          onInput={(e) => {
+                            const y = Number(e.currentTarget.value);
+                            setTranscript((t) => ({
+                              ...t,
+                              lines: t.lines.map((l, i) => (i === activeLineIdx ? { ...l, [edge]: y } : l)),
+                            }));
+                          }}
+                        />
+                      </label>
+                    ))}
                     <strong>
                       {T.line[lang]} {activeLineIdx + 1}
                     </strong>
@@ -1070,7 +1281,7 @@ function BenchApp() {
                       type="button"
                       class="btn-plain"
                       onClick={() => {
-                        setPrevLines(transcript.lines);
+                        remember();
                         setTranscript((t) => ({
                           ...t,
                           lines: t.lines.filter((_, i) => i !== activeLineIdx),
@@ -1086,7 +1297,12 @@ function BenchApp() {
             )}
 
             {/* STEP 4: READ LINE BY LINE */}
-            {step === 'read' && (
+            {step === 'read' && !activeLine && (
+              <button type="button" class="btn" onClick={() => setStep('straighten')}>
+                {lang === 'hi' ? 'पहले लाइनें खोजिए' : 'Find lines first'}
+              </button>
+            )}
+            {step === 'read' && activeLine && (
               <section>
                 {/* Line switcher strip */}
                 <div
@@ -1106,6 +1322,8 @@ function BenchApp() {
                       class={`btn-plain tabular${idx === activeLineIdx ? ' active' : ''}`}
                       style={{ minWidth: '44px', padding: '4px 10px' }}
                       onClick={() => {
+                        clearTrace();
+                        setSpotHits(null);
                         setActiveLineIdx(idx);
                         setActiveWordIdx(0);
                       }}
@@ -1128,9 +1346,78 @@ function BenchApp() {
                     padding: '6px 0',
                   }}
                 >
-                  <canvas ref={lineCanvasRef} style={{ display: 'block', height: '110px' }} />
+                  <div style={{ position: 'relative', width: lineWidth + 'px', height: zoom + 'px' }}>
+                    <canvas ref={lineCanvasRef} style={{ display: 'block' }} />
+                    <canvas
+                      ref={traceCanvasRef}
+                      width={lineWidth}
+                      height={zoom}
+                      style={{
+                        position: 'absolute',
+                        left: 0,
+                        top: 0,
+                        pointerEvents: drawOnPhoto ? 'auto' : 'none',
+                        background: 'transparent',
+                        touchAction: 'none',
+                        cursor: 'crosshair',
+                        display: 'block',
+                      }}
+                      onPointerDown={(e) => {
+                        const rect = (e.currentTarget as HTMLCanvasElement).getBoundingClientRect();
+                        (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+                        drawingRef.current = true;
+                        traceStrokesRef.current.push([[e.clientX - rect.left, e.clientY - rect.top]]);
+                        redrawTrace();
+                      }}
+                      onPointerMove={(e) => {
+                        if (!drawingRef.current) return;
+                        const rect = (e.currentTarget as HTMLCanvasElement).getBoundingClientRect();
+                        traceStrokesRef.current.at(-1)?.push([e.clientX - rect.left, e.clientY - rect.top]);
+                        redrawTrace();
+                      }}
+                      onPointerCancel={() => {
+                        drawingRef.current = false;
+                      }}
+                      onPointerUp={() => {
+                        if (!drawingRef.current) return;
+                        drawingRef.current = false;
+                        runTraceMatch();
+                      }}
+                    />
+                  </div>
                 </section>
 
+                <div class="bench-tools">
+                  <button
+                    type="button"
+                    class="btn-plain"
+                    aria-pressed={!drawOnPhoto}
+                    onClick={() => setDrawOnPhoto(false)}
+                  >
+                    {lang === 'hi' ? 'खिसकाइए' : 'Move'}
+                  </button>
+                  <button
+                    type="button"
+                    class="btn-plain"
+                    aria-pressed={drawOnPhoto}
+                    onClick={() => {
+                      setDrawOnPhoto(true);
+                      setReadMode('trace');
+                    }}
+                  >
+                    {lang === 'hi' ? 'अक्षर पर उँगली फेरिए' : 'Trace on photo'}
+                  </button>
+                  <button
+                    type="button"
+                    class="btn-plain"
+                    onClick={() => {
+                      clearTrace();
+                      setZoom(zoom === 110 ? 190 : 110);
+                    }}
+                  >
+                    {zoom === 110 ? '＋' : '−'} {lang === 'hi' ? 'आकार' : 'Zoom'}
+                  </button>
+                </div>
                 {/* Current line words bar right under the line strip so worked words are visible immediately */}
                 <div
                   style={{ paddingTop: '12px', paddingBottom: '10px', borderBottom: '1px solid var(--rule)' }}
@@ -1138,12 +1425,13 @@ function BenchApp() {
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center' }}>
                     {activeLine?.words.map((w, wi) => {
                       const isSel = wi === activeWordIdx;
-                      const isDoubt = w.unsure || w.chosen === null;
+                      const isDoubt = uncertain(w);
                       return (
                         <button
                           key={wi}
                           type="button"
                           onClick={() => {
+                            setSpotHits(null);
                             setActiveWordIdx(wi);
                             setShowMoreReadings(false);
                           }}
@@ -1175,29 +1463,38 @@ function BenchApp() {
                         </button>
                       );
                     })}
-                    {activeWord && lexicon && activeWord.written.length >= 6 && (
-                      <button
-                        type="button"
-                        class="btn-link"
-                        onClick={() => {
-                          const parts = suggestBreaks(activeWord.written, lexicon);
-                          if (parts.length > 1) {
-                            updateWords((words) => [
-                              ...words.slice(0, activeWordIdx),
-                              ...parts.map((p) => ({
-                                written: p,
-                                mode: 'word' as const,
-                                chosen: null,
-                                unsure: false,
-                              })),
-                              ...words.slice(activeWordIdx + 1),
-                            ]);
-                          }
-                        }}
-                      >
-                        {lang === 'hi' ? 'शब्द तोड़ने का सुझाव' : 'Suggest word breaks'}
-                      </button>
-                    )}
+                    {activeWord?.mode === 'word' &&
+                      lexicon &&
+                      activeWord.written.length >= 6 &&
+                      activeWord.written.length <= 128 &&
+                      !/\p{N}/u.test(activeWord.written) && (
+                        <button
+                          type="button"
+                          class="btn-link"
+                          onClick={() => {
+                            const parts = suggestBreaks(activeWord.written, lexicon);
+                            if (
+                              parts.length > 1 &&
+                              window.confirm(
+                                parts.join(' · ') + (lang === 'hi' ? ' — ऐसे बाँटें?' : ' — Split here?'),
+                              )
+                            ) {
+                              updateWords((words) => [
+                                ...words.slice(0, activeWordIdx),
+                                ...parts.map((p) => ({
+                                  written: p,
+                                  mode: 'word' as const,
+                                  chosen: null,
+                                  unsure: false,
+                                })),
+                                ...words.slice(activeWordIdx + 1),
+                              ]);
+                            }
+                          }}
+                        >
+                          {lang === 'hi' ? 'शब्द तोड़ने का सुझाव' : 'Suggest word breaks'}
+                        </button>
+                      )}
                   </div>
                 </div>
 
@@ -1215,15 +1512,21 @@ function BenchApp() {
                     type="button"
                     class={`btn-plain${readMode === 'trace' ? ' active' : ''}`}
                     aria-pressed={readMode === 'trace'}
-                    onClick={() => setReadMode('trace')}
+                    onClick={() => {
+                      setReadMode('trace');
+                      setDrawOnPhoto(true);
+                    }}
                   >
-                    {lang === 'hi' ? 'अक्षर बनाइए (Trace)' : 'Trace letter'}
+                    {lang === 'hi' ? 'अक्षर मिलाइए' : 'Trace letter'}
                   </button>
                   <button
                     type="button"
                     class={`btn-plain${readMode === 'chart' ? ' active' : ''}`}
                     aria-pressed={readMode === 'chart'}
-                    onClick={() => setReadMode('chart')}
+                    onClick={() => {
+                      setReadMode('chart');
+                      setDrawOnPhoto(false);
+                    }}
                   >
                     {T.chart[lang]}
                   </button>
@@ -1236,38 +1539,6 @@ function BenchApp() {
                     </p>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px', alignItems: 'flex-start' }}>
                       <div>
-                        <canvas
-                          ref={traceCanvasRef}
-                          width={180}
-                          height={180}
-                          style={{
-                            border: '1.5px solid var(--rule-strong)',
-                            background: 'var(--leaf)',
-                            touchAction: 'none',
-                            cursor: 'crosshair',
-                            display: 'block',
-                          }}
-                          onPointerDown={(e) => {
-                            const rect = (e.currentTarget as HTMLCanvasElement).getBoundingClientRect();
-                            (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
-                            drawingRef.current = true;
-                            traceStrokesRef.current.push([[e.clientX - rect.left, e.clientY - rect.top]]);
-                            redrawTrace();
-                          }}
-                          onPointerMove={(e) => {
-                            if (!drawingRef.current) return;
-                            const rect = (e.currentTarget as HTMLCanvasElement).getBoundingClientRect();
-                            traceStrokesRef.current
-                              .at(-1)
-                              ?.push([e.clientX - rect.left, e.clientY - rect.top]);
-                            redrawTrace();
-                          }}
-                          onPointerUp={() => {
-                            if (!drawingRef.current) return;
-                            drawingRef.current = false;
-                            runTraceMatch();
-                          }}
-                        />
                         <div style={{ display: 'flex', gap: '8px', marginTop: '6px' }}>
                           <button type="button" class="btn-plain" onClick={clearTrace}>
                             {lang === 'hi' ? 'साफ़ कीजिए' : 'Clear'}
@@ -1325,8 +1596,8 @@ function BenchApp() {
                         ) : (
                           <p class="note-text">
                             {lang === 'hi'
-                              ? 'बाईं तरफ़ डिब्बे में एक अक्षर खींचिए — सबसे मिलते पाँच अक्षर यहाँ आएँगे।'
-                              : 'Draw a letter in the box on the left — the five closest 1880 letters appear here.'}
+                              ? 'ऊपर फ़ोटो पर एक अक्षर बनाइए। उससे मिलते पाँच अक्षर यहाँ दिखेंगे।'
+                              : 'Trace a letter directly on the line above to see five look-alikes.'}
                           </p>
                         )}
                       </div>
@@ -1410,7 +1681,7 @@ function BenchApp() {
                     onClick={() =>
                       updateWords((words) =>
                         words.map((w, i) =>
-                          i === activeWordIdx ? { ...w, written: [...w.written].slice(0, -1).join('') } : w,
+                          i === activeWordIdx ? editWritten(w, [...w.written].slice(0, -1).join('')) : w,
                         ),
                       )
                     }
@@ -1451,13 +1722,14 @@ function BenchApp() {
                       </label>
                       <input
                         id="word-written-edit"
+                        maxLength={128}
                         class="field-input"
                         style={{ fontFamily: 'var(--font-display)', fontSize: '22px', width: '210px' }}
                         value={activeWord.written}
                         onInput={(e) => {
                           const val = (e.target as HTMLInputElement).value;
                           updateWords((words) =>
-                            words.map((w, i) => (i === activeWordIdx ? { ...w, written: val } : w)),
+                            words.map((w, i) => (i === activeWordIdx ? editWritten(w, val) : w)),
                           );
                         }}
                       />
@@ -1472,7 +1744,9 @@ function BenchApp() {
                                 ? {
                                     ...w,
                                     mode: w.mode === 'name' ? 'word' : 'name',
-                                    chosen: w.mode === 'name' ? w.chosen : w.written,
+                                    chosen: null,
+                                    marks: undefined,
+                                    quantity: undefined,
                                   }
                                 : w,
                             ),
@@ -1490,7 +1764,13 @@ function BenchApp() {
                           updateWords((words) =>
                             words.map((w, i) =>
                               i === activeWordIdx
-                                ? { ...w, mode: w.mode === 'number' ? 'word' : 'number' }
+                                ? {
+                                    ...w,
+                                    mode: w.mode === 'number' ? 'word' : 'number',
+                                    chosen: null,
+                                    marks: w.mode === 'number' ? undefined : w.written,
+                                    quantity: undefined,
+                                  }
                                 : w,
                             ),
                           )
@@ -1510,9 +1790,61 @@ function BenchApp() {
                       >
                         {T.notSure[lang]}
                       </button>
-                      <button type="button" class="btn-plain" disabled={spotting} onClick={runSpotOnBench}>
-                        {spotting ? (lang === 'hi' ? 'खोज रहे हैं…' : 'Searching…') : T.whereElse[lang]}
-                      </button>
+                      <details style={{ width: '100%' }}>
+                        <summary>{T.whereElse[lang]}</summary>
+                        <p>
+                          {lang === 'hi'
+                            ? 'नीली पट्टी को उस शब्द पर रखिए जिसे फिर से खोजना है।'
+                            : 'Place the blue band over the word to find.'}
+                        </p>
+                        <div style={{ position: 'relative', background: 'white' }}>
+                          <svg
+                            class="print-crop"
+                            viewBox={`0 ${activeLine.top} ${imageDims.w} ${activeLine.bottom - activeLine.top}`}
+                            role="img"
+                            aria-label={T.line[lang]}
+                          >
+                            <image href={imageUrl} width={imageDims.w} height={imageDims.h} />
+                          </svg>
+                          <div
+                            style={{
+                              position: 'absolute',
+                              inset: `0 ${100 - region.end}% 0 ${region.start}%`,
+                              background: '#184adc33',
+                              border: '2px solid #184adc',
+                            }}
+                          />
+                        </div>
+                        <label>
+                          {lang === 'hi' ? 'शुरू' : 'Start'}{' '}
+                          <input
+                            type="range"
+                            min="0"
+                            max={region.end - 1}
+                            value={region.start}
+                            onInput={(e) => {
+                              setSpotHits(null);
+                              setRegion({ ...region, start: Number(e.currentTarget.value) });
+                            }}
+                          />
+                        </label>
+                        <label>
+                          {lang === 'hi' ? 'अंत' : 'End'}{' '}
+                          <input
+                            type="range"
+                            min={region.start + 1}
+                            max="100"
+                            value={region.end}
+                            onInput={(e) => {
+                              setSpotHits(null);
+                              setRegion({ ...region, end: Number(e.currentTarget.value) });
+                            }}
+                          />
+                        </label>
+                        <button type="button" class="btn-plain" disabled={spotting} onClick={runSpotOnBench}>
+                          {spotting ? (lang === 'hi' ? 'खोज रहे हैं…' : 'Searching…') : T.whereElse[lang]}
+                        </button>
+                      </details>
                     </div>
 
                     {spotHits && (
@@ -1529,6 +1861,18 @@ function BenchApp() {
                     {activeWord.mode === 'name' && (
                       <div class="doubt-box">
                         <p style={{ margin: '0 0 6px', fontWeight: 600 }}>{T.nameNote[lang]}</p>
+                        <button
+                          class="btn-plain"
+                          type="button"
+                          disabled={!activeWord.written}
+                          onClick={() =>
+                            updateWords((ws) =>
+                              ws.map((w, i) => (i === activeWordIdx ? { ...w, chosen: w.written } : w)),
+                            )
+                          }
+                        >
+                          {lang === 'hi' ? 'जैसा लिखा है वैसा रखिए' : 'Keep as written'}
+                        </button>
                         {wordResult?.letters.map((lc, idx) =>
                           lc.also.length > 0 ? (
                             <div key={idx} class="note-text">
@@ -1564,58 +1908,57 @@ function BenchApp() {
                             </button>
                           ))}
                           <input
-                            aria-label="Number marks"
+                            maxLength={128}
+                            aria-label={lang === 'hi' ? 'अंक के निशान' : 'Number marks'}
                             class="field-input tabular"
                             value={numMarks}
                             onInput={(e) => setNumMarks((e.target as HTMLInputElement).value)}
                           />
                         </div>
-                        {(() => {
-                          const res =
-                            numQty === 'land'
-                              ? readLand(numMarks)
-                              : numQty === 'money'
-                                ? readMoney(numMarks)
-                                : readWeight(numMarks);
-                          return res.readings.length > 0 ? (
-                            <div>
-                              <span class="note-text">{marksToUnicode(numMarks)}: </span>
-                              {res.readings.map((r, i) => {
-                                const txt = Object.entries(r.value)
-                                  .filter(([, v]) => v > 0)
-                                  .map(([k, v]) => `${v} ${k}`)
-                                  .join(' ');
-                                return (
-                                  <button
-                                    key={i}
-                                    type="button"
-                                    class="btn-plain"
-                                    style={{ marginRight: '8px' }}
-                                    onClick={() =>
-                                      updateWords((words) =>
-                                        words.map((w, idx) =>
-                                          idx === activeWordIdx
-                                            ? {
-                                                ...w,
-                                                chosen: txt,
-                                                marks: numMarks,
-                                                quantity: numQty,
-                                                unsure: res.readings.length > 1,
-                                              }
-                                            : w,
-                                        ),
-                                      )
-                                    }
-                                  >
-                                    {txt}
-                                  </button>
-                                );
-                              })}
-                            </div>
-                          ) : (
-                            <p class="note-text">{res.problem?.message[lang]}</p>
-                          );
-                        })()}
+                        <div class="bench-tools">
+                          {['|', '-', 'S', 'o', ')', '१', '२', '३', '४', '५', '६', '७', '८', '९', '०'].map(
+                            (k) => (
+                              <button
+                                type="button"
+                                key={k}
+                                class="btn-plain"
+                                onClick={() => setNumMarks(numMarks + k)}
+                              >
+                                {k}
+                              </button>
+                            ),
+                          )}
+                        </div>
+                        {!numQty ? (
+                          <p>{lang === 'hi' ? 'पहले इकाई चुनिए।' : 'Choose the quantity first.'}</p>
+                        ) : (
+                          <>
+                            {marksToUnicode(numMarks)}{' '}
+                            {numberChoices(activeWord, lang).length === 0 &&
+                              (lang === 'hi' ? 'निशान फिर से देखिए।' : 'Check the marks.')}
+                            {numberChoices(activeWord, lang).map((txt, i) => (
+                              <button
+                                type="button"
+                                key={i}
+                                class="btn-plain"
+                                onClick={() =>
+                                  updateWords((ws) =>
+                                    ws.map((w, j) => (j === activeWordIdx ? { ...w, chosen: txt } : w)),
+                                  )
+                                }
+                              >
+                                {txt}
+                              </button>
+                            ))}
+                            {numberChoices(activeWord, lang).length > 1 && (
+                              <p class="doubt-label">
+                                {lang === 'hi'
+                                  ? 'एक से ज़्यादा मतलब हैं। सभी छपेंगे।'
+                                  : 'Ambiguous. All readings will print.'}
+                              </p>
+                            )}
+                          </>
+                        )}
                       </div>
                     )}
 
@@ -1745,13 +2088,30 @@ function BenchApp() {
                   <button
                     type="button"
                     class="btn btn-secondary"
-                    onClick={() =>
+                    onClick={() => {
+                      let photo = imageUrl;
+                      if (!photo.startsWith('data:') && sourceImgRef.current)
+                        photo = straighten(sourceImgRef.current, 0, whole, 1, false).toDataURL(
+                          'image/jpeg',
+                          0.95,
+                        );
                       downloadBlob(
-                        JSON.stringify({ warning: WARNING_BOTH, ...transcript }, null, 2),
+                        JSON.stringify(
+                          {
+                            warning: WARNING_BOTH,
+                            ...transcript,
+                            imageDataUrl: photo,
+                            help: lang === 'hi' ? CERTIFIED_HI : CERTIFIED_EN,
+                            text: transcriptToText(transcript, lang),
+                            endWarning: WARNING_BOTH,
+                          },
+                          null,
+                          2,
+                        ),
                         'kaithikunji-paper.json',
                         'application/json',
-                      )
-                    }
+                      );
+                    }}
                   >
                     {lang === 'hi' ? 'फ़ाइल उतारिए (.json)' : 'Save file (.json)'}
                   </button>

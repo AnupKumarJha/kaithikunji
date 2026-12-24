@@ -1,8 +1,8 @@
-import type { Quantity } from './numbers.ts';
+import { type Quantity, readLand, readMoney, readWeight } from './numbers.ts';
 import type { Mode } from './readings.ts';
 import type { Box } from './spot.ts';
 import type { Problem } from './types.ts';
-import type { Laggi } from './units.ts';
+import { type Laggi, laggiToFeet } from './units.ts';
 
 export type WordChoice = {
   written: string;
@@ -23,6 +23,7 @@ export interface TranscriptLine {
 
 export interface Transcript {
   version: 1;
+  aiDraft?: boolean;
   title: string;
   tilt: number;
   block: Box;
@@ -39,12 +40,61 @@ export const CERTIFIED_HI =
 export const CERTIFIED_EN =
   'For a certified translation, ask your district revenue office for a Kaithi translator. A news report of 30 January 2026 says the state set up a panel of 29 translators at Rs 220 per page.';
 
+export function numberChoices(w: WordChoice, lang: 'hi' | 'en') {
+  if (w.mode !== 'number' || !w.quantity || !w.marks) return [];
+  const labels: Record<string, string> = {
+    bigha: 'बीघा',
+    kattha: 'कट्ठा',
+    dhur: 'धुर',
+    rupee: 'रुपये',
+    anna: 'आना',
+    pie: 'पाई',
+    maund: 'मन',
+    ser: 'सेर',
+    chhatank: 'छटाँक',
+  };
+  const result = { land: readLand, money: readMoney, weight: readWeight }[w.quantity](w.marks);
+  return result.readings.map(
+    (r) =>
+      Object.entries(r.value)
+        .filter(([, v]) => v > 0)
+        .map(([unit, v]) => v + ' ' + (lang === 'hi' ? labels[unit] : unit))
+        .join(' ') || '0',
+  );
+}
+
+export function uncertain(w: WordChoice) {
+  return w.unsure || !w.chosen || (w.mode === 'number' && numberChoices(w, 'en').length !== 1);
+}
+
+export function editWritten(w: WordChoice, written: string): WordChoice {
+  return {
+    written,
+    mode: w.mode,
+    chosen: null,
+    unsure: w.unsure,
+    ...(w.note ? { note: w.note } : {}),
+    ...(w.mode === 'number' ? { marks: written, quantity: w.quantity } : {}),
+  };
+}
+
+export function doubtText(w: WordChoice, lang: 'hi' | 'en') {
+  const hi = lang === 'hi';
+  const readings = numberChoices(w, lang);
+  const label = readings.length
+    ? w.marks + ' → ' + readings.join(' / ')
+    : w.chosen
+      ? w.chosen + ' / ' + w.written
+      : w.written + (hi ? ' (चुना नहीं गया)' : ' (unchosen)');
+  return label + (w.note ? ' — ' + w.note : '');
+}
+
 /** Counts words marked unsure OR left untouched (`chosen === null`). An unmarked word is always a doubt. */
 export function countDoubts(t: Transcript): number {
   let doubts = 0;
   for (const line of t.lines) {
     for (const w of line.words) {
-      if (w.unsure || w.chosen === null) doubts++;
+      if (uncertain(w)) doubts++;
     }
   }
   return doubts;
@@ -58,6 +108,10 @@ export function transcriptToText(t: Transcript, language: 'hi' | 'en'): string {
   const hi = language === 'hi';
   const doubts = countDoubts(t);
   const out: string[] = [WARNING_BOTH, ''];
+  if (t.aiDraft)
+    out.push(
+      hi ? 'एआई का नमूना। किसी कैथी जानकार ने अभी नहीं जाँचा।' : 'AI sample, unchecked by a Kaithi reader.',
+    );
   if (t.title.trim()) out.push(t.title.trim());
   out.push(hi ? `इस पढ़ाई में ${doubts} शक हैं।` : `This reading has ${doubts} doubt${doubts === 1 ? '' : 's'}.`);
   if (t.laggi) {
@@ -78,12 +132,9 @@ export function transcriptToText(t: Transcript, language: 'hi' | 'en'): string {
     out.push(`  ${hi ? 'पढ़ाई' : 'Reading'}: ${reading || '—'}`);
     const lineDoubts: string[] = [];
     line.words.forEach((w, wi) => {
-      if (w.unsure || w.chosen === null) {
-        const label = w.chosen
-          ? `${w.chosen} / ${w.written}`
-          : `${w.written} (${hi ? 'चुना नहीं गया' : 'unchosen'})`;
-        const extra = w.note ? ` — ${w.note}` : '';
-        lineDoubts.push(hi ? `शब्द ${wi + 1}: ${label}${extra}` : `Word ${wi + 1}: ${label}${extra}`);
+      if (uncertain(w)) {
+        const label = doubtText(w, language);
+        lineDoubts.push(hi ? `शब्द ${wi + 1}: ${label}` : `Word ${wi + 1}: ${label}`);
       }
     });
     if (lineDoubts.length) {
@@ -160,7 +211,16 @@ export function parseTranscript(json: string): { transcript: Transcript } | { pr
       },
     };
   }
-  if (!isBox(obj.block) || !Array.isArray(obj.lines)) {
+  if (
+    !isBox(obj.block) ||
+    !Array.isArray(obj.lines) ||
+    obj.lines.length > 500 ||
+    obj.title.length > 512 ||
+    !Number.isSafeInteger(obj.block.width) ||
+    !Number.isSafeInteger(obj.block.height) ||
+    obj.block.width < 1 ||
+    obj.block.height < 1
+  ) {
     return {
       problem: {
         code: 'bad-lines',
@@ -186,7 +246,13 @@ export function parseTranscript(json: string): { transcript: Transcript } | { pr
     if (
       typeof l.top !== 'number' ||
       typeof l.bottom !== 'number' ||
+      !Number.isSafeInteger(l.top) ||
+      !Number.isSafeInteger(l.bottom) ||
+      l.top < 0 ||
+      l.top >= l.bottom ||
+      l.bottom > obj.block.height ||
       !Array.isArray(l.words) ||
+      l.words.length > 500 ||
       typeof l.done !== 'boolean'
     ) {
       return {
@@ -209,6 +275,10 @@ export function parseTranscript(json: string): { transcript: Transcript } | { pr
       const w = wItem as Record<string, unknown>;
       if (
         typeof w.written !== 'string' ||
+        w.written.length > 512 ||
+        (w.mode === 'name' && w.chosen !== null && w.chosen !== w.written) ||
+        (w.quantity !== undefined && !['land', 'money', 'weight'].includes(String(w.quantity))) ||
+        (w.marks !== undefined && typeof w.marks !== 'string') ||
         (w.mode !== 'word' && w.mode !== 'name' && w.mode !== 'number') ||
         (w.chosen !== null && typeof w.chosen !== 'string') ||
         typeof w.unsure !== 'boolean'
@@ -246,6 +316,14 @@ export function parseTranscript(json: string): { transcript: Transcript } | { pr
     ) {
       const lg = obj.laggi as Record<string, unknown>;
       laggi = { length: lg.length as number, unit: lg.unit as Laggi['unit'] };
+      const feet = laggiToFeet(laggi);
+      if (!Number.isFinite(feet) || feet < 4 || feet > 15)
+        return {
+          problem: {
+            code: 'bad-laggi',
+            message: { hi: 'लग्गी की नाप जाँचिए।', en: 'Check the saved laggi length.' },
+          },
+        };
     } else {
       return {
         problem: {
@@ -259,6 +337,7 @@ export function parseTranscript(json: string): { transcript: Transcript } | { pr
   return {
     transcript: {
       version: 1,
+      ...(obj.aiDraft === true ? { aiDraft: true } : {}),
       title: obj.title,
       tilt: obj.tilt,
       block: obj.block,

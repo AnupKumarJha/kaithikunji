@@ -66,6 +66,10 @@ const SYSTEM_LABEL: Record<string, { hi: string; en: string }> = {
   'no-bowl': { hi: '1880 का दस्तावेज़ (बिना कटोरा)', en: '1880 bond (no bowl)' },
 };
 
+function rounded(value: number, places = 2) {
+  const unit = 10 ** -places;
+  return value > 0 && value < unit / 2 ? '<' + unit.toFixed(places) : value.toFixed(places);
+}
 function NumbersApp() {
   const [lang, toggleLang] = useLang();
   const [tab, setTab] = useState<Tab>('land');
@@ -130,28 +134,44 @@ function NumbersApp() {
   const quickExamples =
     tab === 'land'
       ? [
-          { label: '10 बीघा 16 कट्ठा 6 धुर', marks: '10|||1|1', file: 'area-10-bigha-16-kattha-6-dhur.webp' },
-          { label: 'S 1 (दो तरह से पढ़ा जाता है)', marks: 'S1', file: 'area-1-kattha.webp' },
-          { label: '11 धुर (SS || 1)', marks: 'SS||1', file: 'area-11-dhur.webp' },
-          { label: '15 कट्ठा (||| o)', marks: '|||o', file: 'area-15-kattha.webp' },
+          {
+            en: '10 bigha 16 kattha 6 dhur',
+            label: '10 बीघा 16 कट्ठा 6 धुर',
+            marks: '10|||1|1',
+            file: 'area-10-bigha-16-kattha-6-dhur.webp',
+          },
+          {
+            en: 'S 1 (two readings)',
+            label: 'S 1 (दो तरह से पढ़ा जाता है)',
+            marks: 'S1',
+            file: 'area-1-kattha.webp',
+          },
+          { en: '11 dhur', label: '11 धुर (SS || 1)', marks: 'SS||1', file: 'area-11-dhur.webp' },
+          { en: '15 kattha', label: '15 कट्ठा (||| o)', marks: '|||o', file: 'area-15-kattha.webp' },
         ]
       : tab === 'money'
         ? [
-            { label: '7 रुपये 10 आना 4 पाई', marks: '7||--)|1', file: 'money-7-rupee-10-anna-4-pie.webp' },
-            { label: '17 रुपये 8 आना (प्लेट X)', marks: '17||o', file: null },
-            { label: '5 आना (| - ))', marks: '|-)', file: 'money-5-anna.webp' },
-            { label: '6 पाई (शक)', marks: ')||', file: 'money-6-pie.webp' },
-            { label: '9 पाई () |||)', marks: ')|||', file: 'money-9-pie.webp' },
+            {
+              en: 'Rs 7, 10 anna, 4 pie',
+              label: '7 रुपये 10 आना 4 पाई',
+              marks: '7||--)|1',
+              file: 'money-7-rupee-10-anna-4-pie.webp',
+            },
+            { en: 'Rs 17, 8 anna (Plate X)', label: '17 रुपये 8 आना (प्लेट X)', marks: '17||o', file: null },
+            { en: '5 anna', label: '5 आना (| - ))', marks: '|-)', file: 'money-5-anna.webp' },
+            { en: '6 pie (uncertain)', label: '6 पाई (शक)', marks: ')||', file: 'money-6-pie.webp' },
+            { en: '9 pie', label: '9 पाई () |||)', marks: ')|||', file: 'money-9-pie.webp' },
           ]
         : [
-            { label: '9 छटाँक (S || -)', marks: 'S||-', file: 'weight-9-chhatank.webp' },
+            { en: '9 chhatank', label: '9 छटाँक (S || -)', marks: 'S||-', file: 'weight-9-chhatank.webp' },
             {
+              en: '1 maund 10 ser 10 chhatank (irregular)',
               label: '1 मन 10 सेर 10 छटाँक (अनियमित)',
               marks: '1So||--',
               file: 'weight-1-maund-10-ser-10-chhatank.webp',
             },
-            { label: 'S ||| --- (एक साथ लिखे)', marks: 'S|||---', file: null },
-            { label: '30 सेर (|||)', marks: '|||', file: 'weight-30-ser.webp' },
+            { en: 'S ||| --- (joined)', label: 'S ||| --- (एक साथ लिखे)', marks: 'S|||---', file: null },
+            { en: '30 ser', label: '30 सेर (|||)', marks: '|||', file: 'weight-30-ser.webp' },
           ];
 
   const plateItem = activeExampleFile ? numbersIndex.find((x) => x.file === activeExampleFile) : null;
@@ -164,8 +184,8 @@ function NumbersApp() {
         </h1>
         <p class="body-copy">
           {lang === 'hi'
-            ? 'एक नियम पूरी सारणी समझाता है: एक खड़ी लकीर अगली बड़ी इकाई का चौथाई हिस्सा है (5 कट्ठा, 5 धुर, 4 आना, 3 पाई, 10 सेर या 4 छटाँक)। पहले चुनिए काग़ज़ पर क्या गिना जा रहा है।'
-            : 'One rule explains the whole table: each upright stroke is one quarter of the next unit up (5 kattha, 5 dhur, 4 anna, 3 pie, 10 ser, or 4 chhatank). First choose what is being counted.'}
+            ? 'प्लेट IV के ज़्यादातर उदाहरणों में एक खड़ी लकीर अगली बड़ी इकाई का चौथाई हिस्सा है (5 कट्ठा, 5 धुर, 4 आना, 3 पाई, 10 सेर या 4 छटाँक)। पहले चुनिए काग़ज़ पर क्या गिना जा रहा है।'
+            : 'In most Plate IV examples, each upright stroke is one quarter of the next unit up (5 kattha, 5 dhur, 4 anna, 3 pie, 10 ser, or 4 chhatank). First choose what is being counted.'}
         </p>
 
         {/* Quantity tabs — user must always choose what is being counted */}
@@ -205,7 +225,7 @@ function NumbersApp() {
                     setActiveExampleFile(ex.file);
                   }}
                 >
-                  {lang === 'hi' ? ex.label : ex.marks}
+                  {lang === 'hi' ? ex.label : ex.en}
                 </button>
               ))}
             </div>
@@ -444,8 +464,8 @@ function NumbersApp() {
                         'area' in commonCompare && (
                           <p class="note-text">
                             {lang === 'hi'
-                              ? `तुलना के लिए: यही ज़मीन 5.5 हाथ (8 फुट 3 इंच) की लग्गी पर ${patnaCompare.area.acre.toFixed(2)} एकड़ और 6 हाथ (9 फुट) की लग्गी पर ${commonCompare.area.acre.toFixed(2)} एकड़ बनती है — एक सवाल न पूछने से ${Math.abs(commonCompare.area.acre - patnaCompare.area.acre).toFixed(2)} एकड़ का फ़र्क।`
-                              : `For comparison: this same land is ${patnaCompare.area.acre.toFixed(2)} acres with a 5.5 hath (8 ft 3 in) laggi and ${commonCompare.area.acre.toFixed(2)} acres with a 6 hath (9 ft) laggi — a difference of ${Math.abs(commonCompare.area.acre - patnaCompare.area.acre).toFixed(2)} acres.`}
+                              ? `तुलना के लिए: यही ज़मीन 5.5 हाथ (8 फुट 3 इंच) की लग्गी पर ${rounded(patnaCompare.area.acre)} एकड़ और 6 हाथ (9 फुट) की लग्गी पर ${rounded(commonCompare.area.acre)} एकड़ बनती है — एक सवाल न पूछने से ${rounded(Math.abs(commonCompare.area.acre - patnaCompare.area.acre))} एकड़ का फ़र्क।`
+                              : `For comparison: this same land is ${rounded(patnaCompare.area.acre)} acres with a 5.5 hath (8 ft 3 in) laggi and ${rounded(commonCompare.area.acre)} acres with a 6 hath (9 ft) laggi — a difference of ${rounded(Math.abs(commonCompare.area.acre - patnaCompare.area.acre))} acres.`}
                           </p>
                         )}
 
@@ -537,8 +557,8 @@ function NumbersApp() {
                           <p class="note-text tabular" style={{ marginTop: '6px' }}>
                             {Math.round(areaResult.area.sqFt).toLocaleString('en-US')} sq ft ·{' '}
                             {Math.round(areaResult.area.sqM).toLocaleString('en-US')} m² ·{' '}
-                            {areaResult.area.decimal.toFixed(1)} {lang === 'hi' ? 'डिसमिल' : 'decimal'} ·{' '}
-                            {areaResult.area.hectare.toFixed(3)} {lang === 'hi' ? 'हेक्टेयर' : 'ha'}
+                            {rounded(areaResult.area.decimal, 1)} {lang === 'hi' ? 'डिसमिल' : 'decimal'} ·{' '}
+                            {rounded(areaResult.area.hectare, 3)} {lang === 'hi' ? 'हेक्टेयर' : 'ha'}
                           </p>
                         </div>
                       )}
@@ -733,7 +753,9 @@ function NumbersApp() {
               const y = Number(asciiDigits(yearStr));
               const m = Number(asciiDigits(monthStr));
               const d = Number(asciiDigits(dayStr));
-              const wd = weekday(y, m, d);
+              const wd = [yearStr, monthStr, dayStr].every((n) => /^\d+$/.test(asciiDigits(n)))
+                ? weekday(y, m, d)
+                : null;
               if (wd === null) {
                 return (
                   <div class="doubt-box">

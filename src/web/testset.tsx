@@ -11,6 +11,7 @@ import { LedgerRules } from './LedgerRules.tsx';
 
 function TestsetApp() {
   const [lang, toggleLang] = useLang();
+  const [fileError, setFileError] = useState(false);
   const [jsonlInput, setJsonlInput] = useState('');
   const [splitFilter, setSplitFilter] = useState<'test' | 'dev' | 'all'>('test');
 
@@ -36,7 +37,14 @@ function TestsetApp() {
   const onFile = async (e: Event) => {
     const file = (e.target as HTMLInputElement).files?.[0];
     if (!file) return;
-    setJsonlInput(await file.text());
+    try {
+      if (file.size > 4 * 1024 * 1024) throw new Error('size');
+      setJsonlInput(await file.text());
+      setFileError(false);
+    } catch {
+      setJsonlInput('');
+      setFileError(true);
+    }
   };
 
   return (
@@ -47,13 +55,13 @@ function TestsetApp() {
           <div style={{ minWidth: 0 }}>
             <h1 class="page-title">
               {lang === 'hi'
-                ? 'परीक्षण सेट — 377 पंक्तियाँ, 25 कैथी लेखक'
+                ? 'परीक्षण सेट — 377 पंक्तियाँ, 25 लिखावटें'
                 : 'Open Kaithi Handwriting Test Set (377 lines, 25 hands)'}
             </h1>
             <p class="body-copy">
               {lang === 'hi'
-                ? 'खुला, पंक्ति-दर-पंक्ति कैथी हस्तलेखन परीक्षण सेट, 1881 के प्रकाशित उत्तरों और हमारे AI-ड्राफ़्ट लिखे हुए अक्षरों के साथ। किसी भी कैथी OCR या पढ़ने वाले औज़ार को इसी स्कोरर पर परखिए।'
-                : 'Open handwritten Kaithi text, line by line, with a published 1881 reading. Splits are strictly by scribe, never by line: multi-plate texts stay together.'}
+                ? 'खुला, पंक्ति-दर-पंक्ति कैथी हस्तलेखन परीक्षण सेट, एआई ने अक्षर पढ़े हैं। 309 पंक्तियों का रोमन पाठ सीधे किताब से है और 68 का छपे शब्दों से जोड़ा गया है। किसी भी कैथी OCR या पढ़ने वाले औज़ार को इसी स्कोरर पर परखिए।'
+                : 'Open handwritten Kaithi text, line by line, with a published 1881 reading. 309 Roman lines follow print and 68 are assembled from printed words. We group plate hands by text across splits.'}
             </p>
 
             {/* Real line example with its 3 layers */}
@@ -82,17 +90,35 @@ function TestsetApp() {
                 />
               </section>
               <dl style={{ margin: 0 }}>
-                <dt class="note-text">1881 Roman (Grierson, public domain)</dt>
+                <dt class="note-text">
+                  {lang === 'hi' ? (
+                    '1881 में छपा रोमन पाठ (ग्रियर्सन)'
+                  ) : (
+                    <>1881 Roman (Grierson, public domain)</>
+                  )}
+                </dt>
                 <dd style={{ margin: '2px 0 10px' }}>{sampleLine.roman}</dd>
                 <dt class="note-text">
-                  Normalised Devanagari (<code>normal</code>, scoring reference)
+                  {lang === 'hi' ? (
+                    'अंक देने के लिए देवनागरी पाठ (normal)'
+                  ) : (
+                    <>
+                      Normalised Devanagari (<code>normal</code>, scoring reference)
+                    </>
+                  )}
                 </dt>
                 <dd style={{ margin: '2px 0 10px', fontFamily: 'var(--font-display)', fontSize: '21px' }}>
                   {sampleLine.normal}
                 </dd>
                 <dt class="note-text">
-                  Letters as written (<code>written</code>, AI-drafted twice, unchecked by a human Kaithi
-                  reader)
+                  {lang === 'hi' ? (
+                    'लिखे हुए अक्षर (written)। एआई ने दो बार पढ़े हैं। किसी कैथी जानकार ने अभी जाँचे नहीं हैं।'
+                  ) : (
+                    <>
+                      Letters as written (<code>written</code>, AI-drafted twice, unchecked by a human Kaithi
+                      reader)
+                    </>
+                  )}
                 </dt>
                 <dd style={{ margin: '2px 0 0', fontFamily: 'var(--font-display)', fontSize: '21px' }}>
                   {sampleLine.written}
@@ -108,8 +134,14 @@ function TestsetApp() {
                   : 'Baseline results (Character Error Rate, lower is better)'}
               </h2>
               <p class="doubt-label" style={{ marginTop: 0 }}>
-                These rows start from letters a model read off the page. No row here is a photo-to-text tool
-                yet.
+                {lang === 'hi' ? (
+                  'ये नतीजे एआई के पढ़े हुए अक्षरों से निकले हैं। यहाँ किसी औज़ार ने सीधे फ़ोटो नहीं पढ़ी।'
+                ) : (
+                  <>
+                    These rows start from letters a model read off the page. No row here is a photo-to-text
+                    tool yet.
+                  </>
+                )}
               </p>
               <section
                 class="table-scroll"
@@ -120,11 +152,17 @@ function TestsetApp() {
                 <table class="ledger-table">
                   <thead>
                     <tr>
-                      <th>Method</th>
-                      <th>Input</th>
-                      <th class="num">Dev macro CER (7 hands)</th>
-                      <th class="num">Test macro CER (18 hands)</th>
-                      <th class="num">Test pooled CER</th>
+                      <th>{lang === 'hi' ? 'तरीका' : <>Method</>}</th>
+                      <th>{lang === 'hi' ? 'इनपुट' : <>Input</>}</th>
+                      <th class="num">
+                        {lang === 'hi' ? 'अभ्यास की 7 लिखावटों का औसत CER' : <>Dev macro CER (7 hands)</>}
+                      </th>
+                      <th class="num">
+                        {lang === 'hi' ? 'जाँच की 18 लिखावटों का औसत CER' : <>Test macro CER (18 hands)</>}
+                      </th>
+                      <th class="num">
+                        {lang === 'hi' ? 'सभी जाँच पंक्तियों का मिला हुआ CER' : <>Test pooled CER</>}
+                      </th>
                     </tr>
                   </thead>
                   <tbody>
@@ -132,7 +170,13 @@ function TestsetApp() {
                       <td>
                         <code>one-to-one</code>
                       </td>
-                      <td>AI-read written letters, converted 1-to-1</td>
+                      <td>
+                        {lang === 'hi' ? (
+                          'एआई के पढ़े अक्षरों का सीधा रूपांतरण'
+                        ) : (
+                          <>AI-read written letters, converted 1-to-1</>
+                        )}
+                      </td>
                       <td class="num">
                         {(testsetResults.baselines['one-to-one'].dev.average * 100).toFixed(2)}%
                       </td>
@@ -147,7 +191,13 @@ function TestsetApp() {
                       <td>
                         <code>kunji-first</code>
                       </td>
-                      <td>AI-read written letters → first dictionary word</td>
+                      <td>
+                        {lang === 'hi' ? (
+                          'एआई के पढ़े अक्षर → शब्दकोश का पहला सुझाव'
+                        ) : (
+                          <>AI-read written letters → first dictionary word</>
+                        )}
+                      </td>
                       <td class="num">
                         {(testsetResults.baselines['kunji-first'].dev.average * 100).toFixed(2)}%
                       </td>
@@ -162,7 +212,9 @@ function TestsetApp() {
                       <td>
                         <code>empty</code>
                       </td>
-                      <td>Scorer sanity check (empty string)</td>
+                      <td>
+                        {lang === 'hi' ? 'स्कोर की जाँच (खाली पाठ)' : <>Scorer sanity check (empty string)</>}
+                      </td>
                       <td class="num">{(testsetResults.baselines.empty.dev.average * 100).toFixed(2)}%</td>
                       <td class="num">{(testsetResults.baselines.empty.test.average * 100).toFixed(2)}%</td>
                       <td class="num">{(testsetResults.baselines.empty.test.pooled * 100).toFixed(2)}%</td>
@@ -171,8 +223,14 @@ function TestsetApp() {
                 </table>
               </section>
               <p class="note-text">
-                Metric: Levenshtein edit distance ÷ truth length against <code>normal</code> after NFC, with
-                spaces, punctuation and nukta removed. Missing lines count as 100% wrong.
+                {lang === 'hi' ? (
+                  'सही पाठ तक पहुँचने के लिए जितने अक्षर जोड़ने, हटाने या बदलने पड़ें, उन्हें संदर्भ पाठ के अक्षरों की गिनती से भाग दें। दोनों पाठों से खाली जगह, विराम चिह्न, प्रतीक और नुक़्ते हटते हैं। छूटी पंक्ति पूरी ग़लत गिनी जाती है।'
+                ) : (
+                  <>
+                    Metric: Levenshtein edit distance ÷ truth length against <code>normal</code> after NFC,
+                    with spaces, punctuation, symbols and nukta removed. Missing lines count as 100% wrong.
+                  </>
+                )}
               </p>
             </section>
 
@@ -184,7 +242,8 @@ function TestsetApp() {
                   : 'Score your predictions in the browser (nothing uploaded)'}
               </h2>
               <p class="note-text">
-                Format: JSON lines, one per line: <code>{`{"id":"XIII-05","text":"..."}`}</code>
+                {lang === 'hi' ? 'हर पंक्ति अलग JSON में लिखिए।' : <>Format: JSON lines, one per line:</>}{' '}
+                <code>{`{"id":"XIII-05","text":"..."}`}</code>
               </p>
               <div
                 style={{
@@ -197,12 +256,7 @@ function TestsetApp() {
               >
                 <label class="btn btn-secondary" style={{ cursor: 'pointer' }}>
                   {lang === 'hi' ? 'JSONL फ़ाइल चुनिए' : 'Open JSONL file'}
-                  <input
-                    type="file"
-                    accept=".jsonl,.txt,.json"
-                    style={{ display: 'none' }}
-                    onChange={onFile}
-                  />
+                  <input type="file" accept=".jsonl,.txt,.json" class="file-control" onChange={onFile} />
                 </label>
                 <select
                   aria-label="Split"
@@ -212,9 +266,11 @@ function TestsetApp() {
                     setSplitFilter((e.target as HTMLSelectElement).value as 'test' | 'dev' | 'all')
                   }
                 >
-                  <option value="test">test split (18 hands)</option>
-                  <option value="dev">dev split (7 hands)</option>
-                  <option value="all">all 25 hands</option>
+                  <option value="test">
+                    {lang === 'hi' ? 'जाँच (18 लिखावटें)' : <>test split (18 hands)</>}
+                  </option>
+                  <option value="dev">{lang === 'hi' ? 'अभ्यास (7 लिखावटें)' : <>dev split (7 hands)</>}</option>
+                  <option value="all">{lang === 'hi' ? 'सभी 25 लिखावटें' : <>all 25 hands</>}</option>
                 </select>
                 <button
                   type="button"
@@ -231,6 +287,13 @@ function TestsetApp() {
                   {lang === 'hi' ? 'नमूना (one-to-one) भरिए' : 'Load one-to-one sample'}
                 </button>
               </div>
+              {fileError && (
+                <p role="alert">
+                  {lang === 'hi'
+                    ? 'फ़ाइल नहीं खुली। 4 MB तक की JSONL फ़ाइल चुनिए।'
+                    : 'Could not read file. Choose a JSONL file up to 4 MB.'}
+                </p>
+              )}
               <textarea
                 aria-label="Predictions JSONL"
                 class="field-input"
@@ -251,8 +314,8 @@ function TestsetApp() {
                     </div>
                   )}
                   <p class="reading-large tabular" style={{ margin: '0 0 8px' }}>
-                    Macro CER: {(scored.average * 100).toFixed(2)}% · Pooled:{' '}
-                    {(scored.pooled * 100).toFixed(2)}%
+                    {lang === 'hi' ? 'औसत CER' : 'Macro CER'} {(scored.average * 100).toFixed(2)}% ·{' '}
+                    {lang === 'hi' ? 'संयुक्त CER' : 'Pooled'} {(scored.pooled * 100).toFixed(2)}%
                   </p>
                   <section
                     class="table-scroll"
@@ -263,11 +326,11 @@ function TestsetApp() {
                     <table class="ledger-table">
                       <thead>
                         <tr>
-                          <th>Hand</th>
-                          <th class="num">Lines</th>
-                          <th class="num">Letters</th>
-                          <th class="num">Edits</th>
-                          <th class="num">Missing</th>
+                          <th>{lang === 'hi' ? 'लिखावट' : <>Hand</>}</th>
+                          <th class="num">{lang === 'hi' ? 'पंक्तियाँ' : <>Lines</>}</th>
+                          <th class="num">{lang === 'hi' ? 'अक्षर' : <>Letters</>}</th>
+                          <th class="num">{lang === 'hi' ? 'बदलाव' : <>Edits</>}</th>
+                          <th class="num">{lang === 'hi' ? 'छूटी पंक्तियाँ' : <>Missing</>}</th>
                           <th class="num">CER</th>
                         </tr>
                       </thead>
@@ -293,22 +356,32 @@ function TestsetApp() {
           {/* Right ledger column */}
           <aside class="ledger-aside">
             <dl>
-              <dt>Total lines</dt>
+              <dt>{lang === 'hi' ? 'कुल पंक्तियाँ' : <>Total lines</>}</dt>
               <dd class="tabular">{testsetResults.totalLines}</dd>
-              <dt>Dev split ({splits.dev.length} hands)</dt>
+              <dt>{lang === 'hi' ? 'अभ्यास (7 लिखावटें)' : 'Dev split (7 hands)'}</dt>
               <dd style={{ fontSize: '17px', fontFamily: 'var(--font-body)' }}>{splits.dev.join(', ')}</dd>
-              <dt>Test split ({splits.test.length} hands)</dt>
+              <dt>{lang === 'hi' ? 'जाँच (18 लिखावटें)' : 'Test split (18 hands)'}</dt>
               <dd style={{ fontSize: '17px', fontFamily: 'var(--font-body)' }}>{splits.test.join(', ')}</dd>
-              <dt>Licence</dt>
+              <dt>{lang === 'hi' ? 'लाइसेंस' : <>Licence</>}</dt>
               <dd style={{ fontSize: '17px', fontFamily: 'var(--font-body)' }}>
-                CC BY 4.0 (1881 scans & text public domain)
+                {lang === 'hi' ? (
+                  'CC BY 4.0 (1881 की तस्वीरें और पाठ सार्वजनिक हैं)'
+                ) : (
+                  <>CC BY 4.0 (1881 scans & text public domain)</>
+                )}
               </dd>
             </dl>
             <p class="note-text">
-              Full-size line images (<code>data/testset/lines/*.webp</code>), <code>lines.jsonl</code>,{' '}
-              <code>splits.json</code> and <code>DATACARD.md</code> live in the repository. Other Kaithi tools
-              (Kaithi Sahayak, MultiLipi, KaithiLens, Kaithi-Drishyam) are invited to submit predictions via a
-              pull request.
+              {lang === 'hi' ? (
+                'सभी पंक्तियों की तस्वीरें, पाठ और जाँच का ब्योरा प्रोजेक्ट के data/testset फ़ोल्डर में हैं।'
+              ) : (
+                <>
+                  Full-size line images (<code>data/testset/lines/*.webp</code>), <code>lines.jsonl</code>,{' '}
+                  <code>splits.json</code> and <code>DATACARD.md</code> live in the repository. Other Kaithi
+                  tools (Kaithi Sahayak, MultiLipi, KaithiLens, Kaithi-Drishyam) are invited to submit
+                  predictions via a pull request.
+                </>
+              )}
             </p>
           </aside>
         </div>

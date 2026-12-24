@@ -41,7 +41,7 @@ function formatLaggi(laggi: Laggi, lang: 'hi' | 'en'): string {
       return lang === 'hi' ? `${whole} फुट ${inches} इंच` : `${whole} ft ${inches} in`;
     }
   }
-  const num = Number.isInteger(laggi.length) ? String(laggi.length) : String(laggi.length);
+  const num = String(laggi.length);
   return `${num} ${lang === 'hi' ? UNIT_HI[laggi.unit] : UNIT_EN[laggi.unit]}`;
 }
 
@@ -124,9 +124,10 @@ export function landArea(value: Land, laggi: Laggi): { area: Area } | { problem:
   const decimal = sqFt / SQ_FT_PER_DECIMAL;
   const acre = sqFt / SQ_FT_PER_ACRE;
   const hectare = sqM / 10000;
+  const display = acre > 0 && acre < 0.005 ? '<0.01' : acre.toFixed(2);
   const assumption: Text = {
-    hi: `${acre.toFixed(2)} एकड़, अगर लग्गी ${formatLaggi(laggi, 'hi')} की हो। आपके गाँव की लग्गी अलग हो सकती है।`,
-    en: `${acre.toFixed(2)} acres, if the laggi is ${formatLaggi(laggi, 'en')}. Your village's laggi may differ.`,
+    hi: `${display} एकड़, अगर लग्गी ${formatLaggi(laggi, 'hi')} की हो। ${laggi.unit === 'hath' ? 'यहाँ एक हाथ 18 इंच माना है। ' : ''}आपके गाँव की लग्गी अलग हो सकती है।`,
+    en: `${display} acres, if the laggi is ${formatLaggi(laggi, 'en')}. ${laggi.unit === 'hath' ? 'Assuming 18 inches per hath. ' : ''}Your village's laggi may differ.`,
   };
   return { area: { sqFt, sqM, decimal, acre, hectare, assumption } };
 }

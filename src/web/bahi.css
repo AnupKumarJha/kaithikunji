@@ -621,30 +621,6 @@ textarea:focus-visible,
     display: block !important;
   }
 
-  .print-running-header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    font-size: 9pt;
-    font-weight: 600;
-    border-bottom: 1pt solid #000000;
-    padding-bottom: 4pt;
-    background: #ffffff;
-  }
-
-  .print-running-footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    font-size: 9pt;
-    font-weight: 600;
-    border-top: 1pt solid #000000;
-    padding-top: 4pt;
-    background: #ffffff;
-  }
-
   .print-line-block {
     break-inside: avoid;
     page-break-inside: avoid;
@@ -740,5 +716,73 @@ textarea:focus-visible,
       transparent 11px
     );
     padding-left: 20px;
+  }
+}
+.file-control {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+label:has(.file-control:focus-visible) {
+  outline: 3px solid var(--stamp);
+  outline-offset: 3px;
+}
+.bench-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+.bench-tools button {
+  min-width: 44px;
+}
+.bench-tools [aria-pressed="true"] {
+  color: var(--stamp);
+  border-color: var(--stamp);
+  background: var(--stamp-tint);
+}
+.print-crop {
+  display: block;
+  width: 100%;
+  max-height: 54mm;
+  overflow: hidden;
+}
+@media print {
+  .print-only table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+  }
+  .print-only thead,
+  .print-only tfoot {
+    font-size: 10pt;
+    text-align: left;
+    break-inside: avoid;
+  }
+  .print-only thead th {
+    border-bottom: 1pt solid;
+    padding-bottom: 4pt;
+  }
+  .print-only tfoot td {
+    border-top: 1pt solid;
+    padding-top: 4pt;
+  }
+  .print-only td {
+    padding: 0;
+  }
+  .print-only tr {
+    break-inside: avoid;
+  }
+  .print-only svg {
+    filter: grayscale(1);
+  }
+  .print-only {
+    overflow-wrap: anywhere;
+  }
+  .print-only * {
+    color: black;
   }
 }

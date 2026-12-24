@@ -110,7 +110,7 @@ const QUICK_KEYS = [
 function PracticeApp() {
   const [lang, toggleLang] = useLang();
   const [level, setLevel] = useState<Level>('word');
-  const [queue, setQueue] = useState<number[]>(() => WORD_ITEMS.slice(0, 30).map((_, i) => i));
+  const [queue, setQueue] = useState<number[]>(() => WORD_ITEMS.map((_, i) => i));
   const [pos, setPos] = useState(0);
   const [answer, setAnswer] = useState('');
   const [checked, setChecked] = useState<{ marks: Mark[]; right: number; of: number } | null>(null);
@@ -139,9 +139,9 @@ function PracticeApp() {
     setAnswer('');
     setChecked(null);
     setLetterPick(null);
-    if (next === 'word') setQueue(WORD_ITEMS.slice(0, 30).map((_, i) => i));
-    else if (next === 'letter') setQueue(LETTER_ITEMS.slice(0, 40).map((_, i) => i));
-    else setQueue(practiceBundle.lines.slice(0, 25).map((_, i) => i));
+    if (next === 'word') setQueue(WORD_ITEMS.map((_, i) => i));
+    else if (next === 'letter') setQueue(LETTER_ITEMS.map((_, i) => i));
+    else setQueue(practiceBundle.lines.map((_, i) => i));
   };
 
   const curIdx = queue[pos % queue.length] ?? 0;
@@ -167,7 +167,18 @@ function PracticeApp() {
     if (checked || !answer.trim()) return;
     const writtenTarget = level === 'word' ? wordItem.written : lineItem.written;
     const printedTarget = level === 'word' ? wordItem.printed : lineItem.normal;
-    const res = markAnswer(answer, writtenTarget, printedTarget);
+    const doubts = level === 'word' ? wordItem.doubts : lineItem.doubts;
+    // A recorded alternative cannot fairly be marked wrong.
+    const accepted = doubts.some((d) =>
+      d.could_be.some((alt) => {
+        const parts = writtenTarget.split(' ');
+        const idx = level === 'word' ? 0 : d.word - 1;
+        if (!parts[idx]?.includes(d.written)) return false;
+        parts[idx] = parts[idx]!.replace(d.written, alt);
+        return parts.join(' ').normalize() === answer.trim().normalize();
+      }),
+    );
+    const res = markAnswer(answer, accepted ? answer : writtenTarget, printedTarget);
     setChecked(res);
     const ok = res.of > 0 && res.right === res.of && res.marks.every((m) => m.verdict !== 'extra');
     setScore((s) => ({ right: s.right + (ok ? 1 : 0), total: s.total + 1 }));
