@@ -18,7 +18,7 @@ src/core/          Pure TypeScript (zero DOM, zero network, zero clock, zero Mat
   practice.ts      Letter-level DP alignment marking right / spelling-difference / wrong
   correction.ts    Pre-filled GitHub issue URL builder for published plate errors only
 
-src/proof/         Single ground-truth check list (80 checks) shared by Vitest, CLI, and /proof
+src/proof/         Source and safeguard check list (80 checks) shared by Vitest, CLI, and /proof
 src/cli/main.ts    Bundled Node CLI (bin/cli.js) with --json on every subcommand
 src/web/           Multi-page Preact + Vite app (/, /bench, /hands, /numbers, /practice, /testset, /proof, 404)
 scripts/           Build, proof runner, data import (run by hand once), empirical measurement, service worker
@@ -27,8 +27,12 @@ data/              Committed derived datasets, lexicon, plates, test set (377 li
 
 ## Key engineering choices
 
-1. **Zero-upload privacy boundary.** All image processing (`flatten`, `findInk`, `findTilt`, `findLines`, `thin`, `matchLetter`, `describePage`, `findAgain`) runs strictly in the user's browser over typed arrays (`Uint8Array`, `Float32Array`). User photographs and transcripts live only in local IndexedDB and are never sent anywhere. `vercel.json` enforces a strict Content Security Policy (`default-src 'self'`, `connect-src 'self'`).
-2. **Offline-first caching within budget.** `scripts/service-worker.mjs` runs after `vite build`, hashes every file in `dist/`, injects `offline.js` into all HTML pages, and caches the full site (~6.7 MB, well under the 8 MB target) so every page opens offline after any single first visit. Full-resolution test-set line crops (`data/testset/lines/*.webp`) remain in the repository and are not copied into `dist/`.
+1. **Zero-upload privacy boundary.** All image processing (`flatten`, `findInk`, `findTilt`, `findLines`, `thin`, `matchLetter`, `describePage`, `findAgain`) runs strictly in the user's browser over typed arrays (`Uint8Array`, `Float32Array`). The bench uses local IndexedDB. The downloadable JSON contains a JPEG and the transcript. A legacy text-only file can be read as text but cannot supply a matching photograph. The importer rejects remote URLs and inconsistent image dimensions. `vercel.json` enforces a strict Content Security Policy (`default-src 'self'`, `connect-src 'self'`).
+2. **Offline-first caching within budget.** `scripts/service-worker.mjs` runs after `vite build`, hashes every file in `dist/`, injects `offline.js` into all HTML pages, and caches the full site after service-worker installation so every page opens offline after any single first visit. Full-resolution test-set line crops (`data/testset/lines/*.webp`) remain in the repository and are not copied into `dist/`.
 3. **Alpha-mask ink rendering.** Plate XIII, the five Magahi hands, letter sprite sheets, Plate IV number cut-outs, and practice strips are stored as transparent alpha-mask WebPs so CSS `mask` renders authentic black ink on white paper in light mode and crisp light ink on dark paper in dark mode without fake sepia or inversion artifacts.
 4. **Shared proof list.** `src/proof/checks.ts` is executed identically in `vitest`, `npm run proof`, and `/proof` in the browser, writing `document.documentElement.dataset.proof` when finished.
 5. **Reproducible frozen lexicon & splits.** `data/lexicon/terms.txt` is SHA-256 verified by `tests/integrity.test.ts`; test-set splits in `data/testset/splits.json` separate by scribe and keep multi-plate texts together.
+
+6. **One coordinate system.** The bench decodes a local photo at up to 2,400 pixels along its longest side. It estimates tilt, then applies the chosen turn, tilt, crop and contrast before line detection. The corrected raster drives the bands, tracing, spotting and print. Reprocessing a JPEG may lose detail. Keep the original separately.
+
+For an optional Chrome regression, serve the build on loopback and pass its URL and the installed Playwright Core entry to `node scripts/check-bench.mjs <local-url> <path-to-playwright-core/index.mjs>`. The script turns the sample plate sideways, checks the corrected photo geometry, watches for HTTP requests during upload and reopens the saved work offline.
