@@ -70,11 +70,10 @@ const explainRules = (written: string, word: string): string =>
 
 const F = (n: number, step: number) => '|'.repeat(Math.floor(n / step));
 
-const hasExact = <T extends Record<string, number>>(
-  readings: readonly { value: T }[],
-  want: Partial<T>,
-): boolean =>
-  readings.some((r) => Object.entries(r.value).every(([k, v]) => v === (want[k as keyof T] ?? 0)));
+const hasExact = <T extends object>(readings: readonly { value: T }[], want: Partial<T>): boolean =>
+  readings.some((r) =>
+    Object.entries(r.value).every(([k, v]) => v === ((want as Record<string, number>)[k] ?? 0)),
+  );
 
 /** Ground-truth checks against published sources (spec section 7). Same list runs in tests, CLI and browser. */
 export const groups: Group[] = [
