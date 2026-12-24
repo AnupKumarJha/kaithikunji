@@ -119,10 +119,12 @@ function FiveHandsApp() {
             const isExpanded = expandedHand === hand;
             const lineInfo = first ? handData.lines.find((l) => l.id === first.line) : null;
 
-            // Compute cropped ink view for the word (110px tall strip)
-            const stripH = 104;
-            const cropScale = first ? Math.min(1.8, (stripH - 16) / Math.max(24, first.box.h)) : 1;
-            const viewW = first ? Math.min(340, Math.max(96, Math.round(first.box.w * cropScale + 36))) : 0;
+            // Compute cropped ink view tightly bounded to the word box so neighbouring lines stay clean
+            const stripH = 100;
+            const boxH = Math.max(24, first ? first.box.h : 40);
+            const cropScale = first ? Math.min(1.65, (stripH - 12) / boxH) : 1;
+            const clipH = Math.min(stripH, Math.round(boxH * cropScale + 6));
+            const viewW = first ? Math.min(340, Math.max(84, Math.round(first.box.w * cropScale + 12))) : 0;
 
             return (
               <div
@@ -184,15 +186,15 @@ function FiveHandsApp() {
                           position: 'relative',
                           width: `${viewW}px`,
                           maxWidth: '100%',
-                          height: `${stripH}px`,
+                          height: `${clipH}px`,
                           overflow: 'hidden',
                         }}
                       >
                         <div
                           style={{
                             position: 'absolute',
-                            left: `${Math.round(-first.box.x * cropScale + 18)}px`,
-                            top: `${Math.round(-first.box.y * cropScale + (stripH - first.box.h * cropScale) / 2)}px`,
+                            left: `${Math.round(-first.box.x * cropScale + 6)}px`,
+                            top: `${Math.round(-first.box.y * cropScale + 3)}px`,
                             width: `${Math.round(handData.width * cropScale)}px`,
                             height: `${Math.round(handData.height * cropScale)}px`,
                             background: 'var(--ink)',

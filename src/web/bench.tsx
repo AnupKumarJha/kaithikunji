@@ -2,7 +2,6 @@ import { render } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import lettersIndex from '../../data/letters/index.json';
 import lookalikesData from '../../data/letters/lookalikes.json';
-import templatesRaw from '../../data/letters/templates.json';
 import practiceBundle from '../../data/practice/items.json';
 import {
   type Box,
@@ -103,13 +102,19 @@ for (const item of lettersIndex) {
   if (!SPRITE_BY_CHAR.has(item.devanagari)) SPRITE_BY_CHAR.set(item.devanagari, item);
 }
 
-const TEMPLATES: Template[] = templatesRaw.map((t) => ({
-  sign: t.sign,
-  alike: t.alike,
-  style: t.style,
-  file: t.file,
-  shape: { points: Float32Array.from(t.points), count: t.points.length / 4, aspect: t.aspect },
-}));
+let cachedTemplates: Template[] | null = null;
+async function loadTemplates(): Promise<Template[]> {
+  if (cachedTemplates) return cachedTemplates;
+  const mod = await import('../../data/letters/templates.json');
+  cachedTemplates = mod.default.map((t) => ({
+    sign: t.sign,
+    alike: t.alike,
+    style: t.style,
+    file: t.file,
+    shape: { points: Float32Array.from(t.points), count: t.points.length / 4, aspect: t.aspect },
+  }));
+  return cachedTemplates;
+}
 
 const LOOKALIKES_BY_CHAR = new Map<string, { looksLike: string; reason: string }[]>();
 for (const entry of lookalikesData.kaithi_vs_devanagari) {
@@ -165,14 +170,24 @@ async function idbClear(): Promise<void> {
   });
 }
 
-// Default Plate VIII sample transcript (spec §9.3: line 3 selected, दीन → दिन worked out)
+// Exact Plate VIII sample line bands (transformed into VIII-sample.webp coordinates)
+const SAMPLE_BANDS: readonly [number, number][] = [
+  [24, 82],
+  [74, 153],
+  [141, 212],
+  [198, 262],
+  [236, 311],
+  [297, 366],
+  [349, 431],
+  [417, 495],
+  [475, 553],
+  [555, 620],
+];
+
 function makeSampleTranscript(): Transcript {
   const h = practiceBundle.viiiSample.height;
   const w = practiceBundle.viiiSample.width;
-  const bandH = Math.round(h / 12);
-  const lines: TranscriptLine[] = Array.from({ length: 10 }, (_, idx) => {
-    const top = Math.round(idx * bandH + 16);
-    const bottom = Math.min(h, top + bandH - 4);
+  const lines: TranscriptLine[] = SAMPLE_BANDS.map(([top, bottom], idx) => {
     if (idx === 2) {
       return {
         top,
@@ -502,7 +517,7 @@ function BenchApp() {
     setTraceHint(null);
     const shape = makeShape(allPts);
     if (!shape) return;
-    setTraceMatches(matchLetter(shape, TEMPLATES, 5));
+    loadTemplates().then((tpls) => setTraceMatches(matchLetter(shape, tpls, 5)));
   };
 
   // Mutate active word in transcript
@@ -1101,7 +1116,10 @@ function BenchApp() {
                 </div>
 
                 {/* Zoomed active line image */}
-                <div
+                <section
+                  // biome-ignore lint/a11y/noNoninteractiveTabindex: keyboard-scrollable overflow strip for WCAG 2.2 AA
+                  tabIndex={0}
+                  aria-label={lang === 'hi' ? 'चुनी हुई पंक्ति की तस्वीर' : 'Selected line image'}
                   style={{
                     overflowX: 'auto',
                     maxWidth: '100%',
@@ -1111,6 +1129,76 @@ function BenchApp() {
                   }}
                 >
                   <canvas ref={lineCanvasRef} style={{ display: 'block', height: '110px' }} />
+                </section>
+
+                {/* Current line words bar right under the line strip so worked words are visible immediately */}
+                <div
+                  style={{ paddingTop: '12px', paddingBottom: '10px', borderBottom: '1px solid var(--rule)' }}
+                >
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center' }}>
+                    {activeLine?.words.map((w, wi) => {
+                      const isSel = wi === activeWordIdx;
+                      const isDoubt = w.unsure || w.chosen === null;
+                      return (
+                        <button
+                          key={wi}
+                          type="button"
+                          onClick={() => {
+                            setActiveWordIdx(wi);
+                            setShowMoreReadings(false);
+                          }}
+                          style={{
+                            background: isSel
+                              ? 'var(--stamp-tint)'
+                              : isDoubt
+                                ? 'var(--doubt-tint)'
+                                : 'transparent',
+                            border: `1.5px solid ${isSel ? 'var(--stamp)' : isDoubt ? 'var(--doubt)' : 'var(--rule)'}`,
+                            borderRadius: '3px',
+                            padding: '6px 12px',
+                            minHeight: '44px',
+                            fontFamily: 'var(--font-display)',
+                            fontSize: '22px',
+                            color: 'var(--ink)',
+                            cursor: 'pointer',
+                          }}
+                        >
+                          {w.chosen ?? (w.written || '…')}
+                          {isDoubt && (
+                            <span
+                              class="doubt-label"
+                              style={{ fontSize: '14px', fontFamily: 'var(--font-body)', marginLeft: '5px' }}
+                            >
+                              ?
+                            </span>
+                          )}
+                        </button>
+                      );
+                    })}
+                    {activeWord && lexicon && activeWord.written.length >= 6 && (
+                      <button
+                        type="button"
+                        class="btn-link"
+                        onClick={() => {
+                          const parts = suggestBreaks(activeWord.written, lexicon);
+                          if (parts.length > 1) {
+                            updateWords((words) => [
+                              ...words.slice(0, activeWordIdx),
+                              ...parts.map((p) => ({
+                                written: p,
+                                mode: 'word' as const,
+                                chosen: null,
+                                unsure: false,
+                              })),
+                              ...words.slice(activeWordIdx + 1),
+                            ]);
+                          }
+                        }}
+                      >
+                        {lang === 'hi' ? 'शब्द तोड़ने का सुझाव' : 'Suggest word breaks'}
+                      </button>
+                    )}
+                  </div>
                 </div>
 
                 {/* Two modes: Trace letter vs Full chart */}
@@ -1345,74 +1433,6 @@ function BenchApp() {
                       </p>
                     );
                   })()}
-
-                {/* Current line words bar */}
-                <div class="rule-red">
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center' }}>
-                    {activeLine?.words.map((w, wi) => {
-                      const isSel = wi === activeWordIdx;
-                      const isDoubt = w.unsure || w.chosen === null;
-                      return (
-                        <button
-                          key={wi}
-                          type="button"
-                          onClick={() => {
-                            setActiveWordIdx(wi);
-                            setShowMoreReadings(false);
-                          }}
-                          style={{
-                            background: isSel
-                              ? 'var(--stamp-tint)'
-                              : isDoubt
-                                ? 'var(--doubt-tint)'
-                                : 'transparent',
-                            border: `1.5px solid ${isSel ? 'var(--stamp)' : isDoubt ? 'var(--doubt)' : 'var(--rule)'}`,
-                            borderRadius: '3px',
-                            padding: '6px 12px',
-                            minHeight: '44px',
-                            fontFamily: 'var(--font-display)',
-                            fontSize: '22px',
-                            color: 'var(--ink)',
-                            cursor: 'pointer',
-                          }}
-                        >
-                          {w.chosen ?? (w.written || '…')}
-                          {isDoubt && (
-                            <span
-                              class="doubt-label"
-                              style={{ fontSize: '14px', fontFamily: 'var(--font-body)', marginLeft: '5px' }}
-                            >
-                              ?
-                            </span>
-                          )}
-                        </button>
-                      );
-                    })}
-                    {activeWord && lexicon && activeWord.written.length >= 6 && (
-                      <button
-                        type="button"
-                        class="btn-link"
-                        onClick={() => {
-                          const parts = suggestBreaks(activeWord.written, lexicon);
-                          if (parts.length > 1) {
-                            updateWords((words) => [
-                              ...words.slice(0, activeWordIdx),
-                              ...parts.map((p) => ({
-                                written: p,
-                                mode: 'word' as const,
-                                chosen: null,
-                                unsure: false,
-                              })),
-                              ...words.slice(activeWordIdx + 1),
-                            ]);
-                          }
-                        }}
-                      >
-                        {lang === 'hi' ? 'शब्द तोड़ने का सुझाव' : 'Suggest word breaks'}
-                      </button>
-                    )}
-                  </div>
-                </div>
 
                 {/* Active Word Panel */}
                 {activeWord && (

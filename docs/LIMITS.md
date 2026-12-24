@@ -1,0 +1,23 @@
+# Limits and Misuse
+
+Kaithi Kunji is **a reading aid, not a certified translation**. It must not be used to settle a land dispute, file a court claim, verify a title deed, or establish ownership or shares.
+
+## Where a wrong reading can hurt someone
+
+- **Land plots, areas, and shares:** A misread stroke or an unasked local _laggi_ length can shift an area calculation by more than an acre (for example, 10 bigha 16 kattha 6 dhur is 6.76 acres at 5.5 hath and 8.04 acres at 6 hath). Kaithi Kunji refuses to convert bigha/kattha/dhur into acres until the user supplies a laggi length, and prints that assumption beside every result. Where a mark sequence has two readings (`S 1` = 1 kattha in Grierson Plate IV vs 1 dhur in Pandey N3367 — a 20-fold difference), both readings are displayed at equal prominence and the tool never chooses.
+- **Personal and village names:** Spelling rules must never guess or "correct" a family or village name into someone else's. In name mode, Kaithi Kunji shows only the letters as written plus unranked per-letter alternatives.
+- **Passing off a draft as official:** Every printed page carries the warning _"पढ़ने में मदद है, प्रमाणित अनुवाद नहीं। A reading aid, not a certified translation."_ at the top and bottom, displays the total count of doubts on page 1, and prints each unsure or unchosen word in its line.
+- **Official certified translations:** For a legally valid reading, ask your district revenue office for an official Kaithi translator. A news report of 30 January 2026 ([Patna Press](https://patnapress.com/bihar-katthi-script-translation-service-launch/)) states that Bihar empanelled 29 trained translators at Rs 220 per page (paid online, no cash). We have not seen the government order and have not used or verified that service.
+
+## Technical and evidentiary limits
+
+1. **Not a photo-to-text OCR engine.** Kaithi Kunji does not automatically transcribe photographs of Kaithi pages. On the reading bench, the human reader traces or picks letters one by one; the software helps match shapes, suggest spelling readings, decode numbers, and find look-alike spots in the same hand.
+2. **Unverified AI-drafted layers.** While Grierson's 1881 Roman readings and English translations are published historical sources, our letter-by-letter Kaithi transcriptions, word boxes, modern Hindi gold list, and Hindi interface copy were drafted by AI models and have **not** yet been reviewed by a human Kaithi reader or Hindi scholar.
+3. **One 1880 book only.** All 25 plates come from Grierson's 1881 _Handbook_ (mostly court petitions, a police report, a bond, and letters selected by one author). Later cadastral and revisional survey _khatiyans_ (1900–1920) with ruled columns, cramped tabular entries, stamps, and water damage are not represented in the data and have not been tested.
+4. **Observed spelling rules.** Rules R13, R15, R16, R18, and R19 come from our own comparison of the 1880 plates with modern Hindi rather than a printed grammar. They are labelled as observed in the interface and CLI.
+5. **Known spelling misses.** The engine intentionally does not guess dropped consonants or irregular historical stems; known misses include `दसखत → दस्तख़त`, `रुपैआ → रुपया`, `हजुर → हुज़ूर`, and `जोग → योग्य` (Pandey N3389 p. 25).
+6. **Number notation coverage.** Both Plate IV (Grierson 1881) and N3367 (Pandey 2007) are printed reference tables. How frequently each convention occurs in real district revenue records is unknown, and Plate IV itself warns that _"the modes of writing pies differ in different districts."_
+7. **Our own sanity limits.** `landArea` accepts laggi lengths between **4 ft and 15 ft**; `weekday` accepts Gregorian dates between **1800 and 1960** only and refuses Fasli, Samvat, or tithi calendars rather than approximating them; `readWord` refuses inputs over 32 letters; photo upload refuses files over 40 MB. These bounds are our own engineering limits, not historical laws.
+8. **Simulated tracing benchmarks.** The leave-one-style-out tracing test uses thinned ink skeletons with synthetic wobble, and the Plate XIII test uses cropped plate letters — neither measures real finger tracings on phone screens.
+9. **No perspective warp.** The workbench supports 90° turns, ±15° tilt, contrast, and rectangular cropping, not four-corner perspective correction for heavily skewed photographs.
+10. **Privacy on shared devices.** Photographs and transcripts never leave the device and are stored only in local IndexedDB, but on a shared phone another person using the same browser can see saved work until the user erases it with _"काग़ज़ बाँधिए → मिटा दीजिए"_.

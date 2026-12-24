@@ -51,6 +51,21 @@ describe('data integrity (spec section 12)', () => {
       ).toBe(true);
     }
   });
+  it('README proof totals and measured figures match data/results', () => {
+    const readme = readFileSync('README.md', 'utf8');
+    const ra = JSON.parse(readFileSync('data/results/reading-aid.json', 'utf8'));
+    const ts = JSON.parse(readFileSync('data/results/testset.json', 'utf8'));
+    const tr = JSON.parse(readFileSync('data/results/tracing.json', 'utf8'));
+    const vis = JSON.parse(readFileSync('data/results/vision.json', 'utf8'));
+    expect(readme).toContain(`${ra.dev.firstDictPct.toFixed(1)}%`);
+    expect(readme).toContain(`${ra.testAll18.inShortListPct.toFixed(1)}%`);
+    expect(readme).toContain(`${ra.all25.griersonFirstPct.toFixed(1)}%`);
+    expect(readme).toContain(`${(ts.baselines['one-to-one'].test.average * 100).toFixed(2)}%`);
+    expect(readme).toContain(`${tr.clean.top5Pct.toFixed(1)}%`);
+    expect(readme).toContain(`${vis.xiiiTracing.top5Pct.toFixed(1)}%`);
+    expect(readme).toContain(`${vis.spotting.top3Pct.toFixed(1)}%`);
+    expect(existsSync('docs/screenshot.png')).toBe(true);
+  });
 });
 
 describe('command-line interface', () => {

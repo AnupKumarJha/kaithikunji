@@ -63,7 +63,12 @@ function TestsetApp() {
                   ? 'एक पंक्ति में तीनों परतें (उदाहरण: XIII-04)'
                   : 'What one line looks like (XIII-04)'}
               </h2>
-              <div style={{ overflowX: 'auto', maxWidth: '100%', margin: '10px 0 12px' }}>
+              <section
+                // biome-ignore lint/a11y/noNoninteractiveTabindex: keyboard-scrollable overflow image for WCAG 2.2 AA
+                tabIndex={0}
+                aria-label={lang === 'hi' ? 'प्लेट XIII पंक्ति 4 की तस्वीर' : 'Plate XIII line 4 image'}
+                style={{ overflowX: 'auto', maxWidth: '100%', margin: '10px 0 12px' }}
+              >
                 <div
                   style={{
                     width: '860px',
@@ -75,16 +80,19 @@ function TestsetApp() {
                   role="img"
                   aria-label="Plate XIII line 4 scan"
                 />
-              </div>
+              </section>
               <dl style={{ margin: 0 }}>
                 <dt class="note-text">1881 Roman (Grierson, public domain)</dt>
                 <dd style={{ margin: '2px 0 10px' }}>{sampleLine.roman}</dd>
-                <dt class="note-text">Normalised Devanagari (`normal`, scoring reference)</dt>
+                <dt class="note-text">
+                  Normalised Devanagari (<code>normal</code>, scoring reference)
+                </dt>
                 <dd style={{ margin: '2px 0 10px', fontFamily: 'var(--font-display)', fontSize: '21px' }}>
                   {sampleLine.normal}
                 </dd>
                 <dt class="note-text">
-                  Letters as written (`written`, AI-drafted twice, unchecked by a human Kaithi reader)
+                  Letters as written (<code>written</code>, AI-drafted twice, unchecked by a human Kaithi
+                  reader)
                 </dt>
                 <dd style={{ margin: '2px 0 0', fontFamily: 'var(--font-display)', fontSize: '21px' }}>
                   {sampleLine.written}
@@ -103,7 +111,12 @@ function TestsetApp() {
                 These rows start from letters a model read off the page. No row here is a photo-to-text tool
                 yet.
               </p>
-              <div class="table-scroll">
+              <section
+                class="table-scroll"
+                // biome-ignore lint/a11y/noNoninteractiveTabindex: keyboard-scrollable table for WCAG 2.2 AA
+                tabIndex={0}
+                aria-label={lang === 'hi' ? 'आधारभूत परिणाम तालिका' : 'Baseline results table'}
+              >
                 <table class="ledger-table">
                   <thead>
                     <tr>
@@ -156,7 +169,7 @@ function TestsetApp() {
                     </tr>
                   </tbody>
                 </table>
-              </div>
+              </section>
               <p class="note-text">
                 Metric: Levenshtein edit distance ÷ truth length against <code>normal</code> after NFC, with
                 spaces, punctuation and nukta removed. Missing lines count as 100% wrong.
@@ -241,7 +254,12 @@ function TestsetApp() {
                     Macro CER: {(scored.average * 100).toFixed(2)}% · Pooled:{' '}
                     {(scored.pooled * 100).toFixed(2)}%
                   </p>
-                  <div class="table-scroll">
+                  <section
+                    class="table-scroll"
+                    // biome-ignore lint/a11y/noNoninteractiveTabindex: keyboard-scrollable table for WCAG 2.2 AA
+                    tabIndex={0}
+                    aria-label={lang === 'hi' ? 'स्कोर तालिका' : 'Score results table'}
+                  >
                     <table class="ledger-table">
                       <thead>
                         <tr>
@@ -266,7 +284,7 @@ function TestsetApp() {
                         ))}
                       </tbody>
                     </table>
-                  </div>
+                  </section>
                 </div>
               )}
             </section>

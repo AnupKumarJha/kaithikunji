@@ -42,13 +42,13 @@ function SheetApp() {
   const sheetRef = useRef<HTMLDivElement>(null);
   const [sheetPxW, setSheetPxW] = useState(960);
 
-  // Start resting on line 4 (index 3), over "बदमाशी" (word index 6)
+  // Start resting on line 4 (index 3), centered on "बदमाशी" (word index 6)
   const initialLine = xiiiLens.lines[3]!;
   const initialWord = initialLine.words[6]!;
   const [cursor, setCursor] = useState({
     lineIdx: 3,
     wordIdx: 6,
-    sheetX: initialWord.x + initialWord.width / 2,
+    sheetX: initialWord.x + initialWord.width * 0.56,
   });
 
   const [selectedWord, setSelectedWord] = useState<{ lineIdx: number; wordIdx: number } | null>(null);
@@ -230,7 +230,7 @@ function SheetApp() {
   const small = sheetPxW < 520;
   const s = sheetPxW / SHEET_W;
   const R = small ? 84 : 136;
-  const mag = small ? 0.44 : 0.62;
+  const mag = small ? 0.39 : 0.62;
   const handleLen = small ? Math.round(R * 0.85) : 148;
   const ly = (activeLine.y0 + activeLine.y1) / 2;
   const cx = Math.max(0, Math.min(sheetPxW, cursor.sheetX * s));
@@ -746,6 +746,14 @@ function SheetApp() {
               <dd>{activeLine.written}</dd>
               <dt>{T.printed1881[lang]}</dt>
               <dd style={{ fontSize: '18px', fontFamily: 'var(--font-body)' }}>{activeLine.roman}</dd>
+              {!small && activeEnChunk && (
+                <>
+                  <dt>{lang === 'hi' ? '1881 अंग्रेज़ी' : '1881 English'}</dt>
+                  <dd style={{ fontSize: '16px', fontFamily: 'var(--font-body)', lineHeight: 1.5 }}>
+                    {activeEnChunk.text}
+                  </dd>
+                </>
+              )}
             </dl>
             {activeLine.doubts.length > 0 && (
               <div class="doubt-box" style={{ fontSize: '16px', padding: '10px 12px' }}>
@@ -753,12 +761,16 @@ function SheetApp() {
                 {activeLine.doubts.map((d) => `${d.written} (${d.could_be.join(' / ')})`).join('; ')}
               </div>
             )}
-            <a class="btn" href="./bench" style={{ width: '100%' }}>
-              {T.openPaper[lang]}
-            </a>
-            <p class="note-text" style={{ margin: '8px 0 0' }}>
-              {T.privacy[lang]}
-            </p>
+            {!small && (
+              <>
+                <a class="btn" href="./bench" style={{ width: '100%' }}>
+                  {T.openPaper[lang]}
+                </a>
+                <p class="note-text" style={{ margin: '8px 0 0' }}>
+                  {T.privacy[lang]}
+                </p>
+              </>
+            )}
             <button
               type="button"
               class="btn-link"

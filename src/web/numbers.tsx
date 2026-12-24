@@ -202,29 +202,49 @@ function NumbersApp() {
               ))}
             </div>
 
-            {/* Real 1881 Plate IV cut-out when showing a plate example */}
-            {plateItem && (
-              <div
-                style={{ marginBottom: '16px', paddingBottom: '12px', borderBottom: '1px solid var(--rule)' }}
-              >
-                <div
-                  style={{
-                    height: '68px',
-                    width: `${Math.min(320, Math.round((plateItem.width / Math.max(1, plateItem.height)) * 68))}px`,
-                    background: 'var(--ink)',
-                    WebkitMask: `url(./media/numbers/${plateItem.file}) 0 0 / 100% 100% no-repeat`,
-                    mask: `url(./media/numbers/${plateItem.file}) 0 0 / 100% 100% no-repeat`,
-                  }}
-                  role="img"
-                  aria-label={`Plate IV 1881: ${plateItem.label}`}
-                />
-                <p class="note-text" style={{ margin: '6px 0 0' }}>
-                  {lang === 'hi'
-                    ? `1881 प्लेट IV का नमूना: ${plateItem.label}`
-                    : `1881 Plate IV example: ${plateItem.label}`}
-                </p>
+            {/* Real 1881 Plate IV cut-out + immediate live decoded headline above the pad */}
+            <div
+              style={{ marginBottom: '14px', paddingBottom: '12px', borderBottom: '2px solid var(--ink)' }}
+            >
+              {plateItem && (
+                <div style={{ marginBottom: '8px' }}>
+                  <div
+                    style={{
+                      height: '62px',
+                      width: `${Math.min(320, Math.round((plateItem.width / Math.max(1, plateItem.height)) * 62))}px`,
+                      background: 'var(--ink)',
+                      WebkitMask: `url(./media/numbers/${plateItem.file}) 0 0 / 100% 100% no-repeat`,
+                      mask: `url(./media/numbers/${plateItem.file}) 0 0 / 100% 100% no-repeat`,
+                    }}
+                    role="img"
+                    aria-label={`Plate IV 1881: ${plateItem.label}`}
+                  />
+                  <p class="note-text" style={{ margin: '4px 0 0', fontSize: '15px' }}>
+                    {lang === 'hi'
+                      ? `1881 प्लेट IV का नमूना: ${plateItem.label}`
+                      : `1881 Plate IV example: ${plateItem.label}`}
+                  </p>
+                </div>
+              )}
+              <div class="answer-large tabular" aria-live="polite">
+                {tab === 'land' && landRes?.readings.length
+                  ? landRes.readings.map((r) => fmtLand(r.value, lang)).join('  /  ')
+                  : tab === 'money' && moneyRes?.readings.length
+                    ? moneyRes.readings.map((r) => fmtMoney(r.value, lang)).join('  /  ')
+                    : tab === 'weight' && weightRes?.readings.length
+                      ? weightRes.readings
+                          .filter((r) => !r.regional)
+                          .map((r) => fmtWeight(r.value, lang))
+                          .join('  /  ')
+                      : '—'}
               </div>
-            )}
+              {((tab === 'land' && (landRes?.readings.length ?? 0) > 1) ||
+                (tab === 'weight' && (weightRes?.readings.filter((r) => !r.regional).length ?? 0) > 1)) && (
+                <p class="doubt-label" style={{ margin: '4px 0 0' }}>
+                  {T.twoReadings[lang]}
+                </p>
+              )}
+            </div>
 
             {/* Current marks display (Unicode + editable shorthand) */}
             <div
