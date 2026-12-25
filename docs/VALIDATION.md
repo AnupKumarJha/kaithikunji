@@ -55,8 +55,8 @@ Scored against regenerated `normal` after NFC with spaces, punctuation, symbols,
 
 | Baseline                                               | `dev` macro CER (7 hands) | `test` macro CER (18 hands) | `test` pooled CER |
 | ------------------------------------------------------ | ------------------------: | --------------------------: | ----------------: |
-| `one-to-one` (AI-read written letters)                 |                    11.79% |                      11.54% |            10.71% |
-| `kunji-first` (first dictionary word; cues skip names) |                    12.16% |                      11.83% |            11.46% |
+| `one-to-one` (AI-read written letters)                 |                    14.06% |                      11.54% |            12.37% |
+| `kunji-first` (first dictionary word; cues skip names) |                    15.42% |                      11.83% |            12.56% |
 | `empty` (scorer sanity check)                          |                   100.00% |                     100.00% |           100.00% |
 
 Note that `kunji-first` scores slightly _worse_ than `one-to-one` against Grierson's `normal` (11.83% vs 11.54% on `test`) for the same reason noted in §3.1: Grierson's transliteration preserves older historical spellings that the modern Hindi lexicon modernises.

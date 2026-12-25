@@ -4,14 +4,14 @@
 
 An offline, Hindi-first workbench for families, learners, and developers to read historical Kaithi handwriting letter by letter, decode old Bihar land and money marks, and benchmark Kaithi readers on an open test set — with nothing uploaded from the device.
 
-**Site address for release** https://kaithikunji.vercel.app
+**Live site:** https://kaithikunji.vercel.app
 
 ![Kaithi Kunji reading glass over the 1880 Patna petition](docs/screenshot.png)
 
 ## Try it in 60 seconds
 
 - **Site (works offline after first visit):** Open https://kaithikunji.vercel.app and drag the reading glass across the 1 November 1880 Patna petition (Plate XIII) to compare the ink with an AI Hindi draft; compare five scribes on `/hands`; decode `10 bigha 16 kattha 6 dhur` on `/numbers`; or open your own photograph privately on `/bench`.
-- **Command line** (tested with Node 24 and npm, using the release Git repository)
+- **Command line** (Node 20+):
 
   ```bash
   npx github:AnupKumarJha/kaithikunji read लीखा पकर मे
@@ -64,7 +64,7 @@ The dictionary method scores **worse** than direct conversion on whole lines. In
 ## Limits and misuse
 
 - **A reading aid, not a certified translation.** Do not use Kaithi Kunji to settle land disputes or file court claims. Bench printouts and exports preserve marked doubts. Automatic cues miss most names. Select name mode yourself. For a certified translation, ask your district revenue office; a news report of 30 January 2026 ([Patna Press](https://patnapress.com/bihar-katthi-script-translation-service-launch/)) mentions 29 state-empanelled translators at Rs 220 per page (we have not used that service).
-- **Not a photo-to-text OCR tool.** On `/bench`, you trace or pick letters yourself; the site processes your photograph locally. Downloaded JSON includes a working photo. Erase stored work on shared devices and protect downloaded files.
+- **Study aid and reference, not an automatic reader.** Today Kaithi Kunji is a study aid and reference with a private workbench; it does not read an unknown document by itself. In our degraded-plate trial (darkened, tilted Plate XIV without the printed answer), a reviewer could identify only three letters (`ह`, and tentatively `र` and `म`) before consulting the reference. On `/bench`, you trace or pick letters yourself; the site processes your photograph locally. Downloaded JSON includes a working photo. Erase stored work on shared devices and protect downloaded files.
 - **No human Kaithi expert has checked this yet.** AI models drafted the positions, transcriptions, modern Hindi and interface copy. A native speaker still needs to review the Hindi — see [docs/PROVENANCE.md](docs/PROVENANCE.md), [docs/VALIDATION.md](docs/VALIDATION.md), and [docs/LIMITS.md](docs/LIMITS.md).
 
 ## Context and other Kaithi tools
