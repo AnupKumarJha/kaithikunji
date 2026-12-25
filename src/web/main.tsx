@@ -8,20 +8,18 @@ import {
   findAgain,
   type Lexicon,
   type PageShapes,
-  RULES,
-  type RuleId,
   readWord,
   type WordResult,
 } from '../core/index.ts';
 import { loadLexicon } from '../data/lexicon.ts';
 import { Doubts, Draft } from './Evidence.tsx';
 import './bahi.css';
-import { T, useLang } from './i18n.ts';
+import { InkWord } from './InkWord.tsx';
+import { listNote, ruleReasons, T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 import { LedgerRules } from './LedgerRules.tsx';
 import { WrongModal } from './WrongModal.tsx';
 
-const RULE_BY_ID = new Map(RULES.map((r) => [r.id, r]));
 const SHEET_W = xiiiLens.width; // 2336
 const SHEET_H = xiiiLens.height; // 1703
 
@@ -56,6 +54,7 @@ function SheetApp() {
   const [lexicon, setLexicon] = useState<Lexicon | null>(null);
   const [showAllReadings, setShowAllReadings] = useState(false);
   const [spotHits, setSpotHits] = useState<SpotHit[] | null>(null);
+  const [pickedHit, setPickedHit] = useState<number | null>(null);
   const [spotting, setSpotting] = useState(false);
   const pageShapesRef = useRef<PageShapes | null>(null);
   const [wrongTarget, setWrongTarget] = useState<{ lineId: string; text: string } | null>(null);
@@ -157,6 +156,7 @@ function SheetApp() {
 
   const runWhereElse = async (wordBox: Box) => {
     setSpotting(true);
+    setPickedHit(null);
     try {
       let shapes = pageShapesRef.current;
       if (!shapes) {
@@ -206,6 +206,23 @@ function SheetApp() {
     }
   };
 
+  const lineAt = (y: number) =>
+    xiiiLens.lines.reduce(
+      (best, ln, i) => {
+        const d = Math.abs((ln.y0 + ln.y1) / 2 - y);
+        return d < best.d ? { i, d } : best;
+      },
+      { i: 0, d: Number.POSITIVE_INFINITY },
+    ).i;
+  /** Marks one of the found places on the sheet and brings the sheet into view. */
+  const showHit = (idx: number) => {
+    const box = spotHits?.[idx]?.box;
+    if (!box) return;
+    setPickedHit(idx);
+    setCursor({ lineIdx: lineAt(box.y + box.height / 2), wordIdx: 0, sheetX: box.x + box.width / 2 });
+    sheetRef.current?.scrollIntoView({ block: 'center' });
+  };
+
   const small = sheetPxW < 520;
   const s = sheetPxW / SHEET_W;
   const R = small ? 73 : 125;
@@ -233,9 +250,9 @@ function SheetApp() {
     <Layout page="sheet" lang={lang} onToggleLang={toggleLang}>
       <div class="leaf">
         <LedgerRules columnWidth={270} />
-        <h1 class="purpose-heading">{T.purpose[lang]}</h1>
+        <h1 class="purpose-heading">{small ? T.purposeShort[lang] : T.purpose[lang]}</h1>
         <p class="lead">
-          {T.lead[lang]} <Draft lang={lang} />
+          {small ? T.leadShort[lang] : T.lead[lang]} <Draft lang={lang} short={small} />
         </p>
 
         <div class="ledger-grid">
@@ -307,17 +324,7 @@ function SheetApp() {
                     type="button"
                     onClick={(ev) => {
                       ev.stopPropagation();
-                      const hitY = hit.box.y + hit.box.height / 2;
-                      let li = 0;
-                      let bd = Number.POSITIVE_INFINITY;
-                      xiiiLens.lines.forEach((ln, i) => {
-                        const d = Math.abs((ln.y0 + ln.y1) / 2 - hitY);
-                        if (d < bd) {
-                          bd = d;
-                          li = i;
-                        }
-                      });
-                      setCursor({ lineIdx: li, wordIdx: 0, sheetX: hit.box.x + hit.box.width / 2 });
+                      showHit(idx);
                     }}
                     style={{
                       position: 'absolute',
@@ -325,8 +332,8 @@ function SheetApp() {
                       top: `${(hit.box.y / SHEET_H) * 100}%`,
                       width: `${(hit.box.width / SHEET_W) * 100}%`,
                       height: `${(hit.box.height / SHEET_H) * 100}%`,
-                      border: '2.5px solid var(--stamp)',
-                      background: 'color-mix(in srgb, var(--stamp) 14%, transparent)',
+                      border: `${idx === pickedHit ? 4 : 2.5}px solid var(--stamp)`,
+                      background: `color-mix(in srgb, var(--stamp) ${idx === pickedHit ? 30 : 14}%, transparent)`,
                       borderRadius: '2px',
                       padding: 0,
                       cursor: 'pointer',
@@ -351,9 +358,10 @@ function SheetApp() {
                   </button>
                 ))}
 
-              {/* Reading glass handle */}
+              {/* Reading glass handle. The glass stays off the sheet while look-alike places are marked on it. */}
               <div
                 style={{
+                  display: spotHits?.length ? 'none' : undefined,
                   position: 'absolute',
                   left: `${cx + R * 0.62 - 7}px`,
                   top: `${cy + R * 0.74}px`,
@@ -416,6 +424,7 @@ function SheetApp() {
                   draggingRef.current = false;
                 }}
                 style={{
+                  display: spotHits?.length ? 'none' : undefined,
                   position: 'absolute',
                   left: 0,
                   top: 0,
@@ -432,14 +441,16 @@ function SheetApp() {
                 }}
               >
                 <div class="glass-word" aria-hidden="true">
-                  <span
-                    style={{
-                      width: activeWord.width * mag + 'px',
-                      height: activeWord.height * mag + 'px',
-                      background: 'var(--ink)',
-                      mask: `url(${inkSrc}) ${-activeWord.x * mag}px ${-activeWord.y * mag}px / ${SHEET_W * mag}px ${SHEET_H * mag}px no-repeat`,
-                    }}
-                  />
+                  <span>
+                    <InkWord
+                      src={inkSrc}
+                      sheetWidth={SHEET_W}
+                      box={activeWord}
+                      neighbours={activeLine.words}
+                      scale={mag}
+                      pad={activeWord.height * 0.16}
+                    />
+                  </span>
                   <span
                     style={{
                       fontSize: Math.min(R * 0.43, (R * 2.7) / ([...activeWord.modern].length + 1)) + 'px',
@@ -451,6 +462,12 @@ function SheetApp() {
                 </div>
               </div>
             </div>
+
+            {small && (
+              <a class="btn" href="./bench" style={{ width: '100%' }}>
+                {T.openPaper[lang]}
+              </a>
+            )}
 
             {/* Reading strip directly under the sheet */}
             <div class="rule-top" style={{ maxWidth: '1060px' }}>
@@ -498,18 +515,6 @@ function SheetApp() {
                 </p>
               )}
 
-              {/* Phone primary CTA visible above the fold */}
-              {small && (
-                <div style={{ marginTop: '14px' }}>
-                  <a class="btn" href="./bench">
-                    {T.openPaper[lang]}
-                  </a>
-                  <p class="note-text" style={{ margin: '6px 0 0' }}>
-                    {T.privacy[lang]}
-                  </p>
-                </div>
-              )}
-
               {/* Word detail panel */}
               {inspectedWord && inspectedLine && (
                 <section
@@ -544,28 +549,17 @@ function SheetApp() {
                     </button>
                   </div>
 
-                  {/* Enlarged ink crop of the word */}
+                  {/* Enlarged ink of the word, with its neighbours pale */}
                   <div
-                    style={{
-                      marginTop: '12px',
-                      height: '76px',
-                      width: `${Math.min(340, Math.max(120, Math.round((inspectedWord.width / inspectedWord.height) * 76)))}px`,
-                      overflow: 'hidden',
-                      position: 'relative',
-                      borderBottom: '1px solid var(--rule)',
-                    }}
+                    style={{ marginTop: '12px', paddingBottom: '6px', borderBottom: '1px solid var(--rule)' }}
                   >
-                    <div
-                      style={{
-                        position: 'absolute',
-                        left: `${-Math.round((inspectedWord.x * 76) / inspectedWord.height)}px`,
-                        top: `${-Math.round((inspectedWord.y * 76) / inspectedWord.height)}px`,
-                        width: `${Math.round((SHEET_W * 76) / inspectedWord.height)}px`,
-                        height: `${Math.round((SHEET_H * 76) / inspectedWord.height)}px`,
-                        background: 'var(--ink)',
-                        WebkitMask: 'url(./media/ink/XIII-2336.webp) 0 0 / 100% 100% no-repeat',
-                        mask: 'url(./media/ink/XIII-2336.webp) 0 0 / 100% 100% no-repeat',
-                      }}
+                    <InkWord
+                      src="./media/ink/XIII-2336.webp"
+                      sheetWidth={SHEET_W}
+                      box={inspectedWord}
+                      neighbours={inspectedLine.words}
+                      scale={Math.min(76 / inspectedWord.height, 300 / inspectedWord.width)}
+                      pad={inspectedWord.height * 0.2}
                     />
                   </div>
 
@@ -608,33 +602,20 @@ function SheetApp() {
                               ) : (
                                 <span class="note-text">
                                   {r.rules.length > 0
-                                    ? r.rules
-                                        .map((id: RuleId) => {
-                                          const info = RULE_BY_ID.get(id);
-                                          if (!info) return id;
-                                          const obs =
-                                            info.basis === 'observed'
-                                              ? lang === 'hi'
-                                                ? ' (हमारा अवलोकन)'
-                                                : ' (observed)'
-                                              : '';
-                                          return `${id}: ${info.reason[lang]}${obs}`;
-                                        })
-                                        .join(' · ')
+                                    ? ruleReasons(r.rules, lang)
                                     : lang === 'hi'
                                       ? 'नुक़्ता / चंद्रबिंदु का अंतर'
                                       : 'Nukta or nasal mark difference'}
+                                  {r.maybeMisprint && <em> ({T.maybeMisprint[lang]})</em>}
                                 </span>
                               )}
                             </li>
                           ),
                         )}
                       </ul>
-                      {wordAnalysis.readings.length <= 1 && (
-                        <p class="note-text" style={{ marginTop: '6px' }}>
-                          {T.notInList[lang]}
-                        </p>
-                      )}
+                      <p class="note-text" style={{ marginTop: '6px' }}>
+                        {listNote(wordAnalysis, lang)}
+                      </p>
                       {!showAllReadings && wordAnalysis.readings.length > 4 && (
                         <button type="button" class="btn-link" onClick={() => setShowAllReadings(true)}>
                           {lang === 'hi' ? 'और दिखाइए' : 'Show more'}
@@ -686,6 +667,30 @@ function SheetApp() {
                           ? 'ऐसी और जगह नहीं मिली। शब्द कहीं और अलग ढंग से लिखा हो सकता है।'
                           : 'No other look-alike place found on this sheet.'}
                     </p>
+                  )}
+                  {spotHits && spotHits.length > 0 && (
+                    <div class="hit-row">
+                      {spotHits.map((hit, idx) => (
+                        <button
+                          key={`${hit.box.x}-${hit.box.y}`}
+                          type="button"
+                          class="btn-plain"
+                          aria-pressed={idx === pickedHit}
+                          onClick={() => showHit(idx)}
+                        >
+                          <InkWord
+                            src="./media/ink/XIII-1200.webp"
+                            sheetWidth={SHEET_W}
+                            box={hit.box}
+                            scale={Math.min(40 / hit.box.height, 120 / hit.box.width)}
+                            pad={hit.box.height * 0.1}
+                          />
+                          <span>
+                            {T.line[lang]} {xiiiLens.lines[lineAt(hit.box.y + hit.box.height / 2)]?.n}
+                          </span>
+                        </button>
+                      ))}
+                    </div>
                   )}
                 </section>
               )}

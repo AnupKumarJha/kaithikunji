@@ -17,7 +17,7 @@ import {
   weightInKg,
 } from '../core/index.ts';
 import './bahi.css';
-import { type Lang, T, useLang } from './i18n.ts';
+import { type Lang, T, useLang, valueHi } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 
 type Tab = 'land' | 'money' | 'weight' | 'date';
@@ -255,7 +255,7 @@ function NumbersApp() {
                   />
                   <p class="note-text" style={{ margin: '4px 0 0', fontSize: '15px' }}>
                     {lang === 'hi'
-                      ? `1881 प्लेट IV का नमूना: ${plateItem.label}`
+                      ? `1881 प्लेट IV का नमूना: ${valueHi(plateItem.label)}`
                       : `1881 Plate IV example: ${plateItem.label}`}
                   </p>
                 </div>

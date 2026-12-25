@@ -6,12 +6,11 @@ import practiceBundle from '../../data/practice/items.json';
 import { type Mark, markAnswer, RULES } from '../core/index.ts';
 import { Doubts, Draft } from './Evidence.tsx';
 import './bahi.css';
-import { T, useLang } from './i18n.ts';
+import { InkWord } from './InkWord.tsx';
+import { ruleReasons, T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 
 type Level = 'word' | 'letter' | 'line';
-
-const RULE_BY_ID = new Map(RULES.map((r) => [r.id, r]));
 
 // Curated word items from Plate XIII (starting with easy clear words)
 const WORD_ITEMS = xiiiLens.lines
@@ -51,6 +50,13 @@ const LETTER_ITEMS = lettersIndex.filter(
     x.devanagari >= 'अ' &&
     x.devanagari <= 'ह',
 );
+
+const HAND_STYLE: Record<string, { hi: string; en: string }> = {
+  kayathi: { hi: 'कैथी', en: 'Kaithi' },
+  tirhuti: { hi: 'तिरहुती कैथी', en: 'Tirhuti Kaithi' },
+  bhojpuri: { hi: 'भोजपुरी कैथी', en: 'Bhojpuri Kaithi' },
+  magahi: { hi: 'मगही कैथी', en: 'Magahi Kaithi' },
+};
 
 const QUICK_KEYS = [
   'क',
@@ -265,8 +271,8 @@ function PracticeApp() {
           <section>
             <p class="note-text" style={{ marginTop: 0 }}>
               {lang === 'hi'
-                ? `यह कौन-सा अक्षर है? (${letterItem.style}, ${letterItem.source})`
-                : `Which letter is this? (${letterItem.style}, ${letterItem.source})`}
+                ? `यह कौन-सा अक्षर है? (${HAND_STYLE[letterItem.style]?.hi ?? ''}, ${letterItem.source.split(',')[0]?.replace('Plate', 'प्लेट')})`
+                : `Which letter is this? (${HAND_STYLE[letterItem.style]?.en ?? ''}, ${letterItem.source.split(',')[0]})`}
             </p>
             <div
               style={{
@@ -343,26 +349,14 @@ function PracticeApp() {
 
             {/* Ink display */}
             {level === 'word' ? (
-              <div
-                style={{
-                  height: '92px',
-                  width: `${Math.min(380, Math.max(120, Math.round((wordItem.width / wordItem.height) * 92)))}px`,
-                  overflow: 'hidden',
-                  position: 'relative',
-                  margin: '12px 0 18px',
-                }}
-              >
-                <div
-                  style={{
-                    position: 'absolute',
-                    left: `${-Math.round((wordItem.x * 92) / wordItem.height)}px`,
-                    top: `${-Math.round((wordItem.y * 92) / wordItem.height)}px`,
-                    width: `${Math.round((xiiiLens.width * 92) / wordItem.height)}px`,
-                    height: `${Math.round((xiiiLens.height * 92) / wordItem.height)}px`,
-                    background: 'var(--ink)',
-                    WebkitMask: 'url(./media/ink/XIII-2336.webp) 0 0 / 100% 100% no-repeat',
-                    mask: 'url(./media/ink/XIII-2336.webp) 0 0 / 100% 100% no-repeat',
-                  }}
+              <div style={{ margin: '12px 0 18px' }}>
+                <InkWord
+                  src="./media/ink/XIII-2336.webp"
+                  sheetWidth={xiiiLens.width}
+                  box={wordItem}
+                  neighbours={xiiiLens.lines.find((l) => l.id === wordItem.lineId)?.words}
+                  scale={Math.min(92 / wordItem.height, 300 / wordItem.width)}
+                  pad={wordItem.height * 0.2}
                 />
               </div>
             ) : (
@@ -543,14 +537,7 @@ function PracticeApp() {
                 </p>
                 {checked.marks.some((m) => m.rule) && (
                   <p class="note-text" style={{ margin: '0 0 10px' }}>
-                    {checked.marks
-                      .filter((m) => m.rule)
-                      .map((m) => {
-                        const r = m.rule ? RULE_BY_ID.get(m.rule) : null;
-                        return r ? `${r.id}: ${r.reason[lang]}` : '';
-                      })
-                      .filter(Boolean)
-                      .join(' · ')}
+                    {ruleReasons([...new Set(checked.marks.flatMap((m) => m.rule ?? []))], lang)}
                   </p>
                 )}
                 <button type="button" class="btn" onClick={nextItem}>

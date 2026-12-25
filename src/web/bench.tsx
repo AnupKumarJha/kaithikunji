@@ -3,12 +3,14 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import lettersIndex from '../../data/letters/index.json';
 import lookalikesData from '../../data/letters/lookalikes.json';
 import practiceBundle from '../../data/practice/items.json';
+import visionResults from '../../data/results/vision.json';
 import {
   type Box,
   CERTIFIED_EN,
   CERTIFIED_HI,
-  countDoubts,
+  countUnread,
   describePage,
+  doubtSummary,
   doubtText,
   editWritten,
   findAgain,
@@ -25,8 +27,6 @@ import {
   type Point,
   parseTranscript,
   type Quantity,
-  RULES,
-  type RuleId,
   readWord,
   suggestBreaks,
   type Template,
@@ -38,17 +38,19 @@ import {
   type WordChoice,
 } from '../core/index.ts';
 import { loadLexicon } from '../data/lexicon.ts';
+import { CropBox } from './CropBox.tsx';
 import { Draft } from './Evidence.tsx';
-import { autoTilt, bandsFor, checkedPhoto, straighten, whole } from './photo.ts';
+import { autoEdges, autoTilt, bandsFor, checkedPhoto, straighten, whole } from './photo.ts';
 import './bahi.css';
-import { T, useLang } from './i18n.ts';
+import { listNote, ruleReasons, T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 import { LedgerRules } from './LedgerRules.tsx';
 
 type Step = 'photo' | 'straighten' | 'lines' | 'read';
 
-const RULE_BY_ID = new Map(RULES.map((r) => [r.id, r]));
 const MAX_UPLOAD_BYTES = 40 * 1024 * 1024;
+/** Look-alikes are offered five at a time. */
+const MATCHES_SHOWN = 5;
 const VOWEL_SIGNS = ['ा', 'ि', 'ी', 'ु', 'ू', 'े', 'ै', 'ो', 'ौ', 'ं', 'ँ', '्'];
 const CHART_LETTERS = [
   'अ',
@@ -295,7 +297,9 @@ function BenchApp() {
   const traceStrokesRef = useRef<Point[][]>([]);
   const drawingRef = useRef(false);
   const [traceMatches, setTraceMatches] = useState<MatchResult[]>([]);
+  const [matchesShown, setMatchesShown] = useState(MATCHES_SHOWN);
   const [traceHint, setTraceHint] = useState<string | null>(null);
+  const wordBarRef = useRef<HTMLDivElement>(null);
 
   const resetView = () => {
     setActiveLineIdx(0);
@@ -390,15 +394,40 @@ function BenchApp() {
     const timer = setTimeout(
       () =>
         setPreview(
-          straighten(img, quarterTurn + fineTilt, edges, contrast, bwMode, 800).toDataURL('image/jpeg', 0.91),
+          straighten(img, quarterTurn + fineTilt, whole, contrast, bwMode, 800).toDataURL('image/jpeg', 0.91),
         ),
       70,
     );
     return () => clearTimeout(timer);
-  }, [step, imageDims, quarterTurn, fineTilt, edges, contrast, bwMode]);
+  }, [step, imageDims, quarterTurn, fineTilt, contrast, bwMode]);
+
+  // The crop frame belongs to the picture, so it turns with it.
+  const quarterRight = () => {
+    setQuarterTurn((q) => (q + 90) % 360);
+    setEdges((e) => ({ top: e.left, right: e.top, bottom: e.right, left: e.bottom }));
+  };
+  const quarterLeft = () => {
+    setQuarterTurn((q) => (q + 270) % 360);
+    setEdges((e) => ({ top: e.right, left: e.top, bottom: e.left, right: e.bottom }));
+  };
 
   const activeLine = transcript.lines[activeLineIdx];
   const activeWord = activeLine?.words[activeWordIdx] ?? null;
+
+  const goToLine = (idx: number) => {
+    clearTrace();
+    setSpotHits(null);
+    setActiveLineIdx(idx);
+    setActiveWordIdx(0);
+  };
+
+  // Keep the word being typed in view in the one-row word bar, without moving the page.
+  useEffect(() => {
+    const bar = wordBarRef.current;
+    const chip = bar?.children[activeWordIdx] as HTMLElement | undefined;
+    if (bar && chip)
+      bar.scrollLeft = chip.offsetLeft - bar.offsetLeft - (bar.clientWidth - chip.offsetWidth) / 2;
+  }, [activeWordIdx, activeWord?.written, activeLineIdx]);
 
   // Render active line crop on the line canvas
   useEffect(() => {
@@ -483,7 +512,9 @@ function BenchApp() {
       setImageUrl(dataUrl);
       setIsSample(false);
       setImageDims({ w: nw, h: nh });
-      setFineTilt(autoTilt(c));
+      const tilt = autoTilt(c);
+      setFineTilt(tilt);
+      setEdges(autoEdges(c, tilt));
       setTranscript({
         version: 1,
         title: file.name.replace(/\.[^.]+$/, ''),
@@ -544,6 +575,7 @@ function BenchApp() {
   const clearTrace = () => {
     traceStrokesRef.current = [];
     setTraceMatches([]);
+    setMatchesShown(MATCHES_SHOWN);
     setTraceHint(null);
     const c = traceCanvasRef.current;
     const ctx = c?.getContext('2d');
@@ -610,7 +642,10 @@ function BenchApp() {
     setTraceHint(null);
     const shape = makeShape(allPts);
     if (!shape) return;
-    loadTemplates().then((tpls) => setTraceMatches(matchLetter(shape, tpls, 5)));
+    loadTemplates().then((tpls) => {
+      setMatchesShown(MATCHES_SHOWN);
+      setTraceMatches(matchLetter(shape, tpls, 3 * MATCHES_SHOWN));
+    });
   };
 
   // Mutate active word in transcript
@@ -795,7 +830,7 @@ function BenchApp() {
     });
   };
 
-  const doubtsCount = countDoubts(transcript);
+  const summary = doubtSummary(transcript, lang);
 
   return (
     <Layout page="bench" lang={lang} onToggleLang={toggleLang}>
@@ -819,11 +854,7 @@ function BenchApp() {
                   {transcript.title || (lang === 'hi' ? 'कैथी काग़ज़ की पढ़ाई' : 'Kaithi paper reading')}
                 </h1>
 
-                <p style={{ margin: '0 0 12pt' }}>
-                  {lang === 'hi'
-                    ? `इस पढ़ाई में ${doubtsCount} शक हैं।`
-                    : `This reading contains ${doubtsCount} doubt${doubtsCount === 1 ? '' : 's'}.`}
-                </p>
+                <p style={{ margin: '0 0 12pt' }}>{summary}</p>
                 <p>
                   {new Date().toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN')}{' '}
                   {transcript.aiDraft && <Draft lang={lang} />}
@@ -922,14 +953,14 @@ function BenchApp() {
               </span>
             </div>
 
-            {transcript.aiDraft && <Draft lang={lang} />}
-            <div class="note-text">
-              {T.warning[lang]}{' '}
+            {transcript.aiDraft && <Draft lang={lang} short />}
+            <details class="note-text bench-notice">
+              <summary>{T.warning[lang]}</summary>
+              {T.honestLimit[lang]}{' '}
               {lang === 'hi'
                 ? 'साझा फ़ोन पर काम के बाद फ़ोटो मिटा दीजिए।'
-                : 'Erase your photo after use on a shared device.'}{' '}
-              {T.honestLimit[lang]}
-            </div>
+                : 'Erase your photo after use on a shared device.'}
+            </details>
             {photoError && <div class="doubt-box">{photoError}</div>}
 
             {/* 4-step bar */}
@@ -1004,27 +1035,20 @@ function BenchApp() {
             {/* STEP 2: STRAIGHTEN & CONTRAST */}
             {step === 'straighten' && (
               <section>
-                <div
-                  style={{
-                    display: 'flex',
-                    flexWrap: 'wrap',
-                    gap: '10px 18px',
-                    alignItems: 'center',
-                    marginBottom: '12px',
-                  }}
-                >
-                  <button
-                    type="button"
-                    class="btn-plain"
-                    onClick={() => setQuarterTurn((q) => (q + 270) % 360)}
-                  >
+                <p class="body-copy">
+                  {lang === 'hi'
+                    ? 'नीले चौखटे के कोने खींचकर लिखावट के किनारों पर रखिए। चौखटे के बाहर की मेज़, उँगली या छपी लाइन नहीं पढ़ी जाएगी।'
+                    : 'Drag the corners of the blue frame to the edges of the writing. Table, fingers or print outside the frame are left out.'}
+                </p>
+                <CropBox src={preview || imageUrl} edges={edges} onChange={setEdges} lang={lang} />
+                <div class="bench-tools">
+                  <button type="button" class="btn" onClick={detectLinesNow}>
+                    {lang === 'hi' ? 'लाइनें खोजिए →' : 'Find lines →'}
+                  </button>
+                  <button type="button" class="btn-plain" onClick={quarterLeft}>
                     {lang === 'hi' ? '↺ 90° बाएँ' : '↺ 90° left'}
                   </button>
-                  <button
-                    type="button"
-                    class="btn-plain"
-                    onClick={() => setQuarterTurn((q) => (q + 90) % 360)}
-                  >
+                  <button type="button" class="btn-plain" onClick={quarterRight}>
                     {lang === 'hi' ? '↻ 90° दाएँ' : '↻ 90° right'}
                   </button>
                   <button
@@ -1035,11 +1059,7 @@ function BenchApp() {
                   >
                     {lang === 'hi' ? 'काला-सफ़ेद' : 'Black & white'}
                   </button>
-                  <button type="button" class="btn" onClick={detectLinesNow}>
-                    {lang === 'hi' ? 'लाइनें खोजिए →' : 'Find lines →'}
-                  </button>
                 </div>
-
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '14px 24px', marginBottom: '14px' }}>
                   <label class="note-text">
                     {lang === 'hi' ? `झुकाव (${fineTilt.toFixed(1)}°)` : `Tilt (${fineTilt.toFixed(1)}°)`}
@@ -1068,27 +1088,6 @@ function BenchApp() {
                     />
                   </label>
                 </div>
-
-                <details>
-                  <summary>{lang === 'hi' ? 'किनारे काटिए' : 'Crop edges'}</summary>
-                  {(Object.keys(edges) as (keyof typeof edges)[]).map((side, i) => (
-                    <label key={side} style={{ display: 'block' }}>
-                      {lang === 'hi' ? ['बायाँ', 'दायाँ', 'ऊपर', 'नीचे'][i] : side} {edges[side]}%
-                      <input
-                        type="range"
-                        min="0"
-                        max="45"
-                        value={edges[side]}
-                        onInput={(e) => setEdges({ ...edges, [side]: Number(e.currentTarget.value) })}
-                      />
-                    </label>
-                  ))}
-                </details>
-                <img
-                  src={preview || imageUrl}
-                  alt={lang === 'hi' ? 'सीधी की हुई तस्वीर' : 'Straightened preview'}
-                  style={{ maxWidth: '100%', maxHeight: '520px' }}
-                />
               </section>
             )}
 
@@ -1143,7 +1142,7 @@ function BenchApp() {
                         setPrevious(null);
                       }}
                     >
-                      {lang === 'hi' ? 'वापस कीजिए (Undo)' : 'Undo'}
+                      {lang === 'hi' ? 'वापस कीजिए' : 'Undo'}
                     </button>
                   )}
                   <button type="button" class="btn" onClick={() => setStep('read')}>
@@ -1317,125 +1316,130 @@ function BenchApp() {
             )}
             {step === 'read' && activeLine && (
               <section>
-                {/* Line switcher strip */}
-                <div
-                  style={{
-                    display: 'flex',
-                    flexWrap: 'wrap',
-                    gap: '6px',
-                    alignItems: 'center',
-                    marginBottom: '10px',
-                  }}
-                >
-                  <span class="note-text">{T.line[lang]}:</span>
-                  {transcript.lines.map((_, idx) => (
+                {/* Ink and the word being typed stay on screen together while the letters below scroll. */}
+                <div class="bench-strip">
+                  <div class="line-switch">
                     <button
-                      key={idx}
                       type="button"
-                      class={`btn-plain tabular${idx === activeLineIdx ? ' active' : ''}`}
-                      style={{ minWidth: '44px', padding: '4px 10px' }}
+                      class="btn-plain"
+                      disabled={activeLineIdx === 0}
+                      aria-label={lang === 'hi' ? 'पिछली पंक्ति' : 'Previous line'}
+                      onClick={() => goToLine(activeLineIdx - 1)}
+                    >
+                      ←
+                    </button>
+                    <label>
+                      {T.line[lang]}{' '}
+                      <select
+                        class="field-input tabular"
+                        value={activeLineIdx}
+                        onChange={(e) => goToLine(Number(e.currentTarget.value))}
+                      >
+                        {transcript.lines.map((_, idx) => (
+                          <option key={idx} value={idx}>
+                            {idx + 1} / {transcript.lines.length}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    <button
+                      type="button"
+                      class="btn-plain"
+                      disabled={activeLineIdx === transcript.lines.length - 1}
+                      aria-label={lang === 'hi' ? 'अगली पंक्ति' : 'Next line'}
+                      onClick={() => goToLine(activeLineIdx + 1)}
+                    >
+                      →
+                    </button>
+                  </div>
+
+                  {/* Zoomed active line image */}
+                  <section
+                    // biome-ignore lint/a11y/noNoninteractiveTabindex: keyboard-scrollable overflow strip for WCAG 2.2 AA
+                    tabIndex={0}
+                    aria-label={lang === 'hi' ? 'चुनी हुई पंक्ति की तस्वीर' : 'Selected line image'}
+                    style={{
+                      overflowX: 'auto',
+                      maxWidth: '100%',
+                      borderTop: '2px solid var(--ink)',
+                      borderBottom: '1.5px solid var(--rule)',
+                      padding: '6px 0',
+                    }}
+                  >
+                    <div style={{ position: 'relative', width: lineWidth + 'px', height: zoom + 'px' }}>
+                      <canvas ref={lineCanvasRef} style={{ display: 'block' }} />
+                      <canvas
+                        ref={traceCanvasRef}
+                        width={lineWidth}
+                        height={zoom}
+                        style={{
+                          position: 'absolute',
+                          left: 0,
+                          top: 0,
+                          pointerEvents: drawOnPhoto ? 'auto' : 'none',
+                          background: 'transparent',
+                          touchAction: 'none',
+                          cursor: 'crosshair',
+                          display: 'block',
+                        }}
+                        onPointerDown={(e) => {
+                          const rect = (e.currentTarget as HTMLCanvasElement).getBoundingClientRect();
+                          (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+                          drawingRef.current = true;
+                          traceStrokesRef.current.push([[e.clientX - rect.left, e.clientY - rect.top]]);
+                          redrawTrace();
+                        }}
+                        onPointerMove={(e) => {
+                          if (!drawingRef.current) return;
+                          const rect = (e.currentTarget as HTMLCanvasElement).getBoundingClientRect();
+                          traceStrokesRef.current.at(-1)?.push([e.clientX - rect.left, e.clientY - rect.top]);
+                          redrawTrace();
+                        }}
+                        onPointerCancel={() => {
+                          drawingRef.current = false;
+                        }}
+                        onPointerUp={() => {
+                          if (!drawingRef.current) return;
+                          drawingRef.current = false;
+                          runTraceMatch();
+                        }}
+                      />
+                    </div>
+                  </section>
+
+                  <div class="bench-tools">
+                    <button
+                      type="button"
+                      class="btn-plain"
+                      aria-pressed={!drawOnPhoto}
+                      onClick={() => setDrawOnPhoto(false)}
+                    >
+                      {lang === 'hi' ? 'खिसकाइए' : 'Move'}
+                    </button>
+                    <button
+                      type="button"
+                      class="btn-plain"
+                      aria-pressed={drawOnPhoto}
                       onClick={() => {
-                        clearTrace();
-                        setSpotHits(null);
-                        setActiveLineIdx(idx);
-                        setActiveWordIdx(0);
+                        setDrawOnPhoto(true);
+                        setReadMode('trace');
                       }}
                     >
-                      {idx + 1}
+                      {lang === 'hi' ? 'उँगली फेरिए' : 'Trace on photo'}
                     </button>
-                  ))}
-                </div>
-
-                {/* Zoomed active line image */}
-                <section
-                  // biome-ignore lint/a11y/noNoninteractiveTabindex: keyboard-scrollable overflow strip for WCAG 2.2 AA
-                  tabIndex={0}
-                  aria-label={lang === 'hi' ? 'चुनी हुई पंक्ति की तस्वीर' : 'Selected line image'}
-                  style={{
-                    overflowX: 'auto',
-                    maxWidth: '100%',
-                    borderTop: '2px solid var(--ink)',
-                    borderBottom: '1.5px solid var(--rule)',
-                    padding: '6px 0',
-                  }}
-                >
-                  <div style={{ position: 'relative', width: lineWidth + 'px', height: zoom + 'px' }}>
-                    <canvas ref={lineCanvasRef} style={{ display: 'block' }} />
-                    <canvas
-                      ref={traceCanvasRef}
-                      width={lineWidth}
-                      height={zoom}
-                      style={{
-                        position: 'absolute',
-                        left: 0,
-                        top: 0,
-                        pointerEvents: drawOnPhoto ? 'auto' : 'none',
-                        background: 'transparent',
-                        touchAction: 'none',
-                        cursor: 'crosshair',
-                        display: 'block',
+                    <button
+                      type="button"
+                      class="btn-plain"
+                      onClick={() => {
+                        clearTrace();
+                        setZoom(zoom === 110 ? 190 : 110);
                       }}
-                      onPointerDown={(e) => {
-                        const rect = (e.currentTarget as HTMLCanvasElement).getBoundingClientRect();
-                        (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
-                        drawingRef.current = true;
-                        traceStrokesRef.current.push([[e.clientX - rect.left, e.clientY - rect.top]]);
-                        redrawTrace();
-                      }}
-                      onPointerMove={(e) => {
-                        if (!drawingRef.current) return;
-                        const rect = (e.currentTarget as HTMLCanvasElement).getBoundingClientRect();
-                        traceStrokesRef.current.at(-1)?.push([e.clientX - rect.left, e.clientY - rect.top]);
-                        redrawTrace();
-                      }}
-                      onPointerCancel={() => {
-                        drawingRef.current = false;
-                      }}
-                      onPointerUp={() => {
-                        if (!drawingRef.current) return;
-                        drawingRef.current = false;
-                        runTraceMatch();
-                      }}
-                    />
+                    >
+                      {zoom === 110 ? '＋' : '−'} {lang === 'hi' ? 'आकार' : 'Zoom'}
+                    </button>
                   </div>
-                </section>
-
-                <div class="bench-tools">
-                  <button
-                    type="button"
-                    class="btn-plain"
-                    aria-pressed={!drawOnPhoto}
-                    onClick={() => setDrawOnPhoto(false)}
-                  >
-                    {lang === 'hi' ? 'खिसकाइए' : 'Move'}
-                  </button>
-                  <button
-                    type="button"
-                    class="btn-plain"
-                    aria-pressed={drawOnPhoto}
-                    onClick={() => {
-                      setDrawOnPhoto(true);
-                      setReadMode('trace');
-                    }}
-                  >
-                    {lang === 'hi' ? 'अक्षर पर उँगली फेरिए' : 'Trace on photo'}
-                  </button>
-                  <button
-                    type="button"
-                    class="btn-plain"
-                    onClick={() => {
-                      clearTrace();
-                      setZoom(zoom === 110 ? 190 : 110);
-                    }}
-                  >
-                    {zoom === 110 ? '＋' : '−'} {lang === 'hi' ? 'आकार' : 'Zoom'}
-                  </button>
-                </div>
-                {/* Current line words bar right under the line strip so worked words are visible immediately */}
-                <div
-                  style={{ paddingTop: '12px', paddingBottom: '10px', borderBottom: '1px solid var(--rule)' }}
-                >
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center' }}>
+                  {/* Current line words bar right under the line strip so worked words are visible immediately */}
+                  <div class="word-bar" ref={wordBarRef}>
                     {activeLine?.words.map((w, wi) => {
                       const isSel = wi === activeWordIdx;
                       const isDoubt = uncertain(w);
@@ -1443,12 +1447,14 @@ function BenchApp() {
                         <button
                           key={wi}
                           type="button"
+                          aria-pressed={isSel}
                           onClick={() => {
                             setSpotHits(null);
                             setActiveWordIdx(wi);
                             setShowMoreReadings(false);
                           }}
                           style={{
+                            flexShrink: 0,
                             background: isSel
                               ? 'var(--stamp-tint)'
                               : isDoubt
@@ -1476,40 +1482,40 @@ function BenchApp() {
                         </button>
                       );
                     })}
-                    {activeWord?.mode === 'word' &&
-                      lexicon &&
-                      activeWord.written.length >= 6 &&
-                      activeWord.written.length <= 128 &&
-                      !/\p{N}/u.test(activeWord.written) && (
-                        <button
-                          type="button"
-                          class="btn-link"
-                          onClick={() => {
-                            const parts = suggestBreaks(activeWord.written, lexicon);
-                            if (
-                              parts.length > 1 &&
-                              window.confirm(
-                                parts.join(' · ') + (lang === 'hi' ? ' — ऐसे बाँटें?' : ' — Split here?'),
-                              )
-                            ) {
-                              updateWords((words) => [
-                                ...words.slice(0, activeWordIdx),
-                                ...parts.map((p) => ({
-                                  written: p,
-                                  mode: 'word' as const,
-                                  chosen: null,
-                                  unsure: false,
-                                })),
-                                ...words.slice(activeWordIdx + 1),
-                              ]);
-                            }
-                          }}
-                        >
-                          {lang === 'hi' ? 'शब्द तोड़ने का सुझाव' : 'Suggest word breaks'}
-                        </button>
-                      )}
                   </div>
                 </div>
+                {activeWord?.mode === 'word' &&
+                  lexicon &&
+                  activeWord.written.length >= 6 &&
+                  activeWord.written.length <= 128 &&
+                  !/\p{N}/u.test(activeWord.written) && (
+                    <button
+                      type="button"
+                      class="btn-link"
+                      onClick={() => {
+                        const parts = suggestBreaks(activeWord.written, lexicon);
+                        if (
+                          parts.length > 1 &&
+                          window.confirm(
+                            parts.join(' · ') + (lang === 'hi' ? ' — ऐसे बाँटें?' : ' — Split here?'),
+                          )
+                        ) {
+                          updateWords((words) => [
+                            ...words.slice(0, activeWordIdx),
+                            ...parts.map((p) => ({
+                              written: p,
+                              mode: 'word' as const,
+                              chosen: null,
+                              unsure: false,
+                            })),
+                            ...words.slice(activeWordIdx + 1),
+                          ]);
+                        }
+                      }}
+                    >
+                      {lang === 'hi' ? 'शब्द तोड़ने का सुझाव' : 'Suggest word breaks'}
+                    </button>
+                  )}
 
                 {/* Two modes: Trace letter vs Full chart */}
                 <div
@@ -1570,7 +1576,7 @@ function BenchApp() {
                         {traceHint && <div class="doubt-box">{traceHint}</div>}
                         {traceMatches.length > 0 ? (
                           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-                            {traceMatches.map((m) => (
+                            {traceMatches.slice(matchesShown - MATCHES_SHOWN, matchesShown).map((m) => (
                               <button
                                 key={m.sign}
                                 type="button"
@@ -1605,6 +1611,28 @@ function BenchApp() {
                                 </span>
                               </button>
                             ))}
+                            <button
+                              type="button"
+                              class="btn-plain"
+                              onClick={() =>
+                                setMatchesShown((n) =>
+                                  n >= traceMatches.length ? MATCHES_SHOWN : n + MATCHES_SHOWN,
+                                )
+                              }
+                            >
+                              {matchesShown >= traceMatches.length
+                                ? lang === 'hi'
+                                  ? 'पहले पाँच फिर दिखाइए'
+                                  : 'Back to the first five'
+                                : lang === 'hi'
+                                  ? 'अगले पाँच अक्षर'
+                                  : 'Next five letters'}
+                            </button>
+                            <p class="note-text" style={{ margin: 0 }}>
+                              {lang === 'hi'
+                                ? `सही अक्षर अक्सर यहाँ नहीं होता। प्लेट XIII के छाँटे हुए अक्षरों में वह पहले पाँच में 100 में ${Math.round(visionResults.xiiiTracing.top5Pct)} बार था, नई लिखावट में इससे कम मिल सकता है। न मिले तो अगले पाँच या “पूरी सूची” देखिए।`
+                                : `The right letter is often missing here. On selected Plate XIII letters it was in the first five ${Math.round(visionResults.xiiiTracing.top5Pct)} times in 100; expect fewer on a new hand. If you do not see it, try the next five or the full chart.`}
+                            </p>
                           </div>
                         ) : (
                           <p class="note-text">
@@ -1613,7 +1641,7 @@ function BenchApp() {
                                 ? 'ऊपर फ़ोटो पर एक अक्षर बनाइए। उससे मिलते पाँच अक्षर यहाँ दिखेंगे।'
                                 : 'Trace a letter directly on the line above to see five look-alikes.'
                               : lang === 'hi'
-                                ? 'अभी “खिसकाइए” चालू है। अक्षर बनाने के लिए ऊपर “अक्षर पर उँगली फेरिए” दबाइए, या “पूरी सूची” चुनिए।'
+                                ? 'अभी “खिसकाइए” चालू है। अक्षर बनाने के लिए ऊपर “उँगली फेरिए” दबाइए, या “पूरी सूची” चुनिए।'
                                 : 'Move mode is active. Tap “Trace on photo” above to draw on the line, or switch to “Full chart”.'}
                           </p>
                         )}
@@ -1622,7 +1650,7 @@ function BenchApp() {
                   </div>
                 ) : (
                   /* Full chart with real 1880 Plate I/II sprites */
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', marginTop: '12px' }}>
+                  <div class="letter-chart">
                     {CHART_LETTERS.map((ch) => {
                       const sample = SPRITE_BY_CHAR.get(ch);
                       return (
@@ -1717,7 +1745,8 @@ function BenchApp() {
                     return (
                       <p class="note-text" style={{ margin: '8px 0 0' }}>
                         <strong>{lang === 'hi' ? 'ये अक्षर मिलते-जुलते हैं:' : 'Look-alike letters:'}</strong>{' '}
-                        {lastChar} ↔ {alike.map((a) => a.looksLike).join(', ')} ({alike[0]!.reason})
+                        {lastChar} ↔ {alike.map((a) => a.looksLike).join(', ')}{' '}
+                        {lang === 'en' && `(${alike[0]!.reason})`}
                       </p>
                     );
                   })()}
@@ -1898,7 +1927,7 @@ function BenchApp() {
                         {wordResult?.letters.map((lc, idx) =>
                           lc.also.length > 0 ? (
                             <div key={idx} class="note-text">
-                              {lc.written} → {lc.also.map((a) => `${a.letter} (${a.rule})`).join(', ')}
+                              {lc.written} → {lc.also.map((a) => a.letter).join(', ')}
                             </div>
                           ) : null,
                         )}
@@ -2028,22 +2057,18 @@ function BenchApp() {
                                     {r.kind === 'as-written'
                                       ? T.asWritten[lang]
                                       : r.rules.length > 0
-                                        ? r.rules
-                                            .map((id: RuleId) => {
-                                              const info = RULE_BY_ID.get(id);
-                                              return info ? `${id}: ${info.reason[lang]}` : id;
-                                            })
-                                            .join(' · ')
+                                        ? ruleReasons(r.rules, lang)
                                         : lang === 'hi'
                                           ? 'नुक़्ता / चंद्रबिंदु अंतर'
                                           : 'Nukta/nasal variant'}
+                                    {r.maybeMisprint && <em> ({T.maybeMisprint[lang]})</em>}
                                   </span>
                                 </li>
                               );
                             },
                           )}
                         </ul>
-                        {wordResult.readings.length <= 1 && <p class="note-text">{T.notInList[lang]}</p>}
+                        <p class="note-text">{listNote(wordResult, lang)}</p>
                         {!showMoreReadings && wordResult.readings.length > 4 && (
                           <button type="button" class="btn-link" onClick={() => setShowMoreReadings(true)}>
                             {lang === 'hi' ? 'और दिखाइए' : 'Show more'}
@@ -2126,6 +2151,8 @@ function BenchApp() {
                             warning: WARNING_BOTH,
                             ...transcript,
                             imageDataUrl: photo,
+                            summary,
+                            unreadLines: countUnread(transcript),
                             help: lang === 'hi' ? CERTIFIED_HI : CERTIFIED_EN,
                             text: transcriptToText(transcript, lang),
                             endWarning: WARNING_BOTH,
@@ -2171,8 +2198,10 @@ function BenchApp() {
             <dl>
               <dt>{lang === 'hi' ? 'पंक्तियाँ' : 'Lines'}</dt>
               <dd class="tabular">{transcript.lines.length}</dd>
-              <dt>{lang === 'hi' ? 'शक (पक्का नहीं / अनचुने)' : 'Doubts (unsure or unchosen)'}</dt>
-              <dd class="tabular doubt-label">{doubtsCount}</dd>
+              <dt>{lang === 'hi' ? 'अब तक की पढ़ाई' : 'Reading so far'}</dt>
+              <dd class="doubt-label" style={{ fontSize: '17px', fontFamily: 'var(--font-body)' }}>
+                {summary}
+              </dd>
               <dt>{lang === 'hi' ? 'गोपनीयता' : 'Privacy'}</dt>
               <dd style={{ fontSize: '17px', fontFamily: 'var(--font-body)' }}>{T.privacy[lang]}</dd>
             </dl>

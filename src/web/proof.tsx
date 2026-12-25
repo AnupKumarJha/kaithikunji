@@ -6,12 +6,20 @@ import testsetData from '../../data/results/testset.json';
 import tracingData from '../../data/results/tracing.json';
 import visionData from '../../data/results/vision.json';
 import { groups } from '../proof/checks.ts';
-import { type Result, runAll, type Summary, summarise } from '../proof/harness.ts';
+import { type Check, type Result, runAll, type Summary, summarise } from '../proof/harness.ts';
 import { claims } from './proof-hi.ts';
 import './bahi.css';
-import { useLang } from './i18n.ts';
+import { useLang, valueHi } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 import { LedgerRules } from './LedgerRules.tsx';
+
+const KNOWN_HI: Record<string, string> = {
+  'sp-r6b': 'हमारा नियम छूटा हुआ य नहीं जोड़ता। जोग से योग मिलता है, योग्य नहीं।',
+  'num-weight-odd-drawn':
+    'गोले से पहले खड़ी लकीर की जगह S है। निशान से सेर नहीं निकलता, जबकि छपे मान में 10 सेर है। दोनों अर्थ दिखाए हैं।',
+};
+// On a phone the list of 80 is long, so each group waits behind its count.
+const WIDE = typeof window !== 'undefined' && window.matchMedia('(min-width: 901px)').matches;
 
 function ProofApp() {
   const [lang, toggleLang] = useLang();
@@ -42,39 +50,68 @@ function ProofApp() {
 
   const summary: Summary = summarise(results);
   const byId = new Map(results.map((r) => [r.check.id, r]));
+  const show = (v: string | number | boolean) => (lang === 'hi' ? valueHi(v) : String(v));
+  const known = results.filter((r) => r.verdict === 'differs');
+  const countOf = (checks: readonly Check[]) => {
+    const done = checks.flatMap((c) => byId.get(c.id) ?? []);
+    const s = summarise(done);
+    const failed = s.fail + s.error;
+    return lang === 'hi'
+      ? `${checks.length} में ${s.match} सही${s.differs ? `, ${s.differs} अंतर` : ''}${failed ? `, ${failed} विफल` : ''}`
+      : `${s.match} of ${checks.length} match${s.differs ? `, ${s.differs} differ` : ''}${failed ? `, ${failed} fail` : ''}`;
+  };
+  const why = (c: Check) => (lang === 'hi' ? KNOWN_HI[c.id] : c.knownDifference);
 
   return (
     <Layout page="proof" lang={lang} onToggleLang={toggleLang}>
       <div class="leaf">
         <LedgerRules columnWidth={270} />
-        <div class="ledger-grid">
+        <h1 class="page-title">
+          {lang === 'hi' ? 'जाँच — प्रकाशित स्रोतों से सीधा मिलान' : 'Proof — checked against published sources'}
+        </h1>
+        <div class="ledger-grid proof-grid">
           <div style={{ minWidth: 0 }}>
-            <h1 class="page-title">
-              {lang === 'hi'
-                ? 'जाँच — प्रकाशित स्रोतों से सीधा मिलान'
-                : 'Proof — checked against published sources'}
-            </h1>
             <p class="body-copy">
               {lang === 'hi'
                 ? 'यही 80 जाँचें आपके ब्राउज़र में, कमांड लाइन पर और टेस्ट सूट में एक साथ चलती हैं। इनमें मूल उदाहरण, उनसे निकले हिसाब और हमारे नियमों की जाँच है। सामग्री 1881 की किताब (ग्रियर्सन), 1885 की बिहार पीज़ेंट लाइफ, 2007 के यूनिकोड प्रस्तावों (N3367, N3389), UnicodeData.txt या 2025 की बिहार राजस्व शब्दावली से ली गई है।'
                 : 'These exact 80 checks run live in your browser, in the CLI, and in the test suite. These include printed examples, derived calculations and software safeguards based on Grierson (1881, 1885), Pandey (N3367, N3389), UnicodeData.txt, or the Bihar Revenue Glossary (2025).'}
             </p>
 
+            <section class="rule-red">
+              <h2 class="section-heading" style={{ marginTop: 0 }}>
+                {lang === 'hi' ? 'जहाँ हम स्रोत से अलग हैं' : 'Where we differ from a source'}
+              </h2>
+              {known.map((r) => (
+                <div class="doubt-box" key={r.check.id}>
+                  <strong>{lang === 'hi' ? claims[r.check.id] : r.check.claim}</strong>
+                  <div>
+                    {lang === 'hi' ? 'छपा मान' : 'Published'}: {show(r.check.expected)} ·{' '}
+                    {lang === 'hi' ? 'हमारा उत्तर' : 'ours'}: {show(r.actual ?? '')}
+                  </div>
+                  <div class="note-text">{why(r.check)}</div>
+                </div>
+              ))}
+              {running && <p class="note-text">{lang === 'hi' ? 'जाँच चल रही है…' : 'Running…'}</p>}
+            </section>
+
             {/* Ledger check groups */}
             {groups.map((g) => (
-              <section key={g.id} class="rule-red" style={{ marginTop: '24px' }}>
-                <h2 class="section-heading" style={{ marginTop: 0 }}>
-                  {lang === 'hi'
-                    ? (
-                        {
-                          numbers: 'अंक और नाप',
-                          units: 'क्षेत्रफल और तौल',
-                          spelling: 'कैथी से हिंदी की वर्तनी',
-                          'script-dates-pages': 'लिपि, तारीख़ और पन्ने',
-                        } as Record<string, string>
-                      )[g.id]
-                    : g.title}
-                </h2>
+              <details key={g.id} class="rule-red proof-group" open={WIDE}>
+                <summary>
+                  <h2 class="section-heading">
+                    {lang === 'hi'
+                      ? (
+                          {
+                            numbers: 'अंक और नाप',
+                            units: 'क्षेत्रफल और तौल',
+                            spelling: 'कैथी से हिंदी की वर्तनी',
+                            'script-dates-pages': 'लिपि, तारीख़ और पन्ने',
+                          } as Record<string, string>
+                        )[g.id]
+                      : g.title}
+                  </h2>
+                  <span class="tabular">{countOf(g.checks)}</span>
+                </summary>
                 <p class="note-text" style={{ marginTop: 0 }}>
                   {lang === 'hi'
                     ? (
@@ -92,7 +129,7 @@ function ProofApp() {
                     : g.about}
                 </p>
                 <div class="table-scroll">
-                  <table class="ledger-table">
+                  <table class="ledger-table stacked">
                     <thead>
                       <tr>
                         <th>{lang === 'hi' ? 'दावा' : 'Claim'}</th>
@@ -124,17 +161,17 @@ function ProofApp() {
                               </div>
                               {isDiff && c.knownDifference && (
                                 <div class="doubt-label" style={{ fontSize: '15px', marginTop: '4px' }}>
-                                  {lang === 'hi'
-                                    ? c.id === 'sp-r6b'
-                                      ? 'हमारा नियम छूटा हुआ य नहीं जोड़ता। जोग से योग मिलता है, योग्य नहीं।'
-                                      : 'गोले से पहले खड़ी लकीर की जगह S है। निशान से सेर नहीं निकलता, जबकि छपे मान में 10 सेर है। दोनों अर्थ दिखाए हैं।'
-                                    : c.knownDifference}
+                                  {why(c)}
                                 </div>
                               )}
                             </td>
-                            <td class="tabular">{String(c.expected)}</td>
-                            <td class="tabular">{res ? String(res.actual ?? res.error ?? '') : '…'}</td>
-                            <td style={{ whiteSpace: 'nowrap', fontWeight: 600 }}>
+                            <td class="tabular" data-label={lang === 'hi' ? 'अपेक्षित' : 'Expected'}>
+                              {show(c.expected)}
+                            </td>
+                            <td class="tabular" data-label={lang === 'hi' ? 'हमारा उत्तर' : 'Ours'}>
+                              {res ? show(res.actual ?? res.error ?? '') : '…'}
+                            </td>
+                            <td data-label={lang === 'hi' ? 'नतीजा' : 'Verdict'} style={{ fontWeight: 600 }}>
                               {!res ? (
                                 '…'
                               ) : res.verdict === 'match' ? (
@@ -159,7 +196,7 @@ function ProofApp() {
                     </tbody>
                   </table>
                 </div>
-              </section>
+              </details>
             ))}
 
             {/* Part 2: Our own empirical measurements, strictly separated from published proof checks */}
@@ -413,7 +450,7 @@ function ProofApp() {
           </div>
 
           {/* Right summary column */}
-          <aside class="ledger-aside" aria-label={lang === 'hi' ? 'जाँच सारांश' : 'Proof summary'}>
+          <aside class="ledger-aside proof-totals" aria-label={lang === 'hi' ? 'जाँच सारांश' : 'Proof summary'}>
             <dl>
               <dt>{lang === 'hi' ? 'कुल जाँचें' : 'Total checks'}</dt>
               <dd class="tabular">{summary.total}</dd>

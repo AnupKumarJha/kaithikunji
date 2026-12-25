@@ -70,10 +70,10 @@ try {
   assert.deepEqual(traffic, []);
   await context.setOffline(true);
   await page.getByText('Read lines →', { exact: true }).click();
-  assert.ok((await page.locator('button.tabular').count()) > 1);
+  assert.ok((await page.locator(".line-switch option").count()) > 1);
   await page.getByText('Saved on this device only. Nothing is uploaded.', { exact: true }).waitFor();
   await page.reload({ waitUntil: 'networkidle' });
-  await page.locator('button.tabular').first().waitFor();
+  await page.locator('.line-switch select').first().waitFor();
   assert.deepEqual(errors, []);
   console.log('Deskew, upload privacy and offline reopen passed');
 } finally {

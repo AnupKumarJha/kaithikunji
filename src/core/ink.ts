@@ -303,6 +303,269 @@ export function findLines(mask: Mask): { top: number; bottom: number }[] {
   });
 }
 
+export interface PageEdges {
+  left: number;
+  top: number;
+  right: number;
+  bottom: number;
+}
+
+/**
+ * Finds a light page lying on a darker table and returns how much to cut from each side, in per cent of the picture.
+ * Returns zeros when the picture is all paper, or when nothing page-like stands out. The person can move the edges.
+ */
+export function findPage(grey: Grey): PageEdges {
+  const { width: w, height: h, data } = grey;
+  const none = { left: 0, top: 0, right: 0, bottom: 0 };
+  if (w < 24 || h < 24) return none;
+  const histogram = new Float64Array(256);
+  for (const v of data) histogram[v] = (histogram[v] as number) + 1;
+  // One lamp or window often leaves half the page darker than the other half, and the first split then runs through
+  // the paper. The darker part is split once more, and a frame counts only if the light really jumps at its sides.
+  const first = otsu(histogram, 256);
+  const second = otsu(histogram, first + 1);
+  let best = none;
+  let largest = 0;
+  for (const threshold of new Set([second, first])) {
+    const rough = lightFrame(grey, threshold);
+    const frame = rough && sharpSides(grey, rough);
+    if (!frame) continue;
+    const area = (frame.x1 - frame.x0) * (frame.y1 - frame.y0);
+    if (area <= largest || area > 0.96 * w * h) continue;
+    largest = area;
+    // Step just inside the edge, so that its shadow does not become a line of writing.
+    const inset = (cut: number, size: number) =>
+      cut <= size * 0.01 ? 0 : Math.ceil((cut / size) * 100 + 0.8);
+    best = {
+      left: inset(frame.x0, w),
+      top: inset(frame.y0, h),
+      right: inset(w - frame.x1, w),
+      bottom: inset(h - frame.y1, h),
+    };
+  }
+  return best;
+}
+
+interface Frame {
+  x0: number;
+  x1: number;
+  y0: number;
+  y1: number;
+}
+
+/** The longest runs of columns and rows that are mostly lighter than the threshold. */
+function lightFrame({ width: w, height: h, data }: Grey, threshold: number): Frame | null {
+  const f: Frame = { x0: 0, x1: w, y0: 0, y1: h };
+  const share = (vertical: boolean, at: number) => {
+    let n = 0;
+    const from = vertical ? f.y0 : f.x0;
+    const to = vertical ? f.y1 : f.x1;
+    for (let i = from; i < to; i++) if ((data[vertical ? i * w + at : at * w + i] as number) > threshold) n++;
+    return n / Math.max(1, to - from);
+  };
+  const longestRun = (vertical: boolean, size: number): [number, number] => {
+    let best: [number, number] = [0, 0];
+    let start = -1;
+    let gap = 0;
+    // Dense writing or a fold may darken a few rows; bridge gaps up to 4% of the side.
+    const bridge = Math.ceil(size * 0.04);
+    for (let i = 0; i <= size; i++) {
+      if (i < size && share(vertical, i) >= 0.55) {
+        if (start < 0) start = i;
+        gap = 0;
+      } else if (start >= 0) {
+        gap++;
+        if (gap > bridge || i === size) {
+          const end = i - gap + 1;
+          if (end - start > best[1] - best[0]) best = [start, end];
+          start = -1;
+          gap = 0;
+        }
+      }
+    }
+    return best;
+  };
+  // Each pass measures one direction inside the limits the other has just found.
+  for (let pass = 0; pass < 3; pass++) {
+    [f.x0, f.x1] = longestRun(true, w);
+    if (f.x1 - f.x0 < 0.2 * w) return null;
+    [f.y0, f.y1] = longestRun(false, h);
+    if (f.y1 - f.y0 < 0.2 * h) return null;
+  }
+  return f;
+}
+
+/**
+ * Moves every side of the frame to the sharpest jump from dark to light in its outer third. A lit part of the table can
+ * be as bright as a shaded part of the page, so the threshold alone does not find the edge. Null when a side that lies
+ * within the picture has no such jump.
+ */
+function sharpSides({ width: w, height: h, data }: Grey, frame: Frame): Frame | null {
+  const f = { ...frame };
+  const near = Math.max(2, Math.round(Math.min(w, h) * 0.012));
+  const jump = (vertical: boolean, at: number, inward: 1 | -1, size: number) => {
+    let inside = 0;
+    let outside = 0;
+    const from = vertical ? f.y0 : f.x0;
+    const to = vertical ? f.y1 : f.x1;
+    const level = (line: number, i: number) => data[vertical ? i * w + line : line * w + i] as number;
+    const inner = Math.min(size - 1, Math.max(0, at + inward * near));
+    const outer = Math.min(size - 1, Math.max(0, at - inward * near));
+    for (let i = from; i < to; i++) {
+      inside += level(inner, i);
+      outside += level(outer, i);
+    }
+    return inside / Math.max(1, outside);
+  };
+  const settle = (vertical: boolean, start: number, inward: 1 | -1, size: number, span: number) => {
+    let best = 1.3;
+    let at = -1;
+    for (let step = 0; step < span * 0.33; step++) {
+      const here = jump(vertical, start + inward * step, inward, size);
+      if (here > best) {
+        best = here;
+        at = start + inward * step;
+      }
+    }
+    // No jump is fine where the page simply runs out of the picture.
+    if (at < 0 && (start <= size * 0.01 || start >= size * 0.99)) return start;
+    return at;
+  };
+  for (let pass = 0; pass < 2; pass++) {
+    const x0 = settle(true, f.x0, 1, w, f.x1 - f.x0);
+    const x1 = settle(true, f.x1, -1, w, f.x1 - f.x0);
+    if (x0 < 0 || x1 < 0) return null;
+    f.x0 = x0;
+    f.x1 = x1;
+    const y0 = settle(false, f.y0, 1, h, f.y1 - f.y0);
+    const y1 = settle(false, f.y1, -1, h, f.y1 - f.y0);
+    if (y0 < 0 || y1 < 0) return null;
+    f.y0 = y0;
+    f.y1 = y1;
+  }
+  return f;
+}
+
+/** Otsu's threshold: the value that best splits the first `levels` entries of a histogram into dark and light. */
+function otsu(histogram: Float64Array, levels: number): number {
+  let count = 0;
+  let sum = 0;
+  for (let i = 0; i < levels; i++) {
+    count += histogram[i] as number;
+    sum += i * (histogram[i] as number);
+  }
+  let below = 0;
+  let sumBelow = 0;
+  let best = 0;
+  let threshold = levels >> 1;
+  for (let i = 0; i < levels; i++) {
+    below += histogram[i] as number;
+    if (below === 0 || below === count) continue;
+    sumBelow += i * (histogram[i] as number);
+    const gap = sumBelow / below - (sum - sumBelow) / (count - below);
+    const between = below * (count - below) * gap * gap;
+    if (between > best) {
+      best = between;
+      threshold = i;
+    }
+  }
+  return threshold;
+}
+
+/**
+ * Keeps the bands that could hold writing: on light paper, with some ink, spread over more than a blot.
+ * What it drops is table, page edge and shadow.
+ */
+export function writingBands<B extends { top: number; bottom: number }>(
+  bands: readonly B[],
+  grey: Grey,
+  ink: Mask,
+): B[] {
+  const { width: w } = grey;
+  const paper = medianOf(grey.data, 0, grey.data.length);
+  return bands.filter(({ top, bottom }) => {
+    if (medianOf(grey.data, top * w, bottom * w) < 0.6 * paper) return false;
+    let count = 0;
+    const columns = new Uint8Array(w);
+    for (let y = top; y < bottom; y++) {
+      for (let x = 0; x < w; x++) {
+        if (ink.data[y * w + x]) {
+          count++;
+          columns[x] = 1;
+        }
+      }
+    }
+    const share = count / Math.max(1, (bottom - top) * w);
+    const spread = columns.reduce((n, c) => n + c, 0) / w;
+    return share > 0.004 && share < 0.45 && spread > 0.03;
+  });
+}
+
+function medianOf(data: Uint8Array, from: number, to: number): number {
+  const counts = new Uint32Array(256);
+  for (let i = from; i < to; i++) counts[data[i] as number] = (counts[data[i] as number] as number) + 1;
+  let left = (to - from) / 2;
+  for (let v = 0; v < 256; v++) {
+    left -= counts[v] as number;
+    if (left <= 0) return v;
+  }
+  return 255;
+}
+
+type Rect = { x: number; y: number; width: number; height: number };
+
+/**
+ * Says whose ink is whose around one word box: 1 for the word's own strokes, 2 for a neighbour's, 0 for paper.
+ * A stroke belongs to the box that holds most of it, and to a neighbour when no box holds half of it. Where boxes
+ * overlap and hold a stroke equally, it goes to the word whose middle is nearer. A long stroke that joins several
+ * words is divided at the edge of the box.
+ */
+export function ownInk(mask: Mask, box: Rect, neighbours: readonly Rect[] = []): Uint8Array {
+  const { width: w, height: h, data } = mask;
+  const out = new Uint8Array(w * h);
+  const inside = (i: number, r: Rect) => {
+    const x = i % w;
+    const y = (i - x) / w;
+    return x >= r.x && x < r.x + r.width && y >= r.y && y < r.y + r.height;
+  };
+  let inkInBox = 0;
+  for (let i = 0; i < data.length; i++) if (data[i] && inside(i, box)) inkInBox++;
+  const stack: number[] = [];
+  for (let start = 0; start < data.length; start++) {
+    if (!data[start] || out[start]) continue;
+    const stroke: number[] = [];
+    out[start] = 2;
+    stack.push(start);
+    while (stack.length > 0) {
+      const i = stack.pop() as number;
+      stroke.push(i);
+      const x = i % w;
+      for (let dy = -w; dy <= w; dy += w) {
+        for (let dx = -1; dx <= 1; dx++) {
+          const j = i + dy + dx;
+          if (x + dx < 0 || x + dx >= w || j < 0 || j >= data.length || !data[j] || out[j]) continue;
+          out[j] = 2;
+          stack.push(j);
+        }
+      }
+    }
+    const held = (r: Rect) => stroke.reduce((n, i) => n + (inside(i, r) ? 1 : 0), 0) / stroke.length;
+    const mine = held(box);
+    const middle = stroke.reduce((n, i) => n + (i % w), 0) / stroke.length;
+    const away = (r: Rect) => Math.abs(r.x + r.width / 2 - middle) / r.width;
+    const lost = neighbours.some((r) => {
+      const theirs = held(r);
+      return theirs > mine + 0.1 || (theirs > mine - 0.1 && away(r) < away(box));
+    });
+    if (mine >= 0.5 && !lost) {
+      // Words written under one head bar form a single stroke; the part under the neighbour is the neighbour's.
+      for (const i of stroke) if (inside(i, box) || !neighbours.some((r) => inside(i, r))) out[i] = 1;
+    } else if (mine < 0.8 && mine * stroke.length >= 0.3 * inkInBox)
+      for (const i of stroke) if (inside(i, box)) out[i] = 1;
+  }
+  return out;
+}
+
 /** Zhang and Suen (1984) morphological skeletonisation, returning thinned ink coordinates `[x, y]`. */
 export function thin(mask: Mask): Point[] {
   const { width: w, height: h, data } = mask;

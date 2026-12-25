@@ -9,7 +9,13 @@ export function Doubts({ items, lang }: { items: readonly Doubt[]; lang: Lang })
     </span>
   );
 }
-export function Draft({ lang }: { lang: Lang }) {
+export function Draft({ lang, short }: { lang: Lang; short?: boolean }) {
+  if (short)
+    return (
+      <span class="draft-note">
+        {lang === 'hi' ? 'एआई का मसौदा, जानकार ने नहीं जाँचा।' : 'AI draft, not checked by a reader.'}
+      </span>
+    );
   return (
     <span class="draft-note">
       {lang === 'hi'

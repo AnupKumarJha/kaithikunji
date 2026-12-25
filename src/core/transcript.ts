@@ -112,20 +112,46 @@ export function countDoubts(t: Transcript): number {
   return doubts;
 }
 
+/** Lines in which no letter has been written yet. */
+export function countUnread(t: Transcript): number {
+  return t.lines.filter((l) => !l.words.some((w) => w.written.trim())).length;
+}
+
+/**
+ * The headline for the screen, the print and both files. Unread lines come first: a count of doubts alone would let
+ * an unread paper pass for a settled one.
+ */
+export function doubtSummary(t: Transcript, lang: 'hi' | 'en'): string {
+  const hi = lang === 'hi';
+  const total = t.lines.length;
+  const unread = countUnread(t);
+  const doubts = countDoubts(t);
+  const counted = hi ? `${doubts} शक` : `${doubts} doubt${doubts === 1 ? '' : 's'}`;
+  if (total === 0) return hi ? 'अभी कोई पंक्ति नहीं पढ़ी गई।' : 'No line has been read yet.';
+  if (unread === total)
+    return hi
+      ? `${total} में से कोई पंक्ति अभी पढ़ी नहीं गई।`
+      : `None of the ${total} line${total === 1 ? '' : 's'} has been read yet.`;
+  if (unread > 0)
+    return hi
+      ? `${total} में से ${unread} पंक्तियाँ अभी पढ़ी नहीं गईं। बाक़ी, पूरी या शुरू की हुई, पंक्तियों में ${counted}।`
+      : `${unread} of ${total} lines ${unread === 1 ? 'has' : 'have'} not been read yet. The others, finished or only started, have ${counted}.`;
+  return hi ? `इस पढ़ाई में ${doubts} शक हैं।` : `This reading has ${counted}.`;
+}
+
 /**
  * Exports a transcript as plain text.
  * Always begins and ends with the warning, prints the doubt count, and keeps every doubt inside its line.
  */
 export function transcriptToText(t: Transcript, language: 'hi' | 'en'): string {
   const hi = language === 'hi';
-  const doubts = countDoubts(t);
   const out: string[] = [WARNING_BOTH, ''];
   if (t.aiDraft)
     out.push(
       hi ? 'एआई का नमूना। किसी कैथी जानकार ने अभी नहीं जाँचा।' : 'AI sample, unchecked by a Kaithi reader.',
     );
   if (t.title.trim()) out.push(t.title.trim());
-  out.push(hi ? `इस पढ़ाई में ${doubts} शक हैं।` : `This reading has ${doubts} doubt${doubts === 1 ? '' : 's'}.`);
+  out.push(doubtSummary(t, language));
   if (t.laggi) {
     out.push(
       hi
@@ -140,7 +166,11 @@ export function transcriptToText(t: Transcript, language: 'hi' | 'en'): string {
     const written = line.words.map((w) => w.written).join(' ');
     const reading = line.words.map((w) => w.chosen ?? `[? ${w.written}]`).join(' ');
     out.push(hi ? `पंक्ति ${n}` : `Line ${n}`);
-    out.push(`  ${hi ? 'लिखे हुए अक्षर' : 'As written'}: ${written || '—'}`);
+    if (!written.trim()) {
+      out.push(`  ${hi ? 'अभी पढ़ना बाक़ी है' : 'Not read yet'}`);
+      return;
+    }
+    out.push(`  ${hi ? 'लिखे हुए अक्षर' : 'As written'}: ${written}`);
     out.push(`  ${hi ? 'पढ़ाई' : 'Reading'}: ${reading || '—'}`);
     const lineDoubts: string[] = [];
     line.words.forEach((w, wi) => {

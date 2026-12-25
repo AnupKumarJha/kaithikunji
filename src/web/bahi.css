@@ -100,6 +100,23 @@ a {
   text-underline-offset: 3px;
 }
 
+/* Browsers give form controls their own typeface unless told otherwise. */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+input[type="range"] {
+  accent-color: var(--stamp);
+}
+
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
@@ -329,10 +346,13 @@ textarea:focus-visible,
   background: transparent;
   color: var(--ink);
   border: 1.5px solid var(--rule-strong);
+  border-radius: 3px;
   font-size: 16px;
   font-weight: 600;
+  line-height: 1.35;
   min-height: 44px;
   padding: 8px 14px;
+  cursor: pointer;
 }
 
 .btn-plain:hover {
@@ -675,7 +695,7 @@ textarea:focus-visible,
   font-family: var(--font-display);
   line-height: 1.2;
 }
-.glass-word span:last-child {
+.glass-word > span:last-child {
   color: var(--stamp);
   border-top: 1px solid var(--rule);
   padding: 6% 5% 0;
@@ -753,6 +773,185 @@ label:has(.file-control:focus-visible) {
   color: var(--stamp);
   border-color: var(--stamp);
   background: var(--stamp-tint);
+}
+.hit-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hit-row button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 14px;
+}
+.proof-group summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 16px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.proof-group summary h2 {
+  margin: 0;
+}
+.proof-group summary::before {
+  content: "+";
+  width: 0.8em;
+  color: var(--stamp);
+  font-size: 22px;
+}
+.proof-group[open] summary::before {
+  content: "−";
+}
+@media (max-width: 900px) {
+  .proof-grid {
+    display: flex;
+    flex-direction: column;
+  }
+  .proof-grid > * {
+    width: 100%;
+  }
+  .proof-totals {
+    order: -1;
+    margin-top: 0;
+  }
+  .proof-totals dl {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-flow: column;
+    grid-template-rows: auto auto;
+    gap: 0 10px;
+    align-items: end;
+  }
+  .proof-totals dt {
+    margin: 0;
+    line-height: 1.3;
+  }
+  .proof-totals dd {
+    font-size: 28px;
+  }
+  .stacked,
+  .stacked tbody,
+  .stacked tr,
+  .stacked td {
+    display: block;
+  }
+  .stacked thead {
+    display: none;
+  }
+  .stacked tr {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rule);
+    overflow-wrap: anywhere;
+  }
+  .stacked td {
+    border: 0;
+    padding: 1px 0;
+  }
+  .stacked td[data-label]::before {
+    content: attr(data-label) ": ";
+    color: var(--note);
+    font-weight: 400;
+  }
+}
+.bench-notice {
+  margin: 0;
+}
+.bench-notice summary {
+  min-height: 44px;
+  padding: 10px 0;
+  cursor: pointer;
+}
+.crop-box {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  line-height: 0;
+}
+.crop-box img {
+  max-width: 100%;
+  max-height: min(62vh, 560px);
+}
+.crop-shade {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.crop-shade div {
+  position: absolute;
+  box-shadow: 0 0 0 4000px #15110f99;
+  outline: 2px solid #1e3f94;
+}
+/* Drawn on the photograph, so the colours do not follow the theme. */
+.crop-corner {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  border: 0 solid #1e3f94;
+  touch-action: none;
+  cursor: move;
+  filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff);
+}
+.crop-left {
+  border-left-width: 7px;
+}
+.crop-right {
+  border-right-width: 7px;
+}
+.crop-top {
+  border-top-width: 7px;
+}
+.crop-bottom {
+  border-bottom-width: 7px;
+}
+.bench-strip {
+  background: var(--leaf);
+  border-bottom: 1px solid var(--rule);
+}
+.line-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+.word-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 3px 8px;
+}
+.word-bar:empty {
+  display: none;
+}
+.letter-chart {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 3px;
+}
+@media (max-width: 900px) {
+  .letter-chart {
+    max-height: 236px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-block: 1.5px solid var(--rule);
+  }
+}
+@media (max-width: 900px) and (min-height: 520px) {
+  .bench-strip {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+  }
 }
 .print-crop {
   display: block;

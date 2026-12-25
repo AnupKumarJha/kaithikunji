@@ -3,6 +3,7 @@ import { useState } from 'preact/hooks';
 import fiveHands from '../../data/plates/five-hands.json';
 import { Doubts, Draft } from './Evidence.tsx';
 import './bahi.css';
+import { InkWord } from './InkWord.tsx';
 import { T, useLang } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 import { WrongModal } from './WrongModal.tsx';
@@ -17,6 +18,14 @@ const HAND_LABELS: Record<HandKey, { hi: string; en: string }> = {
   VIIa: { hi: 'चौथा हाथ', en: 'Fourth hand' },
   VIIb: { hi: 'पाँचवाँ हाथ', en: 'Fifth hand' },
 };
+
+/** Every word box on one line of one hand. */
+const boxesOnLine = (hand: string, line: string) =>
+  fiveHands.words.flatMap((w) =>
+    w.occurrences
+      .filter((o) => o.hand === hand && o.line === line)
+      .map(({ box }) => ({ x: box.x, y: box.y, width: box.w, height: box.h })),
+  );
 
 function FiveHandsApp() {
   const [lang, toggleLang] = useLang();
@@ -128,8 +137,6 @@ function FiveHandsApp() {
               const cropScale = first
                 ? Math.min(1.65, (stripH - 12) / boxH, 234 / Math.max(1, first.box.w))
                 : 1;
-              const clipH = Math.min(stripH, Math.round(boxH * cropScale + 6));
-              const viewW = first ? Math.min(340, Math.max(84, Math.round(first.box.w * cropScale + 12))) : 0;
 
               return (
                 <div
@@ -192,28 +199,14 @@ function FiveHandsApp() {
                           flexWrap: 'wrap',
                         }}
                       >
-                        <div
-                          style={{
-                            position: 'relative',
-                            width: `${viewW}px`,
-                            maxWidth: '100%',
-                            height: `${clipH}px`,
-                            overflow: 'hidden',
-                          }}
-                        >
-                          <div
-                            style={{
-                              position: 'absolute',
-                              left: `${Math.round(-first.box.x * cropScale + 6)}px`,
-                              top: `${Math.round(-first.box.y * cropScale + 3)}px`,
-                              width: `${Math.round(handData.width * cropScale)}px`,
-                              height: `${Math.round(handData.height * cropScale)}px`,
-                              background: 'var(--ink)',
-                              WebkitMask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
-                              mask: `url(./media/hands/${hand}.webp) 0 0 / 100% 100% no-repeat`,
-                            }}
-                          />
-                        </div>
+                        <InkWord
+                          src={`./media/hands/${hand}.webp`}
+                          sheetWidth={handData.width}
+                          box={{ x: first.box.x, y: first.box.y, width: first.box.w, height: first.box.h }}
+                          neighbours={boxesOnLine(hand, first.line)}
+                          scale={cropScale}
+                          pad={boxH * 0.3}
+                        />
                         <span class="note-text" style={{ fontSize: '16px' }}>
                           {isExpanded
                             ? lang === 'hi'

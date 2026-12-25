@@ -1,6 +1,16 @@
-import { findInk, findLines, findTilt, flatten, type Transcript } from '../core/index.ts';
+import {
+  findInk,
+  findLines,
+  findPage,
+  findTilt,
+  flatten,
+  type Grey,
+  type PageEdges,
+  type Transcript,
+  writingBands,
+} from '../core/index.ts';
 
-export type Edges = { left: number; right: number; top: number; bottom: number };
+export type Edges = PageEdges;
 export const whole: Edges = { left: 0, top: 0, right: 0, bottom: 0 };
 
 function surface(w: number, h: number) {
@@ -17,15 +27,15 @@ function surface(w: number, h: number) {
 // Expand the rotated bounds so a quarter-turn never clips a portrait document.
 // The preview, detector, bands, tracing layer and exports all use this same raster.
 export function straighten(
-  img: HTMLImageElement,
+  img: HTMLImageElement | HTMLCanvasElement,
   degrees: number,
   edges: Edges,
   contrast: number,
   bw: boolean,
   limit = 2400,
 ) {
-  const w = img.naturalWidth,
-    h = img.naturalHeight;
+  const [w, h] =
+    img instanceof HTMLImageElement ? [img.naturalWidth, img.naturalHeight] : [img.width, img.height];
   const rad = (degrees * Math.PI) / 180;
   const cos = Math.abs(Math.cos(rad)),
     sin = Math.abs(Math.sin(rad));
@@ -54,8 +64,8 @@ export function straighten(
   return ctx.canvas;
 }
 
-function ink(photo: HTMLCanvasElement) {
-  const scale = Math.min(1, 900 / photo.width);
+function greyOf(photo: HTMLCanvasElement, limit: number): Grey {
+  const scale = Math.min(1, limit / photo.width);
   const width = Math.round(photo.width * scale),
     height = Math.round(photo.height * scale);
   const ctx = surface(width, height);
@@ -64,15 +74,22 @@ function ink(photo: HTMLCanvasElement) {
   const data = Uint8Array.from({ length: width * height }, (_, i) =>
     Math.round((pixels[4 * i]! + pixels[4 * i + 1]! + pixels[4 * i + 2]!) / 3),
   );
-  return findInk(flatten({ data, width, height }), { minSpeck: 9 });
+  return { data, width, height };
 }
+const inkOf = (grey: Grey) => findInk(flatten(grey), { minSpeck: 9 });
+
 export function autoTilt(photo: HTMLCanvasElement) {
-  return findTilt(ink(photo));
+  return findTilt(inkOf(greyOf(photo, 900)));
+}
+/** The page inside the turned photo, as the first position of the crop box. */
+export function autoEdges(photo: HTMLCanvasElement, degrees: number): Edges {
+  return findPage(greyOf(straighten(photo, degrees, whole, 1, false, 500), 500));
 }
 export function bandsFor(photo: HTMLCanvasElement) {
-  const mask = ink(photo);
+  const grey = greyOf(photo, 900);
+  const mask = inkOf(grey);
   const scale = photo.height / mask.height;
-  return findLines(mask).map((b) => ({
+  return writingBands(findLines(mask), grey, mask).map((b) => ({
     top: Math.round(b.top * scale),
     bottom: Math.min(photo.height, Math.round(b.bottom * scale)),
     words: [],

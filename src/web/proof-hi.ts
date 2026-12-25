@@ -1,4 +1,4 @@
-// Source titles and literal machine outputs remain in the original language.
+// Source titles remain in the original language.
 export const claims: Record<string, string> = {
   'num-land-10-16-6': 'प्लेट की मिसाल में 10 बीघा 16 कट्ठा 6 धुर है।',
   'num-land-6k': 'एक खड़ी लकीर और 1 का अर्थ 6 कट्ठा है।',
