@@ -202,3 +202,39 @@ it('retains the six-pie caveat on the bench even after accepting the label', () 
   expect(countDoubts(t)).toBe(1);
   expect(transcriptToText(t, 'en')).toContain('1 anna 6 pie');
 });
+
+import testsetResults from '../data/results/testset.json';
+
+it('keeps README, VALIDATION.md and CITATION.cff aligned with live release metadata and measured CERs', () => {
+  const readme = readFileSync('README.md', 'utf8');
+  const validation = readFileSync('docs/VALIDATION.md', 'utf8');
+  const citation = readFileSync('CITATION.cff', 'utf8');
+  const changelog = readFileSync('CHANGELOG.md', 'utf8');
+
+  expect(citation).toContain('date-released: 2026-12-25');
+  expect(citation).toContain('url: https://kaithikunji.vercel.app');
+  expect(changelog).toContain('## [0.1.0] — 2026-12-25');
+  expect(readme).not.toMatch(/Site address for release|using the release Git repository/i);
+  expect(readme).toContain('npx github:AnupKumarJha/kaithikunji');
+
+  const fmtPct = (v: number) => `${(v * 100).toFixed(2)}%`;
+  const oneToOne = testsetResults.baselines['one-to-one'];
+  const kunjiFirst = testsetResults.baselines['kunji-first'];
+  expect(validation).toContain(fmtPct(oneToOne.dev.average));
+  expect(validation).toContain(fmtPct(oneToOne.test.average));
+  expect(validation).toContain(fmtPct(oneToOne.test.pooled));
+  expect(validation).toContain(fmtPct(kunjiFirst.dev.average));
+  expect(validation).toContain(fmtPct(kunjiFirst.test.average));
+  expect(validation).toContain(fmtPct(kunjiFirst.test.pooled));
+});
+
+it('returns all four ambiguous weight readings for S|||--- so the UI never hides regional splits', () => {
+  const res = readWeight('S|||---');
+  expect(res.readings).toHaveLength(4);
+  expect(res.readings.map((r) => r.value)).toEqual([
+    { maund: 0, ser: 0, chhatank: 15 },
+    { maund: 0, ser: 10, chhatank: 11 },
+    { maund: 0, ser: 20, chhatank: 7 },
+    { maund: 0, ser: 30, chhatank: 3 },
+  ]);
+});

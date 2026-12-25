@@ -36,7 +36,7 @@ function FiveHandsApp() {
     <Layout page="hands" lang={lang} onToggleLang={toggleLang}>
       <div class="leaf leaf-narrow">
         <h1 class="page-title">
-          {lang === 'hi' ? 'पाँच हाथ — एक ही अर्ज़ी, पाँच लेखक' : 'Five hands — one petition by five scribes'}
+          {lang === 'hi' ? 'पाँच लिखावटें — एक ही अर्ज़ी, पाँच लेखक' : 'Five hands — one petition by five scribes'}
         </h1>
         <p class="body-copy">
           {lang === 'hi'
@@ -158,9 +158,13 @@ function FiveHandsApp() {
                               fontWeight: 400,
                             }}
                           >
-                            {first.written} {occs.length > 1 && `(${part + 1}/${occs.length})`}{' '}
-                            <Doubts items={first.doubts} lang={lang} />
+                            {first.written} {occs.length > 1 && `(${part + 1}/${occs.length})`}
                           </strong>
+                          {first.doubts.length > 0 && (
+                            <div style={{ marginTop: '2px' }}>
+                              <Doubts items={first.doubts} lang={lang} />
+                            </div>
+                          )}
                         </div>
                       ) : (
                         <div class="doubt-label" style={{ fontSize: '16px', marginTop: '2px' }}>

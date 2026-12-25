@@ -233,6 +233,7 @@ function SheetApp() {
     <Layout page="sheet" lang={lang} onToggleLang={toggleLang}>
       <div class="leaf">
         <LedgerRules columnWidth={270} />
+        <h1 class="purpose-heading">{T.purpose[lang]}</h1>
         <p class="lead">
           {T.lead[lang]} <Draft lang={lang} />
         </p>
@@ -754,6 +755,10 @@ function SheetApp() {
         {/* Three plain paragraphs below the sheet (spec §9.1 — no cards) */}
         <section class="rule-red" style={{ marginTop: '36px', maxWidth: '1060px' }}>
           <h2 class="section-heading" style={{ marginTop: 0 }}>
+            {lang === 'hi' ? 'यह औज़ार क्या करता है और क्या नहीं' : 'What this tool does — and does not do'}
+          </h2>
+          <p class="body-copy">{T.honestLimit[lang]}</p>
+          <h2 class="section-heading">
             {lang === 'hi' ? 'यह अर्ज़ी कहाँ से आई' : 'Where this petition comes from'}
           </h2>
           <p class="body-copy">

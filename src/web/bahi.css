@@ -230,6 +230,16 @@ textarea:focus-visible,
   pointer-events: none;
 }
 
+.purpose-heading {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: clamp(16px, 1.35vw, 18px);
+  line-height: 1.45;
+  color: var(--ink);
+  margin: 0 0 6px;
+  max-width: 48em;
+}
+
 .lead {
   font-family: var(--font-display);
   font-weight: 400;

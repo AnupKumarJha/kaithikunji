@@ -266,14 +266,12 @@ function NumbersApp() {
                   : tab === 'money' && moneyRes?.readings.length
                     ? moneyRes.readings.map((r) => fmtMoney(r.value, lang)).join('  /  ')
                     : tab === 'weight' && weightRes?.readings.length
-                      ? weightRes.readings
-                          .filter((r) => !r.regional)
-                          .map((r) => fmtWeight(r.value, lang))
-                          .join('  /  ')
+                      ? weightRes.readings.map((r) => fmtWeight(r.value, lang)).join('  /  ')
                       : '—'}
               </div>
               {((tab === 'land' && (landRes?.readings.length ?? 0) > 1) ||
-                (tab === 'weight' && (weightRes?.readings.filter((r) => !r.regional).length ?? 0) > 1)) && (
+                (tab === 'money' && (moneyRes?.readings.length ?? 0) > 1) ||
+                (tab === 'weight' && (weightRes?.readings.length ?? 0) > 1)) && (
                 <p class="doubt-label" style={{ margin: '4px 0 0' }}>
                   {T.twoReadings[lang]}
                 </p>
@@ -603,7 +601,7 @@ function NumbersApp() {
                     const regionalReadings = weightRes.readings.filter((r) => r.regional);
                     return (
                       <>
-                        {mainReadings.length > 1 && (
+                        {(mainReadings.length > 1 || regionalReadings.length > 0) && (
                           <div class="doubt-box">
                             <span class="doubt-label">{T.twoReadings[lang]}</span>
                           </div>
@@ -656,7 +654,7 @@ function NumbersApp() {
                           })}
                         </div>
                         {regionalReadings.length > 0 && (
-                          <details style={{ marginTop: '14px' }}>
+                          <details open style={{ marginTop: '14px' }}>
                             <summary
                               style={{
                                 cursor: 'pointer',

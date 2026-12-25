@@ -40,6 +40,14 @@ export const T = {
     practice: { hi: 'अभ्यास', en: 'Practice' },
     proof: { hi: 'जाँच', en: 'Proof' },
   },
+  purpose: {
+    hi: 'बिहार के पुराने कैथी काग़ज़ पढ़ने का मुफ़्त, निजी अभ्यास और संदर्भ औज़ार — परिवारों, विद्यार्थियों और शोधकर्ताओं के लिए।',
+    en: 'A free, private study aid and reference workbench for families, learners, and researchers reading old Bihar Kaithi papers.',
+  },
+  honestLimit: {
+    hi: 'यह अपने-आप अज्ञात काग़ज़ नहीं पढ़ता — धुँधली असली पंक्ति पर छपे उत्तर के बिना केवल तीन अक्षर पहचाने जा सके। आप खुद अक्षर-अक्षर मिलाते हैं।',
+    en: 'It does not read an unknown document by itself — on a degraded real line without the printed answer, a reviewer could identify only three letters. You match letters yourself.',
+  },
   lead: {
     hi: 'पटना की अर्ज़ी, 1 नवंबर 1880। कैथी पर शीशा खिसकाइए और हिंदी में पढ़िए।',
     en: 'Patna petition, 1 November 1880. Slide the glass to read the Kaithi in Hindi.',

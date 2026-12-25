@@ -225,7 +225,6 @@ function PracticeApp() {
             gap: '12px',
           }}
         >
-          <Draft lang={lang} />
           <h1 class="page-title">
             {lang === 'hi' ? 'अभ्यास — असली 1880 पन्नों पर' : 'Practice on real 1880 plates'}
           </h1>
@@ -233,6 +232,7 @@ function PracticeApp() {
             {lang === 'hi' ? `${score.total} में ${score.right} सही` : `${score.right} of ${score.total} right`}
           </div>
         </div>
+        <Draft lang={lang} />
         <p class="body-copy">
           {lang === 'hi'
             ? '1881 की किताब के असली अक्षर, शब्द और पंक्तियाँ पढ़िए। अगर आपने वही लिखा जो काग़ज़ पर लिखा है (जैसे “दीन”) और किताब आधुनिक रूप (“दिन”) छापती है, तो वह सही माना जाता है।'
@@ -433,6 +433,7 @@ function PracticeApp() {
                   <button
                     key={k}
                     type="button"
+                    disabled={!!checked}
                     class="btn-plain"
                     style={{
                       minWidth: '44px',
@@ -442,16 +443,34 @@ function PracticeApp() {
                       fontFamily: 'var(--font-display)',
                       fontWeight: 400,
                     }}
-                    onClick={() => setAnswer((a) => a + k)}
+                    onClick={() => {
+                      if (!checked) setAnswer((a) => a + k);
+                    }}
                   >
                     {k}
                   </button>
                 ))}
+                {level === 'line' && (
+                  <button
+                    type="button"
+                    disabled={!!checked}
+                    class="btn-plain"
+                    style={{ minHeight: '44px' }}
+                    onClick={() => {
+                      if (!checked) setAnswer((a) => `${a} `);
+                    }}
+                  >
+                    {lang === 'hi' ? 'जगह' : 'Space'}
+                  </button>
+                )}
                 <button
                   type="button"
+                  disabled={!!checked}
                   class="btn-plain"
                   style={{ minHeight: '44px' }}
-                  onClick={() => setAnswer((a) => [...a].slice(0, -1).join(''))}
+                  onClick={() => {
+                    if (!checked) setAnswer((a) => [...a].slice(0, -1).join(''));
+                  }}
                 >
                   ⌫
                 </button>

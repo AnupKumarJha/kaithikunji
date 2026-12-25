@@ -77,7 +77,18 @@ function ProofApp() {
                 </h2>
                 <p class="note-text" style={{ marginTop: 0 }}>
                   {lang === 'hi'
-                    ? 'हर मिसाल का स्रोत नीचे दिया है। एआई ने लिखावट पढ़ी है। किसी कैथी जानकार ने अभी जाँचा नहीं है।'
+                    ? (
+                        {
+                          numbers:
+                            'ग्रियर्सन प्लेट IV (1881), पांडेय N3367 (2007), प्लेट X (1880) और UnicodeData.txt से मिलान।',
+                          units:
+                            'ग्रियर्सन की बिहार पीज़ेंट लाइफ (1885) और बिहार राजस्व शब्दावली (2025) की इकाइयों से मिलान।',
+                          spelling:
+                            'ग्रियर्सन और पांडेय के चुने उदाहरण, एआई पाठ से हमारे अवलोकन और सुरक्षा नियमों की जाँच।',
+                          'script-dates-pages':
+                            'UnicodeData.txt और ग्रियर्सन (1881) के आधार पर लिपि रूपांतरण, तारीख़ और पन्नों की गिनती।',
+                        } as Record<string, string>
+                      )[g.id]
                     : g.about}
                 </p>
                 <div class="table-scroll">
@@ -249,8 +260,9 @@ function ProofApp() {
                       </td>
                       <td class="tabular">
                         n={tracingData.clean.n}: {tracingData.clean.top1Pct}% / {tracingData.clean.top3Pct}% /{' '}
-                        {tracingData.clean.top5Pct}% (wobble: {tracingData.simulatedWobble.top1Pct}% /{' '}
-                        {tracingData.simulatedWobble.top3Pct}% / {tracingData.simulatedWobble.top5Pct}%)
+                        {tracingData.clean.top5Pct}% ({lang === 'hi' ? 'कंपन सहित' : 'wobble'}:{' '}
+                        {tracingData.simulatedWobble.top1Pct}% / {tracingData.simulatedWobble.top3Pct}% /{' '}
+                        {tracingData.simulatedWobble.top5Pct}%)
                       </td>
                       <td class="note-text">
                         {lang === 'hi'
@@ -281,9 +293,10 @@ function ProofApp() {
                           : '“Where else?” on real word boxes (6 hands)'}
                       </td>
                       <td class="tabular">
-                        n={visionData.spotting.trials}: top-1 {visionData.spotting.top1Pct}%, top-3{' '}
-                        {visionData.spotting.top3Pct}%, top-5 {visionData.spotting.top5Pct}%, mAP{' '}
-                        {visionData.spotting.mAP}
+                        n={visionData.spotting.trials}: {lang === 'hi' ? 'शीर्ष 1' : 'top-1'}{' '}
+                        {visionData.spotting.top1Pct}%, {lang === 'hi' ? 'शीर्ष 3' : 'top-3'}{' '}
+                        {visionData.spotting.top3Pct}%, {lang === 'hi' ? 'शीर्ष 5' : 'top-5'}{' '}
+                        {visionData.spotting.top5Pct}%, mAP {visionData.spotting.mAP}
                       </td>
                       <td class="note-text">
                         {lang === 'hi'
@@ -296,7 +309,8 @@ function ProofApp() {
                         {lang === 'hi' ? 'बिना जगह वाले शब्दों को तोड़ना (F1)' : 'Unspaced word breaks (R10, F1)'}
                       </td>
                       <td class="tabular">
-                        dev {metricsData.breaks.dev.f1} · test {metricsData.breaks.test.f1}
+                        {lang === 'hi' ? 'अभ्यास' : 'dev'} {metricsData.breaks.dev.f1} ·{' '}
+                        {lang === 'hi' ? 'जाँच' : 'test'} {metricsData.breaks.test.f1}
                       </td>
                       <td class="note-text">
                         {lang === 'hi'
@@ -312,8 +326,9 @@ function ProofApp() {
                       </td>
                       <td class="tabular">
                         {metricsData.nameCues.all.recallPct}% ({metricsData.nameCues.all.caughtNames}/
-                        {metricsData.nameCues.all.trueNames}) · FP {metricsData.nameCues.all.falsePositivePct}
-                        % ({metricsData.nameCues.all.falseCaught}/{metricsData.nameCues.all.nonNames})
+                        {metricsData.nameCues.all.trueNames}) · {lang === 'hi' ? 'ग़लत संकेत' : 'FP'}{' '}
+                        {metricsData.nameCues.all.falsePositivePct}% ({metricsData.nameCues.all.falseCaught}/
+                        {metricsData.nameCues.all.nonNames})
                       </td>
                       <td class="note-text">
                         {lang === 'hi'
@@ -328,9 +343,11 @@ function ProofApp() {
                           : 'Test-set baseline CER (18 test hands)'}
                       </td>
                       <td class="tabular">
-                        1-to-1 {(testsetData.baselines['one-to-one'].test.average * 100).toFixed(2)}% ·
-                        kunji-first {(testsetData.baselines['kunji-first'].test.average * 100).toFixed(2)}% ·
-                        empty 100%
+                        {lang === 'hi' ? 'सीधा' : '1-to-1'}{' '}
+                        {(testsetData.baselines['one-to-one'].test.average * 100).toFixed(2)}% ·{' '}
+                        {lang === 'hi' ? 'शब्दकोश पहला' : 'kunji-first'}{' '}
+                        {(testsetData.baselines['kunji-first'].test.average * 100).toFixed(2)}% ·{' '}
+                        {lang === 'hi' ? 'खाली' : 'empty'} 100%
                       </td>
                       <td class="note-text">
                         {lang === 'hi'

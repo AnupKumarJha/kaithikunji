@@ -23,21 +23,24 @@ try {
     await document.fonts.ready;
   });
   // Turn a real plate sideways so the correct raster must change both dimensions and ink orientation.
-  const fixture = await page.evaluate(async (src) => {
-    const plate = new Image();
-    plate.src = src;
-    await plate.decode();
-    const c = document.createElement('canvas');
-    c.width = plate.height;
-    c.height = plate.width;
-    const ctx = c.getContext('2d');
-    ctx.fillStyle = 'white';
-    ctx.fillRect(0, 0, c.width, c.height);
-    ctx.translate(0, c.height);
-    ctx.rotate(-Math.PI / 2);
-    ctx.drawImage(plate, 0, 0);
-    return { url: c.toDataURL(), ratio: plate.width / plate.height };
-  }, 'data:image/webp;base64,' + readFileSync('public/media/ink/VIII-sample.webp', 'base64'));
+  const fixture = await page.evaluate(
+    async (src) => {
+      const plate = new Image();
+      plate.src = src;
+      await plate.decode();
+      const c = document.createElement('canvas');
+      c.width = plate.height;
+      c.height = plate.width;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = 'white';
+      ctx.fillRect(0, 0, c.width, c.height);
+      ctx.translate(0, c.height);
+      ctx.rotate(-Math.PI / 2);
+      ctx.drawImage(plate, 0, 0);
+      return { url: c.toDataURL(), ratio: plate.width / plate.height };
+    },
+    `data:image/webp;base64,${readFileSync(new URL('../public/media/ink/VIII-sample.webp', import.meta.url), 'base64')}`,
+  );
   context.on('request', (req) => {
     if (/^https?:/.test(req.url())) traffic.push(req.url());
   });

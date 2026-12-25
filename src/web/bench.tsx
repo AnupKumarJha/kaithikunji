@@ -328,6 +328,8 @@ function BenchApp() {
   }, []);
 
   const sourceChanged = useRef(false);
+  const erasingRef = useRef(false);
+  const wordEditRef = useRef<HTMLInputElement>(null);
   const saveQueue = useRef(Promise.resolve());
   // Load saved work from IndexedDB if user previously saved their own paper
   useEffect(() => {
@@ -352,7 +354,7 @@ function BenchApp() {
 
   // Auto-save to IndexedDB whenever transcript changes (for user papers)
   useEffect(() => {
-    if (isSample) return;
+    if (isSample || erasingRef.current) return;
     let current = true;
     setSaveStatus('saving');
     saveQueue.current = saveQueue.current
@@ -430,7 +432,7 @@ function BenchApp() {
     if (file.size > MAX_UPLOAD_BYTES) {
       setPhotoError(
         lang === 'hi'
-          ? 'फ़ाइल 40 MB से बड़ी है। छोटी फोटो चुनिए।'
+          ? 'फ़ाइल 40 MB से बड़ी है। छोटी फ़ोटो चुनिए।'
           : 'File is larger than 40 MB. Choose a smaller photo.',
       );
       return;
@@ -468,7 +470,7 @@ function BenchApp() {
       if (count > 0 && lumSum / count < 32) {
         setPhotoError(
           lang === 'hi'
-            ? 'फोटो बहुत अँधेरी है। दिन की रोशनी में फिर खींचिए।'
+            ? 'फ़ोटो बहुत अँधेरी है। दिन की रोशनी में फिर खींचिए।'
             : 'This photo is very dark. Take it again in daylight.',
         );
         return;
@@ -493,7 +495,7 @@ function BenchApp() {
     } catch {
       setPhotoError(
         lang === 'hi'
-          ? 'यह फोटो इस ब्राउज़र में नहीं खुलती। JPG में सहेजकर फिर चुनिए।'
+          ? 'यह फ़ोटो इस ब्राउज़र में नहीं खुलती। JPG में सहेजकर फिर चुनिए।'
           : 'This browser cannot open that photo format. Save it as JPG and try again.',
       );
     }
@@ -626,7 +628,9 @@ function BenchApp() {
         return [{ written: ch, mode: 'word', chosen: null, unsure: false }];
       }
       const idx = Math.min(activeWordIdx, words.length - 1);
-      return words.map((w, i) => (i === idx && w.written.length < 128 ? editWritten(w, w.written + ch) : w));
+      return words.map((w, i) =>
+        i === idx && w.mode !== 'number' && w.written.length < 128 ? editWritten(w, w.written + ch) : w,
+      );
     });
   };
 
@@ -642,6 +646,7 @@ function BenchApp() {
       setActiveWordIdx(next.length - 1);
       return next;
     });
+    requestAnimationFrame(() => wordEditRef.current?.focus());
   };
 
   const updateMark = (patch: Partial<WordChoice>) =>
@@ -760,11 +765,13 @@ function BenchApp() {
   };
 
   const eraseAll = async () => {
+    erasingRef.current = true;
     sourceChanged.current = true;
     try {
       await saveQueue.current;
       await idbClear();
     } catch {
+      erasingRef.current = false;
       setPhotoError(
         lang === 'hi'
           ? 'मिटा नहीं सके। इस साइट का डेटा ब्राउज़र से हटाइए।'
@@ -783,6 +790,9 @@ function BenchApp() {
     setSaveStatus('sample');
     setConfirmErase(false);
     setTieOpen(false);
+    queueMicrotask(() => {
+      erasingRef.current = false;
+    });
   };
 
   const doubtsCount = countDoubts(transcript);
@@ -890,7 +900,7 @@ function BenchApp() {
               }}
             >
               <label class="btn" style={{ cursor: 'pointer' }}>
-                {lang === 'hi' ? 'अपनी फोटो खोलिए' : 'Open your own photo'}
+                {lang === 'hi' ? 'अपनी फ़ोटो खोलिए' : 'Open your own photo'}
                 <input type="file" accept="image/*" class="file-control" onChange={onPhotoUpload} />
               </label>
               <span class="note-text">
@@ -917,7 +927,8 @@ function BenchApp() {
               {T.warning[lang]}{' '}
               {lang === 'hi'
                 ? 'साझा फ़ोन पर काम के बाद फ़ोटो मिटा दीजिए।'
-                : 'Erase your photo after use on a shared device.'}
+                : 'Erase your photo after use on a shared device.'}{' '}
+              {T.honestLimit[lang]}
             </div>
             {photoError && <div class="doubt-box">{photoError}</div>}
 
@@ -925,7 +936,7 @@ function BenchApp() {
             <div class="tabs" role="tablist" aria-label={lang === 'hi' ? 'पढ़ने के चरण' : 'Workbench steps'}>
               {(
                 [
-                  ['photo', '1. फोटो', '1. Photo'],
+                  ['photo', '1. फ़ोटो', '1. Photo'],
                   ['straighten', '2. सीधा', '2. Straighten'],
                   ['lines', '3. लाइनें', '3. Lines'],
                   ['read', '4. पढ़िए', '4. Read'],
@@ -952,12 +963,12 @@ function BenchApp() {
               <section>
                 <p class="body-copy">
                   {lang === 'hi'
-                    ? 'अपने काग़ज़ की साफ़ फोटो दिन की रोशनी में खींचिए या चुनिए। फोटो इसी फ़ोन में रहती है। कहीं भेजी नहीं जाती।'
+                    ? 'अपने काग़ज़ की साफ़ फ़ोटो दिन की रोशनी में खींचिए या चुनिए। फ़ोटो इसी फ़ोन में रहती है। कहीं भेजी नहीं जाती।'
                     : 'Choose or take a clear daylight photo of your document. Your photo stays on this device and is never uploaded.'}
                 </p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '16px' }}>
                   <label class="btn" style={{ cursor: 'pointer' }}>
-                    {lang === 'hi' ? 'फोटो चुनिए या खींचिए' : 'Choose or take photo'}
+                    {lang === 'hi' ? 'फ़ोटो चुनिए या खींचिए' : 'Choose or take photo'}
                     <input type="file" accept="image/*" class="file-control" onChange={onPhotoUpload} />
                   </label>
                   <label class="btn btn-secondary" style={{ cursor: 'pointer' }}>
@@ -1288,6 +1299,7 @@ function BenchApp() {
                           lines: t.lines.filter((_, i) => i !== activeLineIdx),
                         }));
                         setActiveLineIdx((i) => Math.max(0, i - 1));
+                        setActiveWordIdx(0);
                       }}
                     >
                       {lang === 'hi' ? 'यह लाइन हटाइए' : 'Delete line'}
@@ -1596,9 +1608,13 @@ function BenchApp() {
                           </div>
                         ) : (
                           <p class="note-text">
-                            {lang === 'hi'
-                              ? 'ऊपर फ़ोटो पर एक अक्षर बनाइए। उससे मिलते पाँच अक्षर यहाँ दिखेंगे।'
-                              : 'Trace a letter directly on the line above to see five look-alikes.'}
+                            {drawOnPhoto
+                              ? lang === 'hi'
+                                ? 'ऊपर फ़ोटो पर एक अक्षर बनाइए। उससे मिलते पाँच अक्षर यहाँ दिखेंगे।'
+                                : 'Trace a letter directly on the line above to see five look-alikes.'
+                              : lang === 'hi'
+                                ? 'अभी “खिसकाइए” चालू है। अक्षर बनाने के लिए ऊपर “अक्षर पर उँगली फेरिए” दबाइए, या “पूरी सूची” चुनिए।'
+                                : 'Move mode is active. Tap “Trace on photo” above to draw on the line, or switch to “Full chart”.'}
                           </p>
                         )}
                       </div>
@@ -1718,22 +1734,27 @@ function BenchApp() {
                         marginBottom: '10px',
                       }}
                     >
-                      <label htmlFor="word-written-edit" class="note-text">
-                        {T.asWritten[lang]}:
-                      </label>
-                      <input
-                        id="word-written-edit"
-                        maxLength={128}
-                        class="field-input"
-                        style={{ fontFamily: 'var(--font-display)', fontSize: '22px', width: '210px' }}
-                        value={activeWord.written}
-                        onInput={(e) => {
-                          const val = (e.target as HTMLInputElement).value;
-                          updateWords((words) =>
-                            words.map((w, i) => (i === activeWordIdx ? editWritten(w, val) : w)),
-                          );
-                        }}
-                      />
+                      {activeWord.mode !== 'number' && (
+                        <>
+                          <label htmlFor="word-written-edit" class="note-text">
+                            {T.asWritten[lang]}:
+                          </label>
+                          <input
+                            ref={wordEditRef}
+                            id="word-written-edit"
+                            maxLength={128}
+                            class="field-input"
+                            style={{ fontFamily: 'var(--font-display)', fontSize: '22px', width: '210px' }}
+                            value={activeWord.written}
+                            onInput={(e) => {
+                              const val = (e.target as HTMLInputElement).value;
+                              updateWords((words) =>
+                                words.map((w, i) => (i === activeWordIdx ? editWritten(w, val) : w)),
+                              );
+                            }}
+                          />
+                        </>
+                      )}
                       <button
                         type="button"
                         class={`btn-plain${activeWord.mode === 'name' ? ' active' : ''}`}
@@ -2127,7 +2148,7 @@ function BenchApp() {
                     <div class="doubt-box" style={{ width: '100%' }}>
                       <p style={{ margin: '0 0 8px' }}>
                         {lang === 'hi'
-                          ? 'फोटो और सारा काम इस फ़ोन से मिट जाएगा। मिटाएँ?'
+                          ? 'फ़ोटो और सारा काम इस फ़ोन से मिट जाएगा। मिटाएँ?'
                           : 'Your photo and all work will be erased from this device. Erase?'}
                       </p>
                       <div style={{ display: 'flex', gap: '10px' }}>
