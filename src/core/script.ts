@@ -102,8 +102,8 @@ const CONSONANTS: Record<string, string> = {
 /**
  * Writes Grierson's Roman spelling of 1881 in Devanagari, sound for sound. Nothing is corrected or modernised.
  *
- * His spelling marks an unwritten vowel with an apostrophe, a long vowel with an accent and a retroflex letter with a
- * dot below. Two consonants printed together are a real conjunct. ñ is his sign for a nasal, so it becomes a dot.
+ * That spelling marks an unwritten vowel with an apostrophe, a long vowel with an accent and a retroflex letter with a
+ * dot below. Two consonants printed together are a real conjunct. ñ is its sign for a nasal, so it becomes a dot.
  */
 export function romanToDevanagari(roman: string): string {
   const source = roman
