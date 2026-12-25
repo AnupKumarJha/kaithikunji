@@ -50,8 +50,8 @@ export const T = {
     en: 'Read old Bihar Kaithi papers yourself, free',
   },
   honestLimit: {
-    hi: 'यह अपने-आप अज्ञात काग़ज़ नहीं पढ़ता — धुँधली असली पंक्ति पर छपे उत्तर के बिना केवल तीन अक्षर पहचाने जा सके। आप खुद अक्षर-अक्षर मिलाते हैं।',
-    en: 'It does not read an unknown document by itself — on a degraded real line without the printed answer, a reviewer could identify only three letters. You match letters yourself.',
+    hi: 'यह अपने-आप अज्ञात काग़ज़ नहीं पढ़ता — धुँधली असली पंक्ति पर छपे उत्तर के बिना जाँच करने वाला AI केवल तीन अक्षर पहचान सका। आप खुद अक्षर-अक्षर मिलाते हैं।',
+    en: 'It does not read an unknown document by itself — on a degraded line from an 1881 plate, an AI reviewer working without the printed answer could identify only three letters. You match letters yourself.',
   },
   lead: {
     hi: 'पटना की अर्ज़ी, 1 नवंबर 1880। कैथी पर शीशा खिसकाइए और हिंदी में पढ़िए।',

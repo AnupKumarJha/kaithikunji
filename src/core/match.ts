@@ -41,6 +41,23 @@ export function signGroup(sign: string): { sign: string; alike: string[] } {
   return { sign: nfc, alike: [nfc] };
 }
 
+/** Joins the sparse points of drawn strokes into a dense list, so that a fast stroke weighs as much as a slow one. */
+export function strokePoints(strokes: readonly (readonly Point[])[], step = 4): Point[] {
+  const out: Point[] = [];
+  for (const stroke of strokes) {
+    stroke.forEach((cur, i) => {
+      out.push(cur);
+      const prev = stroke[i - 1];
+      if (!prev) return;
+      const steps = Math.floor(Math.hypot(cur[0] - prev[0], cur[1] - prev[1]) / step);
+      for (let s = 1; s < steps; s++) {
+        out.push([prev[0] + ((cur[0] - prev[0]) * s) / steps, prev[1] + ((cur[1] - prev[1]) * s) / steps]);
+      }
+    });
+  }
+  return out;
+}
+
 /**
  * Turns a list of thinned ink or traced stroke points into a centred, unit-scaled descriptor of at most 72 points,
  * carrying local stroke orientation at each point. Returns null for empty or tiny strokes (< 3 points).

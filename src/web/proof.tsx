@@ -13,6 +13,8 @@ import { useLang, valueHi } from './i18n.ts';
 import { Layout } from './Layout.tsx';
 import { LedgerRules } from './LedgerRules.tsx';
 
+const scriptedXX = tracingData.scriptedPlateXX;
+
 const KNOWN_HI: Record<string, string> = {
   'sp-r6b': 'हमारा नियम छूटा हुआ य नहीं जोड़ता। जोग से योग मिलता है, योग्य नहीं।',
   'num-weight-odd-drawn':
@@ -321,6 +323,24 @@ function ProofApp() {
                         {lang === 'hi'
                           ? 'शीर्ष 5 में 75% से ऊपर, इसलिए ट्रेसिंग मुख्य तरीका है।'
                           : 'Above 75% top-5 threshold, so tracing stays primary alongside the chart.'}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        {lang === 'hi'
+                          ? 'नई लिखावट (प्लेट XX), AI की स्क्रिप्ट से रखी लकीरें'
+                          : 'New hand (Plate XX), strokes placed by an AI by script'}
+                      </td>
+                      <td class="tabular">
+                        n={scriptedXX.n}: {lang === 'hi' ? 'पहले पाँच में' : 'in the first five'}{' '}
+                        {scriptedXX.asTried.top5} (
+                        {lang === 'hi' ? 'बेंच की दूरी पर' : 'at the bench’s point spacing'}:{' '}
+                        {scriptedXX.asBench.top5})
+                      </td>
+                      <td class="note-text">
+                        {lang === 'hi'
+                          ? 'दस अक्षर, दर बताने के लिए कम। किसी इंसान ने अभी उँगली से जाँच नहीं की है।'
+                          : 'Ten letters, too few for a rate. No person has traced with a finger yet.'}
                       </td>
                     </tr>
                     <tr>

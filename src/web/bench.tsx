@@ -28,6 +28,7 @@ import {
   parseTranscript,
   type Quantity,
   readWord,
+  strokePoints,
   suggestBreaks,
   type Template,
   type Transcript,
@@ -615,25 +616,8 @@ function BenchApp() {
   };
 
   const runTraceMatch = () => {
-    const allPts: Point[] = [];
-    for (const st of traceStrokesRef.current) {
-      for (let i = 0; i < st.length; i++) {
-        allPts.push(st[i]!);
-        // Interpolate sparse pointer samples so fast strokes stay dense
-        if (i > 0) {
-          const prev = st[i - 1]!;
-          const cur = st[i]!;
-          const dist = Math.hypot(cur[0] - prev[0], cur[1] - prev[1]);
-          const steps = Math.floor(dist / 4);
-          for (let s = 1; s < steps; s++) {
-            allPts.push([
-              prev[0] + ((cur[0] - prev[0]) * s) / steps,
-              prev[1] + ((cur[1] - prev[1]) * s) / steps,
-            ]);
-          }
-        }
-      }
-    }
+    // Fill in between pointer samples so that fast strokes stay dense
+    const allPts = strokePoints(traceStrokesRef.current);
     if (allPts.length < 3) {
       setTraceHint(lang === 'hi' ? 'अक्षर थोड़ा बड़ा बनाइए।' : 'Draw the letter a little larger.');
       return;
@@ -1644,8 +1628,8 @@ function BenchApp() {
                             </button>
                             <p class="note-text" style={{ margin: 0 }}>
                               {lang === 'hi'
-                                ? `हो सकता है सही अक्षर यहाँ न हो। प्लेट XIII के छाँटे हुए अक्षरों में वह पहले पाँच में 100 में ${Math.round(visionResults.xiiiTracing.top5Pct)} बार था, पर एक नई लिखावट पर हाथ से जाँचने में 10 में 5 बार ही। न मिले तो अगले पाँच या “पूरी सूची” देखिए।`
-                                : `The right letter may be missing here. On selected Plate XIII letters it was in the first five ${Math.round(visionResults.xiiiTracing.top5Pct)} times in 100, but in a trial by hand on a new hand only 5 times in 10. If you do not see it, try the next five or the full chart.`}
+                                ? `हो सकता है सही अक्षर यहाँ न हो। प्लेट XIII के छाँटे हुए अक्षरों में वह पहले पाँच में 100 में ${Math.round(visionResults.xiiiTracing.top5Pct)} बार था, पर एक नई लिखावट (प्लेट XX) पर AI ने स्क्रिप्ट से लकीरें रखीं तो 10 में 4–5 बार ही। किसी इंसान ने अभी उँगली से यह जाँच नहीं की है। न मिले तो अगले पाँच या “पूरी सूची” देखिए।`
+                                : `The right letter may be missing here. On selected Plate XIII letters it was in the first five ${Math.round(visionResults.xiiiTracing.top5Pct)} times in 100, but only 4 to 5 times in 10 when an AI placed the strokes by script on a new hand (Plate XX). No person has tested this with a finger yet. If you do not see it, try the next five or the full chart.`}
                             </p>
                           </div>
                         ) : (

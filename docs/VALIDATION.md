@@ -29,7 +29,7 @@ The 25 hand labels (377 lines) represent **at most 23 scribes**. Each label stay
 **Frozen before scoring held-out hands (24 December 2026):**
 
 - Spelling rule costs (`src/core/rules.ts`), rarity weight (`0.45`), and word-break weights (`4.2 / 1.6 / 0.9`).
-- `data/lexicon/terms.txt` (591 land, court, and petition terms; frozen SHA-256 `fba849f68245f6c84f771bd3223e66f5a9c4e3cff7c17f15c51bef67149c8e8b`, checked by `tests/integrity.test.ts`).
+- `data/lexicon/terms.txt` (591 land, court, and petition terms compiled by an AI model; frozen SHA-256 `fba849f68245f6c84f771bd3223e66f5a9c4e3cff7c17f15c51bef67149c8e8b`, checked by `tests/integrity.test.ts`).
 - `data/lexicon/words.tsv` (29,776 words counted from 619 public-domain Hindi Wikisource novel pages, confirmed against CC0/CC-BY Aksharantar subsets).
 
 `tests/findings.test.ts` fails if any of these costs or weights changes.
@@ -76,20 +76,20 @@ Note that `kunji-first` scores slightly _worse_ than `one-to-one` against Griers
 | Name cue words (§4.4)                             | 2,216 tokens | Recall **23.9%** (69/289) · False positive **1.4%** (27/1,927)                 | Proposes a "name?" toggle only.                                                                                      |
 | Number round-trip (`write` → `read`)              |       59,198 | 39,999/39,999 land (both systems) · 19,199/19,199 money                        | Tested exhaustively in `tests/core.test.ts` (0–99 bigha, 0–99 rupees).                                               |
 
-### Letter tracing, hand by hand
+### Letter matching on each hand
 
-Every hand here is unseen in one sense: its own letters were left out of the comparison set. All are still 1881 plates, and all shapes are thinned ink, not finger strokes.
+Every hand here is unseen in one sense: its own letters were left out of the comparison set. All are still 1881 plates, and all shapes but the last row's are thinned ink. None are finger strokes.
 
-| Hand                                   | Letters | Right letter in first five | In first ten |
-| -------------------------------------- | ------: | -------------------------: | -----------: |
-| Plate I, Kaithi                        |      56 |                 53 (94.6%) |   55 (98.2%) |
-| Plates I–II, Magahi                    |      42 |                 37 (88.1%) |   39 (92.9%) |
-| Plates I–II, Tirhuti                   |      44 |                 40 (90.9%) |   42 (95.5%) |
-| Plates I–II, Bhojpuri                  |      48 |                 39 (81.3%) |   44 (91.7%) |
-| Plate XIII, a running petition         |     205 |                      81.0% |        86.3% |
-| Plate XX, traced by hand in one review |      10 |                          5 |            — |
+| Hand                                        | Letters | Right letter in first five | In first ten |
+| ------------------------------------------- | ------: | -------------------------: | -----------: |
+| Plate I, Kaithi                             |      56 |                 53 (94.6%) |   55 (98.2%) |
+| Plates I–II, Magahi                         |      42 |                 37 (88.1%) |   39 (92.9%) |
+| Plates I–II, Tirhuti                        |      44 |                 40 (90.9%) |   42 (95.5%) |
+| Plates I–II, Bhojpuri                       |      48 |                 39 (81.3%) |   44 (91.7%) |
+| Plate XIII, a running petition              |     205 |                      81.0% |        86.3% |
+| Plate XX, strokes placed by an AI by script |      10 |                          5 |            8 |
 
-The first four rows are copybook letters written one by one. Running handwriting is harder, and the last row is the only trial with real tracing on a hand that no part of this project was tuned on: five of ten letters appeared in the first five, three came sixth to ninth, and one was not in the first nine. Ten letters by one person cannot give a rate, but it is a warning: **on a new hand, expect the right letter to be missing from the first five often, perhaps half the time.** The bench therefore offers the next five, says this beside the choices and keeps the full chart one tap away. We have no boxed letters for the other 24 hands, so we cannot give a measured figure for them.
+The first four rows are copybook letters written one by one. Running handwriting is harder, and the last row is the only trial with drawn strokes on a hand that no part of this project was tuned on. An AI reviewer looked at line XX-05, typed stroke coordinates over ten letters and replayed them by script. Five were in the first five, three came seventh to ninth and two were not in the first ten. The trial put points two pixels apart. At the four pixels the bench uses, the same strokes give 4 of 10 in the first five and 8 in the first ten. The [strokes](../data/letters/XX-scripted-strokes.json) are in the repository and `npm run measure` repeats both counts. **No person has traced with a finger yet.** Ten letters cannot give a rate, but it is a warning: **on a new hand, expect the right letter to be missing from the first five about half the time.** The bench therefore offers the next five, says this beside the choices and keeps the full chart one tap away. We have no boxed letters for the other 24 hands, so we cannot give a measured figure for them.
 
 ### What the measurements leave out
 
@@ -124,13 +124,13 @@ The separate audit sampled one line per hand plus 15 more (seed 1881). Four line
 - [Pandey N3389](https://www.unicode.org/wg2/docs/n3389.pdf) §5.3 p. 25 and §5.6 p. 27 give the जोग / योग्य issue and examples behind पता / पत्ता, करम / कर्म and परदेस / प्रदेश. [N3367](https://www.unicode.org/wg2/docs/n3367.pdf) §5.2 describes the circle convention.
 - [Grierson 1885](https://archive.org/details/cu31924072688025) §§1490–1492, 1495 and 1498 support the assumed 18-inch hath, six hath to three yards, a kos of 1,200 such laggi (80 yards over two miles), 20 dhur to one kattha, 400 to a bigha, 1,600 square yards per pakka bigha, 4,840 per acre and the standard maund of about 82.286 pounds. A village measure can differ.
 
-### Second Chrome exercise: a page on a table
+### Second Chrome exercise: an imitated page on a table
 
-Two photographs of plate pages on a dark table, tilted 2.5° and lit from one side, were opened at 360 × 780. Before this review the bench read table and page edges as lines (13 bands, five of them false on one photograph) and opened on a black strip. It now finds the page, sets the crop frame to it and drops bands that are dark or empty. On the same photographs it finds 9 bands (two are the printed headings, seven are writing) and 13 bands (all writing). `tests/photo.test.ts` repeats the case with a drawn picture whose lit table is as bright as its shaded paper. Photographs with a pale table, a curled page or a second page beside the first still need the corners set by hand.
+An AI reviewer made two pictures by software from plate scans: each page was set on a dark background, tilted 2.5°, blurred and shaded from one side to imitate a photograph on a table. No camera was used. They were opened at 360 × 780. Before this review the bench read table and page edges as lines (13 bands, five of them false on one picture) and opened on a black strip. It now finds the page, sets the crop frame to it and drops bands that are dark or empty. On the same pictures it finds 9 bands (two are the printed headings, seven are writing) and 13 bands (all writing). `tests/photo.test.ts` repeats the case with a drawn picture whose lit table is as bright as its shaded paper. Photographs with a pale table, a curled page or a second page beside the first still need the corners set by hand.
 
 ### Chrome exercise
 
-In a 360 × 780 touch viewport, a Plate XIV crop (scan i42, x 160, y 2015, 2880 × 1330) was reduced, darkened unevenly, tilted +3° and saved as JPEG. The bench estimated −3° and found six bands including a partial line. Before consulting XIV-09 the reviewer identified ह and tentatively र and म. The disputed ज / प was absent from the returned five. The full AI draft, हजुर मे जाकर नालीश करो, required the reference. This was a software exercise on one plate, with no teacher, physical Android handset or 1912 record involved.
+In a 360 × 780 touch viewport, a Plate XIV crop (scan i42, x 160, y 2015, 2880 × 1330) was reduced, darkened unevenly, tilted +3° and saved as JPEG. The bench estimated −3° and found six bands including a partial line. The exercise was run by an AI reviewer (OpenAI Codex). Working without the printed answer to XIV-09, it could identify only ह and tentatively र and म. The disputed ज / प was absent from the returned five. The full AI draft, हजुर मे जाकर नालीश करो, required the reference. This was a software exercise on one plate, with no person reading, and no teacher, physical Android handset or 1912 record involved.
 
 Chrome recorded no HTTP request during photo input and line detection. Tests included malformed, dark and blank images, keyboard file opening, quarter-turn dimensions, offline reopening, erase, JSON restoration, rejection of an external photo URL and six pages of PDF output. In a throwaway clone the original tests caught a wrong bigha conversion but missed faulty explanation arithmetic and deleted JSONL doubts. Regression tests cover both omissions.
 

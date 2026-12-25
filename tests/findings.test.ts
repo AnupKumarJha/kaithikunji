@@ -10,9 +10,14 @@ import {
   buildLexicon,
   explain,
   landArea,
+  makeShape,
+  matchLetter,
+  type Point,
   readLand,
   readWord,
   scorePredictions,
+  strokePoints,
+  type Template,
   type TestLine,
 } from '../src/core/index.ts';
 import { listNote, ruleReasons, T, valueHi } from '../src/web/i18n.ts';
@@ -232,5 +237,62 @@ describe('the note under the readings', () => {
   it('writes units in Hindi on Hindi pages and leaves codes alone', () => {
     expect(valueHi('10 bigha 16 kattha 6 dhur')).toBe('10 बीघा 16 कट्ठा 6 धुर');
     expect(valueHi('U+A839 NORTH INDIC QUANTITY MARK')).toBe('U+A839 NORTH INDIC QUANTITY MARK');
+  });
+});
+
+describe('what the published text says about who did the trials', () => {
+  const texts = [
+    'README.md',
+    'CHANGELOG.md',
+    'ROADMAP.md',
+    'data/SOURCES.md',
+    ...['VALIDATION', 'LIMITS', 'PROVENANCE', 'DPG', 'ARCHITECTURE'].map((f) => `docs/${f}.md`),
+    ...['bench', 'main', 'proof', 'practice'].map((f) => `src/web/${f}.tsx`),
+    'src/web/i18n.ts',
+  ].map((file) => [file, readFileSync(file, 'utf8')] as const);
+
+  it.each(texts)('%s does not pass a scripted AI trial off as a human one', (_, text) => {
+    expect(text).not.toMatch(/traced by hand|trial by hand|real tracing|letters by one person|हाथ से जाँच/i);
+    // A bare "reviewer" reads as a person. Say "AI reviewer", or name the human who is still awaited.
+    expect(text).not.toMatch(/\b(a|the) reviewer (could|identified|traced|found|placed)/i);
+  });
+
+  it('credits the court word list to an AI model, in the file and in the script that writes it', () => {
+    for (const file of ['data/SOURCES.md', 'scripts/import-data.mjs']) {
+      const row = readFileSync(file, 'utf8')
+        .split('\n')
+        .find((l) => l.includes('591 terms'));
+      expect(row, file).toMatch(/compiled by an AI model/);
+      expect(row, file).not.toMatch(/Anup/);
+    }
+    expect(readFileSync('docs/PROVENANCE.md', 'utf8')).toMatch(/terms\.txt`\) was compiled by an AI model/);
+  });
+
+  it('gives the counts that the stored Plate XX strokes really produce', () => {
+    const { letters } = JSON.parse(readFileSync('data/letters/XX-scripted-strokes.json', 'utf8')) as {
+      letters: { sign: string; strokes: Point[][] }[];
+    };
+    const raw = JSON.parse(readFileSync('data/letters/templates.json', 'utf8')) as (Omit<
+      Template,
+      'shape'
+    > & {
+      points: number[];
+      aspect: number;
+    })[];
+    const templates = raw.map(({ points, aspect, ...t }) => ({
+      ...t,
+      shape: { points: Float32Array.from(points), count: points.length / 4, aspect },
+    }));
+    const within = (k: number, spacing: number) =>
+      letters.filter(({ sign, strokes }) =>
+        matchLetter(makeShape(strokePoints(strokes, spacing))!, templates, k).some((m) => m.sign === sign),
+      ).length;
+    expect([letters.length, within(5, 2), within(10, 2), within(5, 4), within(10, 4)]).toEqual([
+      10, 5, 8, 4, 8,
+    ]);
+    const { asTried, asBench } = JSON.parse(
+      readFileSync('data/results/tracing.json', 'utf8'),
+    ).scriptedPlateXX;
+    expect([asTried.top5, asTried.top10, asBench.top5, asBench.top10]).toEqual([5, 8, 4, 8]);
   });
 });

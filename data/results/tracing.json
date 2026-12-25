@@ -58,5 +58,101 @@
         "top10": 42
       }
     }
+  },
+  "scriptedPlateXX": {
+    "note": "Strokes placed by an AI reviewer and replayed by script. Not a finger-tracing trial.",
+    "n": 10,
+    "asTried": {
+      "top5": 5,
+      "top10": 8,
+      "ranks": [
+        {
+          "sign": "प",
+          "rank": 3
+        },
+        {
+          "sign": "श",
+          "rank": 19
+        },
+        {
+          "sign": "ग",
+          "rank": 9
+        },
+        {
+          "sign": "इ",
+          "rank": 4
+        },
+        {
+          "sign": "उ",
+          "rank": null
+        },
+        {
+          "sign": "ल",
+          "rank": 2
+        },
+        {
+          "sign": "ह",
+          "rank": 1
+        },
+        {
+          "sign": "व",
+          "rank": 9
+        },
+        {
+          "sign": "र",
+          "rank": 5
+        },
+        {
+          "sign": "म",
+          "rank": 7
+        }
+      ]
+    },
+    "asBench": {
+      "top5": 4,
+      "top10": 8,
+      "ranks": [
+        {
+          "sign": "प",
+          "rank": 3
+        },
+        {
+          "sign": "श",
+          "rank": 19
+        },
+        {
+          "sign": "ग",
+          "rank": 10
+        },
+        {
+          "sign": "इ",
+          "rank": 6
+        },
+        {
+          "sign": "उ",
+          "rank": null
+        },
+        {
+          "sign": "ल",
+          "rank": 3
+        },
+        {
+          "sign": "ह",
+          "rank": 1
+        },
+        {
+          "sign": "व",
+          "rank": 8
+        },
+        {
+          "sign": "र",
+          "rank": 5
+        },
+        {
+          "sign": "म",
+          "rank": 8
+        }
+      ]
+    }
   }
 }

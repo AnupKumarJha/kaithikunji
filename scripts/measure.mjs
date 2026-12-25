@@ -14,6 +14,7 @@ import {
   readWord,
   scorePredictions,
   splitLetters,
+  strokePoints,
   suggestBreaks,
   writeLand,
   writeMoney,
@@ -253,11 +254,30 @@ function evalTemplates(wobble) {
   };
 }
 
+// Strokes an AI reviewer placed by script over ten letters of Plate XX. No person traced them.
+const scripted = JSON.parse(readFileSync(join(dataDir, 'letters', 'XX-scripted-strokes.json'), 'utf8'));
+// The trial put points two pixels apart. The bench puts them four apart, and that alone moves some ranks.
+const scriptedAt = (spacing) => {
+  const ranks = scripted.letters.map(({ sign, strokes }) => {
+    const found = matchLetter(makeShape(strokePoints(strokes, spacing)), templates, 40);
+    const at = found.findIndex((m) => m.sign === sign);
+    return { sign, rank: at < 0 ? null : at + 1 };
+  });
+  const within = (k) => ranks.filter((r) => r.rank !== null && r.rank <= k).length;
+  return { top5: within(5), top10: within(10), ranks };
+};
+
 const tracing = {
   note: 'Leave-one-style-out over thinned ink templates from Plates I and II (grouped equivalent signs). Simulated wobble is synthetic, not finger tracings.',
   templateCount: templates.length,
   clean: evalTemplates(false),
   simulatedWobble: evalTemplates(true),
+  scriptedPlateXX: {
+    note: 'Strokes placed by an AI reviewer and replayed by script. Not a finger-tracing trial.',
+    n: scripted.letters.length,
+    asTried: scriptedAt(2),
+    asBench: scriptedAt(4),
+  },
 };
 writeFileSync(join(resultsDir, 'tracing.json'), `${JSON.stringify(tracing, null, 2)}\n`);
 

@@ -33,5 +33,5 @@ Treat historical allegations as claims by the writers. Keep details from persona
 ## Licence and corrections
 
 - Grierson's 1881 scans, Roman text, and English translations: **Public domain**.
-- Added annotations (polygons, `written`, `normal`, `doubts`, splits, documentation): **CC BY 4.0** (Anup Kumar Jha, December 2026).
+- Added annotations (polygons, `written`, `normal`, `doubts`, splits, documentation), made by AI models under the maintainer's direction: **CC BY 4.0** (attribute Anup Kumar Jha, December 2026).
 - Found an error on any line? Use the *"Wrong? / ग़लत है?"* button on the site or open an issue at `https://github.com/AnupKumarJha/kaithikunji/issues/new`.

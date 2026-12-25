@@ -10,6 +10,7 @@ All notable changes to Kaithi Kunji are recorded here.
 - `||`, `10||` and `|||1` got one confident reading. Every split into kattha and dhur is now listed, marked as our inference, and the acreage is withheld.
 - The Patna laggi of 8 ft 3 in was cited to a page that does not give it. It is now labelled as worked back from the state's 1,361 sq ft.
 - `convert` and other long output was cut off in a pipe. `score` warns about ids that match no line and returns the same exit code with and without `--json`.
+- Two software trials run by AI agents were worded as if a person had done them, and the 591-word court list was credited to the maintainer. The text now says who did what. The Plate XX strokes are published, `npm run measure` repeats the count, and the note that one letter missed the first nine is corrected to two.
 - Listed words such as नाम and थाने were reported as missing from the word list. Rare look-alikes of common words are marked as possible misprints.
 - A paper with unread lines no longer reports "0 doubts" on screen, in print or in the files.
 - The bench finds the page in a photograph, has a crop frame with corners to drag, and keeps the ink and the word in view on a phone.
