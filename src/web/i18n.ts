@@ -124,6 +124,10 @@ export const T = {
     hi: 'इस साइट की हिंदी मशीन से लिखी गई है और मूल भाषी समीक्षक की जाँच की प्रतीक्षा में है।',
     en: 'The Hindi text on this site was machine-drafted and awaits a native reviewer.',
   },
+  launched: {
+    hi: 'कैथी कुंजी पहली बार दिसंबर 2026 में प्रकाशित हुई।',
+    en: 'Kaithi Kunji was first published in December 2026.',
+  },
   forToolMakers: { hi: 'औज़ार बनाने वालों के लिए (परीक्षण सेट)', en: 'For people building tools (test set)' },
 } as const;
 

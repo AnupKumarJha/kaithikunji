@@ -89,7 +89,9 @@ export function Layout({ page, lang, onToggleLang, children }: LayoutProps) {
             </>
           )}
         </p>
-        <p>{T.hindiDraftNote[lang]}</p>
+        <p>
+          {T.launched[lang]} {T.hindiDraftNote[lang]}
+        </p>
         <div class="bahi-footer-links">
           <a href="./testset">{T.forToolMakers[lang]}</a>
           <a href="./proof">{T.nav.proof[lang]}</a>
