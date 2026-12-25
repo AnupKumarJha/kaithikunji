@@ -15,6 +15,8 @@ export interface Reading {
   cost: number;
   /** Lower ranks higher. null when the letters as written are not a word in the list. */
   score: number | null;
+  /** Rare here, and one easily confused sign away from a far commoner word: perhaps a misprint in our source pages. */
+  maybeMisprint?: true;
 }
 
 export interface LetterChoice {
@@ -38,6 +40,8 @@ export interface WordResult {
 const MAX_LETTERS = 32;
 /** How much a common word is preferred over a rare one. Frozen: see VALIDATION.md. */
 const RARITY_WEIGHT = 0.45;
+/** A word this many times rarer than its one-sign neighbour is marked as a possible misprint. */
+const MISPRINT_RATIO = 20;
 
 const ABBREVIATION = /^(ली|से|ता)[:ः॰.]$/;
 const FULL_FORM: Record<string, string> = { ली: 'लिखितम्', से: 'शेख़', ता: 'तारीख़' };
@@ -49,6 +53,10 @@ const PROBLEMS = {
       hi: 'यह एक शब्द से लंबा है। पहले शब्दों के बीच जगह दीजिए।',
       en: 'This is longer than one word. Put spaces between the words first.',
     },
+  },
+  spaces: {
+    code: 'many-words',
+    message: { hi: 'एक बार में एक ही शब्द पढ़िए।', en: 'Read one word at a time.' },
   },
   script: {
     code: 'other-script',
@@ -96,6 +104,7 @@ export function readWord(
     ...(problem ? { problem } : {}),
   });
   if (/\p{N}/u.test(text)) return only(PROBLEMS.number);
+  if (/\s/.test(text)) return only(PROBLEMS.spaces);
   if (splitLetters(text).length > MAX_LETTERS) return only(PROBLEMS.long);
   if (!short && /[^\u0900-\u0963\u0971-\u097f]/.test(text)) return only(PROBLEMS.script);
   if (mode === 'name') return only();
@@ -113,7 +122,8 @@ export function readWord(
   const byLetters = new Map<string, { reading: Reading; dots: number; count: number }>();
   const seen = new Set<string>();
   for (const key of keysOfWritten(text)) {
-    for (const { word, count } of lexicon.find(key)) {
+    const family = lexicon.find(key);
+    for (const { word, count } of family) {
       if (seen.has(word)) continue;
       seen.add(word);
       const how = explain(text, word);
@@ -132,6 +142,9 @@ export function readWord(
           rules: how.rules,
           cost: how.cost,
           score: best,
+          ...(family.some((o) => o.count >= count * MISPRINT_RATIO && oneSlip(word, o.word))
+            ? { maybeMisprint: true as const }
+            : {}),
         };
         byLetters.set(letters, { reading, dots, count });
       } else other.reading.score = best;
@@ -145,6 +158,18 @@ export function readWord(
     // Code point order breaks ties. It is the order of the Devanagari alphabet and the same on every device.
     .sort((a, b) => (a.score as number) - (b.score as number) || (a.text < b.text ? -1 : 1));
   return { ...only(undefined, true), readings: [asWritten, ...words.slice(0, limit)] };
+}
+
+/** Signs that one stroke or dot separates, so that a page of our word list may carry one for the other. */
+const SLIPS = new Set(['वब', 'बव', 'ेै', 'ैे', 'ोौ', 'ौो', 'एऐ', 'ऐए', 'ओऔ', 'औओ', 'ञन']);
+
+function oneSlip(rare: string, common: string): boolean {
+  const a = [...rare];
+  const b = [...common];
+  if (common === `${rare}\u0902`) return true;
+  if (a.length !== b.length) return false;
+  const differ = a.flatMap((c, i) => (c === b[i] ? [] : [`${c}${b[i]}`]));
+  return differ.length === 1 && SLIPS.has(differ[0] as string);
 }
 
 /** The best dictionary word, which may be the letters as written, or null when the list has none. Never for a name. */
@@ -199,9 +224,7 @@ export function nameCue(
 const clean = (word: string) => kaithiToDevanagari(normalise(word)).text.replace(/[^\p{L}\p{M}]/gu, '');
 
 /** Costs of a word break and of a stretch the list does not know. Settled on the design hands, then frozen. */
-const WORD_COST = 0.9;
-const UNKNOWN_COST = 4.2;
-const UNKNOWN_PER_LETTER = 1.6;
+export const BREAK_COSTS = { word: 0.9, unknown: 4.2, unknownPerLetter: 1.6 } as const;
 const LONGEST_WORD = 9;
 
 /**
@@ -220,7 +243,9 @@ export function suggestBreaks(letters: string, lexicon: Lexicon): string[] {
         (r) => r.score ?? Number.POSITIVE_INFINITY,
       );
       const cost =
-        (best[i] as number) + WORD_COST + Math.min(...scores, UNKNOWN_COST + UNKNOWN_PER_LETTER * (end - i));
+        (best[i] as number) +
+        BREAK_COSTS.word +
+        Math.min(...scores, BREAK_COSTS.unknown + BREAK_COSTS.unknownPerLetter * (end - i));
       if (cost < (best[end] as number)) {
         best[end] = cost;
         start[end] = i;

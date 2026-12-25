@@ -430,6 +430,7 @@ function NumbersApp() {
                             </li>
                           ))}
                         </ul>
+                        {r.note && <p class="note-text">{r.note[lang]}</p>}
                       </div>
                     ))}
                   </div>
@@ -474,7 +475,9 @@ function NumbersApp() {
                           aria-pressed={laggiMode === 'patna'}
                           onClick={() => setLaggiMode('patna')}
                         >
-                          {lang === 'hi' ? 'साढ़े पाँच हाथ (8 फुट 3 इंच — पटना)' : '5.5 hath (8 ft 3 in — Patna)'}
+                          {lang === 'hi'
+                            ? '8 फुट 3 इंच (पटना के सरकारी आँकड़े से निकाली हुई, अपने यहाँ जाँचिए)'
+                            : '8 ft 3 in (worked back from the state figure for Patna, check locally)'}
                         </button>
                         <button
                           type="button"
@@ -482,7 +485,9 @@ function NumbersApp() {
                           aria-pressed={laggiMode === 'common'}
                           onClick={() => setLaggiMode('common')}
                         >
-                          {lang === 'hi' ? 'छह हाथ (9 फुट — 1885 सामान्य)' : '6 hath (9 ft — 1885 common)'}
+                          {lang === 'hi'
+                            ? 'छह हाथ, 9 फुट (1885 की किताब में छपी)'
+                            : '6 hath, 9 ft (as printed in 1885)'}
                         </button>
                         <button
                           type="button"
@@ -501,6 +506,14 @@ function NumbersApp() {
                           {lang === 'hi' ? 'नहीं मालूम' : 'Do not know'}
                         </button>
                       </div>
+
+                      {laggiMode === 'patna' && (
+                        <p class="note-text">
+                          {lang === 'hi'
+                            ? 'राजस्व शब्दावली पटना का कट्ठा लगभग 1,361 वर्ग फुट बताती है। 8 फुट 3 इंच (साढ़े पाँच हाथ) उसी से उल्टा हिसाब लगाकर निकला है। लग्गी की यह लंबाई हमें कहीं छपी नहीं मिली।'
+                            : 'The state glossary gives about 1,361 sq ft for a Patna kattha. We worked 8 ft 3 in (5.5 hath) back from that. We have not found this laggi length printed anywhere.'}
+                        </p>
+                      )}
 
                       {laggiMode === 'custom' && (
                         <div

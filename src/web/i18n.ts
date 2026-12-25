@@ -71,9 +71,17 @@ export const T = {
     hi: 'शब्द-सूची में नहीं मिला। अक्षर जैसे हैं वैसे रखिए।',
     en: 'Not in the word list. Keep the letters as they are.',
   },
+  inList: {
+    hi: 'यह शब्द सूची में है। दूसरी पढ़ाई नहीं मिली।',
+    en: 'This word is in the word list. No other reading was found.',
+  },
+  maybeMisprint: {
+    hi: 'बहुत कम मिला, शायद छपाई की भूल',
+    en: 'rare in our list, perhaps a misprint',
+  },
   twoReadings: {
-    hi: 'ये निशान दो तरह पढ़े जा सकते हैं। आसपास की रक़म से मिलाइए।',
-    en: 'These marks can be read two ways. Check them against the amounts around them.',
+    hi: 'ये निशान एक से ज़्यादा तरह पढ़े जा सकते हैं। आसपास की रक़म से मिलाइए।',
+    en: 'These marks can be read more than one way. Check them against the amounts around them.',
   },
   laggiAsk: { hi: 'आपके यहाँ लग्गी कितनी लंबी है?', en: 'How long is the laggi where you live?' },
   whereElse: { hi: 'और कहाँ?', en: 'Where else?' },

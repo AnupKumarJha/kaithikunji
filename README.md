@@ -59,7 +59,7 @@ These word results start from AI-read letters. They measure agreement on eligibl
 | All 18 held-out `test` hands                        | 1,632 |             61.0% |                      72.7% |         82.7% |        20.8% |
 | Against Grierson's own 1881 spelling (all 25 hands) | 2,205 |             68.6% |                      73.0% |             — |            — |
 
-The dictionary method scores **worse** than direct conversion on whole lines. In the [results](data/results/testset.json), test-set CER on 18 held-out hands is **11.54%** (`one-to-one`), **11.83%** (`kunji-first`), **100.00%** (`empty`); letter matching top-5 is **88.9%** on Plates I–II leave-one-style-out (`n=190`, **87.9%** with simulated wobble) and **81.0%** on selected Plate XIII cut-outs (`n=205` of 314 boxes, no finger study); same-hand word spotting ("और कहाँ?") top-3 is **67.9%** (`n=81`, reported overlap score `0.563`, see [limitations](docs/VALIDATION.md)); word-break F1 is **0.774** on `test`.
+The dictionary method scores **worse** than direct conversion on whole lines. In the [results](data/results/testset.json), test-set CER on 18 held-out hands is **10.65%** (`one-to-one`), **10.94%** (`kunji-first`), **100.00%** (`empty`); letter matching top-5 is **88.9%** on Plates I–II leave-one-style-out (`n=190`, **87.9%** with simulated wobble) and **81.0%** on selected Plate XIII cut-outs (`n=205` of 314 boxes, no finger study); same-hand word spotting ("और कहाँ?") top-3 is **67.9%** (`n=81`, reported overlap score `0.563`, see [limitations](docs/VALIDATION.md)); word-break F1 is **0.774** on `test`.
 
 ## Limits and misuse
 
@@ -69,7 +69,9 @@ The dictionary method scores **worse** than direct conversion on whole lines. In
 
 ## Context and other Kaithi tools
 
-An official Press Information Bureau release (4 July 2025, [PRID 2142209](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2142209)) describes the difficulty of reading Kaithi survey records. Other Kaithi reading tools exist — including Kaithi Sahayak, MultiLipi, KaithiLens, and Kaithi-Drishyam — and a single-character recognition paper appeared in February 2026 (Rajak & Prakash, Springer LNNS, doi `10.1007/978-3-032-09825-2_30`). We offer **open handwritten Kaithi text, line by line, with a published reading** (`data/testset/`). All Kaithi tools are invited to run our scorer and submit predictions via pull request.
+In July 2025 the Government of Bihar and the Digital India BHASHINI Division [signed an agreement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2142209) for AI transliteration of Kaithi records into Devanagari. In the same release the state's land department says that people and survey staff have great difficulty reading the old survey records. That is the main official effort, and it is far larger than this one. Kaithi Kunji is independent of it and has no link with either body. The two could complement each other: an open test set with a published scorer lets anyone, including that project, report an error rate that others can check, and a reading aid lets a family examine a machine's reading against the ink. We found no public product or published accuracy from it as of December 2026.
+
+Other Kaithi reading tools exist — including Kaithi Sahayak, MultiLipi, KaithiLens, and Kaithi-Drishyam — and a single-character recognition paper appeared in February 2026 (Rajak & Prakash, Springer LNNS, doi `10.1007/978-3-032-09825-2_30`). We offer **open handwritten Kaithi text, line by line, with a published reading** (`data/testset/`). All Kaithi tools are invited to run our scorer and submit predictions via pull request.
 
 ## How it works
 

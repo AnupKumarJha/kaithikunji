@@ -32,6 +32,8 @@ The 25 hand labels (377 lines) represent **at most 23 scribes**. Each label stay
 - `data/lexicon/terms.txt` (591 land, court, and petition terms; frozen SHA-256 `fba849f68245f6c84f771bd3223e66f5a9c4e3cff7c17f15c51bef67149c8e8b`, checked by `tests/integrity.test.ts`).
 - `data/lexicon/words.tsv` (29,776 words counted from 619 public-domain Hindi Wikisource novel pages, confirmed against CC0/CC-BY Aksharantar subsets).
 
+`tests/findings.test.ts` fails if any of these costs or weights changes.
+
 **Caveat on `data/gold/modern.tsv`:** The modern-word mapping (`modern-draft.txt`, imported into `data/gold/modern.tsv`) was drafted by a language model while seeing the 1881 printed readings of hands `V`–`XIII` (including four of the `test` hands: `VIII`, `IX`, `XI`, `XII`), and no Hindi scholar has verified it yet.
 
 ## 3. Empirical measurements (`npm run measure`, `data/results/*.json`)
@@ -51,15 +53,17 @@ The AI readers saw the printed text. These are consistency measurements on their
 
 ### 3.2 Test-set baselines (Character Error Rate, lower is better)
 
-Scored against regenerated `normal` after NFC with spaces, punctuation, symbols, selected invisible characters and nukta removed. Starts from AI-read letters — no photo-to-text OCR model is listed yet.
+Scored against regenerated `normal` after NFC with spaces, punctuation, symbols, selected invisible characters and nukta removed, and Devanagari digits read as ASCII digits. Starts from AI-read letters — no photo-to-text OCR model is listed yet.
 
 | Baseline                                               | `dev` macro CER (7 hands) | `test` macro CER (18 hands) | `test` pooled CER |
 | ------------------------------------------------------ | ------------------------: | --------------------------: | ----------------: |
-| `one-to-one` (AI-read written letters)                 |                    14.06% |                      11.54% |            12.37% |
-| `kunji-first` (first dictionary word; cues skip names) |                    15.42% |                      11.83% |            12.56% |
+| `one-to-one` (AI-read written letters)                 |                    11.60% |                      10.65% |            11.21% |
+| `kunji-first` (first dictionary word; cues skip names) |                    12.97% |                      10.94% |            11.40% |
 | `empty` (scorer sanity check)                          |                   100.00% |                     100.00% |           100.00% |
 
-Note that `kunji-first` scores slightly _worse_ than `one-to-one` against Grierson's `normal` (11.83% vs 11.54% on `test`) for the same reason noted in §3.1: Grierson's transliteration preserves older historical spellings that the modern Hindi lexicon modernises.
+**Corrected on 25 December 2026.** Until then the scorer counted a Devanagari digit as an error against the ASCII digit in `normal`, so a perfect reading could score 0.89%. The earlier published figures (14.06% and 11.54% for `one-to-one`, 15.42% and 11.83% for `kunji-first`) were too high for that reason. `tests/findings.test.ts` now checks that a perfect reading scores 0 in either digit form and recomputes the `one-to-one` rates from `lines.jsonl`.
+
+Note that `kunji-first` scores slightly _worse_ than `one-to-one` against Grierson's `normal` (10.94% vs 10.65% on `test`) for the same reason noted in §3.1: Grierson's transliteration preserves older historical spellings that the modern Hindi lexicon modernises.
 
 ### 3.3 Tracing, word spotting, word breaks, name cues, and numbers
 

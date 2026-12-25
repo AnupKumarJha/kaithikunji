@@ -451,15 +451,20 @@ export const groups: Group[] = [
     checks: [
       {
         id: 'unit-kattha-patna',
-        claim: 'A laggi of 5.5 hath gives the state glossary figure for Patna',
-        source: glossary('kattha; laggi from Bihar Peasant Life §1491'),
+        claim:
+          'The state figure of 1,361 sq ft for a Patna kattha works back to a laggi of 8 ft 3 in, which converts to the same area',
+        source: glossary(
+          'kattha, "about 1,361 sq ft" for Patna. No laggi length is printed there: 8 ft 3 in is our own back-calculation',
+        ),
         expected: 1361,
         tolerance: 0.5,
         toleranceReason: 'The state glossary rounds to whole square feet ("about 1,361 sq ft").',
         unit: 'sq ft',
         run: () => {
-          const r = landArea({ bigha: 0, kattha: 1, dhur: 0 }, { length: 5.5, unit: 'hath' });
-          return 'area' in r ? r.area.sqFt : -1;
+          // Tests the arithmetic, not the custom: nearest whole inch whose square makes 1/20 of the printed area.
+          const length = Math.round(Math.sqrt(1361 / 20) * 12) / 12;
+          const r = landArea({ bigha: 0, kattha: 1, dhur: 0 }, { length, unit: 'ft' });
+          return 'area' in r && length === 8.25 ? r.area.sqFt : -1;
         },
       },
       {

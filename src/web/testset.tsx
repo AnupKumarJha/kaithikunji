@@ -224,11 +224,12 @@ function TestsetApp() {
               </section>
               <p class="note-text">
                 {lang === 'hi' ? (
-                  'सही पाठ तक पहुँचने के लिए जितने अक्षर जोड़ने, हटाने या बदलने पड़ें, उन्हें संदर्भ पाठ के अक्षरों की गिनती से भाग दें। दोनों पाठों से खाली जगह, विराम चिह्न, प्रतीक और नुक़्ते हटते हैं। छूटी पंक्ति पूरी ग़लत गिनी जाती है।'
+                  'सही पाठ तक पहुँचने के लिए जितने अक्षर जोड़ने, हटाने या बदलने पड़ें, उन्हें संदर्भ पाठ के अक्षरों की गिनती से भाग दें। दोनों पाठों से खाली जगह, विराम चिह्न, प्रतीक और नुक़्ते हटते हैं। १८८० और 1880 एक ही माने जाते हैं। छूटी पंक्ति पूरी ग़लत गिनी जाती है।'
                 ) : (
                   <>
                     Metric: Levenshtein edit distance ÷ truth length against <code>normal</code> after NFC,
-                    with spaces, punctuation, symbols and nukta removed. Missing lines count as 100% wrong.
+                    with spaces, punctuation, symbols and nukta removed. Devanagari and ASCII digits count as
+                    the same. Missing lines count as 100% wrong.
                   </>
                 )}
               </p>
@@ -311,6 +312,23 @@ function TestsetApp() {
                       {scored.problems.slice(0, 5).map((p, i) => (
                         <div key={i}>{p.message[lang]}</div>
                       ))}
+                    </div>
+                  )}
+                  {scored.unknown.length > 0 && (
+                    <div class="doubt-box">
+                      {lang === 'hi'
+                        ? `${scored.unknown.length} id परीक्षण सेट की किसी पंक्ति से नहीं मिले और छोड़ दिए गए: `
+                        : `${scored.unknown.length} id(s) match no line of the test set and were ignored: `}
+                      {scored.unknown.slice(0, 5).join(', ')}
+                      {scored.unknown.length > 5 ? ' …' : ''}{' '}
+                      {lang === 'hi' ? 'सही id ऐसा दिखता है: VIII-03' : 'A valid id looks like VIII-03.'}
+                    </div>
+                  )}
+                  {scored.matched === 0 && (
+                    <div class="doubt-box">
+                      {lang === 'hi'
+                        ? 'कोई पंक्ति नहीं मिली, इसलिए नीचे सब छूटी हुई गिनी गई हैं। यह औज़ार का नतीजा नहीं है।'
+                        : 'No line matched, so every line below counts as missing. This is not a result for your tool.'}
                     </div>
                   )}
                   <p class="reading-large tabular" style={{ margin: '0 0 8px' }}>

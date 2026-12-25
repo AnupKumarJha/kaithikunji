@@ -35,6 +35,8 @@ export interface NumberReading<V> {
   system: NumberSystem;
   attested: boolean;
   regional?: true;
+  /** Our own reading of strokes that may run together. No printed example shows it. */
+  inferred?: true;
   parts: NumberPart<V>[];
   note?: Text;
   source: Citation;
@@ -52,6 +54,11 @@ const UNKNOWN_MARKS: Problem = {
     hi: 'किताब की सारणी में ऐसे निशान नहीं हैं। एक-एक निशान फिर से देखिए।',
     en: 'These marks are not in the handbook table. Check each mark again.',
   },
+};
+
+const JOINED_STROKES: Text = {
+  hi: 'यह हमारा अनुमान है, किताब का उदाहरण नहीं: बीच में गोला न हो तो कट्ठा और धुर की लकीरें जुड़ी हो सकती हैं।',
+  en: 'Our inference, not a printed example: with no circle between them, kattha and dhur strokes may run together.',
 };
 
 const DEV_DIGITS = '०१२३४५६७८९';
@@ -228,7 +235,8 @@ function landParts(
 /**
  * Decodes old Kaithi land-area marks (bigha, kattha, dhur).
  * Returns every valid reading across Plate IV (Grierson 1881) and the quantity-mark system (Pandey N3367).
- * Never picks one when marks are ambiguous (e.g. `S 1`).
+ * Never picks one when marks are ambiguous (e.g. `S 1`). A run of strokes with no circle, such as `||`, is also split
+ * into kattha and dhur in each way the notation allows; those readings carry `inferred`.
  */
 export function readLand(raw: string): NumberResult<Land> {
   const s = normaliseMarks(raw);
@@ -315,6 +323,27 @@ export function readLand(raw: string): NumberResult<Land> {
         value: V(Number(b || 0), kStrokes * 5 + kRest, dStrokes * 5 + dRest),
         parts: landParts(b, kMarks, kStrokes, kRest, dMarks, dStrokes, dRest),
         source: bare ? n7NoCircle : plateSource,
+      });
+    }
+  }
+
+  // With no circle to close the kattha, the last strokes of a run may already be the dhur.
+  m = rx(s, /^(\d*)(\|{2,3})([1-4]?)$/);
+  if (m) {
+    const [b, run, rest] = m;
+    const strokes = (run as string).length;
+    for (let k = strokes - 1; k >= 1; k--) {
+      const d = strokes - k;
+      const kMarks = '|'.repeat(k);
+      const dMarks = `${'|'.repeat(d)}${rest ?? ''}`;
+      addUnique(out, {
+        system: P,
+        attested: false,
+        inferred: true,
+        value: V(Number(b || 0), k * 5, d * 5 + Number(rest || 0)),
+        parts: landParts(b, kMarks, k, 0, dMarks, d, Number(rest || 0)),
+        note: JOINED_STROKES,
+        source: n7NoCircle,
       });
     }
   }

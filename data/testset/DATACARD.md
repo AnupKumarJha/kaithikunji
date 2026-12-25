@@ -21,7 +21,7 @@ Splits (`splits.json`) are strictly **by scribe, never by line**. Hands sharing 
 
 ## Scoring and format
 
-Predictions are UTF-8 JSON lines: `{"id":"XIII-05","text":"..."}`. Character Error Rate (CER) is Levenshtein edit distance divided by truth length against `normal` after NFC normalisation with spaces, punctuation, symbols, selected invisible characters and nukta removed. Missing lines count as 100% wrong. Both the plain average over hand labels and pooled CER are reported. The online book may have been seen in model training.
+Predictions are UTF-8 JSON lines: `{"id":"XIII-05","text":"..."}`. Character Error Rate (CER) is Levenshtein edit distance divided by truth length against `normal` after NFC normalisation with spaces, punctuation, symbols, selected invisible characters and nukta removed. Devanagari digits (०–९) count as the same characters as ASCII digits: `normal` uses ASCII, `written` uses Devanagari, and either is right. Missing lines count as 100% wrong. Both the plain average over hand labels and pooled CER are reported. The online book may have been seen in model training.
 
 ## Intended and unsuitable uses
 

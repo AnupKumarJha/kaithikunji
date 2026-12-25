@@ -37,7 +37,7 @@ Usage:
   kaithikunji score <predictions.jsonl> [--split dev|test] [--json]
   kaithikunji convert --to <devanagari|kaithi> [file] [--json]
 
-Exit codes: 0 answer, 1 bad arguments or unreadable input, 2 nothing could be read.
+Exit codes: 0 answer, 1 bad arguments, unreadable input or nothing to score, 2 nothing could be read.
 ${WARNING_EN}`;
 
 function formatLand(v: Land): string {
@@ -130,7 +130,9 @@ function main(argv: string[]): number {
           console.log('  (not in word list — keep the letters as written)');
         } else {
           dict.forEach((r, idx) => {
-            console.log(`  ${String(idx + 1).padEnd(12)} ${r.text.padEnd(12)} ${describeRules(r.rules)}`);
+            console.log(
+              `  ${String(idx + 1).padEnd(12)} ${r.text.padEnd(12)} ${describeRules(r.rules)}${r.maybeMisprint ? ' [rare in our list, perhaps a misprint]' : ''}`,
+            );
           });
         }
       }
@@ -172,7 +174,13 @@ function main(argv: string[]): number {
           : r.system === 'no-bowl'
             ? 'Plate X, 1880'
             : 'quantity mark, N3367';
-      const extra = r.regional ? ' [regional]' : !r.attested ? ' [unattested]' : '';
+      const extra = r.inferred
+        ? ' [our inference]'
+        : r.regional
+          ? ' [regional]'
+          : !r.attested
+            ? ' [unattested]'
+            : '';
       console.log(`${fmt(r.value).padEnd(32)} ${tag}${extra}`);
       if (res.readings.length === 1) {
         for (const p of r.parts) {
@@ -274,12 +282,25 @@ function main(argv: string[]): number {
       .map((l) => JSON.parse(l) as TestLine);
     const { rows, problems } = parsePredictions(content);
     const scored = scorePredictions(truth, rows, splitArg as 'dev' | 'test' | undefined);
+    const exitCode = problems.length > 0 || scored.matched === 0 ? 1 : 0;
     if (jsonMode) {
       console.log(JSON.stringify({ split: splitArg ?? 'all', problems, ...scored }, null, 2));
-      return problems.length > 0 ? 1 : 0;
+      return exitCode;
     }
     if (problems.length > 0) {
       for (const p of problems) console.error(`Warning: ${p.message.en}`);
+    }
+    if (scored.unknown.length > 0) {
+      const some = scored.unknown.slice(0, 5).join(', ');
+      const more = scored.unknown.length > 5 ? ', ...' : '';
+      console.error(
+        `Warning: ${scored.unknown.length} id(s) match no line of the test set and were ignored: ${some}${more}. Ids look like VIII-03.`,
+      );
+    }
+    if (scored.matched === 0) {
+      console.error(
+        `Nothing was scored: no prediction matches a ${splitArg ? `"${splitArg}" ` : ''}line, so every line below counts as missing.`,
+      );
     }
     console.log(
       `${'Hand'.padEnd(10)} ${'Lines'.padStart(6)} ${'Letters'.padStart(8)} ${'Edits'.padStart(7)} ${'CER'.padStart(8)} ${'Missing'.padStart(8)}`,
@@ -292,7 +313,7 @@ function main(argv: string[]): number {
     console.log(
       `Macro average: ${(scored.average * 100).toFixed(2)}%   Pooled: ${(scored.pooled * 100).toFixed(2)}%`,
     );
-    return 0;
+    return exitCode;
   }
 
   if (cmd === 'convert') {
@@ -320,4 +341,5 @@ function main(argv: string[]): number {
   return 1;
 }
 
-process.exit(main(process.argv.slice(2)));
+// Not process.exit(): that would cut off output still waiting in a pipe.
+process.exitCode = main(process.argv.slice(2));

@@ -20,12 +20,16 @@ export interface ScoreRow {
 const NUKTA = '\u093c';
 const DROP_FOR_SCORE = /[\s\p{P}\p{S}\u200b-\u200f\u2060\ufeff]/gu;
 
-/** Normalises a line for CER scoring: Kaithi to Devanagari, NFC, drop spaces, punctuation and nukta. */
+/**
+ * Normalises a line for CER scoring: Kaithi to Devanagari, NFC, drop spaces, punctuation and nukta. Digits become
+ * ASCII, because a reader who writes १८८० has read the page as well as one who writes 1880.
+ */
 export function normaliseForScore(text: string): string {
   return kaithiToDevanagari(text)
     .text.normalize('NFD')
     .replaceAll(NUKTA, '')
     .normalize('NFC')
+    .replace(/[०-९]/g, (d) => String(d.charCodeAt(0) - 0x966))
     .replace(DROP_FOR_SCORE, '');
 }
 
@@ -123,12 +127,13 @@ export function parsePredictions(jsonl: string): {
 /**
  * Computes character error rate (edit distance / truth length) per hand, plain macro-average over hands,
  * and pooled rate across all lines. A missing line counts as completely wrong (edits = truth length).
+ * `matched` counts the lines that were predicted, `unknown` lists prediction ids that no line of the test set has.
  */
 export function scorePredictions(
   truth: readonly TestLine[],
   predictions: readonly { id: string; text: string }[],
   split?: 'dev' | 'test',
-): { hands: ScoreRow[]; average: number; pooled: number } {
+): { hands: ScoreRow[]; average: number; pooled: number; matched: number; unknown: string[] } {
   const byId = new Map<string, string>();
   for (const p of predictions) byId.set(p.id, p.text);
 
@@ -169,5 +174,8 @@ export function scorePredictions(
 
   const average = hands.length > 0 ? sumRate / hands.length : 0;
   const pooled = totalLetters > 0 ? totalEdits / totalLetters : 0;
-  return { hands, average, pooled };
+  const known = new Set(truth.map((t) => t.id));
+  const matched = filtered.filter((t) => byId.has(t.id)).length;
+  const unknown = [...byId.keys()].filter((id) => !known.has(id));
+  return { hands, average, pooled, matched, unknown };
 }
