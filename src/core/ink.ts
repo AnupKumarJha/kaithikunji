@@ -409,11 +409,13 @@ function sharpSides({ width: w, height: h, data }: Grey, frame: Frame): Frame | 
     const from = vertical ? f.y0 : f.x0;
     const to = vertical ? f.y1 : f.x1;
     const level = (line: number, i: number) => data[vertical ? i * w + line : line * w + i] as number;
-    const inner = Math.min(size - 1, Math.max(0, at + inward * near));
-    const outer = Math.min(size - 1, Math.max(0, at - inward * near));
+    const clip = (line: number) => Math.min(size - 1, Math.max(0, line));
+    // Table stays dark for a while. One line of writing or a printed rule does not.
+    const beyond = [1, 2, 3, 4].map((n) => clip(at - n * inward * near));
+    const inner = clip(at + inward * near);
     for (let i = from; i < to; i++) {
       inside += level(inner, i);
-      outside += level(outer, i);
+      for (const line of beyond) outside += level(line, i) / beyond.length;
     }
     return inside / Math.max(1, outside);
   };

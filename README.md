@@ -59,7 +59,7 @@ These word results start from AI-read letters. They measure agreement on eligibl
 | All 18 held-out `test` hands                        | 1,632 |             61.0% |                      72.7% |         82.7% |        20.8% |
 | Against Grierson's own 1881 spelling (all 25 hands) | 2,205 |             68.6% |                      73.0% |             — |            — |
 
-The dictionary method scores **worse** than direct conversion on whole lines. In the [results](data/results/testset.json), test-set CER on 18 held-out hands is **10.65%** (`one-to-one`), **10.94%** (`kunji-first`), **100.00%** (`empty`); letter matching top-5 is **88.9%** on Plates I–II leave-one-style-out (`n=190`, **87.9%** with simulated wobble) and **81.0%** on selected Plate XIII cut-outs (`n=205` of 314 boxes, no finger study); same-hand word spotting ("और कहाँ?") top-3 is **67.9%** (`n=81`, reported overlap score `0.563`, see [limitations](docs/VALIDATION.md)); word-break F1 is **0.774** on `test`.
+The dictionary method scores **worse** than direct conversion on whole lines. In the [results](data/results/testset.json), test-set CER on 18 held-out hands is **10.65%** (`one-to-one`), **10.94%** (`kunji-first`), **100.00%** (`empty`); letter matching top-5 is **88.9%** on Plates I–II leave-one-style-out (`n=190`, **87.9%** with simulated wobble) and **81.0%** on selected Plate XIII cut-outs (`n=205` of 314 boxes, no finger study; in one review on an unseen hand, 5 of 10 traced letters); same-hand word spotting ("और कहाँ?") top-3 is **67.9%** (`n=81`, reported overlap score `0.563`, see [limitations](docs/VALIDATION.md)); word-break F1 is **0.774** on `test`.
 
 ## Limits and misuse
 

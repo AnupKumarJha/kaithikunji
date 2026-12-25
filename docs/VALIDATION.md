@@ -4,7 +4,7 @@ This document explains what evidence each part of Kaithi Kunji rests on, what wa
 
 ## 1. Published-source proof checks (`npm run proof`, `/proof`)
 
-`src/proof/checks.ts` contains **80 checks**. Some compare published examples, some derive values from published definitions and others test safeguards such as refusing ambiguous input. No expected value or tolerance changed in the review.
+`src/proof/checks.ts` contains **80 checks**. Some compare published examples, some derive values from published definitions and others test safeguards such as refusing ambiguous input. No expected value or tolerance changed in the review. One check, `unit-kattha-patna`, tests arithmetic only: the glossary prints about 1,361 sq ft for a Patna kattha and no laggi length, so the 8 ft 3 in used there is our own back-calculation from that figure.
 
 | Group                           | Checks |  Match | Known differs |  Fail | Sources                                                             |
 | ------------------------------- | -----: | -----: | ------------: | ----: | ------------------------------------------------------------------- |
@@ -76,9 +76,24 @@ Note that `kunji-first` scores slightly _worse_ than `one-to-one` against Griers
 | Name cue words (§4.4)                             | 2,216 tokens | Recall **23.9%** (69/289) · False positive **1.4%** (27/1,927)                 | Proposes a "name?" toggle only.                                                                                      |
 | Number round-trip (`write` → `read`)              |       59,198 | 39,999/39,999 land (both systems) · 19,199/19,199 money                        | Tested exhaustively in `tests/core.test.ts` (0–99 bigha, 0–99 rupees).                                               |
 
+### Letter tracing, hand by hand
+
+Every hand here is unseen in one sense: its own letters were left out of the comparison set. All are still 1881 plates, and all shapes are thinned ink, not finger strokes.
+
+| Hand                                   | Letters | Right letter in first five | In first ten |
+| -------------------------------------- | ------: | -------------------------: | -----------: |
+| Plate I, Kaithi                        |      56 |                 53 (94.6%) |   55 (98.2%) |
+| Plates I–II, Magahi                    |      42 |                 37 (88.1%) |   39 (92.9%) |
+| Plates I–II, Tirhuti                   |      44 |                 40 (90.9%) |   42 (95.5%) |
+| Plates I–II, Bhojpuri                  |      48 |                 39 (81.3%) |   44 (91.7%) |
+| Plate XIII, a running petition         |     205 |                      81.0% |        86.3% |
+| Plate XX, traced by hand in one review |      10 |                          5 |            — |
+
+The first four rows are copybook letters written one by one. Running handwriting is harder, and the last row is the only trial with real tracing on a hand that no part of this project was tuned on: five of ten letters appeared in the first five, three came sixth to ninth, and one was not in the first nine. Ten letters by one person cannot give a rate, but it is a warning: **on a new hand, expect the right letter to be missing from the first five often, perhaps half the time.** The bench therefore offers the next five, says this beside the choices and keeps the full chart one tap away. We have no boxed letters for the other 24 hands, so we cannot give a measured figure for them.
+
 ### What the measurements leave out
 
-`npm run measure` recomputes the text, template and small round-trip measurements. The exhaustive round trips are in `npm test`. The two image results are stored in [vision.json](../data/results/vision.json). Reproducing those needs the separately prepared page scans and annotations, Python via uv, Pillow and NumPy. We reran `node scripts/measure-vision.mjs --from <prepared-data-dir>` and obtained the same results. The matcher uses 205 of 314 Plate XIII boxes after filtering to individual Devanagari letters in the eligible range, represented sign groups and usable skeletons. The spotting test uses repeated spellings of at least three code points. It counts a hit at 25% overlap relative to the smaller box. Its reported mAP uses up to six results and allows more than one overlap with the same target, so it can overstate retrieval quality. Neither experiment measures a person using a phone.
+`npm run measure` recomputes the text, template and small round-trip measurements. The exhaustive round trips are in `npm test`. The two image results are stored in [vision.json](../data/results/vision.json). Reproducing those needs the separately prepared page scans and annotations, Python via uv, Pillow and NumPy. We reran `node scripts/measure-vision.mjs --from <prepared-data-dir>` and obtained the same results. Both scripts now also record the first ten. The matcher uses 205 of 314 Plate XIII boxes after filtering to individual Devanagari letters in the eligible range, represented sign groups and usable skeletons. The spotting test uses repeated spellings of at least three code points. It counts a hit at 25% overlap relative to the smaller box. Its reported mAP uses up to six results and allows more than one overlap with the same target, so it can overstate retrieval quality. Neither experiment measures a person using a phone.
 
 ## 4. Source and release audit, 25 December 2026
 
@@ -108,6 +123,10 @@ The separate audit sampled one line per hand plus 15 more (seed 1881). Four line
 - [Grierson 1881, Plate IV, PDF 25](https://archive.org/details/handbooktokayath00grie) shows `10|||1|1` for 10 bigha 16 kattha 6 dhur, `|1` for 6 kattha, `|||o` for 15 kattha, `SS||1` for 11 dhur and `SS|o` for 5 dhur. The money rows include `|-)` for 5 anna, `|||)` for 12 anna, `)|||` for 9 pie and `7||--)|1` for 7 rupees 10 anna 4 pie. Weight examples include `S||-` for 9 chhatank, `|1` for 11 ser and `|||` for 30 ser. The maund discrepancy remains above. The six-pie mark is uncertain. The tests require each of 57 non-digit examples to include the labelled value among the alternatives.
 - [Pandey N3389](https://www.unicode.org/wg2/docs/n3389.pdf) §5.3 p. 25 and §5.6 p. 27 give the जोग / योग्य issue and examples behind पता / पत्ता, करम / कर्म and परदेस / प्रदेश. [N3367](https://www.unicode.org/wg2/docs/n3367.pdf) §5.2 describes the circle convention.
 - [Grierson 1885](https://archive.org/details/cu31924072688025) §§1490–1492, 1495 and 1498 support the assumed 18-inch hath, six hath to three yards, a kos of 1,200 such laggi (80 yards over two miles), 20 dhur to one kattha, 400 to a bigha, 1,600 square yards per pakka bigha, 4,840 per acre and the standard maund of about 82.286 pounds. A village measure can differ.
+
+### Second Chrome exercise: a page on a table
+
+Two photographs of plate pages on a dark table, tilted 2.5° and lit from one side, were opened at 360 × 780. Before this review the bench read table and page edges as lines (13 bands, five of them false on one photograph) and opened on a black strip. It now finds the page, sets the crop frame to it and drops bands that are dark or empty. On the same photographs it finds 9 bands (two are the printed headings, seven are writing) and 13 bands (all writing). `tests/photo.test.ts` repeats the case with a drawn picture whose lit table is as bright as its shaded paper. Photographs with a pale table, a curled page or a second page beside the first still need the corners set by hand.
 
 ### Chrome exercise
 

@@ -4,6 +4,7 @@
     "top1Pct": 50.2,
     "top3Pct": 69.8,
     "top5Pct": 81,
+    "top10Pct": 86.3,
     "chartDefault": false
   },
   "spotting": {

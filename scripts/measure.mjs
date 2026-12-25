@@ -223,23 +223,33 @@ function evalTemplates(wobble) {
   let top1 = 0;
   let top3 = 0;
   let top5 = 0;
+  let top10 = 0;
+  const byHand = {};
   for (const x of templates) {
     if (!handStyles.has(x.style)) continue;
     const train = templates.filter((y) => y.style !== x.style);
     if (!train.some((y) => y.sign === x.sign)) continue;
     n++;
     const q = wobble ? wobbleShape(x.shape) : x.shape;
-    const res = matchLetter(q, train, 5);
+    const res = matchLetter(q, train, 10);
     const idx = res.findIndex((r) => r.sign === x.sign);
     if (idx === 0) top1++;
     if (idx >= 0 && idx < 3) top3++;
     if (idx >= 0 && idx < 5) top5++;
+    if (idx >= 0) top10++;
+    byHand[x.style] ??= { n: 0, top5: 0, top10: 0 };
+    const row = byHand[x.style];
+    row.n++;
+    if (idx >= 0 && idx < 5) row.top5++;
+    if (idx >= 0) row.top10++;
   }
   return {
     n,
     top1Pct: n ? Math.round((top1 / n) * 1000) / 10 : 0,
     top3Pct: n ? Math.round((top3 / n) * 1000) / 10 : 0,
     top5Pct: n ? Math.round((top5 / n) * 1000) / 10 : 0,
+    top10Pct: n ? Math.round((top10 / n) * 1000) / 10 : 0,
+    byHand,
   };
 }
 

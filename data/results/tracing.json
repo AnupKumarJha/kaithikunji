@@ -5,12 +5,58 @@
     "n": 190,
     "top1Pct": 67.9,
     "top3Pct": 84.2,
-    "top5Pct": 88.9
+    "top5Pct": 88.9,
+    "top10Pct": 94.7,
+    "byHand": {
+      "bhojpuri": {
+        "n": 48,
+        "top5": 39,
+        "top10": 44
+      },
+      "kayathi": {
+        "n": 56,
+        "top5": 53,
+        "top10": 55
+      },
+      "magahi": {
+        "n": 42,
+        "top5": 37,
+        "top10": 39
+      },
+      "tirhuti": {
+        "n": 44,
+        "top5": 40,
+        "top10": 42
+      }
+    }
   },
   "simulatedWobble": {
     "n": 190,
     "top1Pct": 60,
     "top3Pct": 84.2,
-    "top5Pct": 87.9
+    "top5Pct": 87.9,
+    "top10Pct": 93.7,
+    "byHand": {
+      "bhojpuri": {
+        "n": 48,
+        "top5": 38,
+        "top10": 41
+      },
+      "kayathi": {
+        "n": 56,
+        "top5": 53,
+        "top10": 55
+      },
+      "magahi": {
+        "n": 42,
+        "top5": 35,
+        "top10": 40
+      },
+      "tirhuti": {
+        "n": 44,
+        "top5": 41,
+        "top10": 42
+      }
+    }
   }
 }

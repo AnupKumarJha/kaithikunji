@@ -450,6 +450,20 @@ function BenchApp() {
       : `grayscale(1) contrast(${contrast.toFixed(2)})`;
     ctx.drawImage(img, 0, activeLine.top, img.naturalWidth, cropH, 0, 0, displayW, displayH);
     ctx.filter = 'none';
+    // A shaded photo gives a dark strip. Lift it until its own paper is nearly white.
+    const strip = ctx.getImageData(0, 0, displayW, displayH);
+    const counts = new Uint32Array(256);
+    for (let i = 0; i < strip.data.length; i += 4) counts[strip.data[i]!]!++;
+    let paper = 255;
+    for (let above = displayW * displayH * 0.2; paper > 60; paper--) {
+      above -= counts[paper]!;
+      if (above <= 0) break;
+    }
+    if (paper < 235) {
+      for (let i = 0; i < strip.data.length; i++)
+        if (i % 4 !== 3) strip.data[i] = Math.min(255, (strip.data[i]! * 245) / paper);
+      ctx.putImageData(strip, 0, 0);
+    }
   }, [activeLine, imageDims, contrast, bwMode, step, zoom]);
 
   // Handle user's own photo upload (100% local, never uploaded!)
@@ -1630,8 +1644,8 @@ function BenchApp() {
                             </button>
                             <p class="note-text" style={{ margin: 0 }}>
                               {lang === 'hi'
-                                ? `सही अक्षर अक्सर यहाँ नहीं होता। प्लेट XIII के छाँटे हुए अक्षरों में वह पहले पाँच में 100 में ${Math.round(visionResults.xiiiTracing.top5Pct)} बार था, नई लिखावट में इससे कम मिल सकता है। न मिले तो अगले पाँच या “पूरी सूची” देखिए।`
-                                : `The right letter is often missing here. On selected Plate XIII letters it was in the first five ${Math.round(visionResults.xiiiTracing.top5Pct)} times in 100; expect fewer on a new hand. If you do not see it, try the next five or the full chart.`}
+                                ? `हो सकता है सही अक्षर यहाँ न हो। प्लेट XIII के छाँटे हुए अक्षरों में वह पहले पाँच में 100 में ${Math.round(visionResults.xiiiTracing.top5Pct)} बार था, पर एक नई लिखावट पर हाथ से जाँचने में 10 में 5 बार ही। न मिले तो अगले पाँच या “पूरी सूची” देखिए।`
+                                : `The right letter may be missing here. On selected Plate XIII letters it was in the first five ${Math.round(visionResults.xiiiTracing.top5Pct)} times in 100, but in a trial by hand on a new hand only 5 times in 10. If you do not see it, try the next five or the full chart.`}
                             </p>
                           </div>
                         ) : (

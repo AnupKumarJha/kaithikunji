@@ -88,6 +88,7 @@ export function InkWord({ src, sheetWidth, box, neighbours = [], scale, pad }: P
   }, [src, sheetWidth, x, y, width, height, pad]);
 
   return (
+    // biome-ignore lint/a11y/noAriaHiddenOnFocusable: a canvas without tabindex takes no focus, and the word is written beside it
     <canvas
       ref={ref}
       aria-hidden="true"

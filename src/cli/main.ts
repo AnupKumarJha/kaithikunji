@@ -168,19 +168,14 @@ function main(argv: string[]): number {
       console.log('These marks can be read more than one way. Nothing here can tell you which.');
     }
     for (const r of res.readings) {
-      const tag =
-        r.system === 'plate-iv'
+      const tag = r.inferred
+        ? 'our inference'
+        : r.system === 'plate-iv'
           ? 'Plate IV, 1881'
           : r.system === 'no-bowl'
             ? 'Plate X, 1880'
             : 'quantity mark, N3367';
-      const extra = r.inferred
-        ? ' [our inference]'
-        : r.regional
-          ? ' [regional]'
-          : !r.attested
-            ? ' [unattested]'
-            : '';
+      const extra = r.inferred ? '' : r.regional ? ' [regional]' : !r.attested ? ' [unattested]' : '';
       console.log(`${fmt(r.value).padEnd(32)} ${tag}${extra}`);
       if (res.readings.length === 1) {
         for (const p of r.parts) {

@@ -15,6 +15,7 @@ import {
   scorePredictions,
   type TestLine,
 } from '../src/core/index.ts';
+import { listNote, ruleReasons, T, valueHi } from '../src/web/i18n.ts';
 
 const lexicon = buildLexicon(
   readFileSync('data/lexicon/words.tsv', 'utf8'),
@@ -214,5 +215,22 @@ describe('command line', () => {
       expect(run('score', join(dir, name), '--json').status, `${name} --json`).toBe(code);
     }
     expect(run('score', join(dir, 'typo.jsonl')).stderr).toMatch(/VIII-3/);
+  });
+});
+
+describe('the note under the readings', () => {
+  it('says whether the word is listed, without rule codes in any reason', () => {
+    const note = (w: string) => listNote(readWord(w, lexicon), 'hi');
+    for (const w of ['नाम', 'होगा', 'पेश', 'थाने']) expect(note(w), w).toBe(T.inList.hi);
+    expect(note('खटोलना')).toBe(T.notInList.hi);
+    expect(note('मे में')).toBe('एक बार में एक ही शब्द पढ़िए।');
+    for (const lang of ['hi', 'en'] as const) {
+      expect(ruleReasons(['R1', 'R13'], lang)).not.toMatch(/R\d/);
+    }
+  });
+
+  it('writes units in Hindi on Hindi pages and leaves codes alone', () => {
+    expect(valueHi('10 bigha 16 kattha 6 dhur')).toBe('10 बीघा 16 कट्ठा 6 धुर');
+    expect(valueHi('U+A839 NORTH INDIC QUANTITY MARK')).toBe('U+A839 NORTH INDIC QUANTITY MARK');
   });
 });

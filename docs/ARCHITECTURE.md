@@ -10,7 +10,7 @@ src/core/          Pure TypeScript (zero DOM, zero network, zero clock, zero Mat
   readings.ts      readWord (word & name modes), nameCue, DP word-break suggester (R10)
   numbers.ts       Land, money, weight mark decoders & encoders (Plate IV + N3367 + Plate X)
   units.ts         Laggi-gated landArea, toDhur, toPie, 1885 standard maund kg, Gregorian weekday
-  ink.ts           Integral-image flatten, Sauvola findInk, tilt, autocorrelation findLines, Zhang-Suen thin
+  ink.ts           Integral-image flatten, Sauvola findInk, tilt, autocorrelation findLines, Zhang-Suen thin, page edges (findPage), band filter, whose ink is whose (ownInk)
   match.ts         72-point orientation shape descriptor + 2-stage chamfer/angle letter matcher
   spot.ts          8-bin HOG cell grid + multi-scale normalised cross-correlation ("Where else?")
   score.ts         JSONL prediction parser + NFC/spaceless/nukta-free CER scorer

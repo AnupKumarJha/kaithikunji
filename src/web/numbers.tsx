@@ -416,8 +416,10 @@ function NumbersApp() {
                       <div key={idx} style={{ borderBottom: '1px solid var(--rule)', paddingBottom: '14px' }}>
                         <div class="answer-large tabular">{fmtLand(r.value, lang)}</div>
                         <div class="note-text" style={{ marginTop: '4px' }}>
-                          {SYSTEM_LABEL[r.system]?.[lang] ?? r.system}
+                          {!r.inferred && (SYSTEM_LABEL[r.system]?.[lang] ?? r.system)}
+                          {r.inferred && (lang === 'hi' ? 'हमारा अनुमान' : 'Our inference')}
                           {!r.attested &&
+                            !r.inferred &&
                             (lang === 'hi' ? ' · नियम से निकाला गया अनुमान' : ' · inferred from the rule')}
                         </div>
                         <ul style={{ listStyle: 'none', padding: 0, margin: '10px 0 0' }}>

@@ -125,6 +125,7 @@ let lN = 0;
 let l1 = 0;
 let l3 = 0;
 let l5 = 0;
+let l10 = 0;
 for (const item of tmp.letters) {
   const target = signGroup(item.char).sign;
   if (!templates.some((t) => t.sign === target)) continue;
@@ -132,11 +133,12 @@ for (const item of tmp.letters) {
   const shape = makeShape(pts);
   if (!shape) continue;
   lN++;
-  const hits = matchLetter(shape, templates, 5);
+  const hits = matchLetter(shape, templates, 10);
   const idx = hits.findIndex((h) => h.sign === target);
   if (idx === 0) l1++;
   if (idx >= 0 && idx < 3) l3++;
   if (idx >= 0 && idx < 5) l5++;
+  if (idx >= 0) l10++;
 }
 
 const xiiiTracing = {
@@ -144,6 +146,7 @@ const xiiiTracing = {
   top1Pct: lN ? Math.round((l1 / lN) * 1000) / 10 : 0,
   top3Pct: lN ? Math.round((l3 / lN) * 1000) / 10 : 0,
   top5Pct: lN ? Math.round((l5 / lN) * 1000) / 10 : 0,
+  top10Pct: lN ? Math.round((l10 / lN) * 1000) / 10 : 0,
   chartDefault: lN > 0 && l5 / lN < 0.75,
 };
 

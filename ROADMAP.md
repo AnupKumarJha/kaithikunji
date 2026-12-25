@@ -18,4 +18,5 @@ Items deliberately left out of v0.1.0 to keep the first release small, honest, a
 - **Land-record glossary & village-name lists:** Excluded until definitions can be verified and historical caste/community terms handled carefully.
 - **Sister scripts:** Mahajani, Tirhuta (Mithilakshar), and Modi.
 - **Printed Kaithi test set:** A second benchmark from public-domain 19th-century printed Kaithi books (_Kaithi Varna Mala_, 1881; _Psalms and Proverbs_, 1845).
+- **Letter boxes on more hands:** Only Plate XIII has boxed letters in running handwriting. Boxes on the test hands would give a measured tracing figure for each.
 - **Real finger-tracing dataset:** Collecting real touch-screen tracings to measure and tune letter matching beyond thinned-ink simulations.
